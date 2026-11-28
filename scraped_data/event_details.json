@@ -1,10 +1,6 @@
 {
- "updated": "2026-11-27 18:44",
+ "updated": "2026-11-28 12:54",
  "events": {
-  "https://booking.maddermarket.co.uk/EventAvailability?EventId=113401": {
-   "checked": "2026-11-27",
-   "v": 2
-  },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
    "v": 2
@@ -142,6 +138,13 @@
    "age": "14+",
    "description": "DUE TO HUGE DEMAND! The Emo Festival is coming BACK to Norwich! The greatest tribute night to the music that was never just a phase…"
   },
+  "https://epic-tv.com/events/event/g2-definitive-genesis": {
+   "checked": "2026-11-28",
+   "v": 2,
+   "time": "18:15",
+   "age": "14+",
+   "description": "G2 pay tribute to a vintage period in Genesis’ history with songs from the four-man “Seconds Out” era, and earlier Gabriel years."
+  },
   "https://epic-tv.com/events/event/girl-group-ivw-2027": {
    "checked": "2026-11-25",
    "v": 2,
@@ -218,14 +221,6 @@
    "doors": "18:45",
    "age": "All ages",
    "description": "Join us for a Thriller of an evening, as we celebrate the legendary music of the KING OF POP."
-  },
-  "https://epic-tv.com/events/event/martin-kemp-back-to-the-80s": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "age": "18+",
-   "description": "Martin Kemp trades his bass for the decks once again as he returns to Norwich for the fourth year running, due to huge public demand, with the UK’s biggest 80s party – brought to you by Magic Disco."
   },
   "https://epic-tv.com/events/event/massaoke-christmas": {
    "checked": "2026-11-25",
@@ -466,13 +461,6 @@
    "time": "12:00",
    "end": "20:30",
    "description": "Pat Sharp's Fun House Xmas Special 🎄🔥 Indoors & Heated - We have a top of the range heading system and the Hangar roof will be brought over."
-  },
-  "https://norwichartscentre.co.uk/event/an-evening-with-the-magic-numbers/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:00",
-   "description": "The Magic Numbers are an UK-based four piece comprising two pairs of siblings (Romeo and Michele Stodart, Sean and Angela Gannon) who are known for their unique harmonies, melodic hooks, songwriting craftsmanship and timeless sound."
   },
   "https://norwichartscentre.co.uk/event/beans-on-toast/": {
    "checked": "2026-11-25",
@@ -1037,13 +1025,6 @@
    "end": "23:00",
    "description": "Phaseshifter x Dead Wax present: Rhododendron + Kulk Tuesday, April 20, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/pocket-sam-russo-self-torque-hello-pedro": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "description": "Pocket + Sam Russo + Self Torque + Hello Pedro Friday, November 27, 2026 7:00 PM 11:00 PM Google Calendar ICS"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/punk-rock-stars-in-their-eyes": {
    "checked": "2026-11-25",
    "v": 2,
@@ -1180,20 +1161,12 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-11-27",
+   "checked": "2026-11-28",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
    "age": "18+",
    "description": "A long awaited welcome for Reeshy!!"
-  },
-  "https://www.fatsoma.com/e/od97ouwg/soul-mass-transit-system-all-night-long": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "You know we had to give this one a re-run, SMTS back in the cage for an all night long session."
   },
   "https://www.fatsoma.com/e/oyq3ii63/nye-special-tea-room-lounge-voodoo-daddy-s": {
    "checked": "2026-11-25",
@@ -1285,16 +1258,8 @@
    "time": "20:30",
    "end": "23:00"
   },
-  "https://www.norfolkgigguide.com/band-details/Decades+Apart": {
-   "checked": "2026-11-27",
-   "v": 2
-  },
   "https://www.norfolkgigguide.com/band-details/Dirty+Havana": {
    "checked": "2026-11-25",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Future+Radio-Sounds+of+Norwich": {
-   "checked": "2026-11-27",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Henry+Cluney%27s+XSLF+%2B+The+Punktures+%2B+Beef+%26+Onion": {
@@ -1429,20 +1394,6 @@
    "v": 2,
    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
   },
-  "https://www.spacestudiosnorwich.com/event-details-registration/all-things-jungle-x-central-rhythms-w-webbo-nulify-blindfold": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "description": "Central Rhythms is taking on a jungle special with All Things Jungle for one night only! 50 Free tickets available now!"
-  },
-  "https://www.tickettailor.com/events/lethalchupresents/2447332?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAVhkrpleHRuA2FlbQExAHBkb2YCZmRpZBZRIHCQbfwpVLOFiDhyvK9l95KbOKgNc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnTbgG2ntesOuWywoirywSCbSJkPR_HXFMQgAGULaZqVEE6NToGXoRiUqOt9E_aem_x05fmcPR8GXW37npQkhOow": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:30",
-   "description": "Umarells Umarells, from Manchester, arrange pieces of post-hardcore, shoegaze, Midwest emo, and '00s indie-psych into songs shot through wit"
-  },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
    "checked": "2026-11-26",
    "v": 2,
@@ -1522,18 +1473,6 @@
    "support": [
     "Halfway North",
     "Mices"
-   ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/avatar/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "end": "23:00",
-   "age": "14+",
-   "description": "Strange times call for a strange band. With a life long commitment to the misfit arts, Avatar delves deep into the collective subconscious.",
-   "support": [
-    "NECKBREAKKER"
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/basement/": {
@@ -1736,15 +1675,6 @@
    "age": "14+",
    "description": "DINOSAUR PILE-UP ANNOUNCE MARCH 2027 UK HEADLINE TOUR FOLLOWING A SOLD-OUT YEAR OF INTERNATIONAL RUNS AND MASSIVE FESTIVAL SLOTS, THE BRITISH GRUNGE-ROCK TRIO RETURN FOR THEIR BIGGEST UK HEADLINE DATES YET"
   },
-  "https://www.ueaticketbookings.co.uk/event/discharge/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "22:30",
-   "age": "14+",
-   "description": "Formed in the late Seventies UK Hardcore Punk legends Discharge changed the face of punk and indeed extreme music itself and stumbled upon a sound that was so ugly, it was beautiful; so horrifying, it was irresistible, and it ushered in a whole new wave of gnarlier, nastier UK…"
-  },
   "https://www.ueaticketbookings.co.uk/event/downloaded/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -1766,14 +1696,6 @@
     "Eddie",
     "The Hot Rods"
    ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/drum-bass-classics/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "23:00",
-   "doors": "23:00",
-   "age": "18+",
-   "description": "Dillinja + DJ Hazard + Distorted Minds + Flat-T b2b DirtyDJ + MCs: IC3 + Nutcracka + Funsta + Mikey Blitz"
   },
   "https://www.ueaticketbookings.co.uk/event/esprit-dair/": {
    "checked": "2026-11-25",
@@ -1965,15 +1887,6 @@
    "support": [
     "Amy Eftekhari"
    ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/london-calling-play-the-clash/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "18:30",
-   "doors": "18:30",
-   "end": "22:00",
-   "age": "14+",
-   "description": "London Calling play The Clash are widely referred to as “ the only tribute band that matters “. Now that The Clash are no more London Calling are the finest celebration of one of the best groups of all time."
   },
   "https://www.ueaticketbookings.co.uk/event/macbusted/": {
    "checked": "2026-11-25",
@@ -2654,6 +2567,13 @@
    "time": "19:00",
    "end": "22:00",
    "description": "CASTLE is an American heavy/doom metal band formed in 2009 in San Francisco, California."
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/chimer/": {
+   "checked": "2026-11-28",
+   "v": 2,
+   "time": "18:00",
+   "end": "21:00",
+   "description": "Emerging from a coastal gloom, CHIMER are Hastings answer to the collapse of the modern world."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/citizen-smith-lassie/": {
    "checked": "2026-11-27",
