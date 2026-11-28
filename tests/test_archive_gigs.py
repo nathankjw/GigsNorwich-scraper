@@ -103,6 +103,50 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(b.gigs[0]["last_seen"], "2026-10-02")
 
 
+class TidyTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.path = Path(self.tmp.name) / "gig_archive.json"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_venue_aliases_merge_duplicates(self):
+        a = Archive(self.path)
+        a.add_external(gig("Black Water County", venue="Waterfront Studio", date="2025-10-17"))
+        a.add_external(gig("Black Water County", venue="Waterfront", date="2025-10-17", price="£10"), "from_instagram")
+        a.add_external(gig("Folk night", venue="The Reindeer"))
+        a.save()
+        self.assertEqual(sorted((g["venue"], g["event_name"]) for g in a.gigs),
+                         [("Reindeer", "Folk night"), ("Waterfront", "Black Water County")])
+        bwc = next(g for g in a.gigs if g["venue"] == "Waterfront")
+        self.assertEqual(bwc["price"], "£10")
+        self.assertTrue(bwc["from_sheet"] and bwc["from_instagram"])
+
+    def test_wild_paths_gigs_are_filed_under_the_festival(self):
+        a = Archive(self.path)
+        a.add_external(gig("Kitty Perrin", venue="St Andrews", date="2025-10-16"))       # one-off venue
+        a.add_external(gig("PleasureInc., Canned Pineapple", venue="Voodoos", date="2025-10-15"))  # line-up act
+        a.add_external(gig("New Model Army", venue="Epic", date="2025-10-15"))         # ordinary gig
+        a.add_external(gig("Jazz Club", venue="Voodoos", date="2025-10-15"))           # not on the line-up
+        a.add_external(gig("Kitty Perrin", venue="St Andrews", date="2025-11-16"))     # after the festival
+        a.save()
+        got = {(g["date"], g["event_name"]): (g["venue"], g.get("stage")) for g in a.gigs}
+        self.assertEqual(got[("2025-10-16", "Kitty Perrin")], ("Wild Paths Festival", "St Andrews"))
+        self.assertEqual(got[("2025-10-15", "PleasureInc., Canned Pineapple")], ("Wild Paths Festival", "Voodoos"))
+        self.assertEqual(got[("2025-10-15", "New Model Army")], ("Epic", None))
+        self.assertEqual(got[("2025-10-15", "Jazz Club")], ("Voodoos", None))
+        self.assertEqual(got[("2025-11-16", "Kitty Perrin")], ("St Andrews", None))
+
+    def test_scraper_keeps_the_tidy_venue_name(self):
+        a = Archive(self.path)
+        a.add_day("2026-10-01", [gig("Folk night", venue="The Reindeer", date="2026-10-10")])
+        a.save()
+        a.add_day("2026-10-02", [gig("Folk night", venue="The Reindeer", date="2026-10-10")])
+        a.save()
+        self.assertEqual([(g["venue"], g["last_seen"]) for g in a.gigs], [("Reindeer", "2026-10-02")])
+
+
 class SheetReadingTests(unittest.TestCase):
     def test_dates(self):
         p = import_sheets.parse_day

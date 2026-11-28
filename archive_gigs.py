@@ -24,6 +24,14 @@ scraped_data/gig_archive.json, which is never trimmed:
     slides, March - September 2025 (the list is kept in
     scraped_data/sources/instagram_2025.csv). Also no first_seen / last_seen.
 
+Tidying (run on every save, so it also catches new gigs):
+  * VENUE_ALIASES: one name per venue (Waterfront Studio -> Waterfront, ...)
+  * FESTIVALS: gigs that were part of a multi-venue festival are filed under
+    the festival (e.g. "Wild Paths Festival"), with the room they were in
+    kept as "stage". A gig counts if it's at one of the festival's one-off
+    venues during the festival, or a line-up act at one of its host venues.
+  * gigs that become duplicates after this are merged.
+
 Gigs with a date before today are the history; later ones are still upcoming.
 
 Run daily by the workflow, straight after csv_to_json.py:
@@ -51,6 +59,34 @@ ARCHIVE = DATA / "gig_archive.json"
 # Fields kept for each gig, in the order they're written.
 FIELDS = ("date", "venue", "event_name", "support", "time", "doors", "end", "price",
           "age", "description", "url", "image")
+
+
+# One name per venue (left: names seen in the scraper / sheet / Instagram).
+VENUE_ALIASES = {
+    "Waterfront Studio": "Waterfront",
+    "The Reindeer": "Reindeer",
+    "Lord Mayors": "Lord Mayor's",
+}
+
+# Multi-venue festivals: gigs in these are filed under the festival.
+FESTIVALS = [
+    {
+        "name": "Wild Paths Festival",
+        "start": "2025-10-14", "end": "2025-10-18",
+        "lineup": DATA / "sources" / "wild_paths_2025.txt",   # one act per line
+        # Venues only used for the festival (churches, pop-ups...): everything there counts.
+        "venues": {"Maids Head", "Octagon Chapel", "St Andrews", "St Laurence",
+                   "St Peter Parmentergate", "J Doe & Co", "Bicycle Shop", "Christophe's Crepes",
+                   "Hidden Street", "Rumsey Wells", "Cinema City"},
+        # Regular venues that hosted festival stages: only line-up acts count.
+        "host_venues": {"Voodoos", "Space", "Gonzos"},
+    },
+]
+
+
+def canonical_venue(venue: str) -> str:
+    venue = (venue or "").strip()
+    return VENUE_ALIASES.get(venue, venue)
 
 
 def norm(text: str) -> str:
@@ -87,6 +123,46 @@ def same_headliner(a: dict, b: dict) -> bool:
     return len(ha) >= 4 and len(hb) >= 4 and (wb.startswith(ha) or wa.startswith(hb))
 
 
+def in_lineup(name: str, lineup: set[str]) -> bool:
+    """Is this gig (or one act in it: "A, B + C", "A B2B B") on the line-up?"""
+    parts = [name] + re.split(r",|\+|&|\bb2b\b|\bwith\b|\bafterparty\b", name, flags=re.I)
+    for part in parts:
+        n = norm(part)
+        if not n:
+            continue
+        if n in lineup:
+            return True
+        for act in lineup:
+            if len(act) >= 4 and len(n) >= 4 and (n.startswith(act) or act.startswith(n)):
+                return True
+            if len(act) >= 5 and SequenceMatcher(None, n, act).ratio() >= 0.85:
+                return True
+    return False
+
+
+def _merge(keep: dict, other: dict) -> None:
+    """Fold a duplicate into the gig we keep."""
+    for k in FIELDS:
+        if other.get(k) and not keep.get(k):
+            keep[k] = other[k]
+    names = keep.setdefault("also_listed_as", [])
+    for n in [other.get("event_name", ""), *other.get("also_listed_as", [])]:
+        if n and norm(n) != norm(keep["event_name"]) and n not in names:
+            names.append(n)
+    if not names:
+        keep.pop("also_listed_as")
+    for k in ("first_seen",):
+        if other.get(k) and (not keep.get(k) or other[k] < keep[k]):
+            keep[k] = other[k]
+    if other.get("last_seen") and (not keep.get("last_seen") or other["last_seen"] > keep["last_seen"]):
+        keep["last_seen"] = other["last_seen"]
+    for k, v in other.items():
+        if k.startswith("from_") and v:
+            keep[k] = True
+    if other.get("stage") and not keep.get("stage"):
+        keep["stage"] = other["stage"]
+
+
 class Archive:
     def __init__(self, path: Path = ARCHIVE):
         self.path = path
@@ -107,7 +183,7 @@ class Archive:
                 url_counts[ev["url"]] = url_counts.get(ev["url"], 0) + 1
         venues = set()
         for ev in listings:
-            d, venue = (ev.get("date") or "").strip(), (ev.get("venue") or "").strip()
+            d, venue = (ev.get("date") or "").strip(), canonical_venue(ev.get("venue"))
             if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or not venue or not ev.get("event_name"):
                 continue
             venues.add(venue)
@@ -115,7 +191,7 @@ class Archive:
             match = next((g for g in bucket if same_gig(g, ev, url_counts)), None)
             if match is None:
                 gig = {k: ev.get(k, "") for k in FIELDS}
-                gig.update(first_seen=day, last_seen=day)
+                gig.update(venue=venue, first_seen=day, last_seen=day)
                 bucket.append(gig)
                 self.gigs.append(gig)
                 new += 1
@@ -127,6 +203,8 @@ class Archive:
             later = day >= match["last_seen"]
             for k in FIELDS:
                 v = ev.get(k, "")
+                if k == "venue":
+                    continue        # kept tidy (aliases / festival) - see tidy()
                 # Newer listings win; older ones only fill gaps (e.g. a price
                 # the venue removed after the night stays in the archive).
                 if v and v != match.get(k) and (later or not match.get(k)):
@@ -146,7 +224,7 @@ class Archive:
         Doesn't count as a scrape. Scraped details win; the record only fills
         gaps, and its name is kept in also_listed_as if different.
         Returns "new", "merged" or "skipped"."""
-        d, venue = record.get("date", ""), (record.get("venue") or "").strip()
+        d, venue = record.get("date", ""), canonical_venue(record.get("venue"))
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) or not venue or not record.get("event_name"):
             return "skipped"
         bucket = self._index.setdefault((d, venue), [])
@@ -155,6 +233,7 @@ class Archive:
             match = next((g for g in bucket if not g.get(source_flag) and same_headliner(g, record)), None)
         if match is None:
             gig = {k: record.get(k, "") for k in FIELDS}
+            gig["venue"] = venue
             gig[source_flag] = True
             bucket.append(gig)
             self.gigs.append(gig)
@@ -208,7 +287,50 @@ class Archive:
             else:
                 g.pop("removed_early", None)
 
+    def tidy(self) -> None:
+        """Apply VENUE_ALIASES and FESTIVALS, then merge any duplicates that
+        creates (same night, same venue, same gig)."""
+        lineups = {}
+        for f in FESTIVALS:
+            path = Path(f["lineup"])
+            acts = path.read_text(encoding="utf-8").splitlines() if path.exists() else []
+            lineups[f["name"]] = {norm(a) for a in acts if norm(a)}
+        for g in self.gigs:
+            g["venue"] = canonical_venue(g["venue"])
+            if "also_listed_as" in g:
+                g["also_listed_as"] = [n for n in g["also_listed_as"] if norm(n) != norm(g["event_name"])]
+                if not g["also_listed_as"]:
+                    del g["also_listed_as"]
+            for f in FESTIVALS:
+                if not (f["start"] <= g["date"] <= f["end"]) or g["venue"] == f["name"]:
+                    continue
+                names = [g["event_name"], *g.get("also_listed_as", [])]
+                if g["venue"] in f["venues"] or (
+                        g["venue"] in f["host_venues"]
+                        and any(in_lineup(n, lineups[f["name"]]) for n in names)):
+                    g["stage"] = g.get("stage") or g["venue"]
+                    g["venue"] = f["name"]
+        # Re-index and merge duplicates within each night + venue.
+        index: dict[tuple, list[dict]] = {}
+        kept = []
+        # A link shared by several gigs is a venue's what's-on page, not this gig's.
+        url_counts: dict[str, int] = {}
+        for g in self.gigs:
+            if g.get("url"):
+                url_counts[g["url"]] = url_counts.get(g["url"], 0) + 1
+        for g in sorted(self.gigs, key=lambda g: ("last_seen" not in g, g["date"])):  # scraped first
+            bucket = index.setdefault((g["date"], g["venue"]), [])
+            # Different festival stages are different sets, even for the same act.
+            match = next((k for k in bucket if k.get("stage") == g.get("stage") and same_gig(k, g, url_counts)), None)
+            if match:
+                _merge(match, g)
+            else:
+                bucket.append(g)
+                kept.append(g)
+        self.gigs, self._index = kept, index
+
     def save(self) -> None:
+        self.tidy()
         self.merge_renames()
         self.mark_removed_early()
         self.gigs.sort(key=lambda g: (g["date"], g["venue"].lower(), norm(g["event_name"])))
