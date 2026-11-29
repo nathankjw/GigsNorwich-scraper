@@ -442,7 +442,7 @@ document.getElementById('gigForm').addEventListener('submit', async (e) => {
     e.preventDefault();
     clearStatus();
 
-    // Spam trap — bots tend to fill every field.
+    // Spam trap: bots tend to fill every field.
     if (document.getElementById('companyWebsite').value.trim() !== '') {
         return;
     }
@@ -467,7 +467,7 @@ document.getElementById('gigForm').addEventListener('submit', async (e) => {
             showStatus('Please fill in both the date and event name for every gig you add.');
             return;
         }
-        gigLines.push(`${date} — ${eventName}${url ? ' (' + url + ')' : ''}`);
+        gigLines.push(`${date}: ${eventName}${url ? ' (' + url + ')' : ''}`);
     }
 
     if (gigLines.length === 0) {

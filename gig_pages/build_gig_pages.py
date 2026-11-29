@@ -36,8 +36,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "blogger"))
 from build_blogger_page import (  # noqa: E402  (shared with the home page build)
-    MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, divider_html, gig_key, offer,
-    ordinal, poster_url, row_html, ticket_url,
+    MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, divider_html, gig_key, no_long_dash,
+    offer, ordinal, poster_url, row_html, ticket_url,
 )
 
 EVENTS_JSON = ROOT / "scraped_data" / "norwich_gigs.json"
@@ -520,7 +520,7 @@ document.querySelectorAll('[data-ga]').forEach(function (a) {{
 </script>"""
 
     when = f"{short_date(d)} {d.year}"
-    title = f"{name} at {venue}, Norwich – {when} | Tickets & Times"
+    title = f"{name} at {venue}, Norwich, {when} | Tickets & Times"
     # Facts first (what people search: "<band> norwich", "... tickets"), then the venue's blurb.
     bits = [f"{name} live at {venue}, Norwich on {long_date(d)}."]
     if ev.get("doors") or ev.get("time"):
@@ -609,7 +609,7 @@ def archive_data(today: date, gig_pages: dict, cfg: dict) -> tuple[list, dict]:
             continue
         venue = ARCHIVE_VENUE_NAMES.get(g.get("venue", ""), g.get("venue", ""))
         img = g.get("image") or ""
-        rows.append([g["date"], venue, name, text(g.get("support")), text(g.get("price")),
+        rows.append([g["date"], venue, name, text(g.get("support")), no_long_dash(text(g.get("price"))),
                      gig_pages.get(gig_key(g), ""), poster_url(img, 288) if img.startswith("http") else ""])
     rows.sort(key=lambda r: (r[0], r[1].lower(), r[2].lower()), reverse=True)
     venues: dict[str, int] = {}
@@ -1084,13 +1084,13 @@ def when_page(kind: str, upcoming: list, cfg: dict, today: date, *, site_url: st
     if kind == "tonight":
         h1, path, other = "Gigs in Norwich tonight", "/tonight/", ("/this-weekend/", "This weekend")
         when = long_date(today)
-        title = "Gigs in Norwich Tonight – Live Music Tonight | Norwich Gigs"
+        title = "Gigs in Norwich Tonight: Live Music Tonight | Norwich Gigs"
         description = ("Every gig and live music event in Norwich tonight, updated daily: the Waterfront, "
                        "UEA LCR, Arts Centre, Voodoos, Brickmakers and more, with times and tickets.")
     else:
         h1, path, other = "Gigs in Norwich this weekend", "/this-weekend/", ("/tonight/", "Tonight")
-        when = f"{WEEKDAYS[days[0].weekday()]} {ordinal(days[0].day)} – {WEEKDAYS[days[-1].weekday()]} {ordinal(days[-1].day)} {MONTHS[days[-1].month - 1]}"
-        title = "Gigs in Norwich This Weekend – Live Music Fri to Sun | Norwich Gigs"
+        when = f"{WEEKDAYS[days[0].weekday()]} {ordinal(days[0].day)} to {WEEKDAYS[days[-1].weekday()]} {ordinal(days[-1].day)} {MONTHS[days[-1].month - 1]}"
+        title = "Gigs in Norwich This Weekend: Live Music Fri to Sun | Norwich Gigs"
         description = ("Every gig in Norwich this weekend, Friday to Sunday: live music at the Waterfront, "
                        "UEA LCR, Arts Centre, Epic, Voodoos and more, with times, prices and tickets.")
     body = f"""<div class="home-card v-lists when-page" data-kind="{kind}">
@@ -1136,7 +1136,7 @@ See <a href="{other[0]}">{other[1].lower()}</a> or <a href="{esc(home_url)}">all
   document.querySelectorAll('.when-page tr.month-divider').forEach(function (tr) {{ tr.hidden = true; }});
   var label = function (d) {{ return DAYS[(d.getDay() + 6) % 7] + ' ' + ord(d.getDate()) + ' ' + MONTHS[d.getMonth()]; }};
   document.getElementById('whenDate').textContent = days.length === 1 ? label(days[0]) + ' ' + days[0].getFullYear()
-    : label(days[0]) + ' \\u2013 ' + label(days[days.length - 1]);
+    : label(days[0]) + ' to ' + label(days[days.length - 1]);
   document.getElementById('whenCount').textContent = n + (n === 1 ? ' gig' : ' gigs');
   document.getElementById('whenNone').hidden = n > 0;
 }})();
@@ -1237,6 +1237,9 @@ def main() -> int:
     past_days = int(gp.get("past_days", 30))
 
     events = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
+    for e in events:
+        if e.get("price"):
+            e["price"] = no_long_dash(e["price"])   # "£12–£14" -> "£12-£14"
     events = [e for e in events if re.fullmatch(r"\d{4}-\d{2}-\d{2}", e.get("date", ""))]
     events.sort(key=lambda e: (e["date"], e.get("venue", ""), e.get("event_name", "")))
     slugs = assign_gig_slugs(events)

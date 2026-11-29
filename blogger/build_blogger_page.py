@@ -264,8 +264,16 @@ def music_event(ev: dict, cfg: dict) -> dict:
     return item
 
 
+def no_long_dash(text: str) -> str:
+    """Price ranges with a plain hyphen: "£12–£14" -> "£12-£14"."""
+    return re.sub(r"\s*[–—]\s*", "-", text or "")
+
+
 def load_events() -> list[dict]:
     events = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
+    for e in events:
+        if e.get("price"):
+            e["price"] = no_long_dash(e["price"])
     events = [e for e in events if re.fullmatch(r"\d{4}-\d{2}-\d{2}", e.get("date", ""))]
     events.sort(key=lambda e: e["date"])
     return events

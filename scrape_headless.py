@@ -377,7 +377,7 @@ def _fmt_price(v: float) -> str:
 
 def _extract_price(text: str | None, allow_free: bool = True) -> str | None:
     """
-    Turn free text into a short price label: "£12", "£10.50", "£10–£15",
+    Turn free text into a short price label: "£12", "£10.50", "£10-£15",
     or "Free". Returns None if nothing price-like is found (the website
     then shows "Check website").
     """
@@ -388,7 +388,7 @@ def _extract_price(text: str | None, allow_free: bool = True) -> str | None:
     positive = [a for a in amounts if a > 0]
     if positive:
         lo, hi = min(positive), max(positive)
-        return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}–{_fmt_price(hi)}"
+        return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}-{_fmt_price(hi)}"
     if allow_free and (amounts or _FREE_RE.search(text)):   # "£0" or "free entry"
         return "Free"
     return None
@@ -418,7 +418,7 @@ def _price_from_offers(offers, allow_free: bool = True) -> str | None:
     if not positive:
         return "Free" if allow_free else None
     lo, hi = min(positive), max(positive)
-    return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}–{_fmt_price(hi)}"
+    return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}-{_fmt_price(hi)}"
 
 
 def _iter_ld_nodes(data):
@@ -579,7 +579,7 @@ def fetch_uea_price(session, event_page_url: str, log) -> str | None:
             return None
 
         lo, hi = min(amounts), max(amounts)
-        return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}–{_fmt_price(hi)}"
+        return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}-{_fmt_price(hi)}"
 
     except Exception as e:
         _uea_note(log, "exception", f"{event_page_url}: {e}")
@@ -637,7 +637,7 @@ def _fatsoma_price_from_page(session, url: str, log) -> str | None:
         return None
 
     lo, hi = min(amounts), max(amounts)
-    return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}–{_fmt_price(hi)}"
+    return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}-{_fmt_price(hi)}"
 
 
 def fetch_fatsoma_linked_price(session, page_url: str, log) -> str | None:
@@ -743,7 +743,7 @@ def fetch_epic_universe_price(session, event_url: str, log) -> str | None:
             return None
 
         lo, hi = min(main), max(main)
-        return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}–{_fmt_price(hi)}"
+        return _fmt_price(lo) if lo == hi else f"{_fmt_price(lo)}-{_fmt_price(hi)}"
     except Exception as e:
         _uea_note(log, "epic-exception", f"{event_url}: {e}")
         return None
