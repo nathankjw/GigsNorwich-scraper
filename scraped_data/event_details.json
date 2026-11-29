@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 15:00",
+ "updated": "2026-11-29 15:00",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -162,14 +162,6 @@
    "end": "21:00",
    "age": "18+",
    "description": "Gok Wan comes to Norwich with his highly anticipated Isolation Nation party!"
-  },
-  "https://epic-tv.com/events/event/groove-armada-dj-set-support": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "age": "18+",
-   "description": "Groove Armada have consistently and uncompromisingly followed their own musical vision for three decades."
   },
   "https://epic-tv.com/events/event/heart-club-classics-the-christmas-bash-with-toby-anstis": {
    "checked": "2026-11-25",
@@ -436,24 +428,10 @@
    "age": "All ages",
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
-  "https://epic-tv.com/events/event/wilder-fight-night": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "12:00",
-   "doors": "12:00"
-  },
   "https://fixr.co/event/bank-holiday-fiesta-w-the-cuban-brothers-sunday-30-tickets-727244475": {
    "checked": "2026-11-25",
    "v": 2,
    "description": "Join us this Bank Holiday Sunday for the ultimate Fiesta with The Cuban Brothers! 🇨🇺🎉 After last years sold out show, The Cuban Brothers return this August for another Bank Holiday special."
-  },
-  "https://fixr.co/event/norwich-dj-luck-mc-neat-garage-brunch-day-party-in-tickets-734094727": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "12:00",
-   "end": "20:30",
-   "age": "18+",
-   "description": "DJ Luck & MC Neat 🔥 Garage Brunch Day Party (Indoor & Heated) 👉Saturday 28th November 📍The Hangar, St Mary's Works NR3 1QA 👉12PM - 8:30PM 🎟Tickets from £10 DJ Luck & MC Neat are coming to Norwich as part of our winter series!"
   },
   "https://fixr.co/event/norwich-mj-cole-daylight-disco-end-of-summer-day-p-tickets-108678374": {
    "checked": "2026-11-25",
@@ -856,13 +834,6 @@
    "doors": "19:00",
    "description": "This is a ‘Norwich Arts Centre presents’ event at EPIC Studios, 112-114 Magdalen St, Norwich NR3 1JD"
   },
-  "https://norwichartscentre.co.uk/event/these-wicked-rivers/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:00",
-   "description": "Established in 2014, These Wicked Rivers are Derby’s entry to the new wave of rock and roll that is sweeping across the United Kingdom."
-  },
   "https://norwichartscentre.co.uk/event/tom-moore-quartet/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -953,15 +924,6 @@
     "TADI THE GREAT"
    ]
   },
-  "https://ticketlab.app/event/39955-GRLDEM-Presents-Feel-the-Bass-tickets#/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:00",
-   "doors": "18:45",
-   "end": "03:00",
-   "age": "18+",
-   "description": "The grl.dem crew are back for our last night in 2026 @ Space Studios SAT 28 Nov 7pm-3am Playing an eclectic mix of filthy underground bass, and going hard ‘til 3am Nine DJs, two floors of music."
-  },
   "https://www.deadwaxnorwich.pub/whats-on/ben-wegg-lydia-cass": {
    "checked": "2026-11-25",
    "v": 2,
@@ -1044,13 +1006,6 @@
    "v": 2,
    "time": "19:00",
    "end": "22:00"
-  },
-  "https://www.deadwaxnorwich.pub/whats-on/star-children": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "description": "Star Children Invites: Darby + Tadi the great Saturday, November 28, 2026 8:00 PM Sunday, November 29, 2026 1:00 AM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/wwetybmsb5te2ccpkzf7fy2fjr8dxe": {
    "checked": "2026-11-25",
@@ -1161,7 +1116,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1175,18 +1130,6 @@
    "end": "04:00",
    "age": "18+",
    "description": "It's NYE across the building, we have three rooms with three very different vibes, come and dance in Tea Room under the disco ball and special balloon installation from Deck, party in The Lounge with Joshua Roberts & Friends to feel good house bangers, and keep it dark and dingy…"
-  },
-  "https://www.fatsoma.com/e/qleyqdip/storm-mollison": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "Continuing to her trajectory in the world of electronic music, we're excited to announce Rinse resident Storm Mollison will be making her Norwich debut in the cage!",
-   "support": [
-    "L U",
-    "George James"
-   ]
   },
   "https://www.fatsoma.com/e/qou6tsr5/nye-house-party-two-room-basement": {
    "checked": "2026-11-25",
@@ -1294,10 +1237,6 @@
    "checked": "2026-11-25",
    "v": 2
   },
-  "https://www.norfolkgigguide.com/band-details/Punk+Up+City+2+at+B2": {
-   "checked": "2026-11-27",
-   "v": 2
-  },
   "https://www.norfolkgigguide.com/band-details/RATTLESNAKES+-+REGIONAL+ONE+-+CHAOS+PRINCIPAL": {
    "checked": "2026-11-25",
    "v": 2
@@ -1319,7 +1258,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band": {
-   "checked": "2026-11-25",
+   "checked": "2026-11-29",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders": {
@@ -1328,10 +1267,6 @@
   },
   "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
    "checked": "2026-11-25",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Thin+Lizzish": {
-   "checked": "2026-11-27",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Wiggy+Stardust+and+the+Ciders+from+Jars": {
@@ -1373,14 +1308,8 @@
    "time": "19:30",
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
-  "https://www.norwich.gov.uk/thehalls/rb-orchestra-live": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "18:00",
-   "description": "Experience the ultimate celebration of R&B - brought to life like you’ve never heard before."
-  },
   "https://www.revoluciondecuba.com/events/norwich/12615/strictly-salsa-norwich": {
-   "checked": "2026-11-27",
+   "checked": "2026-11-29",
    "v": 2,
    "description": "19:00 - 19:45 Beginners £5 - Perfect if you are brand new to salsa or have only done a few lessons!"
   },
@@ -1460,19 +1389,6 @@
    "description": "ASH announce 30th anniversary edition of seminal debut album 1977 alongside extensive UK and international tour dates.",
    "support": [
     "Dead Raze"
-   ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/atlasi/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "18:30",
-   "doors": "18:30",
-   "end": "22:00",
-   "age": "14+",
-   "description": "Atlas&i emerged from the UK alternative rock scene in 2010, releasing their debut album ‘In Desolate Times’ on famed independent record label, Small Town Records.",
-   "support": [
-    "Halfway North",
-    "Mices"
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/basement/": {
@@ -1764,17 +1680,6 @@
    "age": "14+",
    "description": "Foxymop are the UK’s most authentic tribute to Rock & Roll Hall of Famers Pearl Jam."
   },
-  "https://www.ueaticketbookings.co.uk/event/g-a-g/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "23:00",
-   "doors": "23:00",
-   "age": "18+",
-   "description": "A brand new party, just for you. Spinning all of your favourite tracks, all night long.",
-   "support": [
-    "AmSorry2"
-   ]
-  },
   "https://www.ueaticketbookings.co.uk/event/gabrielle/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -2064,6 +1969,15 @@
    "end": "22:00",
    "age": "14+",
    "description": "R.E.M. formed in 1980, in Athens, Georgia and by the mid-nineties earned the tagline ‘the biggest band on the planet’ from the music press."
+  },
+  "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-blossoms/": {
+   "checked": "2026-11-29",
+   "v": 2,
+   "time": "16:00",
+   "doors": "14:00",
+   "end": "23:00",
+   "age": "All ages",
+   "description": "Age Restrictions: This event is open to all ages. Under 5s go free must have a free of charge Under 5s ticket with an adult ticket Anyone under the age of 16 must be accompanied by an adult"
   },
   "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/": {
    "checked": "2026-11-25",
@@ -2477,18 +2391,6 @@
    "age": "14+",
    "description": "Since launching in 2017, Ultimate Coldplay have been widely recognised as being the world’s most accurate Coldplay tribute."
   },
-  "https://www.ueaticketbookings.co.uk/event/uncle-acid-and-the-deadbeats/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "18:30",
-   "doors": "18:30",
-   "end": "22:00",
-   "age": "14+",
-   "description": "The brainchild of Kevin Starrs, Uncle Acid & The Deadbeats have been making extraordinary music since 2009.",
-   "support": [
-    "The Wytches"
-   ]
-  },
   "https://www.ueaticketbookings.co.uk/event/wednesday-13-the-birthday-massacre/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -2589,6 +2491,13 @@
    "end": "22:30",
    "description": "Dad Manners is a tribute to one of the biggest 2Tone bands to come out of the early 1980’s, Bad Manners, which had a number of hits such as \"Nee Nee Na Na Na Na Nu Nu\", \"My Girl Lollipop\", \"Lip Up Fatty\", \"Can Can\", \"Special Brew\", \"Walking in the Sunshine\" and \"That'll Do…"
   },
+  "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/": {
+   "checked": "2026-11-29",
+   "v": 2,
+   "time": "18:30",
+   "end": "22:00",
+   "description": "Dog At The Opera is a genre-bending shoegaze four-piece from Norwich, UK, consisting of Maisie Radley (Bass, Vocals), George Baker (Guitar, Vocals), Rowan George (Lead Guitar) and Connor Bryant (Drums)."
+  },
   "https://www.voodoodaddysshowroom.co.uk/event/dog-unit/": {
    "checked": "2026-11-27",
    "v": 2,
@@ -2633,13 +2542,6 @@
    "time": "19:00",
    "end": "22:00",
    "description": "London lo-fi rockers heavy wild return with blistering new EP ‘paradise forever’ - their first release via new label home Submarine Cat."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/magnolia-adams-farewell-show-the-scuttlers-troilus/": {
-   "checked": "2026-11-27",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "description": "Intricate and innovative seven piece frenetic art-punk band MAGNOLIA formed in Norwich in 2022 and have made a name for themselves in both the Norwich music scene at Voodoo Daddy’s and The Windmill in London."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/mama-oh-no/": {
    "checked": "2026-11-27",
