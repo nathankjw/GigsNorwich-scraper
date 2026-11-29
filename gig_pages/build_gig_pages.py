@@ -36,8 +36,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "blogger"))
 from build_blogger_page import (  # noqa: E402  (shared with the home page build)
-    MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, gig_key, offer, ordinal,
-    poster_url, ticket_url,
+    MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, divider_html, gig_key, offer,
+    ordinal, poster_url, row_html, ticket_url,
 )
 
 EVENTS_JSON = ROOT / "scraped_data" / "norwich_gigs.json"
@@ -849,7 +849,7 @@ def plan_venues(cfg: dict, events: list, arch_venue_counts: dict) -> list[dict]:
 
 
 def venue_page(v: dict, upcoming: list, past: list, cfg: dict, *, site_url: str, home_url: str,
-               slug_of, archive_name: str) -> str:
+               slug_of, archive_name: str, home_css: str, today: date) -> str:
     """One venue: photo + info from its Venues-page card, its upcoming gigs
     (linking to their gig pages) and its history from the archive."""
     name, card = v["name"], v["card"] or {}
@@ -870,26 +870,45 @@ def venue_page(v: dict, upcoming: list, past: list, cfg: dict, *, site_url: str,
     if card.get("website"):
         buttons.append(f'<a class="btn btn-tickets" href="{esc(card["website"])}" rel="noopener" target="_blank">'
                        f'<i class="fas fa-globe"></i> Venue website</a>')
-    if card.get("events_link"):
-        buttons.append(f'<a class="btn btn-calendar" href="{esc(card["events_link"])}" rel="noopener" target="_blank">'
-                       f'<i class="fas fa-calendar"></i> Their what\'s on</a>')
     if past:
         buttons.append(f'<a class="btn btn-listen" href="/archive/?venue={quote(archive_name)}">'
                        f'<i class="fas fa-search"></i> Search past gigs</a>')
-    cards_html = "".join(mini_card(e, cfg, f"/gigs/{slug_of(e)}/") for e in upcoming)
-    upcoming_html = (f'<section class="related"><h2>Upcoming gigs at {esc(name)}</h2>'
-                     f'<div class="mini-grid">{cards_html}</div></section>') if upcoming else (
-        f'<section class="related"><h2>Upcoming gigs</h2><p class="v-none">No gigs listed here right now. '
-        f'Check <a href="{esc(card.get("events_link") or card.get("website") or "/")}">their own listings</a> '
-        f'or see <a href="/gigs/">everything coming up in Norwich</a>.</p></section>')
-    recent = past[:12]
-    rows = "".join(
-        f'<li><{"a href=" + chr(34) + esc(r[5]) + chr(34) if r[5] else "div"} class="v-row">'
-        f'<span class="li-date">{esc(short_date(parse_date(r[0])))} {r[0][:4]}</span>'
-        f'<span class="li-name">{esc(r[2])}</span></{"a" if r[5] else "div"}></li>' for r in recent)
-    past_html = (f'<section class="related"><h2>Recently at {esc(name)}</h2><ul class="gig-list v-past">{rows}</ul>'
-                 f'<p class="v-more"><a href="/archive/?venue={quote(archive_name)}">See all {len(past):,} past gigs at '
-                 f'{esc(name)} in the archive <i class="fas fa-chevron-right"></i></a></p></section>') if past else ""
+    # Below the top card: the gig lists, built exactly like the home page's cards.
+    logo = cfg["VENUE_LOGOS"].get(archive_name, "")
+    up_rows, current = [], None
+    for e in upcoming:
+        y, m = int(e["date"][:4]), int(e["date"][5:7])
+        if (y, m) != current:
+            current = (y, m)
+            up_rows.append(divider_html(y, m, today, cfg))
+        up_rows.append(row_html(e, cfg, gig_page=f"/gigs/{slug_of(e)}/"))
+    if upcoming:
+        upcoming_html = (f'<h2 class="v-h2">Upcoming gigs at {esc(name)}</h2>'
+                         f'<div class="events-table-container view-detailed"><table class="events-table"><tbody>'
+                         f'{"".join(up_rows)}</tbody></table></div>')
+    else:
+        where = card.get("events_link") or card.get("website")
+        upcoming_html = ('<h2 class="v-h2">Upcoming gigs</h2><p class="v-none">No gigs listed here right now.'
+                         + (f' Check <a href="{esc(where)}" rel="noopener">the venue\'s own listings</a>, or' if where else "")
+                         + ' see <a href="/gigs/">everything coming up in Norwich</a>.</p>')
+
+    def past_row(r):
+        poster, is_logo = (r[6], False) if r[6] else (poster_url(logo, 288, "inside") if logo else "", True)
+        img = (f'<img class="event-poster{" is-logo" if is_logo else ""}" src="{esc(poster)}" alt="" loading="lazy" '
+               f'width="96" height="96">' if poster else '<i class="fas fa-music"></i>')
+        d = parse_date(r[0])
+        sub = f'<span class="arch-sub">with {esc(r[3])}</span>' if r[3] else ""
+        return (f'<tr{" class=is-clickable data-gig-page=" + chr(34) + esc(r[5]) + chr(34) if r[5] else ""}>'
+                f'<td class="poster-cell">{img}</td>'
+                f'<td class="date-cell">{ordinal(d.day)} {MONTHS[d.month - 1][:3]} {d.year}</td>'
+                f'<td class="venue-cell">{esc(r[1])}</td><td class="event-cell">{esc(r[2])}{sub}</td>'
+                + (f'<td class="price-cell">{esc(r[4])}</td>' if r[4] else "") + '</tr>')
+
+    past_html = (f'<h2 class="v-h2">Recently at {esc(name)}</h2>'
+                 f'<div class="events-table-container view-detailed"><table class="events-table"><tbody>'
+                 f'{"".join(past_row(r) for r in past[:12])}</tbody></table></div>'
+                 f'<p class="v-more"><a class="qf-btn" href="/archive/?venue={quote(archive_name)}">'
+                 f'<i class="fas fa-search"></i> See all {len(past):,} past gigs at {esc(name)}</a></p>') if past else ""
     desc = card.get("description") or f"Live music at {name}, Norwich."
     body = f"""<p class="crumbs"><a href="{esc(home_url)}">Home</a> <i class="fas fa-chevron-right"></i>
 <a href="{VENUES_PAGE}">Venues</a> <i class="fas fa-chevron-right"></i> {esc(name)}</p>
@@ -906,11 +925,24 @@ def venue_page(v: dict, upcoming: list, past: list, cfg: dict, *, site_url: str,
     <div class="buttons">{''.join(buttons)}</div>
   </div>
 </div>
+<div class="home-card v-lists">
+{home_css}
 {upcoming_html}
 {past_html}
 </div>
+</div>
 <script>
-document.querySelectorAll('img[data-orig], img[data-logo]').forEach(function (img) {{
+// Cards open their gig page; the calendar button downloads that gig's .ics file.
+document.querySelectorAll('.v-lists tr[data-gig-page]').forEach(function (tr) {{
+  tr.classList.add('is-clickable');
+  tr.addEventListener('click', function (e) {{
+    var cal = e.target.closest('.calendar-btn');
+    if (cal) {{ e.preventDefault(); location.href = tr.dataset.gigPage + 'gig.ics'; return; }}
+    if (e.target.closest('a, button') || String(window.getSelection && window.getSelection())) return;
+    location.href = tr.dataset.gigPage;
+  }});
+}});
+document.querySelectorAll('img[data-orig], img[data-logo], img.event-poster').forEach(function (img) {{
   img.addEventListener('error', function () {{
     if (img.dataset.orig && !img.dataset.triedOrig) {{ img.dataset.triedOrig = '1'; img.src = img.dataset.orig; return; }}
     if (img.dataset.logo && !img.dataset.tried) {{ img.dataset.tried = '1'; img.classList.add('is-logo'); img.src = img.dataset.logo; return; }}
@@ -1144,7 +1176,8 @@ def main() -> int:
         v_past = [r for r in arch_rows if r[1] in names]
         archive_name = max(names, key=lambda n: arch_stats["venues"].get(n, 0)) if names else v["name"]
         write_page(v["url"], venue_page(v, v_upcoming, v_past, cfg, site_url=site_url, home_url=home_url,
-                                        slug_of=slug_of, archive_name=archive_name))
+                                        slug_of=slug_of, archive_name=archive_name, home_css=home_css,
+                                        today=today))
     extra_pages = [(a, link_venue_cards(p, venues) if a == VENUES_PAGE else p)
                    for a, p in site_pages(home_url, site_url)]
     for address, page in extra_pages + redirect_pages(site_url):

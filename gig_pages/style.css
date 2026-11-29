@@ -508,20 +508,14 @@ footer.site-footer {
     font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 40px;
     background: #f1f8ef; color: var(--green); border: 1px solid #cfe6cb;
 }
-.v-none { margin: 0; }
-.v-more { text-align: center; font-weight: 700; margin: 4px 0 0; }
-.v-more a { color: var(--green); text-decoration: none; }
-.v-more a:hover { text-decoration: underline; }
-.v-more i { font-size: 12px; }
-.gig-list .v-row {
-    display: grid; grid-template-columns: 130px 1fr; gap: 12px; align-items: baseline;
-    padding: 11px 18px; background: #fff; border: var(--outline); border-radius: 20px;
-    box-shadow: var(--shadow); margin-bottom: 10px; color: #000; text-decoration: none;
+.v-lists { margin-top: 22px; }
+.v-h2 {
+    font-family: 'Lexend Exa', sans-serif; font-size: clamp(19px, 2.4vw, 24px); font-weight: 700;
+    letter-spacing: -0.04em; text-align: center; margin: 18px 0 14px;
 }
-.gig-list a.v-row:hover { background: var(--green); color: #fff; }
-.gig-list a.v-row:hover .li-date { color: var(--yellow); }
+.v-none { text-align: center; margin: 0 0 10px; }
+.v-more { text-align: center; margin: 16px 0 4px; }
+.v-more .qf-btn { display: inline-flex; gap: 6px; align-items: center; text-decoration: none; }
+.arch-sub { display: block; font-size: 13px; font-weight: 500; opacity: .75; margin-top: 2px; }
 .gig-venue a { color: inherit; text-decoration: underline; text-decoration-color: var(--green); text-underline-offset: 3px; }
 .gig-venue a:hover { color: var(--green); }
-@media (max-width: 600px) {
-    .gig-list .v-row { grid-template-columns: 1fr; gap: 2px; padding: 10px 14px; }
-}
