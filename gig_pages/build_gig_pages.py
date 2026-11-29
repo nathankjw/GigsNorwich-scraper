@@ -440,8 +440,8 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
         src_link = ev.get("url") or tickets
         more = (f' <a class="read-more" href="{esc(src_link)}" rel="noopener">Read more on the '
                 f'{esc(venue)} website</a>') if src_link and src_link != "#" else ""
-        about = (f'<section class="about"><h2>About this gig</h2>'
-                 f'<p>{esc(ev["description"])}</p><p class="source">From the venue\'s listing.{more}</p></section>')
+        about = (f'<h2 class="v-h2">About this gig</h2><div class="v-about">'
+                 f'<p>{esc(ev["description"])}</p><p class="source">From the venue\'s listing.{more}</p></div>')
 
     support_html = (f'<p class="support">with {esc(", ".join(support[:-1]) + " and " + support[-1] if len(support) > 1 else support[0])}</p>'
                     if support else "")
@@ -451,11 +451,15 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
     venue_url = VENUE_PAGE_URLS.get(ev.get("venue", ""), "")
     venue_link = f'<a href="{esc(venue_url)}">{esc(venue)}</a>' if venue_url else esc(venue)
 
-    def related(title, items):
-        if not items:
-            return ""
-        cards = "".join(mini_card(e, cfg, f"/gigs/{slug_of(e)}/") for e in items)
-        return f'<section class="related"><h2>{esc(title)}</h2><div class="mini-grid">{cards}</div></section>'
+    lower_parts = [
+        about,
+        card_list(f"More at {venue}", same_venue, cfg, slug_of),
+        (f'<p class="v-more"><a class="qf-btn" href="{esc(venue_url)}"><i class="fas fa-map-marker-alt"></i> '
+         f'All gigs and info for {esc(venue)}</a></p>') if venue_url else "",
+        card_list(f"Also on {WEEKDAYS[d.weekday()]} {ordinal(d.day)} {MONTHS[d.month - 1]}", same_night, cfg, slug_of),
+    ]
+    lower = (f'<div class="home-card v-lists">{"".join(lower_parts)}</div>'
+             if any(lower_parts) else "")
 
     body = f"""<div class="gig">
 {past_banner}
@@ -470,11 +474,9 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
     <div class="buttons">{''.join(buttons)}</div>
   </div>
 </div>
-{about}
-{related(f"More at {venue}", same_venue)}
-{f'<p class="v-more"><a href="{esc(venue_url)}">All gigs and info for {esc(venue)} <i class="fas fa-chevron-right"></i></a></p>' if venue_url else ""}
-{related(f"Also on {WEEKDAYS[d.weekday()]} {ordinal(d.day)} {MONTHS[d.month - 1]}", same_night)}
+{lower}
 </div>
+{CARDS_SCRIPT}
 <script>
 // Poster didn't load (venue moved or blocked it): try the venue logo, then a music note.
 document.querySelectorAll('img[data-logo]').forEach(function (img) {{
@@ -516,7 +518,7 @@ document.querySelectorAll('[data-ga]').forEach(function (a) {{
                     separators=(",", ":")).replace("</", "<\\/")
     page = page_shell(title=title, description=description[:300], canonical=page_url,
                       body=body, og_image=(src if is_logo else poster_url(src, 1200)) if src else "",
-                      extra_head=f'<script type="application/ld+json">{ld}</script>',
+                      extra_head=f'{CARDS_LINK}\n<script type="application/ld+json">{ld}</script>',
                       noindex=is_past, home_url=home_url)
     return page, build_ics(ev, cfg, page_url, tickets)
 
@@ -783,6 +785,44 @@ VENUE_CARD_FOR = {
 # Not venues (festivals and one-off events filed under a "venue" name).
 NOT_A_VENUE = re.compile(r"festival|summer sessions", re.I)
 VENUE_PAGE_URLS: dict[str, str] = {}     # gig data venue name -> /venues/<slug>/ (set in main)
+# The home page's card / search styles, saved once as /assets/cards.css (in main)
+# and shared by the gig, venue and archive pages.
+CARDS_LINK = '<link rel="stylesheet" href="/assets/cards.css">'
+CARDS_SCRIPT = """<script>
+// Cards (as on the home page) open their gig page; the calendar button downloads its .ics file.
+document.querySelectorAll('.v-lists tr[data-gig-page]').forEach(function (tr) {
+  tr.classList.add('is-clickable');
+  tr.addEventListener('click', function (e) {
+    if (e.target.closest('.calendar-btn')) { e.preventDefault(); location.href = tr.dataset.gigPage + 'gig.ics'; return; }
+    if (e.target.closest('a, button') || String(window.getSelection && window.getSelection())) return;
+    location.href = tr.dataset.gigPage;
+  });
+});
+document.querySelectorAll('.v-lists img.event-poster').forEach(function (img) {
+  img.addEventListener('error', function () {
+    if (img.dataset.orig && !img.dataset.triedOrig) { img.dataset.triedOrig = '1'; img.src = img.dataset.orig; return; }
+    var i = document.createElement('i'); i.className = 'fas fa-music'; img.replaceWith(i);
+  });
+});
+</script>"""
+
+
+def linked_row(ev: dict, cfg: dict, url: str) -> str:
+    """A home-page card whose date is also a plain link to the gig page, so
+    search engines can follow it (the whole card is clickable via script)."""
+    row = row_html(ev, cfg, gig_page=url)
+    return re.sub(r'<td class="date-cell">(.*?)</td>',
+                  lambda m: f'<td class="date-cell"><a class="card-link" href="{esc(url)}">{m.group(1)}</a></td>',
+                  row, count=1, flags=re.S)
+
+
+def card_list(title: str, events: list, cfg: dict, slug_of) -> str:
+    """A heading and gig cards exactly like the home page's."""
+    if not events:
+        return ""
+    rows = "".join(linked_row(e, cfg, f"/gigs/{slug_of(e)}/") for e in events)
+    return (f'<h2 class="v-h2">{esc(title)}</h2><div class="events-table-container view-detailed">'
+            f'<table class="events-table"><tbody>{rows}</tbody></table></div>')
 
 
 def venue_slug(name: str) -> str:
@@ -881,7 +921,7 @@ def venue_page(v: dict, upcoming: list, past: list, cfg: dict, *, site_url: str,
         if (y, m) != current:
             current = (y, m)
             up_rows.append(divider_html(y, m, today, cfg))
-        up_rows.append(row_html(e, cfg, gig_page=f"/gigs/{slug_of(e)}/"))
+        up_rows.append(linked_row(e, cfg, f"/gigs/{slug_of(e)}/"))
     if upcoming:
         upcoming_html = (f'<h2 class="v-h2">Upcoming gigs at {esc(name)}</h2>'
                          f'<div class="events-table-container view-detailed"><table class="events-table"><tbody>'
@@ -1135,6 +1175,20 @@ def main() -> int:
         for n in v["data_names"]:
             VENUE_PAGE_URLS[n] = v["url"]
 
+    home = home_page(cfg, events, today, site_url=site_url, home_url=home_url)
+    if not home:
+        print("Home page has no gigs - refusing to build.", file=sys.stderr)
+        return 1
+    (DIST / "index.html").write_text(home, encoding="utf-8")
+    (DIST / "gigs").mkdir(parents=True, exist_ok=True)
+    (DIST / "gigs" / "index.html").write_text(
+        index_page(upcoming, cfg, site_url=site_url, home_url=home_url, slug_of=slug_of), encoding="utf-8")
+    # The home page's own card / search styles (inside its body), saved once and
+    # shared by the gig, venue and archive pages.
+    cards_css = "\n".join(re.findall(r"<style>(.*?)</style>", home.split("<body", 1)[-1], re.S))
+    (DIST / "assets").mkdir(parents=True, exist_ok=True)
+    (DIST / "assets" / "cards.css").write_text(cards_css, encoding="utf-8")
+    home_css = CARDS_LINK
     for ev in shown:
         slug = slug_of(ev)
         same_venue = [e for e in by_venue.get(ev.get("venue", ""), []) if e is not ev
@@ -1150,16 +1204,6 @@ def main() -> int:
         (out / "index.html").write_text(page, encoding="utf-8")
         (out / "gig.ics").write_text(ics, encoding="utf-8", newline="")
 
-    home = home_page(cfg, events, today, site_url=site_url, home_url=home_url)
-    if not home:
-        print("Home page has no gigs - refusing to build.", file=sys.stderr)
-        return 1
-    (DIST / "index.html").write_text(home, encoding="utf-8")
-    (DIST / "gigs" / "index.html").write_text(
-        index_page(upcoming, cfg, site_url=site_url, home_url=home_url, slug_of=slug_of), encoding="utf-8")
-    # The archive: every past gig in scraped_data/gig_archive.json, searchable.
-    # The home page's own card / search styles (inside its body), reused by the archive.
-    home_css = "\n".join(re.findall(r"<style>.*?</style>", home.split("<body", 1)[-1], re.S))
     if arch_rows:
         (DIST / "archive").mkdir(parents=True, exist_ok=True)
         (DIST / "archive" / "gigs.json").write_text(
