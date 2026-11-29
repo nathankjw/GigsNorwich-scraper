@@ -492,3 +492,36 @@ footer.site-footer {
 }
 
 
+
+/* ── Venue pages (/venues/<name>/) ── */
+.venue .poster img { object-fit: cover; }
+.v-types { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.v-type {
+    font-family: var(--ui); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+    padding: 4px 12px; border-radius: 40px; background: var(--green); color: #fff;
+}
+.v-type.alt { background: var(--yellow); color: #000; border: 2px solid #000; padding: 2px 10px; }
+.v-desc { font-size: 16px; line-height: 1.55; margin: 10px 0; }
+.v-lede { font-weight: 600; color: var(--grey); margin: 0 0 12px; }
+.v-features { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+.v-feature {
+    font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 40px;
+    background: #f1f8ef; color: var(--green); border: 1px solid #cfe6cb;
+}
+.v-none { margin: 0; }
+.v-more { text-align: center; font-weight: 700; margin: 4px 0 0; }
+.v-more a { color: var(--green); text-decoration: none; }
+.v-more a:hover { text-decoration: underline; }
+.v-more i { font-size: 12px; }
+.gig-list .v-row {
+    display: grid; grid-template-columns: 130px 1fr; gap: 12px; align-items: baseline;
+    padding: 11px 18px; background: #fff; border: var(--outline); border-radius: 20px;
+    box-shadow: var(--shadow); margin-bottom: 10px; color: #000; text-decoration: none;
+}
+.gig-list a.v-row:hover { background: var(--green); color: #fff; }
+.gig-list a.v-row:hover .li-date { color: var(--yellow); }
+.gig-venue a { color: inherit; text-decoration: underline; text-decoration-color: var(--green); text-underline-offset: 3px; }
+.gig-venue a:hover { color: var(--green); }
+@media (max-width: 600px) {
+    .gig-list .v-row { grid-template-columns: 1fr; gap: 2px; padding: 10px 14px; }
+}
