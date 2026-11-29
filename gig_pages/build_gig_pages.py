@@ -64,7 +64,7 @@ LOGO_IMG = ('<img src="/assets/norwichgigs-logo-240.webp" '
             'srcset="/assets/norwichgigs-logo-240.webp 240w, /assets/norwichgigs-logo-360.webp 360w, '
             '/assets/norwichgigs-logo-480.webp 480w" sizes="(max-width: 980px) 155px, 262px" '
             'alt="Norwich Gigs - live music in Norwich" width="480" height="220">')
-MENU = [("Home", ""), ("Venues", "p/music-venues-in-our-city.html"), ("About Us", "p/aboutus.html"),
+MENU = [("Home", ""), ("Tonight", "tonight/"), ("Venues", "p/music-venues-in-our-city.html"), ("About Us", "p/aboutus.html"),
         ("Archive", "archive/"),
         ("Advertisements", "p/advertise.html"), ("List Your Event", "p/list-your-gig.html")]
 BOTTOM_NAV = [("fa-home", "Home", ""), ("fa-map-marker-alt", "Venues", "p/music-venues-in-our-city.html"),
@@ -78,8 +78,7 @@ TEAM_PHOTOS = [
               "GLkVI2RIgSYMWoXfU1I76r1AMO_7wsdYXKavtrTNTdnKXy28zZPchO_9lLg4Dc-HOv6tf0lepKNZCkAUuzQOnmAZODB2FOCPl"
               "f9R9d239w9Nvks-3CBSh-m1EOnfw3YBIDKt4ZCivUvOvntOgZbMK9U/s320/TD.webp"),
 ]
-ADVERTISE_FORM = ("https://docs.google.com/forms/d/e/1FAIpQLSewJwaNZmXlq1Q2b7zS7HK0mOzwpFNkPXeN0aCtPpUuuAmKnw/"
-                  "viewform?usp=sharing&ouid=104642703046795432590")
+ADVERTISE_PAGE = "p/advertise.html"
 STAR = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'
         '<path d="M12 2l2.9 6.6L22 9.3l-5 4.9 1.2 7.1L12 17.8l-6.2 3.5L7 14.2 2 9.3l7.1-.7z"/></svg>')
 
@@ -100,7 +99,7 @@ def header_html(home_url: str) -> str:
 def sidebar_html(home_url: str) -> str:
     photos = "".join(f'<img src="{esc(src)}" alt="{esc(name)}" loading="lazy">' for name, src in TEAM_PHOTOS)
     perks = "".join(f"<li>{STAR}{esc(t)}</li>" for t in
-                    ("Large monthly reach", "Engaged target audience", "Website exposure", "Social media posts"))
+                    ("Instagram carousel slides", "Instagram stories", "Monthly sponsorship", "Every gig still listed free"))
     return f"""<aside class="sidebar">
   <div class="widget about-widget">
     <span class="badge">About Us</span>
@@ -113,7 +112,7 @@ def sidebar_html(home_url: str) -> str:
     <span class="badge tilt-right">Promote Your Gig</span>
     <p class="sub">Get featured in Norwich's best music guide!</p>
     <div class="perks"><h3>Why advertise with us?</h3><ul>{perks}</ul></div>
-    <a class="cta block" href="{esc(ADVERTISE_FORM)}" rel="noopener">Book Featured Advert</a>
+    <a class="cta block" href="{esc(site_link(home_url, ADVERTISE_PAGE))}">Advertise with us</a>
   </div>
 </aside>"""
 
@@ -300,19 +299,34 @@ def music_event_ld(ev: dict, cfg: dict, page_url: str, tickets: str) -> dict:
                         "addressRegion": "Norfolk", "addressCountry": "GB"},
         },
         "performer": [{"@type": "PerformingGroup", "name": n}
-                      for n in title_acts(name) + support_acts(ev)],
+                      for n in (title_acts(name) + support_acts(ev)) or [name]],
     }
+    # The venue as organiser (we don't know the promoter), with its website.
+    venue_site = cfg.get("VENUE_LINKS", {}).get(ev.get("venue", ""), "")
+    item["organizer"] = {"@type": "Organization", "name": venue_name(ev, cfg)}
+    if venue_site.startswith("http"):
+        item["organizer"]["url"] = venue_site
     if ev.get("doors"):
         item["doorTime"] = local_dt(d, ev["doors"]).isoformat()
     if ev.get("end") and ev.get("time"):
         item["endDate"] = local_dt(d, ev["end"], after=ev["time"]).isoformat()
-    if ev.get("image"):
-        item["image"] = ev["image"]
+    else:
+        item["endDate"] = ev["date"]          # finish time unknown: same day
+    # Poster, else the venue's logo, else the site logo.
+    site_root = page_url.split("/gigs/")[0]
+    item["image"] = (ev.get("image") or cfg.get("VENUE_LOGOS", {}).get(ev.get("venue", ""))
+                     or f"{site_root}{LOGO}")
     if ev.get("description"):
         item["description"] = ev["description"]
+    else:
+        acts = support_acts(ev)
+        item["description"] = (f"{name} live at {venue_name(ev, cfg)}, Norwich"
+                               + (f", with {', '.join(acts)}" if acts else "") + ".")
     if ev.get("age"):
         item["typicalAgeRange"] = ev["age"].replace("+", "-") if ev["age"] != "All ages" else "0-"
     o = offer(ev, tickets if tickets != "#" else page_url)
+    if not o and tickets and tickets != "#":
+        o = {"@type": "Offer", "url": tickets}   # price not known yet: just where to buy
     if o:
         item["offers"] = o
     return item
@@ -362,6 +376,9 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
 <footer class="site-footer">
   <p>Gig details come from venues and promoters and can change. Please check with the venue before you go.
   Some ticket links are affiliate links.</p>
+  <p><a href="/tonight/">Gigs in Norwich tonight</a> · <a href="/this-weekend/">This weekend</a> ·
+  <a href="/gigs/">All upcoming gigs</a> · <a href="/p/music-venues-in-our-city.html">Music venues</a> ·
+  <a href="/archive/">Gig archive</a> · <a href="/p/advertise.html">Advertise</a></p>
   <p>Copyright &copy; {date.today().year} <a href="{esc(home_url)}">Norwich Gigs</a> ·
   <a href="https://instagram.com/gigsnorwich" rel="noopener">Instagram</a> ·
   <a href="mailto:norwichgigs@gmail.com">norwichgigs@gmail.com</a></p>
@@ -503,17 +520,18 @@ document.querySelectorAll('[data-ga]').forEach(function (a) {{
 </script>"""
 
     when = f"{short_date(d)} {d.year}"
-    title = f"{name} at {venue}, Norwich – {when} | Norwich Gigs"
+    title = f"{name} at {venue}, Norwich – {when} | Tickets & Times"
+    # Facts first (what people search: "<band> norwich", "... tickets"), then the venue's blurb.
+    bits = [f"{name} live at {venue}, Norwich on {long_date(d)}."]
+    if ev.get("doors") or ev.get("time"):
+        bits.append(f"Doors {nice_time(ev['doors'])}." if ev.get("doors")
+                    else f"Starts {nice_time(ev['time'])}.")
+    bits.append(f"Tickets {ev['price']}." if ev.get("price") else "Times and tickets.")
     if ev.get("description"):
-        description = ev["description"]
-    else:
-        bits = [f"{name} live at {venue}, Norwich on {long_date(d)}."]
-        if ev.get("doors") or ev.get("time"):
-            bits.append(f"Doors {nice_time(ev['doors'])}." if ev.get("doors")
-                        else f"Starts {nice_time(ev['time'])}.")
-        if ev.get("price"):
-            bits.append(f"Tickets {ev['price']}.")
-        description = " ".join(bits)
+        bits.append(ev["description"])
+    description = " ".join(bits)
+    if len(description) > 158:
+        description = description[:155].rsplit(" ", 1)[0].rstrip(",.;:–-") + "…"
     ld = json.dumps(music_event_ld(ev, cfg, page_url, tickets), ensure_ascii=False,
                     separators=(",", ":")).replace("</", "<\\/")
     page = page_shell(title=title, description=description[:300], canonical=page_url,
@@ -1041,6 +1059,92 @@ if(e.target.closest('a,button')||(window.getSelection&&String(window.getSelectio
     return page_html.replace("</body>", script + "\n</body>", 1)
 
 
+def weekend_days(d: date) -> list[date]:
+    """This weekend (Fri-Sun): the coming one, or the rest of it if we're in it."""
+    if d.weekday() >= 4:                       # Fri, Sat or Sun
+        return [d + timedelta(days=i) for i in range(0, 7 - d.weekday())]
+    fri = d + timedelta(days=4 - d.weekday())
+    return [fri, fri + timedelta(days=1), fri + timedelta(days=2)]
+
+
+def when_page(kind: str, upcoming: list, cfg: dict, today: date, *, site_url: str, home_url: str, slug_of) -> str:
+    """/tonight/ and /this-weekend/: the gigs for that time, rendered for the build
+    day (what search engines see) and re-checked in the browser against the
+    visitor's own date, so the page is right even if the last build was yesterday."""
+    soon = [e for e in upcoming if e["date"] <= (today + timedelta(days=9)).isoformat()]
+    days = [today] if kind == "tonight" else weekend_days(today)
+    shown = {d.isoformat() for d in days}
+    rows = []
+    for e in soon:
+        row = linked_row(e, cfg, f"/gigs/{slug_of(e)}/")
+        if e["date"] not in shown:
+            row = row.replace("<tr ", '<tr hidden ', 1)
+        rows.append(row)
+    count = sum(1 for e in soon if e["date"] in shown)
+    if kind == "tonight":
+        h1, path, other = "Gigs in Norwich tonight", "/tonight/", ("/this-weekend/", "This weekend")
+        when = long_date(today)
+        title = "Gigs in Norwich Tonight – Live Music Tonight | Norwich Gigs"
+        description = ("Every gig and live music event in Norwich tonight, updated daily: the Waterfront, "
+                       "UEA LCR, Arts Centre, Voodoos, Brickmakers and more, with times and tickets.")
+    else:
+        h1, path, other = "Gigs in Norwich this weekend", "/this-weekend/", ("/tonight/", "Tonight")
+        when = f"{WEEKDAYS[days[0].weekday()]} {ordinal(days[0].day)} – {WEEKDAYS[days[-1].weekday()]} {ordinal(days[-1].day)} {MONTHS[days[-1].month - 1]}"
+        title = "Gigs in Norwich This Weekend – Live Music Fri to Sun | Norwich Gigs"
+        description = ("Every gig in Norwich this weekend, Friday to Sunday: live music at the Waterfront, "
+                       "UEA LCR, Arts Centre, Epic, Voodoos and more, with times, prices and tickets.")
+    body = f"""<div class="home-card v-lists when-page" data-kind="{kind}">
+<div class="archive-intro">
+  <h1>{h1}</h1>
+  <p id="whenDate">{esc(when)}</p>
+</div>
+<div class="quick-filters when-nav">
+  <a class="qf-btn" href="/tonight/" aria-pressed="{str(kind == 'tonight').lower()}">Tonight</a>
+  <a class="qf-btn" href="/this-weekend/" aria-pressed="{str(kind != 'tonight').lower()}">This weekend</a>
+  <a class="qf-btn" href="{esc(home_url)}">All upcoming gigs</a>
+</div>
+<p class="v-lede when-count" id="whenCount">{count} gig{'s' if count != 1 else ''}</p>
+<div class="events-table-container view-detailed"><table class="events-table"><tbody>{''.join(rows)}</tbody></table></div>
+<p class="v-none" id="whenNone"{'' if not count else ' hidden'}>Nothing listed {'tonight' if kind == 'tonight' else 'this weekend'} yet.
+See <a href="{other[0]}">{other[1].lower()}</a> or <a href="{esc(home_url)}">all upcoming gigs</a>.</p>
+</div>
+<style>
+.when-page .archive-intro h1 {{ font-family: 'Lexend Exa', sans-serif; font-size: clamp(22px, 3vw, 30px); letter-spacing: -0.05em; margin: 4px 0 4px; text-align: center; }}
+.when-page .archive-intro p {{ text-align: center; margin: 0 0 12px; font-weight: 600; color: var(--green); }}
+.when-nav {{ justify-content: center; margin-bottom: 8px; }}
+.when-nav a {{ text-decoration: none; }}
+.when-count {{ text-align: center; }}
+</style>
+{CARDS_SCRIPT}
+<script>
+(function () {{
+  // Re-pick the days from the visitor's own date (the page may have been built yesterday).
+  var DAYS = {json.dumps(WEEKDAYS)}, MONTHS = {json.dumps(MONTHS)};
+  function iso(d) {{ return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }}
+  function ord(n) {{ var s = ['th','st','nd','rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }}
+  var now = new Date(), wd = (now.getDay() + 6) % 7, days = [];
+  if ({json.dumps(kind)} === 'tonight') days = [new Date(now)];
+  else {{
+    var start = new Date(now); if (wd < 4) start.setDate(now.getDate() + (4 - wd));
+    var end = new Date(now); end.setDate(now.getDate() + (6 - wd));
+    for (var d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) days.push(new Date(d));
+  }}
+  var want = days.map(iso), n = 0;
+  document.querySelectorAll('.when-page tr[data-iso-date]').forEach(function (tr) {{
+    var on = want.indexOf(tr.getAttribute('data-iso-date')) !== -1; tr.hidden = !on; if (on) n++;
+  }});
+  document.querySelectorAll('.when-page tr.month-divider').forEach(function (tr) {{ tr.hidden = true; }});
+  var label = function (d) {{ return DAYS[(d.getDay() + 6) % 7] + ' ' + ord(d.getDate()) + ' ' + MONTHS[d.getMonth()]; }};
+  document.getElementById('whenDate').textContent = days.length === 1 ? label(days[0]) + ' ' + days[0].getFullYear()
+    : label(days[0]) + ' \\u2013 ' + label(days[days.length - 1]);
+  document.getElementById('whenCount').textContent = n + (n === 1 ? ' gig' : ' gigs');
+  document.getElementById('whenNone').hidden = n > 0;
+}})();
+</script>"""
+    return page_shell(title=title, description=description, canonical=f"{site_url}{path}", body=body,
+                      home_url=home_url, crumbs=False, extra_head=CARDS_LINK)
+
+
 def home_page(cfg: dict, events: list, today: date, *, site_url: str, home_url: str) -> str | None:
     """The home page: search, calendar and gig cards from blogger/page_template.html
     (the same template the Blogger page used), inside the site's header and
@@ -1058,7 +1162,7 @@ def home_page(cfg: dict, events: list, today: date, *, site_url: str, home_url: 
                       home_url=home_url, crumbs=False, analytics=False, bottom_nav=False)
 
 
-def site_pages(home_url: str, site_url: str) -> list[tuple[str, str]]:
+def site_pages(home_url: str, site_url: str, fill: dict | None = None) -> list[tuple[str, str]]:
     """Pages kept in site_pages/ (copied from Blogger by import_blogger_backup.py,
     then edited by hand), each put inside the site's header, menu and sidebar.
     Returns [(address, html)]. A file starts with <!-- title: Page title -->."""
@@ -1072,6 +1176,8 @@ def site_pages(home_url: str, site_url: str) -> list[tuple[str, str]]:
         d = re.match(r"\s*<!--\s*description:\s*(.*?)\s*-->", body)
         description = d.group(1) if d else f"{title} - Norwich Gigs, live music in Norwich."
         body = body[d.end():] if d else body
+        for k, v in (fill or {}).items():      # %%PLACEHOLDERS%% filled at build time
+            body = body.replace(f"%%{k}%%", v)
         out.append((rel, page_shell(title=f"{title} | Norwich Gigs",
                                     description=description,
                                     canonical=f"{site_url}{rel}", body=f'<div class="site-page">{body}</div>',
@@ -1214,6 +1320,9 @@ def main() -> int:
             archive_page(arch_stats, cfg, home_css, site_url=site_url, home_url=home_url,
                          data_url="/archive/gigs.json"),
             encoding="utf-8")
+    for kind, path in (("tonight", "/tonight/"), ("weekend", "/this-weekend/")):
+        write_page(path, when_page(kind, upcoming, cfg, today, site_url=site_url, home_url=home_url,
+                                   slug_of=slug_of))
     for v in venues:
         names = v["data_names"]
         v_upcoming = sorted((e for e in upcoming if e.get("venue", "") in names), key=lambda e: e["date"])
@@ -1223,13 +1332,19 @@ def main() -> int:
                                         slug_of=slug_of, archive_name=archive_name, home_css=home_css,
                                         today=today))
     extra_pages = [(a, link_venue_cards(p, venues) if a == VENUES_PAGE else p)
-                   for a, p in site_pages(home_url, site_url)]
+                   for a, p in site_pages(home_url, site_url, fill={
+                       # Live numbers and settings for the Advertise page.
+                       "GIGS_LISTED": f"{(len(arch_rows) + len(upcoming)) // 100 * 100:,}+",
+                       "VENUES_COVERED": f"{len(venues)}",
+                       "WEB3FORMS_KEY": str(gp.get("web3forms_key", "")),
+                   })]
     for address, page in extra_pages + redirect_pages(site_url):
         write_page(address, page)
     (DIST / "404.html").write_text(not_found_page(home_url, css_text), encoding="utf-8")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n",
                                      encoding="utf-8")
     urls = ([f"{site_url}/", f"{site_url}/gigs/"] + ([f"{site_url}/archive/"] if arch_rows else [])
+            + [f"{site_url}/tonight/", f"{site_url}/this-weekend/"]
             + [f"{site_url}{v['url']}" for v in venues] + [f"{site_url}{a}" for a, _ in extra_pages]
             + [f"{site_url}/gigs/{slug_of(e)}/" for e in upcoming])
     sitemap = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls)

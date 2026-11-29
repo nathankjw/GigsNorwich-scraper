@@ -40,9 +40,8 @@ MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
 MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "June", "July", "Aug",
                 "Sept", "Oct", "Nov", "Dec"]
-DESCRIPTION = ("Every live music gig in Norwich this month in one list: Waterfront, "
-               "LCR, Voodoo Daddys, Norwich Arts Centre and more. Search by artist, "
-               "venue or date.")
+DESCRIPTION = ("Norwich's free gig guide: every live music gig in Norwich tonight, this "
+               "weekend and all month at the Waterfront, LCR, Arts Centre and more.")
 
 # Venue pages that are "generic" listings; for these the old browser script
 # guessed the specific event URL from the event name. Ported 1:1.
@@ -224,8 +223,9 @@ def offer(ev: dict, url: str):
     price = (ev.get("price") or "").strip()
     if not price:
         return None
-    base = {"@type": "Offer", "priceCurrency": "GBP", "url": url,
-            "availability": "https://schema.org/InStock"}
+    sold_out = re.search(r"sold\s*out", price + " " + ev.get("event_name", ""), re.I)
+    availability = "https://schema.org/" + ("SoldOut" if sold_out else "InStock")
+    base = {"@type": "Offer", "priceCurrency": "GBP", "url": url, "availability": availability}
     if price.lower() == "free":
         return {**base, "price": "0"}
     nums = re.findall(r"\d+(?:\.\d+)?", price.replace(",", ""))
@@ -233,7 +233,7 @@ def offer(ev: dict, url: str):
         return None
     if len(nums) == 1:
         return {**base, "price": nums[0]}
-    return {"@type": "AggregateOffer", "priceCurrency": "GBP", "url": url,
+    return {"@type": "AggregateOffer", "priceCurrency": "GBP", "url": url, "availability": availability,
             "lowPrice": min(nums, key=float), "highPrice": max(nums, key=float)}
 
 
@@ -296,8 +296,18 @@ def build_home(today: date, cfg: dict, events: list[dict], gig_base: str | None 
     horizon = date.fromordinal(today.toordinal() + JSONLD_DAYS).isoformat()
     ld_events = [e for e in shown if e["date"] <= horizon
                  and not re.search(r"postponed|cancel+ed|rescheduled", e.get("event_name", ""), re.I)]
-    jsonld = json.dumps({"@context": "https://schema.org",
-                         "@graph": [music_event(e, cfg) for e in ld_events]},
+    if gig_base is not None:
+        # Each gig has its own page with full event details, so the list page just
+        # points to them (Google prefers event markup on the event's own page, and
+        # repeating a thin copy here showed every gig twice).
+        site = gig_base or SITE.rstrip("/")
+        graph = [{"@type": "ItemList", "name": "Upcoming gigs in Norwich",
+                  "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                                       "url": f"{site}/gigs/{slugs[gig_key(e)]}/"}
+                                      for i, e in enumerate(ld_events)]}]
+    else:
+        graph = [music_event(e, cfg) for e in ld_events]
+    jsonld = json.dumps({"@context": "https://schema.org", "@graph": graph},
                         ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     label = f"{MONTHS[today.month - 1]} {today.year}"
     venues = {e.get("venue", "") for e in shown}
@@ -318,7 +328,7 @@ def build_home(today: date, cfg: dict, events: list[dict], gig_base: str | None 
         out = out.replace(key, val)
     assert "%%" not in out, "unreplaced placeholder"
 
-    meta = {"title": f"Norwich Gigs {label} - Live Music Events",
+    meta = {"title": "Norwich Gigs | Gig Guide & Live Music in Norwich",
             "description": DESCRIPTION, "canonical": SITE,
             "events": len(shown), "venues": len(venues), "jsonld_events": len(ld_events),
             "built_for": today.isoformat()}
