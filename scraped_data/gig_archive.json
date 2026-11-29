@@ -1,7 +1,7 @@
 {
  "about": "Every gig the Norwich Gigs scraper has seen. Gigs dated before 'updated' have happened. See archive_gigs.py.",
  "updated": "2026-11-29",
- "total_gigs": 4043,
+ "total_gigs": 4044,
  "past_gigs": 3604,
  "gigs": [
   {
@@ -57230,7 +57230,7 @@
   {
    "date": "2026-12-09",
    "venue": "Holloway",
-   "event_name": "Love From The River + Wicca + Pile Of Fabric Primer",
+   "event_name": "Love From The River + Pile Of Fabric Primer",
    "support": "",
    "time": "",
    "doors": "",
@@ -61305,6 +61305,24 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-blockheads/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/The-Blockheads_Square-500x500.png.webp",
    "first_seen": "2026-08-19",
+   "last_seen": "2026-11-29"
+  },
+  {
+   "date": "2027-03-06",
+   "venue": "Gonzos",
+   "event_name": "Nick Curly",
+   "support": [
+    "YAYA"
+   ],
+   "time": "23:00",
+   "doors": "",
+   "end": "03:00",
+   "price": "£8–£12",
+   "age": "18+",
+   "description": "The legendary Nick Curly finally joins us in Two Room! Nick Curly has been showcasing his talent on the international stage for well over a decade now, and the Mannheim-based artist remains a pivotal figure in the scene.",
+   "url": "https://www.fatsoma.com/e/k4q9k0n5/nick-curly",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI5LzE2LzIyLzgvMjEvUmFja011bHRpcGFydDIwMjYxMTI5LTY0LTFmOWJheG8ucG5nIl1d",
+   "first_seen": "2026-11-29",
    "last_seen": "2026-11-29"
   },
   {

@@ -278,7 +278,7 @@
     "date": "2026-11-29",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/birdwitch-forlorn/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzcvMTUvMTIvMjIvNDgvODQwL1JhY2tNdWx0aXBhcnQyMDI2MDcxNS02NC0xeHg0c2E2LnBuZyJdXQ?ar=16:9&fit=crop",
-    "price": "£12",
+    "price": "",
     "time": "19:00",
     "end": "22:30",
     "description": "Hailing from Norwich, UK, Birdwitch are a self-described 'Dream Violence' band formed in early 2023. Blending elements of doom, sludge, post-metal and prog (amongst other influences)."
@@ -800,7 +800,7 @@
   },
   {
     "venue": "Holloway",
-    "event_name": "Love From The River + Wicca + Pile Of Fabric Primer",
+    "event_name": "Love From The River + Pile Of Fabric Primer",
     "date": "2026-12-09",
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795717402645-IMG_3774.png?alt=media&token=429c2abd-e8ab-42f3-b5ed-99f0fad25e4a",
@@ -3359,6 +3359,21 @@
     "time": "19:00",
     "end": "22:00",
     "description": "London lo-fi rockers heavy wild return with blistering new EP ‘paradise forever’ - their first release via new label home Submarine Cat."
+  },
+  {
+    "venue": "Gonzos",
+    "event_name": "Nick Curly",
+    "date": "2027-03-06",
+    "url": "https://www.fatsoma.com/e/k4q9k0n5/nick-curly",
+    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI5LzE2LzIyLzgvMjEvUmFja011bHRpcGFydDIwMjYxMTI5LTY0LTFmOWJheG8ucG5nIl1d",
+    "price": "£8–£12",
+    "time": "23:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "The legendary Nick Curly finally joins us in Two Room! Nick Curly has been showcasing his talent on the international stage for well over a decade now, and the Mannheim-based artist remains a pivotal figure in the scene.",
+    "support": [
+      "YAYA"
+    ]
   },
   {
     "venue": "Waterfront",

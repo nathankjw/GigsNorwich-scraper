@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 15:42",
+ "updated": "2026-11-29 20:40",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -1122,6 +1122,17 @@
    "end": "03:00",
    "age": "18+",
    "description": "A long awaited welcome for Reeshy!!"
+  },
+  "https://www.fatsoma.com/e/k4q9k0n5/nick-curly": {
+   "checked": "2026-11-29",
+   "v": 2,
+   "time": "23:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "The legendary Nick Curly finally joins us in Two Room! Nick Curly has been showcasing his talent on the international stage for well over a decade now, and the Mannheim-based artist remains a pivotal figure in the scene.",
+   "support": [
+    "YAYA"
+   ]
   },
   "https://www.fatsoma.com/e/oyq3ii63/nye-special-tea-room-lounge-voodoo-daddy-s": {
    "checked": "2026-11-25",
