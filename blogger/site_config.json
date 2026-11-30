@@ -80,6 +80,7 @@
     "site_url": "https://www.norwichgigs.com",
     "home_url": "https://www.norwichgigs.com/",
     "link_from_home": true,
-    "past_days": 30
+    "past_days": 30,
+    "web3forms_key": "be406160-54c7-4bba-9821-286de04ac8fc"
   }
 }
