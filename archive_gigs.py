@@ -24,6 +24,13 @@ scraped_data/gig_archive.json, which is never trimmed:
     slides, March - September 2025 (the list is kept in
     scraped_data/sources/instagram_2025.csv). Also no first_seen / last_seen.
 
+  * pages: every web address the gig's own page has had on the site (oldest
+    first). A venue renaming a gig changes its address, so the build keeps a
+    page at the latest one and forwards the older ones to it (nothing that
+    Google has seen ever goes missing)
+  * updated: the last day the gig's details actually changed (name, price,
+    times...), used for the sitemap's "last modified" dates
+
 Tidying (run on every save, so it also catches new gigs):
   * VENUE_ALIASES: one name per venue (Waterfront Studio -> Waterfront, ...)
   * FESTIVALS: gigs that were part of a multi-venue festival are filed under
@@ -52,6 +59,8 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE / "blogger"))
+from build_blogger_page import assign_gig_slugs, gig_key  # noqa: E402  (same page addresses as the site)
 DATA = HERE / "scraped_data"
 LISTINGS = DATA / "norwich_gigs.json"
 ARCHIVE = DATA / "gig_archive.json"
@@ -161,6 +170,13 @@ def _merge(keep: dict, other: dict) -> None:
             keep[k] = True
     if other.get("stage") and not keep.get("stage"):
         keep["stage"] = other["stage"]
+    for slug in other.get("pages", []):
+        if slug not in keep.setdefault("pages", []):
+            keep["pages"].append(slug)
+    if not keep.get("pages"):
+        keep.pop("pages", None)
+    if other.get("updated") and other["updated"] > keep.get("updated", ""):
+        keep["updated"] = other["updated"]
 
 
 class Archive:
@@ -174,9 +190,11 @@ class Archive:
         for g in self.gigs:
             self._index.setdefault((g["date"], g["venue"]), []).append(g)
 
-    def add_day(self, day: str, listings: list[dict]) -> tuple[int, int]:
-        """Merge one day's listings in. Returns (new gigs, updated gigs)."""
+    def add_day(self, day: str, listings: list[dict], pages: bool = True) -> tuple[int, int]:
+        """Merge one day's listings in. Returns (new gigs, updated gigs).
+        pages: record each gig's page address (the site gives every listed gig a page)."""
         new = updated = 0
+        slugs = assign_gig_slugs(listings) if pages else {}
         url_counts: dict[str, int] = {}
         for ev in listings:
             if ev.get("url"):
@@ -189,13 +207,18 @@ class Archive:
             venues.add(venue)
             bucket = self._index.setdefault((d, venue), [])
             match = next((g for g in bucket if same_gig(g, ev, url_counts)), None)
+            slug = slugs.get(gig_key(ev))
             if match is None:
                 gig = {k: ev.get(k, "") for k in FIELDS}
-                gig.update(venue=venue, first_seen=day, last_seen=day)
+                gig.update(venue=venue, first_seen=day, last_seen=day, updated=day)
+                if slug:
+                    gig["pages"] = [slug]
                 bucket.append(gig)
                 self.gigs.append(gig)
                 new += 1
                 continue
+            if slug and slug not in match.setdefault("pages", []):
+                match["pages"].append(slug)
             changed = False
             if "last_seen" not in match:          # a sheet-only gig, now scraped too
                 match["first_seen"] = match["last_seen"] = day
@@ -210,6 +233,8 @@ class Archive:
                 if v and v != match.get(k) and (later or not match.get(k)):
                     match[k] = v
                     changed = True
+                    if later:
+                        match["updated"] = day
             if day < match["first_seen"]:
                 match["first_seen"], changed = day, True
             if day > match["last_seen"]:
@@ -270,6 +295,9 @@ class Archive:
                     if n not in names and n != new["event_name"]:
                         names.append(n)
                 new["first_seen"] = min(new["first_seen"], old["first_seen"])
+                new["pages"] = old.get("pages", []) + [p for p in new.get("pages", []) if p not in old.get("pages", [])]
+                if not new["pages"]:
+                    del new["pages"]
                 bucket.remove(old)
                 self.gigs.remove(old)
 
@@ -372,14 +400,50 @@ def from_git(archive: Archive) -> None:
     print(f"Replayed {len(versions)} saved versions from git history")
 
 
+def pages_from_git(archive: Archive, since: str) -> int:
+    """Attach page addresses (and change dates) from every saved listing since
+    `since` (when gig pages went live), without touching anything else."""
+    rel = LISTINGS.relative_to(HERE).as_posix()
+    log = subprocess.run(["git", "log", "--reverse", f"--since={since}", "--format=%H %cI", "--", rel],
+                         cwd=HERE, capture_output=True, text=True, check=True).stdout
+    n = 0
+    last_seen_content: dict[str, tuple] = {}   # page address -> details last seen
+    changed_on: dict[str, str] = {}            # page address -> day the details last changed
+    for line in log.splitlines():
+        sha, stamp = line.split()
+        day = datetime.fromisoformat(stamp).astimezone(timezone.utc).date().isoformat()
+        try:
+            listings = load_listings(subprocess.run(["git", "show", f"{sha}:{rel}"], cwd=HERE,
+                                                    capture_output=True, text=True, check=True).stdout)
+        except (subprocess.CalledProcessError, json.JSONDecodeError):
+            continue
+        archive.add_day(day, listings)
+        slugs = assign_gig_slugs(listings)
+        for ev in listings:
+            slug = slugs.get(gig_key(ev))
+            content = tuple(str(ev.get(k, "")) for k in FIELDS)
+            if slug and last_seen_content.get(slug) != content:
+                last_seen_content[slug] = content
+                changed_on[slug] = day
+        n += 1
+    for g in archive.gigs:
+        days = [changed_on[p] for p in g.get("pages", []) if p in changed_on]
+        if days:
+            g["updated"] = max(days + ([g["updated"]] if g.get("updated") else []))
+    return n
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--from-git", action="store_true", help="fill from the repo's git history first")
+    ap.add_argument("--pages-since", metavar="DATE", help="one-off: add page addresses from git history since DATE")
     args = ap.parse_args()
     archive = Archive()
     before = len(archive.gigs)
     if args.from_git:
         from_git(archive)
+    if args.pages_since:
+        print(f"Replayed {pages_from_git(archive, args.pages_since)} saved listings for page addresses")
     if LISTINGS.exists():
         new, updated = archive.add_day(date.today().isoformat(), load_listings(LISTINGS.read_text(encoding="utf-8")))
         print(f"Today's listings: {new} new gig(s), {updated} updated")

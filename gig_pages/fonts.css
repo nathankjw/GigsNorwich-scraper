@@ -7,6 +7,7 @@
 .fa,.fas{font-family:'Font Awesome 6 Free';font-weight:900}
 .fab{font-family:'Font Awesome 6 Brands';font-weight:400}
 .fa-beer::before{content:"\f0fc"}
+.fa-box-archive::before{content:"\f187"}
 .fa-building::before{content:"\f1ad"}
 .fa-bullhorn::before{content:"\f0a1"}
 .fa-calendar::before{content:"\f133"}
@@ -18,11 +19,11 @@
 .fa-chevron-right::before{content:"\f054"}
 .fa-clock::before{content:"\f017"}
 .fa-cocktail::before{content:"\f561"}
+.fa-ellipsis-h::before{content:"\f141"}
 .fa-eye::before{content:"\f06e"}
 .fa-facebook::before{content:"\f09a"}
 .fa-glass-cheers::before{content:"\f79f"}
 .fa-globe::before{content:"\f0ac"}
-.fa-home::before{content:"\f015"}
 .fa-image::before{content:"\f03e"}
 .fa-info-circle::before{content:"\f05a"}
 .fa-instagram::before{content:"\f16d"}
@@ -42,7 +43,6 @@
 .fa-ticket-alt::before{content:"\f3ff"}
 .fa-tree::before{content:"\f1bb"}
 .fa-tv::before{content:"\f26c"}
-.fa-users::before{content:"\f0c0"}
 .fa-utensils::before{content:"\f2e7"}
 .fa-wheelchair::before{content:"\f193"}
 @font-face { font-family: 'Lexend Exa'; font-style: normal; font-display: swap; font-weight: 400; src:url(/assets/fonts/lexend-exa-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }

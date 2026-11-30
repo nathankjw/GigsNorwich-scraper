@@ -1990,7 +1990,7 @@ initEventsWidget();
 <p>
 Event information: We do our best to keep listings accurate, but event details (including dates, times, line-ups, venues, prices and age restrictions) are supplied by promoters, venues and third parties and can change without notice. Please check with the venue or ticket seller before making plans. We are not responsible for cancelled, postponed or changed events, or for any loss arising from reliance on information on this site.</p>
 
-<p>Tickets: We do not sell tickets unless stated. Tickets are sold by third parties and any purchase is a contract between you and the seller. Some links on this site are affiliate links, which means we may earn a commission if you buy, at no extra cost to you.</p>
+<p>Tickets: We do not sell tickets unless stated. Tickets are sold by third parties and any purchase is a contract between you and the seller.</p>
 
 <p>Third-party content and links: Images, artwork and logos remain the property of their respective owners and are used with permission or for the purpose of promoting the relevant event. We are not responsible for the content of external sites we link to.</p>
 <p>
@@ -1999,34 +1999,4 @@ Copyright: Original content on this site, including text, design and branding, i
     <p> Norwich Gigs (norwichgigs.com and @gigsnorwich) is operated by Nathan Wyatt, trading as Norwich Gigs.</p>
       </section>
   
- <nav class="bottom-nav" aria-label="Quick navigation">
-    <a href="/" class="active" aria-current="page">
-        <i class="fas fa-home"></i>
-        <span>Home</span>
-    </a>
-    <a href="/p/music-venues-in-our-city.html">
-        <i class="fas fa-map-marker-alt"></i>
-        <span>Venues</span>
-    </a>
-    <a href="#searchInput" id="navSearchBtn">
-        <i class="fas fa-search"></i>
-        <span>Search</span>
-    </a>
-    <a href="/p/advertise.html">
-        <i class="fas fa-bullhorn"></i>
-        <span>Ads</span>
-    </a>
-    <a href="/p/aboutus.html">
-        <i class="fas fa-info-circle"></i>
-        <span>About Us</span>
-    </a>
-</nav><script>
-// Search button: scroll back up to the search bar and focus it
-document.getElementById('navSearchBtn').addEventListener('click', function (e) {
-    e.preventDefault();
-    const input = document.getElementById('searchInput');
-    const box = document.querySelector('.search-container');
-    (box || input).scrollIntoView({ behavior: 'smooth', block: 'start' });
-    setTimeout(() => input.focus({ preventScroll: true }), 400);
-});
-</script>
+<!-- The mobile bottom bar is added by the site build (gig_pages/build_gig_pages.py, bottom_nav_html) so it is the same on every page. -->

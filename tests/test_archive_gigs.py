@@ -93,6 +93,19 @@ class ArchiveTests(unittest.TestCase):
         a.add_day("2026-10-01", [gig("Hips (soul stew)")])
         self.assertEqual(a.add_external(gig("Diving Deep with Bag of Cans")), "new")
 
+    def test_page_addresses_and_change_dates(self):
+        a = Archive(self.path)
+        a.add_day("2026-11-25", [gig("Groove Armada DJ Set + Support", venue="Epic", date="2026-11-28", price="£25")])
+        a.add_day("2026-11-26", [gig("Groove Armada DJ Set + Support", venue="Epic", date="2026-11-28", price="£25")])
+        a.add_day("2026-11-27", [gig("Groove Armada DJ Set + Anna B", venue="Epic", date="2026-11-28", price="£25")])
+        a.save()
+        g = a.gigs[0]
+        self.assertEqual(g["pages"], ["2026-11-28-groove-armada-dj-set-support-epic",
+                                      "2026-11-28-groove-armada-dj-set-anna-b-epic"])
+        self.assertEqual(g["updated"], "2026-11-27")      # the rename day, not the last day seen
+        a.add_day("2026-11-28", [gig("Groove Armada DJ Set + Anna B", venue="Epic", date="2026-11-28", price="£25")])
+        self.assertEqual(a.gigs[0]["updated"], "2026-11-27")
+
     def test_saved_archive_reloads(self):
         a = Archive(self.path)
         a.add_day("2026-10-01", [gig("The Band")])

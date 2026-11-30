@@ -37,7 +37,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "blogger"))
 from build_blogger_page import (  # noqa: E402  (shared with the home page build)
     MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, divider_html, gig_key, no_long_dash,
-    offer, ordinal, poster_url, row_html, ticket_url,
+    offer, ordinal, poster_url, row_html, ticket_url, tidy_event_text,
 )
 
 EVENTS_JSON = ROOT / "scraped_data" / "norwich_gigs.json"
@@ -67,9 +67,21 @@ LOGO_IMG = ('<img src="/assets/norwichgigs-logo-240.webp" '
 MENU = [("Home", ""), ("Tonight", "tonight/"), ("Venues", "p/music-venues-in-our-city.html"), ("About Us", "p/aboutus.html"),
         ("Archive", "archive/"),
         ("Advertisements", "p/advertise.html"), ("List Your Event", "p/list-your-gig.html")]
-BOTTOM_NAV = [("fa-home", "Home", ""), ("fa-map-marker-alt", "Venues", "p/music-venues-in-our-city.html"),
-              ("fa-search", "Search", "#searchInput"), ("fa-bullhorn", "Ads", "p/advertise.html"),
-              ("fa-info-circle", "About Us", "p/aboutus.html")]
+# Mobile bottom bar: (icon, label, path, which pages light it up).
+BOTTOM_NAV = [
+    ("fa-music", "Gigs", "", ("/", "/gigs/")),
+    ("fa-moon", "Tonight", "tonight/", ("/tonight/", "/this-weekend/")),
+    ("fa-map-marker-alt", "Venues", "p/music-venues-in-our-city.html", ("/p/music-venues-in-our-city.html", "/venues/")),
+    ("fa-box-archive", "Archive", "archive/", ("/archive/",)),
+]
+# The "More" panel above the bar.
+MORE_NAV = [
+    ("fas fa-glass-cheers", "This weekend", "/this-weekend/"),
+    ("fas fa-calendar-plus", "List your gig", "/p/list-your-gig.html"),
+    ("fas fa-bullhorn", "Advertise", "/p/advertise.html"),
+    ("fas fa-info-circle", "About us", "/p/aboutus.html"),
+    ("fab fa-instagram", "Instagram", "https://instagram.com/gigsnorwich"),
+]
 TEAM_PHOTOS = [
     ("Nathan", "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj50-D7KcvkWMvOC1BK3FxYGLm2zvP2y_paEv2C"
                "PE4T0Pu8FL3a7sdIupY4JD2X7oiFtqNvm-JDgr-AeJGaPHLYyd7uuyl-Y5h5dViEupdGY7IpCpV_XwOZ7kmIDjszbWRjDvaX1vd"
@@ -117,11 +129,36 @@ def sidebar_html(home_url: str) -> str:
 </aside>"""
 
 
-def bottom_nav_html(home_url: str, index_href: str) -> str:
-    items = []
-    for icon, label, path in BOTTOM_NAV:
-        items.append(f'<a href="{esc(site_link(home_url, path))}"><i class="fas {icon}"></i><span>{esc(label)}</span></a>')
-    return f'<nav class="bottom-nav" aria-label="Quick navigation">{"".join(items)}</nav>'
+def bottom_nav_html(home_url: str, index_href: str, page_path: str = "") -> str:
+    """Phone bottom bar: Gigs, Tonight, Venues, Archive and a More panel. The
+    button for the current section is highlighted (gig pages count as Gigs)."""
+    def lit(paths):
+        return any(page_path == p or (p.endswith("/") and len(p) > 1 and page_path.startswith(p)) for p in paths)
+    if page_path.startswith("/gigs/"):
+        page_path = "/gigs/"
+    items, any_lit = [], False
+    for icon, label, path, paths in BOTTOM_NAV:
+        on = lit(paths)
+        any_lit = any_lit or on
+        items.append(f'<a href="{esc(site_link(home_url, path))}"{" class=active aria-current=page" if on else ""}>'
+                     f'<i class="fas {icon}"></i><span>{esc(label)}</span></a>')
+    more_lit = not any_lit and bool(page_path)
+    more = "".join(f'<a href="{esc(href)}"{" rel=noopener target=_blank" if href.startswith("http") else ""}>'
+                   f'<i class="{icon}"></i>{esc(label)}</a>' for icon, label, href in MORE_NAV)
+    items.append(f'<button type="button" class="more-btn{" active" if more_lit else ""}" aria-expanded="false" '
+                 f'aria-controls="moreNav"><i class="fas fa-ellipsis-h"></i><span>More</span></button>')
+    return f"""<div class="more-panel" id="moreNav" hidden><nav aria-label="More pages">{more}</nav></div>
+<nav class="bottom-nav" aria-label="Quick navigation">{"".join(items)}</nav>
+<script>
+(function () {{
+  var btn = document.querySelector('.bottom-nav .more-btn'), panel = document.getElementById('moreNav');
+  if (!btn || !panel) return;
+  function set(open) {{ panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); btn.classList.toggle('open', open); }}
+  btn.addEventListener('click', function (e) {{ e.stopPropagation(); set(panel.hidden); }});
+  document.addEventListener('click', function (e) {{ if (!panel.hidden && !panel.contains(e.target)) set(false); }});
+  document.addEventListener('keydown', function (e) {{ if (e.key === 'Escape') set(false); }});
+}})();
+</script>"""
 
 CANCELLED_RE = re.compile(r"postponed|cancel+ed|rescheduled", re.I)
 
@@ -350,7 +387,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 {robots}<link rel="canonical" href="{esc(canonical)}">
@@ -375,8 +412,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
 {sidebar_html(home_url)}
 </div>
 <footer class="site-footer">
-  <p>Gig details come from venues and promoters and can change. Please check with the venue before you go.
-  Some ticket links are affiliate links.</p>
+  <p>Gig details come from venues and promoters and can change. Please check with the venue before you go.</p>
   <p><a href="/tonight/">Gigs in Norwich tonight</a> · <a href="/this-weekend/">This weekend</a> ·
   <a href="/gigs/">All upcoming gigs</a> · <a href="/p/music-venues-in-our-city.html">Music venues</a> ·
   <a href="/archive/">Gig archive</a> · <a href="/p/advertise.html">Advertise</a></p>
@@ -384,7 +420,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
   <a href="https://instagram.com/gigsnorwich" rel="noopener">Instagram</a> ·
   <a href="mailto:norwichgigs@gmail.com">norwichgigs@gmail.com</a></p>
 </footer>
-{bottom_nav_html(home_url, index_href) if bottom_nav else ""}
+{bottom_nav_html(home_url, index_href, "/" + canonical.split("/", 3)[3] if canonical.count("/") >= 3 else "/") if bottom_nav else ""}
 </body>
 </html>
 """
@@ -1204,7 +1240,7 @@ def home_page(cfg: dict, events: list, today: date, *, site_url: str, home_url: 
                              and (line.strip() in HEAD_LINKS or THIRD_PARTY_FONT_RE.search(line))))
     return page_shell(title=meta["title"], description=meta["description"], canonical=f"{site_url}/",
                       body=f'<div class="home-card">{body}</div>', og_image=site_url + LOGO,
-                      home_url=home_url, crumbs=False, analytics=False, bottom_nav=False)
+                      home_url=home_url, crumbs=False, analytics=False)
 
 
 def site_pages(home_url: str, site_url: str, fill: dict | None = None) -> list[tuple[str, str]]:
@@ -1231,6 +1267,65 @@ def site_pages(home_url: str, site_url: str, fill: dict | None = None) -> list[t
     return out
 
 
+def redirect_html(target: str, site_url: str, label: str = "Norwich Gigs") -> str:
+    """A page that forwards straight to `target` (GitHub Pages can't do real redirects)."""
+    full = target if target.startswith("http") else f"{site_url}{target}"
+    return f"""<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8">
+<title>Moved | Norwich Gigs</title><link rel="canonical" href="{esc(full)}">
+<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={esc(target)}">
+<script>location.replace({json.dumps(target)});</script></head>
+<body><p>This page has moved: <a href="{esc(target)}">{esc(label)}</a>.</p></body></html>"""
+
+
+def kept_gig_pages(today: date, written: set, by_venue: dict, cfg: dict, *, site_url: str,
+                   home_url: str, slug_of) -> tuple[int, int, dict]:
+    """Gig pages are never deleted. Every address a gig's page has had (recorded
+    in the archive as "pages") still works: gigs that have happened keep their
+    page (marked as past, not indexed), and older addresses of a renamed gig
+    forward to its current page. Returns (past pages, forwards, {slug: updated})."""
+    if not ARCHIVE_JSON.exists():
+        return 0, 0, {}
+    gigs = json.loads(ARCHIVE_JSON.read_text(encoding="utf-8")).get("gigs", [])
+    past_pages = forwards = 0
+    updated = {}
+    for g in gigs:
+        pages = g.get("pages") or []
+        for p in pages:
+            if g.get("updated"):
+                updated[p] = g["updated"]
+        if not pages:
+            continue
+        target = next((p for p in reversed(pages) if p in written), None)
+        if target is None:
+            target = pages[-1]
+            if g["date"] < today.isoformat() and not g.get("removed_early"):
+                ev = tidy_event_text({k: g.get(k, "") for k in
+                                      ("date", "venue", "event_name", "support", "time", "doors", "end",
+                                       "price", "age", "description", "url", "image")})
+                same_venue = [e for e in by_venue.get(g["venue"], []) if e["date"] >= today.isoformat()][:4]
+                page, ics = gig_page(ev, cfg, slug=target, site_url=site_url, home_url=home_url, today=today,
+                                     same_venue=same_venue, same_night=[], slug_of=slug_of)
+                out = DIST / "gigs" / target
+                out.mkdir(parents=True, exist_ok=True)
+                (out / "index.html").write_text(page, encoding="utf-8")
+                (out / "gig.ics").write_text(ics, encoding="utf-8", newline="")
+                written.add(target)
+                past_pages += 1
+            else:
+                # Upcoming date but no longer listed (probably cancelled): send people to the venue.
+                venue_url = VENUE_PAGE_URLS.get(g["venue"], "/gigs/")
+                write_page(f"/gigs/{target}/", redirect_html(venue_url, site_url, g["venue"]))
+                written.add(target)
+                forwards += 1
+                continue
+        for p in pages:
+            if p not in written:
+                write_page(f"/gigs/{p}/", redirect_html(f"/gigs/{target}/", site_url))
+                written.add(p)
+                forwards += 1
+    return past_pages, forwards, updated
+
+
 def redirect_pages(site_url: str) -> list[tuple[str, str]]:
     """Old Blogger post addresses (site_pages/redirects.json) forward to their
     new home, so links people saved or shared still work."""
@@ -1240,12 +1335,7 @@ def redirect_pages(site_url: str) -> list[tuple[str, str]]:
         return []
     out = []
     for old, new in redirects.items():
-        target = new if new.startswith("http") else f"{site_url}{new}"
-        out.append((old, f"""<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8">
-<title>Moved | Norwich Gigs</title><link rel="canonical" href="{esc(target)}">
-<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={esc(new)}">
-<script>location.replace({json.dumps(new)});</script></head>
-<body><p>This page has moved: <a href="{esc(new)}">Norwich Gigs</a>.</p></body></html>"""))
+        out.append((old, redirect_html(new, site_url)))
     return out
 
 
@@ -1284,8 +1374,7 @@ def main() -> int:
 
     events = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
     for e in events:
-        if e.get("price"):
-            e["price"] = no_long_dash(e["price"])   # "£12–£14" -> "£12-£14"
+        tidy_event_text(e)       # "£12–£14" -> "£12-£14", "Band – Tour" -> "Band - Tour"
     events = [e for e in events if re.fullmatch(r"\d{4}-\d{2}-\d{2}", e.get("date", ""))]
     events.sort(key=lambda e: (e["date"], e.get("venue", ""), e.get("event_name", "")))
     slugs = assign_gig_slugs(events)
@@ -1360,6 +1449,10 @@ def main() -> int:
         (out / "index.html").write_text(page, encoding="utf-8")
         (out / "gig.ics").write_text(ics, encoding="utf-8", newline="")
 
+    written = {slug_of(ev) for ev in shown}
+    kept_past, kept_forwards, page_updated = kept_gig_pages(
+        today, written, by_venue, cfg, site_url=site_url, home_url=home_url, slug_of=slug_of)
+
     if arch_rows:
         (DIST / "archive").mkdir(parents=True, exist_ok=True)
         (DIST / "archive" / "gigs.json").write_text(
@@ -1393,17 +1486,30 @@ def main() -> int:
     (DIST / "404.html").write_text(not_found_page(home_url, css_text), encoding="utf-8")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n",
                                      encoding="utf-8")
-    urls = ([f"{site_url}/", f"{site_url}/gigs/"] + ([f"{site_url}/archive/"] if arch_rows else [])
-            + [f"{site_url}/tonight/", f"{site_url}/this-weekend/"]
-            + [f"{site_url}{v['url']}" for v in venues] + [f"{site_url}{a}" for a, _ in extra_pages]
-            + [f"{site_url}/gigs/{slug_of(e)}/" for e in upcoming])
-    sitemap = "".join(f"<url><loc>{esc(u)}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls)
+    # "Last modified" dates: pages that change daily say today; a gig page says
+    # when its details last changed; a venue page, when its newest change was;
+    # the hand-made pages give none (Google then judges for itself).
+    t = today.isoformat()
+    gig_mod = {slug_of(e): page_updated.get(slug_of(e), t) for e in upcoming}
+    venue_mod = {}
+    for e in upcoming:
+        u = VENUE_PAGE_URLS.get(e.get("venue", ""))
+        if u:
+            venue_mod[u] = max(venue_mod.get(u, ""), gig_mod[slug_of(e)])
+    urls = ([(f"{site_url}/", t), (f"{site_url}/gigs/", t)] + ([(f"{site_url}/archive/", t)] if arch_rows else [])
+            + [(f"{site_url}/tonight/", t), (f"{site_url}/this-weekend/", t)]
+            + [(f"{site_url}{v['url']}", venue_mod.get(v["url"])) for v in venues]
+            + [(f"{site_url}{a}", None) for a, _ in extra_pages]
+            + [(f"{site_url}/gigs/{slug_of(e)}/", gig_mod[slug_of(e)]) for e in upcoming])
+    sitemap = "".join(f"<url><loc>{esc(u)}</loc>" + (f"<lastmod>{m}</lastmod>" if m else "") + "</url>"
+                      for u, m in urls)
     (DIST / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sitemap}</urlset>\n', encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
 
     with_details = sum(1 for e in upcoming if e.get("time") or e.get("doors") or e.get("description"))
+    print(f"Old gig pages kept: {kept_past} past gig page(s), {kept_forwards} old address(es) forwarded")
     print(f"Venue pages: {len(venues)} ({sum(1 for v in venues if v['card'])} from the Venues page cards)")
     print(f"Archive page: {len(arch_rows)} past gigs ({arch_stats.get('filtered', 0)} left out by the keyword filter)")
     print(f"Built the home page, the gig list, {len(extra_pages)} other page(s) and {len(shown)} gig page(s) ({len(upcoming)} upcoming, {len(shown) - len(upcoming)} recent past; "

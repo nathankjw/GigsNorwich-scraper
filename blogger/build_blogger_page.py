@@ -160,7 +160,7 @@ def ticket_url(ev: dict, cfg: dict) -> str:
 
 def clean_name(raw: str):
     """-> (display name, soundcloud url or None, suppress_spotify flag)."""
-    name = raw.strip()
+    name = tidy_dashes(raw.strip())
     m = re.search(r"\(SC:(https?://[^)]+)\)\s*$", name, re.I)
     if m:
         return name[:m.start()].strip(), m.group(1), True
@@ -264,6 +264,27 @@ def music_event(ev: dict, cfg: dict) -> dict:
     return item
 
 
+def tidy_dashes(text):
+    """Long dashes in venues' own wording become plain hyphens:
+    "Moving Pictures – A Tribute To Rush" -> "Moving Pictures - A Tribute To Rush"."""
+    if isinstance(text, list):
+        return [tidy_dashes(t) for t in text]
+    if not isinstance(text, str):
+        return text
+    return re.sub(r"[–—]", "-", re.sub(r"\s+[–—]\s+", " - ", text))
+
+
+def tidy_event_text(e: dict) -> dict:
+    """Prices, descriptions and support acts without long dashes (names are
+    tidied by clean_name)."""
+    if e.get("price"):
+        e["price"] = no_long_dash(e["price"])
+    for k in ("description", "support"):
+        if e.get(k):
+            e[k] = tidy_dashes(e[k])
+    return e
+
+
 def no_long_dash(text: str) -> str:
     """Price ranges with a plain hyphen: "£12–£14" -> "£12-£14"."""
     return re.sub(r"\s*[–—]\s*", "-", text or "")
@@ -272,8 +293,7 @@ def no_long_dash(text: str) -> str:
 def load_events() -> list[dict]:
     events = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
     for e in events:
-        if e.get("price"):
-            e["price"] = no_long_dash(e["price"])
+        tidy_event_text(e)
     events = [e for e in events if re.fullmatch(r"\d{4}-\d{2}-\d{2}", e.get("date", ""))]
     events.sort(key=lambda e: e["date"])
     return events
