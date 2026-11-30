@@ -337,7 +337,8 @@ def music_event_ld(ev: dict, cfg: dict, page_url: str, tickets: str) -> dict:
 def page_shell(*, title: str, description: str, canonical: str, body: str,
                og_image: str = "", extra_head: str = "", noindex: bool = False,
                home_url: str = "/", index_href: str = "/gigs/", crumbs: bool = True,
-               analytics: bool = True, bottom_nav: bool = True, css: str = "/assets/style.css") -> str:
+               analytics: bool = True, bottom_nav: bool = True, css: str = "/assets/style.css",
+               trail: list | None = None) -> str:
     """Every page of the site: logo header, menu bar, main column + sidebar,
     footer and (on phones) the bottom bar. The home page turns off the parts its
     own template already has (analytics tag, bottom bar)."""
@@ -368,7 +369,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
 {header_html(home_url)}
 <div class="layout">
 <main class="main-col">
-{crumbs_html(home_url, index_href) if crumbs else ""}
+{breadcrumbs(trail, canonical) if trail else (crumbs_html(home_url, index_href) if crumbs else "")}
 {body}
 </main>
 {sidebar_html(home_url)}
@@ -387,6 +388,34 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
 </body>
 </html>
 """
+
+
+def breadcrumbs(trail: list, page_url: str) -> str:
+    """The trail at the top of a page ("Home > Venues > Norwich Arts Centre"),
+    plus the same as BreadcrumbList data so Google can show it in search results.
+    trail: [(label, href), ...]; the last item is this page (href None)."""
+    site = page_url.split("/", 3)
+    site = "/".join(site[:3]) if len(site) >= 3 else ""
+    parts, items = [], []
+    for i, (label, href) in enumerate(trail):
+        last = i == len(trail) - 1
+        parts.append(f'<span aria-current="page">{esc(label)}</span>' if last or not href
+                     else f'<a href="{esc(href)}">{esc(label)}</a>')
+        url = page_url if last or not href else (href if href.startswith("http") else f"{site}{href}")
+        items.append({"@type": "ListItem", "position": i + 1, "name": label, "item": url})
+    ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items},
+                    ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    sep = ' <i class="fas fa-chevron-right" aria-hidden="true"></i> '
+    return (f'<nav class="crumbs" aria-label="Breadcrumb">{sep.join(parts)}</nav>\n'
+            f'<script type="application/ld+json">{ld}</script>')
+
+
+# Short names for the pages kept in site_pages/ (their page titles are long, for Google).
+SITE_PAGE_CRUMBS = {
+    "/p/music-venues-in-our-city.html": "Venues", "/p/aboutus.html": "About us",
+    "/p/advertise.html": "Advertise", "/p/list-your-gig.html": "List your gig",
+    "/p/privacy-policy.html": "Privacy policy",
+}
 
 
 def crumbs_html(home_url: str, index_href: str) -> str:
@@ -537,7 +566,11 @@ document.querySelectorAll('[data-ga]').forEach(function (a) {{
     page = page_shell(title=title, description=description[:300], canonical=page_url,
                       body=body, og_image=(src if is_logo else poster_url(src, 1200)) if src else "",
                       extra_head=f'{CARDS_LINK}\n<script type="application/ld+json">{ld}</script>',
-                      noindex=is_past, home_url=home_url)
+                      noindex=is_past, home_url=home_url,
+                      trail=([("Home", home_url), ("Venues", VENUES_PAGE),
+                              (venue, VENUE_PAGE_URLS[ev.get("venue", "")]), (name, None)]
+                             if VENUE_PAGE_URLS.get(ev.get("venue", "")) else
+                             [("Home", home_url), ("All gigs", "/gigs/"), (name, None)]))
     return page, build_ics(ev, cfg, page_url, tickets)
 
 
@@ -562,7 +595,8 @@ def index_page(upcoming: list, cfg: dict, *, site_url: str, home_url: str, slug_
             f'{"".join(sections)}</div>')
     return page_shell(title="Upcoming gigs in Norwich | Norwich Gigs",
                       description="Every upcoming live music gig in Norwich, with times, prices and tickets.",
-                      canonical=f"{site_url}/gigs/", body=body, home_url=home_url)
+                      canonical=f"{site_url}/gigs/", body=body, home_url=home_url,
+                      trail=[("Home", home_url), ("Upcoming gigs", None)])
 
 
 ARCHIVE_JSON = ROOT / "scraped_data" / "gig_archive.json"
@@ -784,7 +818,7 @@ def archive_page(stats: dict, cfg: dict, home_css: str, *, site_url: str, home_u
                                   f"at {len(stats['venues'])} venues including "
                                   + ", ".join(v for v, _ in top[:4]) + ".",
                       canonical=f"{site_url}/archive/", body=f'<div class="home-card">{body}</div>',
-                      home_url=home_url, crumbs=False)
+                      home_url=home_url, crumbs=False, trail=[("Home", home_url), ("Gig archive", None)])
 
 
 # ── Venue pages (/venues/<slug>/) ────────────────────────────────────────────
@@ -968,9 +1002,7 @@ def venue_page(v: dict, upcoming: list, past: list, cfg: dict, *, site_url: str,
                  f'<p class="v-more"><a class="qf-btn" href="/archive/?venue={quote(archive_name)}">'
                  f'<i class="fas fa-search"></i> See all {len(past):,} past gigs at {esc(name)}</a></p>') if past else ""
     desc = card.get("description") or f"Live music at {name}, Norwich."
-    body = f"""<p class="crumbs"><a href="{esc(home_url)}">Home</a> <i class="fas fa-chevron-right"></i>
-<a href="{VENUES_PAGE}">Venues</a> <i class="fas fa-chevron-right"></i> {esc(name)}</p>
-<div class="gig venue">
+    body = f"""<div class="gig venue">
 <div class="gig-top">
   <div class="poster{' no-image' if not photo else ''}">{photo_html}</div>
   <div class="gig-info">
@@ -1030,6 +1062,7 @@ document.querySelectorAll('img[data-orig], img[data-logo], img.event-poster').fo
                                    f"See {'all ' + str(len(upcoming)) + ' upcoming gigs' if upcoming else 'what is on'}"
                                    f"{' and ' + format(len(past), ',') + ' past gigs' if past else ''}."),
                       canonical=page_url, body=body, home_url=home_url, crumbs=False,
+                      trail=[("Home", home_url), ("Venues", VENUES_PAGE), (name, None)],
                       og_image=photo, extra_head=extra)
 
 
@@ -1142,7 +1175,8 @@ See <a href="{other[0]}">{other[1].lower()}</a> or <a href="{esc(home_url)}">all
 }})();
 </script>"""
     return page_shell(title=title, description=description, canonical=f"{site_url}{path}", body=body,
-                      home_url=home_url, crumbs=False, extra_head=CARDS_LINK)
+                      home_url=home_url, crumbs=False, extra_head=CARDS_LINK,
+                      trail=[("Home", home_url), ("Tonight" if kind == "tonight" else "This weekend", None)])
 
 
 def home_page(cfg: dict, events: list, today: date, *, site_url: str, home_url: str) -> str | None:
@@ -1181,7 +1215,8 @@ def site_pages(home_url: str, site_url: str, fill: dict | None = None) -> list[t
         out.append((rel, page_shell(title=f"{title} | Norwich Gigs",
                                     description=description,
                                     canonical=f"{site_url}{rel}", body=f'<div class="site-page">{body}</div>',
-                                    home_url=home_url, crumbs=False)))
+                                    home_url=home_url, crumbs=False,
+                                    trail=[("Home", home_url), (SITE_PAGE_CRUMBS.get(rel, title), None)])))
     return out
 
 
