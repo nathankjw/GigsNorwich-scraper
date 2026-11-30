@@ -508,7 +508,7 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
         buttons.append(f'<a class="btn btn-tickets" href="{esc(tickets)}" rel="noopener" '
                        f'data-ga="ticket_click"><i class="fas fa-ticket-alt"></i> Get tickets</a>')
     if not is_past:
-        buttons.append('<a class="btn btn-calendar" href="gig.ics" download '
+        buttons.append('<a class="btn btn-calendar" href="gig.ics" download rel="nofollow" '
                        'data-ga="calendar_click"><i class="fas fa-calendar-plus"></i> Add to calendar</a>')
     if sc_url:
         buttons.append(f'<a class="btn btn-listen sc" href="{esc(sc_url)}" rel="noopener">'
@@ -1491,7 +1491,8 @@ def main() -> int:
     for address, page in extra_pages + redirect_pages(site_url):
         write_page(address, page)
     (DIST / "404.html").write_text(not_found_page(home_url, css_text), encoding="utf-8")
-    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}/sitemap.xml\n",
+    # Calendar files (gig.ics) are for people, not search results.
+    (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /*.ics$\nSitemap: {site_url}/sitemap.xml\n",
                                      encoding="utf-8")
     # "Last modified" dates: pages that change daily say today; a gig page says
     # when its details last changed; a venue page, when its newest change was;
