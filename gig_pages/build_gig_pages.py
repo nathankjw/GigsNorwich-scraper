@@ -620,11 +620,9 @@ def index_page(upcoming: list, cfg: dict, *, site_url: str, home_url: str, slug_
             rows.append(divider_html(y, m, today, cfg))
         rows.append(linked_row(e, cfg, f"/gigs/{slug_of(e)}/"))
     venues = len({e.get("venue", "") for e in upcoming})
-    body = f"""<div class="home-card v-lists gigs-index">
-<div class="archive-intro">
-  <h1>Upcoming gigs in Norwich</h1>
-  <p>{len(upcoming)} gigs at {venues} venues across the city, in date order.</p>
-</div>
+    header = collage_header("Upcoming gigs in Norwich", ("UPCOMING", "GIGS"), ("EVERY GIG.", "EVERY VENUE.", "ONE LIST."),
+                            f"{len(upcoming)} gigs at {venues} venues across the city, in date order.")
+    body = f"""{header}<div class="home-card v-lists gigs-index">
 <div class="quick-filters when-nav">
   <a class="qf-btn" href="/tonight/">Tonight</a>
   <a class="qf-btn" href="/this-weekend/">This weekend</a>
@@ -633,8 +631,6 @@ def index_page(upcoming: list, cfg: dict, *, site_url: str, home_url: str, slug_
 <div class="events-table-container view-detailed"><table class="events-table"><tbody>{''.join(rows)}</tbody></table></div>
 </div>
 <style>
-.gigs-index .archive-intro h1 {{ font-family: 'Lexend Exa', sans-serif; font-size: clamp(22px, 3vw, 30px); letter-spacing: -0.05em; margin: 4px 0 4px; text-align: center; }}
-.gigs-index .archive-intro p {{ text-align: center; margin: 0 0 12px; font-weight: 600; color: #444; }}
 .when-nav {{ justify-content: center; margin-bottom: 14px; }}
 .when-nav a {{ text-decoration: none; }}
 </style>
@@ -727,10 +723,6 @@ def archive_page(stats: dict, cfg: dict, home_css: str, *, site_url: str, home_u
 .arch-more {{ display: block; margin: 18px auto 4px; padding: 10px 26px; font-size: 15px; }}
 .arch-empty {{ text-align: center; padding: 30px 10px; font-weight: 600; }}
 </style>
-<div class="archive-intro">
-  <h1>Norwich gig archive</h1>
-  <p>Every gig we've listed since {esc(since)}. Search for a band, a venue or a night you remember.</p>
-</div>
 <div class="search-container">
   <label for="archQ" class="search-label"><i class="fas fa-magic"></i> Search the archive:</label>
   <div class="search-wrapper">
@@ -864,7 +856,11 @@ def archive_page(stats: dict, cfg: dict, home_css: str, *, site_url: str, home_u
                       description=f"Search {stats['total']:,} past gigs in Norwich since {since}, "
                                   f"at {len(stats['venues'])} venues including "
                                   + ", ".join(v for v, _ in top[:4]) + ".",
-                      canonical=f"{site_url}/archive/", body=f'<div class="home-card">{body}</div>',
+                      canonical=f"{site_url}/archive/",
+                      body=collage_header("Norwich gig archive", ("GIG", "ARCHIVE"),
+                                          ("EVERY GIG", f"SINCE {first.year}"),
+                                          f"Every gig we've listed since {esc(since)}. Search for a band, a venue "
+                                          "or a night you remember.") + f'<div class="home-card">{body}</div>',
                       home_url=home_url, crumbs=False, trail=[("Home", home_url), ("Gig archive", None)])
 
 
@@ -913,6 +909,20 @@ def linked_row(ev: dict, cfg: dict, url: str) -> str:
     return re.sub(r'<td class="date-cell">(.*?)</td>',
                   lambda m: f'<td class="date-cell"><a class="card-link" href="{esc(url)}">{m.group(1)}</a></td>',
                   row, count=1, flags=re.S)
+
+
+def collage_header(h1: str, big: tuple, small: tuple, mission: str, mission_id: str = "") -> str:
+    """Page header in the About Us style: two big blocky words (yellow, black)
+    over three small tilted ones (green, yellow, green). The real heading is
+    kept for search engines and screen readers."""
+    big_html = "".join(f'<span class="{c}">{esc(w)}</span>' for w, c in zip(big, ("c-yellow", "c-ink")))
+    small_html = "".join(f'<span class="{c}">{esc(w)}</span>' for w, c in zip(small, ("d-green", "d-yellow", "d-green")))
+    length = len("".join(big))
+    size = " longer" if length > 15 else " long" if length > 11 else ""
+    return (f'<header class="ng-hero"><h1 class="sr-only">{esc(h1)}</h1>'
+            f'<div class="ng-collage{size}" aria-hidden="true"><div class="c-main">{big_html}</div>'
+            f'<div class="c-sub">{small_html}</div></div>'
+            f'<p class="mission"{f" id={chr(34)}{mission_id}{chr(34)}" if mission_id else ""}>{mission}</p></header>')
 
 
 def card_list(title: str, events: list, cfg: dict, slug_of) -> str:
@@ -1173,11 +1183,10 @@ def when_page(kind: str, upcoming: list, cfg: dict, today: date, *, site_url: st
         title = "Gigs in Norwich This Weekend: Live Music Fri to Sun | Norwich Gigs"
         description = ("Every gig in Norwich this weekend, Friday to Sunday: live music at the Waterfront, "
                        "UEA LCR, Arts Centre, Epic, Voodoos and more, with times, prices and tickets.")
-    body = f"""<div class="home-card v-lists when-page" data-kind="{kind}">
-<div class="archive-intro">
-  <h1>{h1}</h1>
-  <p id="whenDate">{esc(when)}</p>
-</div>
+    words = ((("GIGS", "TONIGHT"), ("WHAT'S ON.", "WHERE.", "WHAT TIME.")) if kind == "tonight" else
+             (("THIS", "WEEKEND"), ("FRIDAY.", "SATURDAY.", "SUNDAY TOO!")))
+    body = f"""{collage_header(h1, words[0], words[1], esc(when), "whenDate")}
+<div class="home-card v-lists when-page" data-kind="{kind}">
 <div class="quick-filters when-nav">
   <a class="qf-btn" href="/tonight/" aria-pressed="{str(kind == 'tonight').lower()}">Tonight</a>
   <a class="qf-btn" href="/this-weekend/" aria-pressed="{str(kind != 'tonight').lower()}">This weekend</a>
@@ -1189,8 +1198,6 @@ def when_page(kind: str, upcoming: list, cfg: dict, today: date, *, site_url: st
 See <a href="{other[0]}">{other[1].lower()}</a> or <a href="{esc(home_url)}">all upcoming gigs</a>.</p>
 </div>
 <style>
-.when-page .archive-intro h1 {{ font-family: 'Lexend Exa', sans-serif; font-size: clamp(22px, 3vw, 30px); letter-spacing: -0.05em; margin: 4px 0 4px; text-align: center; }}
-.when-page .archive-intro p {{ text-align: center; margin: 0 0 12px; font-weight: 600; color: var(--green); }}
 .when-nav {{ justify-content: center; margin-bottom: 8px; }}
 .when-nav a {{ text-decoration: none; }}
 .when-count {{ text-align: center; }}

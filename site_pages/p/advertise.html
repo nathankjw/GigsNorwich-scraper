@@ -16,10 +16,10 @@
 }
 .adv-hero h1 span { color: var(--green); }
 .adv-hero p { font-size: 17px; line-height: 1.55; max-width: 56ch; margin: 0 auto 20px; }
-.adv-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-.adv-actions .btn { min-width: 210px; justify-content: center; }
+.adv-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.adv-actions .btn { width: auto; flex: 0 1 auto; min-width: 210px; justify-content: center; }
 .adv-panel {
-  background: #fff; border: var(--outline); border-radius: 40px; padding: 26px 40px 32px; margin-top: 22px;
+  background: #fff; border: var(--outline); border-radius: 40px; padding: 26px 40px 32px; margin-top: 8px;
 }
 .adv h2 {
   font-family: 'Lexend Exa', sans-serif; font-size: clamp(19px, 2.4vw, 24px); letter-spacing: -0.04em;
@@ -86,17 +86,20 @@
 </style>
 
 <div class="adv">
-  <section class="adv-hero">
-    <span class="kicker">Advertise with us</span>
-    <h1>Put your gig in front of <span>Norwich's music fans</span></h1>
-    <p>Norwich Gigs lists every gig in the city for free. Advertising is how we keep it that way,
+  <header class="ng-hero">
+    <h1 class="sr-only">Advertise your gig or business with Norwich Gigs</h1>
+    <div class="ng-collage longer" aria-hidden="true">
+      <div class="c-main"><span class="c-yellow">ADVERTISE</span><span class="c-ink">WITH US</span></div>
+      <div class="c-sub"><span class="d-green">BANDS.</span><span class="d-yellow">PROMOTERS.</span><span class="d-green">BUSINESSES!</span></div>
+    </div>
+    <p class="mission">Norwich Gigs lists every gig in the city for free. Advertising is how we keep it that way,
     and it's a simple, affordable way for bands, promoters, venues and local businesses to reach people
     who actually go to gigs.</p>
     <div class="adv-actions">
       <a class="btn btn-tickets" href="#enquire"><i class="fas fa-bullhorn"></i> Make an enquiry</a>
       <a class="btn btn-listen" href="https://instagram.com/gigsnorwich" rel="noopener" target="_blank"><i class="fab fa-instagram"></i> Message us on Instagram</a>
     </div>
-  </section>
+  </header>
 
   <div class="adv-panel">
     <h2>Who you'll reach</h2>
