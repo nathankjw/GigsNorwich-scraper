@@ -33,6 +33,14 @@
   },
   {
     "venue": "Dead Wax",
+    "event_name": "FREE monthly wax #12: Rad pitt + with teeth + blu raspberry and the gosh darnits",
+    "date": "2026-05-12",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/free-monthly-was-12-rad-pitt-with-teeth-blu-raspberry-and-the-gosh-darnits",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796059751935-QQW3NX5SNSW8084OQC4H/FREE+WAX+rad+pitt+with+teeth+blu+rasp.jpg",
+    "price": "Free"
+  },
+  {
+    "venue": "Dead Wax",
     "event_name": "martin martin (dj)",
     "date": "2026-05-12",
     "url": "https://www.deadwaxnorwich.pub/whats-on/martin-martin-dj",
@@ -248,50 +256,12 @@
     "price": ""
   },
   {
-    "venue": "The Halls",
-    "event_name": "R&B Orchestra Live",
-    "date": "2026-11-28",
-    "url": "https://www.norwich.gov.uk/thehalls/rb-orchestra-live",
-    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-07/r%20n%20b%20orchestra.jpg?h=59e0779f&itok=XuME08mI",
-    "price": ""
-  },
-  {
-    "venue": "LCR",
-    "event_name": "The Snuts",
-    "date": "2026-11-29",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-snuts/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/31656-500x500.jpg.webp",
-    "price": "£36.40",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "14+",
-    "description": "The Snuts today announce their fourth studio album Joy In Short Moments, out 23 October via Happy Artist Records in partnership with Virgin Music Group, and share new single ‘Defibrillator’ – out now.",
-    "support": [
-      "The Kairos",
-      "The Rooks"
-    ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Birdwitch + Forlorn",
-    "date": "2026-11-29",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/birdwitch-forlorn/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzcvMTUvMTIvMjIvNDgvODQwL1JhY2tNdWx0aXBhcnQyMDI2MDcxNS02NC0xeHg0c2E2LnBuZyJdXQ?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:00",
-    "end": "22:30",
-    "description": "Hailing from Norwich, UK, Birdwitch are a self-described 'Dream Violence' band formed in early 2023. Blending elements of doom, sludge, post-metal and prog (amongst other influences)."
-  },
-  {
     "venue": "Dead Wax",
     "event_name": "big time open mic",
     "date": "2026-11-29",
     "url": "https://www.deadwaxnorwich.pub/whats-on/raqoiqjzzydoju4sf5t1c43yswlvws",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795024343742-PGQN1VR0UXGA60YNIJVL/BIGTIME+generic.jpg",
-    "price": "Free",
-    "time": "19:00",
-    "end": "22:00"
+    "price": "Free"
   },
   {
     "venue": "Waterfront",
@@ -386,6 +356,15 @@
     "description": "Last Christmas we gave you our hearts, and this year we’re ready to do it all over again. As winter settles, ⁠Jack Frost may be nipping at the air, but he’s certainly not nipping at our showbabes cozily clad in stockings and scarves!"
   },
   {
+    "venue": "Space",
+    "event_name": "UEA RAMS - Oi Nah, Wrench, Delay The Drowning",
+    "date": "2026-12-03",
+    "url": "https://www.ueasu.org/events/7001/36072/",
+    "image": "",
+    "price": "",
+    "description": "Get ready for a loud night with our co-headliners OI NAH and WRENCH with support from Delay the Drowning !"
+  },
+  {
     "venue": "Epic",
     "event_name": "The Wildhearts",
     "date": "2026-12-03",
@@ -461,6 +440,28 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Christmas With UEA Grooves",
+    "date": "2026-12-04",
+    "url": "https://www.tickettailor.com/events/ueagrooves/2538371",
+    "image": "",
+    "price": "£6",
+    "time": "20:00",
+    "end": "22:00",
+    "description": "Norwich’s hottest student band is back for another Christmas special! After four years of solo gigs at Voodoo Daddy’s, including a winter gi"
+  },
+  {
+    "venue": "Space",
+    "event_name": "Nightjar + Head Sauna",
+    "date": "2026-12-04",
+    "url": "https://www.tickettailor.com/events/kestrelheights/2518102?ref=sb_linkedin",
+    "image": "",
+    "price": "£6-£11",
+    "time": "22:00",
+    "end": "15:00",
+    "description": "Head Sauna and Nightjar select some of their favorite acts from the year for the December partyincluding: Comb (live) - Man of music, cultur"
   },
   {
     "venue": "Gonzos",
@@ -583,6 +584,26 @@
     "event_name": "The He Hews",
     "date": "2026-12-04",
     "url": "",
+    "image": "",
+    "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Lease on Life Chirstmas Show",
+    "date": "2026-12-05",
+    "url": "https://www.eventbrite.co.uk/e/lease-on-life-christmas-show-support-from-read-the-room-tickets-2004653937892?utm_experiment=test_share_listing&aff=ebdsshios",
+    "image": "",
+    "price": "£6.13",
+    "time": "19:30",
+    "end": "22:00",
+    "age": "18+",
+    "description": "This is not going to be a silent night when the chaos of Christmas meets Lease On Life! Join us for a special night of fun!"
+  },
+  {
+    "venue": "Space",
+    "event_name": "Phreq",
+    "date": "2026-12-05",
+    "url": "https://ra.co/events/2573368",
     "image": "",
     "price": ""
   },
@@ -799,8 +820,16 @@
     "price": ""
   },
   {
+    "venue": "Space",
+    "event_name": "Fever Rouge",
+    "date": "2026-12-09",
+    "url": "https://www.ticketsource.com/null/t-mjzvrmr",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Holloway",
-    "event_name": "Love From The River + Pile Of Fabric Primer",
+    "event_name": "Love From The River + A Pile Fabric Primer",
     "date": "2026-12-09",
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795717402645-IMG_3774.png?alt=media&token=429c2abd-e8ab-42f3-b5ed-99f0fad25e4a",
@@ -835,6 +864,34 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Omega Band + Special Guests",
+    "date": "2026-12-10",
+    "url": "https://www.eventbrite.com/e/omega-bad-hometown-show-special-guests-tickets-2003993346044?utm_experiment=test_share_listing&aff=ebdsshios&sg=4f99fcf2d93d2a44c2ca1b3f1af175d4c60de871816c3a916fac97b4041cddea4946154829987d0432c91dc2e6d17dc1e6b30f902579954decb32e60753cc3e5e2be28bbf74ac1d9ab992e1fd516",
+    "image": "",
+    "price": "£8.30",
+    "time": "19:00",
+    "end": "22:30",
+    "age": "18+",
+    "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Asleep At The Helm.",
+    "support": [
+      "Asleep At The Helm"
+    ]
+  },
+  {
+    "venue": "Space",
+    "event_name": "Sip + Sew",
+    "date": "2026-12-10",
+    "url": "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4",
+    "image": "",
+    "price": "£9.38",
+    "time": "18:00",
+    "doors": "17:55",
+    "end": "22:00",
+    "age": "18+",
+    "description": "A relaxing christmassy evening to have a drink and make a silly penguin! I will provide detailed instructions and a range of materials!"
   },
   {
     "venue": "Holloway",
@@ -922,6 +979,26 @@
     "price": ""
   },
   {
+    "venue": "Space",
+    "event_name": "Eliza Delph",
+    "date": "2026-12-11",
+    "url": "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w",
+    "image": "",
+    "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Basement Sessions",
+    "date": "2026-12-11",
+    "url": "https://www.fatsoma.com/e/vzrmy3ag/basement-after-hours-end-of-year-party-house-music",
+    "image": "",
+    "price": "£3-£6",
+    "time": "23:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "Basement: After Hours is back for one last show of the year, Ft."
+  },
+  {
     "venue": "Gonzos",
     "event_name": "A.M.C Grassroots Energy: Norwich",
     "date": "2026-12-11",
@@ -946,7 +1023,7 @@
     "event_name": "ZWA presents Ni Maxine",
     "date": "2026-12-11",
     "url": "https://norwichartscentre.co.uk/event/zwa-presents-ni-maxine/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/NI_MAXINE_ARTWORKALT_2000px-6acfa05c00b6a-800x450-c-default.jpg",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/NI_MAXINE_ARTWORKALT_2000px-6acfa05c00b6a-e1796048917461-800x450-c-default.jpg",
     "price": "£15-£15.50",
     "time": "20:00",
     "doors": "19:30",
@@ -1050,6 +1127,19 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Rift Sessions",
+    "date": "2026-12-12",
+    "url": "https://www.fatsoma.com/e/jsgivomd/rift-23-all-techno-all-night-xmas-special",
+    "image": "",
+    "price": "£4-£5",
+    "time": "21:00",
+    "doors": "21:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "MERRY RIFTMAS It's the end of 2026 and what better way to celebrate the festive season than stomping the cold away at RIFT 23!"
   },
   {
     "venue": "Gonzos",
@@ -1223,6 +1313,17 @@
     "description": "Returning from a lengthy hiatus, Annotations Of An Autopsy is bringing back their brand of disgusting death metal starting with a home town show."
   },
   {
+    "venue": "Dead Wax",
+    "event_name": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley",
+    "date": "2026-12-13",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/zwa-poetry-spoken-word-with-courtney-conrad-shumba-maasai-ashley",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796061463782-FYHD8DDXYSE90EJ430Z5/Screenshot+2026-11-30+at+17.55.24.png",
+    "price": "",
+    "time": "14:00",
+    "end": "17:00",
+    "description": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley Sunday, December 13, 2026 2:00 PM 5:00 PM Google Calendar ICS"
+  },
+  {
     "venue": "Last Pub",
     "event_name": "Chubby Jams",
     "date": "2026-12-13",
@@ -1304,6 +1405,14 @@
     "price": ""
   },
   {
+    "venue": "Space",
+    "event_name": "Art Exhibition",
+    "date": "2026-12-17",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
+  },
+  {
     "venue": "Epic",
     "event_name": "Massaoke Christmas!",
     "date": "2026-12-17",
@@ -1370,6 +1479,14 @@
     "event_name": "Folk Night with the Old Timers",
     "date": "2026-12-17",
     "url": "",
+    "image": "",
+    "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Origin",
+    "date": "2026-12-18",
+    "url": "https://www.spacestudiosnorwich.com",
     "image": "",
     "price": ""
   },
@@ -1498,6 +1615,17 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "The Space Christmas Party",
+    "date": "2026-12-19",
+    "url": "https://www.spacestudiosnorwich.com/event-details-registration/the-space-christmas-party-1",
+    "image": "",
+    "price": "£3.08-£7.69",
+    "time": "21:00",
+    "end": "03:00",
+    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   {
     "venue": "Gonzos",
@@ -1728,12 +1856,39 @@
     "description": "Ben Wegg + Lydia Cass Tuesday, December 22, 2026 7:30 PM 11:00 PM Google Calendar ICS"
   },
   {
+    "venue": "Space",
+    "event_name": "Sliced Bread",
+    "date": "2026-12-23",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
+  },
+  {
+    "venue": "Dead Wax",
+    "event_name": "dead wax office xmas party",
+    "date": "2026-12-23",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/dead-wax-office-xmas-party",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796061826729-KT2R5YER72MLM7HQB8Z7/office+party+dead+wax.jpeg",
+    "price": "Free",
+    "time": "20:00",
+    "end": "23:59",
+    "description": "dead wax office xmas party Wednesday, December 23, 2026 8:00 PM 11:59 PM Google Calendar ICS"
+  },
+  {
     "venue": "Brickmakers",
     "event_name": "Beautiful Dangerous",
     "date": "2026-12-24",
     "url": "https://www.norfolkgigguide.com/band-details/Beautiful+Dangerous",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Testonic",
+    "date": "2026-12-27",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
   },
   {
     "venue": "Brickmakers",
@@ -1766,6 +1921,17 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "New Years Eve Party",
+    "date": "2026-12-31",
+    "url": "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space",
+    "image": "",
+    "price": "£7.69-£10.25",
+    "time": "20:00",
+    "end": "02:00",
+    "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
   },
   {
     "venue": "Gonzos",
@@ -2178,11 +2344,11 @@
   },
   {
     "venue": "Voodoos",
-    "event_name": "Girl Group",
+    "event_name": "Girl Group + Scarlet Gorey",
     "date": "2027-01-27",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/girl-group/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzcvMi8xOC80My8zOC81OTUvUmFja011bHRpcGFydDIwMjYwNzAyLTU3LTFlcDR4N2cucG5nIl1d?ar=16:9&fit=crop",
-    "price": "£14.30",
+    "price": "£13",
     "time": "19:00",
     "end": "22:30",
     "description": "Consider the girl group. A divine feminine moment in pop culture: whether the riot grrrls of the ’90s, a sleek, honey-voiced R&B trio, or a glam and campy, dancing quintet."
@@ -3203,6 +3369,20 @@
     "description": "Dog At The Opera is a genre-bending shoegaze four-piece from Norwich, UK, consisting of Maisie Radley (Bass, Vocals), George Baker (Guitar, Vocals), Rowan George (Lead Guitar) and Connor Bryant (Drums)."
   },
   {
+    "venue": "Dead Wax",
+    "event_name": "offbeat presents: Negative frame + 2nd location + neversaid",
+    "date": "2027-02-26",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795619359048-T8EOOEG5N55EP2YFD8KD/1000027439.jpg",
+    "price": "£10-£12",
+    "time": "19:00",
+    "end": "23:00",
+    "description": "offbeat presents: Negative frame + 2nd location + neversaid Friday, February 26, 2027 7:00 PM 11:00 PM Google Calendar ICS",
+    "support": [
+      "ed by"
+    ]
+  },
+  {
     "venue": "Gonzos",
     "event_name": "Reeshy - All Night Long Tour",
     "date": "2027-02-27",
@@ -3908,6 +4088,17 @@
     ]
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Ines Rae",
+    "date": "2027-04-02",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/ines-rae/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMwLzEyLzU3LzU2Lzg2OS9SYWNrTXVsdGlwYXJ0MjAyNjExMzAtNjMtOHU4d2xyLmpwZWciXV0?ar=16:9&fit=crop",
+    "price": "",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
+  },
+  {
     "venue": "The Halls",
     "event_name": "Let the Music Play: A Celebration of Barry White",
     "date": "2027-04-02",
@@ -4004,7 +4195,7 @@
     "date": "2027-04-10",
     "url": "https://www.ueaticketbookings.co.uk/event/dan-byrne/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DANBRYNE_SQUARE-500x500.png.webp",
-    "price": "",
+    "price": "£19.80",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
@@ -4301,6 +4492,18 @@
     "description": "Get your boots ready! Nashville’s own Cody Pennington is bringing his country show to a venue near you!"
   },
   {
+    "venue": "Epic",
+    "event_name": "Lucy Spraggan",
+    "date": "2027-04-28",
+    "url": "https://epic-tv.com/events/event/lucy-spraggan",
+    "image": "",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:30",
+    "age": "All ages",
+    "description": "For over a decade, Lucy Spraggan's career has been built on one thing: the people who turn up. Now she's calling them to action."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "The Blow Monkeys",
     "date": "2027-04-29",
@@ -4346,6 +4549,18 @@
     "end": "23:00",
     "age": "14+",
     "description": "The Wedding Present have had eighteen UK Top 40 hit singles… not bad for a band that has, from its inception, stubbornly refused to play the record industry’s game."
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Tom A. Smith",
+    "date": "2027-05-05",
+    "url": "https://www.ueaticketbookings.co.uk/event/tom-a-smith/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/TomASMith_Square-1-500x500.png.webp",
+    "price": "",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Sunderland’s Tom A. Smith announces his long-awaited debut album The Golden Gates, arriving April 2nd, 2027, via Fiction Records."
   },
   {
     "venue": "LCR",
@@ -4655,6 +4870,14 @@
     "description": "Personal Trainer are an exciting Dutch indie-rock collective from Amsterdam, led by singer, songwriter and guitarist Willem Smit."
   },
   {
+    "venue": "Maddermarket",
+    "event_name": "Steemy Dan",
+    "date": "2027-06-05",
+    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401",
+    "image": "https://system.spektrix.com/themaddermarkettheatre/files/5ea8b33c-56d2-4da5-b752-2fdd125fc241.jpg",
+    "price": ""
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "PONY UP presents Black Doldrums",
     "date": "2027-06-05",
@@ -4768,6 +4991,18 @@
     "description": "G2 pay tribute to a vintage period in Genesis’ history with songs from the four-man “Seconds Out” era, and earlier Gabriel years."
   },
   {
+    "venue": "Waterfront",
+    "event_name": "Latitude Festival 2027",
+    "date": "2027-07-22",
+    "url": "https://www.ueaticketbookings.co.uk/event/latitude-festival-2027/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Copy-of-RBMAN_TOUR_1080x1080-500x500.png.webp",
+    "price": "£18–£320",
+    "time": "10:00",
+    "doors": "10:00",
+    "age": "All ages",
+    "description": "This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Bootleg Blondie",
     "date": "2027-07-23",
@@ -4796,19 +5031,6 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "TRB’s Top 5 début “2-4-6-8 Motorway” became one of the era’s landmark singles and was followed by their “Rising Free” EP featuring Robinson’s LGBT anthem “Sing If You’re Glad To Be Gay”."
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Rock N Roll Circus – Blossoms",
-    "date": "2027-08-20",
-    "url": "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-blossoms/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/RNRC27_Norwich_Fri_20_JAugust_1080x1080-500x500.png.webp",
-    "price": "£33–£108.90",
-    "time": "16:00",
-    "doors": "14:00",
-    "end": "23:00",
-    "age": "All ages",
-    "description": "Age Restrictions: This event is open to all ages. Under 5s go free must have a free of charge Under 5s ticket with an adult ticket Anyone under the age of 16 must be accompanied by an adult"
   },
   {
     "venue": "Waterfront",

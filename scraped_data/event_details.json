@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 21:44",
+ "updated": "2026-11-30 18:15",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -35,6 +35,10 @@
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801": {
    "checked": "2026-11-25",
+   "v": 2
+  },
+  "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401": {
+   "checked": "2026-11-30",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=99801": {
@@ -190,6 +194,14 @@
    "time": "09:30",
    "end": "14:45",
    "description": "Join us and the amazing Amy Bobbins from Tribe Collective for the return of the Little Lifts Fitness Festival!"
+  },
+  "https://epic-tv.com/events/event/lucy-spraggan": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "age": "All ages",
+   "description": "For over a decade, Lucy Spraggan's career has been built on one thing: the people who turn up. Now she's calling them to action."
   },
   "https://epic-tv.com/events/event/maisie-adam-whatsherface": {
    "checked": "2026-11-25",
@@ -924,6 +936,21 @@
     "TADI THE GREAT"
    ]
   },
+  "https://ra.co/events/2573368": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "error": "HTTP 403"
+  },
+  "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
+   "description": "offbeat presents: Negative frame + 2nd location + neversaid Friday, February 26, 2027 7:00 PM 11:00 PM Google Calendar ICS",
+   "support": [
+    "ed by"
+   ]
+  },
   "https://www.deadwaxnorwich.pub/whats-on/ben-wegg-lydia-cass": {
    "checked": "2026-11-25",
    "v": 2,
@@ -944,6 +971,13 @@
    "time": "19:00",
    "end": "02:00",
    "description": "DEAD WAX 90s nye house party Thursday, December 31, 2026 7:00 PM Friday, January 1, 2027 2:00 AM Google Calendar ICS"
+  },
+  "https://www.deadwaxnorwich.pub/whats-on/dead-wax-office-xmas-party": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "20:00",
+   "end": "23:59",
+   "description": "dead wax office xmas party Wednesday, December 23, 2026 8:00 PM 11:59 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/festive-cat-life-drawing-class": {
    "checked": "2026-11-25",
@@ -1001,18 +1035,47 @@
    "end": "01:00",
    "description": "a KLUBHAUS CHRISTMAS Friday, December 18, 2026 9:00 PM Saturday, December 19, 2026 1:00 AM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/raqoiqjzzydoju4sf5t1c43yswlvws": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/wwetybmsb5te2ccpkzf7fy2fjr8dxe": {
    "checked": "2026-11-25",
    "v": 2,
    "time": "21:00",
    "end": "01:00",
    "description": "dreamcast Thursday, December 17, 2026 9:00 PM Friday, December 18, 2026 1:00 AM Google Calendar ICS"
+  },
+  "https://www.deadwaxnorwich.pub/whats-on/zwa-poetry-spoken-word-with-courtney-conrad-shumba-maasai-ashley": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "14:00",
+   "end": "17:00",
+   "description": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley Sunday, December 13, 2026 2:00 PM 5:00 PM Google Calendar ICS"
+  },
+  "https://www.eventbrite.co.uk/e/lease-on-life-christmas-show-support-from-read-the-room-tickets-2004653937892?utm_experiment=test_share_listing&aff=ebdsshios": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "19:30",
+   "end": "22:00",
+   "age": "18+",
+   "description": "This is not going to be a silent night when the chaos of Christmas meets Lease On Life! Join us for a special night of fun!"
+  },
+  "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "18:00",
+   "doors": "17:55",
+   "end": "22:00",
+   "age": "18+",
+   "description": "A relaxing christmassy evening to have a drink and make a silly penguin! I will provide detailed instructions and a range of materials!"
+  },
+  "https://www.eventbrite.com/e/omega-bad-hometown-show-special-guests-tickets-2003993346044?utm_experiment=test_share_listing&aff=ebdsshios&sg=4f99fcf2d93d2a44c2ca1b3f1af175d4c60de871816c3a916fac97b4041cddea4946154829987d0432c91dc2e6d17dc1e6b30f902579954decb32e60753cc3e5e2be28bbf74ac1d9ab992e1fd516": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "19:00",
+   "end": "22:30",
+   "age": "18+",
+   "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Asleep At The Helm.",
+   "support": [
+    "Asleep At The Helm"
+   ]
   },
   "https://www.fatsoma.com/e/3y8joozg/resident-rave": {
    "checked": "2026-11-25",
@@ -1116,12 +1179,21 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
    "age": "18+",
    "description": "A long awaited welcome for Reeshy!!"
+  },
+  "https://www.fatsoma.com/e/jsgivomd/rift-23-all-techno-all-night-xmas-special": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "21:00",
+   "doors": "21:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "MERRY RIFTMAS It's the end of 2026 and what better way to celebrate the festive season than stomping the cold away at RIFT 23!"
   },
   "https://www.fatsoma.com/e/k4q9k0n5/nick-curly": {
    "checked": "2026-11-29",
@@ -1168,6 +1240,14 @@
    "end": "03:00",
    "age": "18+",
    "description": "Captain Wallop presents Wallopverse When Here, Party Good! Captain Wallop Arty Lily Ann Bring ID"
+  },
+  "https://www.fatsoma.com/e/vzrmy3ag/basement-after-hours-end-of-year-party-house-music": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "23:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "Basement: After Hours is back for one last show of the year, Ft."
   },
   "https://www.fatsoma.com/e/z9wd2hpt/voigtmann": {
    "checked": "2026-11-25",
@@ -1229,7 +1309,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/NIRVANHER+with+HELL+IS+IN+CHAINS": {
-   "checked": "2026-11-25",
+   "checked": "2026-11-30",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers": {
@@ -1333,6 +1413,49 @@
    "checked": "2026-11-25",
    "v": 2,
    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
+  },
+  "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "20:00",
+   "end": "02:00",
+   "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
+  },
+  "https://www.spacestudiosnorwich.com/event-details-registration/the-space-christmas-party-1": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "21:00",
+   "end": "03:00",
+   "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
+  },
+  "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "error": "HTTP 403"
+  },
+  "https://www.ticketsource.com/null/t-mjzvrmr": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "error": "HTTP 403"
+  },
+  "https://www.tickettailor.com/events/kestrelheights/2518102?ref=sb_linkedin": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "22:00",
+   "end": "15:00",
+   "description": "Head Sauna and Nightjar select some of their favorite acts from the year for the December partyincluding: Comb (live) - Man of music, cultur"
+  },
+  "https://www.tickettailor.com/events/ueagrooves/2538371": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "20:00",
+   "end": "22:00",
+   "description": "Norwich’s hottest student band is back for another Christmas special! After four years of solo gigs at Voodoo Daddy’s, including a winter gi"
+  },
+  "https://www.ueasu.org/events/7001/36072/": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "description": "Get ready for a loud night with our co-headliners OI NAH and WRENCH with support from Delay the Drowning !"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
    "checked": "2026-11-26",
@@ -1792,6 +1915,14 @@
    "age": "14+",
    "description": "Led by brothers Finn (vocals, guitar) and Conor Keogh (bass) and completed by drummer Oli Spackman and guitarist Jimmy Lanwern – Keo’s origins trace back to Plymouth, Portugal, Ireland and the US – with the Keogh brothers spending their youth touring much of the UK, Ireland and…"
   },
+  "https://www.ueaticketbookings.co.uk/event/latitude-festival-2027/": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "10:00",
+   "doors": "10:00",
+   "age": "All ages",
+   "description": "This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages."
+  },
   "https://www.ueaticketbookings.co.uk/event/laurence-jones/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -1980,15 +2111,6 @@
    "end": "22:00",
    "age": "14+",
    "description": "R.E.M. formed in 1980, in Athens, Georgia and by the mid-nineties earned the tagline ‘the biggest band on the planet’ from the music press."
-  },
-  "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-blossoms/": {
-   "checked": "2026-11-29",
-   "v": 2,
-   "time": "16:00",
-   "doors": "14:00",
-   "end": "23:00",
-   "age": "All ages",
-   "description": "Age Restrictions: This event is open to all ages. Under 5s go free must have a free of charge Under 5s ticket with an adult ticket Anyone under the age of 16 must be accompanied by an adult"
   },
   "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/": {
    "checked": "2026-11-25",
@@ -2323,19 +2445,6 @@
     "Billy Blagg"
    ]
   },
-  "https://www.ueaticketbookings.co.uk/event/the-snuts/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "22:30",
-   "age": "14+",
-   "description": "The Snuts today announce their fourth studio album Joy In Short Moments, out 23 October via Happy Artist Records in partnership with Virgin Music Group, and share new single ‘Defibrillator’ – out now.",
-   "support": [
-    "The Kairos",
-    "The Rooks"
-   ]
-  },
   "https://www.ueaticketbookings.co.uk/event/the-specials-ltd/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -2378,6 +2487,14 @@
    "end": "23:00",
    "age": "14+",
    "description": "The Wedding Present have had eighteen UK Top 40 hit singles… not bad for a band that has, from its inception, stubbornly refused to play the record industry’s game."
+  },
+  "https://www.ueaticketbookings.co.uk/event/tom-a-smith/": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Sunderland’s Tom A. Smith announces his long-awaited debut album The Golden Gates, arriving April 2nd, 2027, via Fiction Records."
   },
   "https://www.ueaticketbookings.co.uk/event/uk-subs/": {
    "checked": "2026-11-25",
@@ -2458,13 +2575,6 @@
    "time": "19:00",
    "end": "22:00",
    "description": "Big Truck is the sound of Laurie Vincent stepping into a different light. Known for the raw intensity of SOFT PLAY, here he trades abrasion for atmosphere - crafting songs that move between indie-pop melody, cinematic sweep, and offbeat charm."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/birdwitch-forlorn/": {
-   "checked": "2026-11-27",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:30",
-   "description": "Hailing from Norwich, UK, Birdwitch are a self-described 'Dream Violence' band formed in early 2023. Blending elements of doom, sludge, post-metal and prog (amongst other influences)."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/candy-cane-cabaret/": {
    "checked": "2026-11-27",
@@ -2553,6 +2663,13 @@
    "time": "19:00",
    "end": "22:00",
    "description": "London lo-fi rockers heavy wild return with blistering new EP ‘paradise forever’ - their first release via new label home Submarine Cat."
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/ines-rae/": {
+   "checked": "2026-11-30",
+   "v": 2,
+   "time": "18:00",
+   "end": "21:00",
+   "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/mama-oh-no/": {
    "checked": "2026-11-27",
