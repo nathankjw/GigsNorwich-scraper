@@ -574,28 +574,39 @@ document.querySelectorAll('[data-ga]').forEach(function (a) {{
     return page, build_ics(ev, cfg, page_url, tickets)
 
 
-def index_page(upcoming: list, cfg: dict, *, site_url: str, home_url: str, slug_of) -> str:
-    groups, current = [], None
-    for ev in upcoming:
-        d = parse_date(ev["date"])
-        if (d.year, d.month) != current:
-            current = (d.year, d.month)
-            groups.append((f"{MONTHS[d.month - 1]} {d.year}", []))
-        groups[-1][1].append(ev)
-    sections = []
-    for label, evs in groups:
-        rows = "".join(
-            f'<li><a href="/gigs/{esc(slug_of(e))}/"><span class="li-date">{esc(short_date(parse_date(e["date"])))}</span>'
-            f'<span class="li-name">{esc(clean_name(e.get("event_name", ""))[0])}</span>'
-            f'<span class="li-venue">{esc(e.get("venue", ""))}</span></a></li>' for e in evs)
-        sections.append(f'<section class="month"><h2>{esc(label)}</h2><ul class="gig-list">{rows}</ul></section>')
-    body = (f'<div class="listing"><h1>Upcoming gigs in Norwich</h1>'
-            f'<p class="lede">{len(upcoming)} gigs across the city. For search, the calendar and '
-            f'"what\'s on tonight", use the <a href="{esc(home_url)}">home page</a>.</p>'
-            f'{"".join(sections)}</div>')
-    return page_shell(title="Upcoming gigs in Norwich | Norwich Gigs",
-                      description="Every upcoming live music gig in Norwich, with times, prices and tickets.",
-                      canonical=f"{site_url}/gigs/", body=body, home_url=home_url,
+def index_page(upcoming: list, cfg: dict, *, site_url: str, home_url: str, slug_of, today: date) -> str:
+    """/gigs/: every upcoming gig, as the home page's cards and month banners."""
+    rows, current = [], None
+    for e in upcoming:
+        y, m = int(e["date"][:4]), int(e["date"][5:7])
+        if (y, m) != current:
+            current = (y, m)
+            rows.append(divider_html(y, m, today, cfg))
+        rows.append(linked_row(e, cfg, f"/gigs/{slug_of(e)}/"))
+    venues = len({e.get("venue", "") for e in upcoming})
+    body = f"""<div class="home-card v-lists gigs-index">
+<div class="archive-intro">
+  <h1>Upcoming gigs in Norwich</h1>
+  <p>{len(upcoming)} gigs at {venues} venues across the city, in date order.</p>
+</div>
+<div class="quick-filters when-nav">
+  <a class="qf-btn" href="/tonight/">Tonight</a>
+  <a class="qf-btn" href="/this-weekend/">This weekend</a>
+  <a class="qf-btn" href="{esc(home_url)}"><i class="fas fa-search"></i> Search &amp; calendar</a>
+</div>
+<div class="events-table-container view-detailed"><table class="events-table"><tbody>{''.join(rows)}</tbody></table></div>
+</div>
+<style>
+.gigs-index .archive-intro h1 {{ font-family: 'Lexend Exa', sans-serif; font-size: clamp(22px, 3vw, 30px); letter-spacing: -0.05em; margin: 4px 0 4px; text-align: center; }}
+.gigs-index .archive-intro p {{ text-align: center; margin: 0 0 12px; font-weight: 600; color: #444; }}
+.when-nav {{ justify-content: center; margin-bottom: 14px; }}
+.when-nav a {{ text-decoration: none; }}
+</style>
+{CARDS_SCRIPT}"""
+    return page_shell(title="Upcoming Gigs in Norwich: Every Live Music Gig | Norwich Gigs",
+                      description=f"All {len(upcoming)} upcoming live music gigs in Norwich in date order, at the "
+                                  "Waterfront, UEA LCR, Arts Centre, Epic, Voodoos and more, with times and tickets.",
+                      canonical=f"{site_url}/gigs/", body=body, home_url=home_url, extra_head=CARDS_LINK,
                       trail=[("Home", home_url), ("Upcoming gigs", None)])
 
 
@@ -1326,7 +1337,8 @@ def main() -> int:
     (DIST / "index.html").write_text(home, encoding="utf-8")
     (DIST / "gigs").mkdir(parents=True, exist_ok=True)
     (DIST / "gigs" / "index.html").write_text(
-        index_page(upcoming, cfg, site_url=site_url, home_url=home_url, slug_of=slug_of), encoding="utf-8")
+        index_page(upcoming, cfg, site_url=site_url, home_url=home_url, slug_of=slug_of, today=today),
+        encoding="utf-8")
     # The home page's own card / search styles (inside its body), saved once and
     # shared by the gig, venue and archive pages.
     cards_css = "\n".join(re.findall(r"<style>(.*?)</style>", home.split("<body", 1)[-1], re.S))
