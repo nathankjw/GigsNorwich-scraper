@@ -1,0 +1,5 @@
+{
+  "_how_to_use": "Fix artist links by hand. \"Band name\": \"skip\" never shows links for that name. \"Band name\": \"<MusicBrainz ID>\" always uses that artist (the ID is the long code at the end of the artist's musicbrainz.org address). Changes take effect on the next workflow run.",
+  "_example_skip": "skip",
+  "_example_fix": "00000000-0000-0000-0000-000000000000"
+}

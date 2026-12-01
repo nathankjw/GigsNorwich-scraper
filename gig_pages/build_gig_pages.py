@@ -40,7 +40,12 @@ from build_blogger_page import (  # noqa: E402  (shared with the home page build
     offer, ordinal, poster_url, row_html, ticket_url, tidy_event_text,
 )
 
+sys.path.insert(0, str(ROOT))
+import artist_links  # noqa: E402  (artist names -> MusicBrainz links)
+
 EVENTS_JSON = ROOT / "scraped_data" / "norwich_gigs.json"
+ARTISTS: dict = {}       # artist_links.py's saved lookups (set in main)
+ARTIST_FIXES: dict = {}  # hand fixes from scraped_data/sources/artist_overrides.json
 SITE_PAGES = ROOT / "site_pages"      # the site's other pages (About Us, Venues...), edit these
 CONFIG = ROOT / "blogger" / "site_config.json"
 CSS = HERE / "style.css"
@@ -264,6 +269,57 @@ def support_acts(ev: dict) -> list[str]:
     return [a for a in acts if a.lower() not in name_l]
 
 
+def gig_acts(ev: dict) -> list[str]:
+    """Every act on the bill: the title's acts, then support acts."""
+    name, _, _ = clean_name(ev.get("event_name", ""))
+    return artist_links.split_acts(title_acts(name) + support_acts(ev))
+
+
+def artist_info(act: str) -> dict | None:
+    """What MusicBrainz knows about an act (links etc.), or None if it isn't matched."""
+    key = artist_links.lookup_name(act, ARTIST_FIXES)
+    entry = ARTISTS.get(key) if key else None
+    return entry if entry and entry.get("mbid") else None
+
+
+def artist_links_html(acts: list[str], skip_spotify_for: str = "") -> str:
+    """Each matched act's website, Bandcamp, Spotify, socials... as small buttons."""
+    rows = []
+    for act in acts[:6]:
+        info = artist_info(act)
+        if not info:
+            continue
+        chips = []
+        for kind, url in info.get("links", []):
+            if kind in artist_links.DATA_ONLY or (kind == "spotify" and act == skip_spotify_for):
+                continue
+            label, icon = next((l, i) for k, l, i in artist_links.LINK_KINDS if k == kind)
+            chips.append(f'<a class="al-chip al-{kind}" href="{esc(url)}" rel="noopener" '
+                         f'data-ga="artist_link"><i class="{icon}" aria-hidden="true"></i>{label}</a>')
+        if chips:
+            rows.append(f'<div class="al-act"><p class="al-name">{esc(act)}</p>'
+                        f'<div class="al-row">{"".join(chips)}</div></div>')
+    if not rows:
+        return ""
+    return (f'<div class="artist-links"><h2 class="sr-only">Find the artists online</h2>{"".join(rows)}'
+            '<p class="al-credit">Artist links from <a href="https://musicbrainz.org/" rel="noopener">'
+            'MusicBrainz</a>. Wrong band? <a href="mailto:norwichgigs@gmail.com?subject=Wrong%20artist%20links">'
+            'Tell us</a></p></div>')
+
+
+def performer_ld(act: str) -> dict:
+    info = artist_info(act)
+    if not info:
+        return {"@type": "PerformingGroup", "name": act}
+    item = {"@type": {"Group": "MusicGroup", "Person": "Person"}.get(info.get("type"), "PerformingGroup"),
+            "name": act,
+            "sameAs": [f"https://musicbrainz.org/artist/{info['mbid']}"] + [u for _, u in info.get("links", [])]}
+    site = next((u for k, u in info.get("links", []) if k == "website"), "")
+    if site:
+        item["url"] = site
+    return item
+
+
 # ── Calendar file ─────────────────────────────────────────────────────────────
 
 def _ics_text(s: str) -> str:
@@ -335,8 +391,7 @@ def music_event_ld(ev: dict, cfg: dict, page_url: str, tickets: str) -> dict:
             "address": {"@type": "PostalAddress", "addressLocality": "Norwich",
                         "addressRegion": "Norfolk", "addressCountry": "GB"},
         },
-        "performer": [{"@type": "PerformingGroup", "name": n}
-                      for n in (title_acts(name) + support_acts(ev)) or [name]],
+        "performer": [performer_ld(n) for n in gig_acts(ev) or [name]],
     }
     # The venue as organiser (we don't know the promoter), with its website.
     venue_site = cfg.get("VENUE_LINKS", {}).get(ev.get("venue", ""), "")
@@ -510,9 +565,15 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
     if not is_past:
         buttons.append('<a class="btn btn-calendar" href="gig.ics" download rel="nofollow" '
                        'data-ga="calendar_click"><i class="fas fa-calendar-plus"></i> Add to calendar</a>')
+    acts = gig_acts(ev)
+    headliner = acts[0] if acts else ""
+    head_spotify = next((u for k, u in (artist_info(headliner) or {}).get("links", []) if k == "spotify"), "")
     if sc_url:
         buttons.append(f'<a class="btn btn-listen sc" href="{esc(sc_url)}" rel="noopener">'
                        f'<i class="fab fa-soundcloud"></i> SoundCloud</a>')
+    elif head_spotify:
+        buttons.append(f'<a class="btn btn-listen" href="{esc(head_spotify)}" rel="noopener" data-ga="listen_click">'
+                       f'<i class="fab fa-spotify"></i> Listen</a>')
     elif not no_spotify:
         buttons.append(f'<a class="btn btn-listen" href="{esc(spotify_url(name))}" rel="noopener">'
                        f'<i class="fab fa-spotify"></i> Listen</a>')
@@ -554,6 +615,7 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
     <p class="gig-venue"><i class="fas fa-map-marker-alt"></i> {venue_link}, Norwich</p>
     <div class="facts">{facts_html}</div>
     <div class="buttons">{''.join(buttons)}</div>
+    {artist_links_html(acts, skip_spotify_for=headliner if head_spotify and not sc_url else "")}
   </div>
 </div>
 {lower}
@@ -1378,6 +1440,13 @@ def main() -> int:
     site_url = gp.get("site_url", "https://gigs.norwichgigs.com").rstrip("/")
     home_url = "/"   # the whole site is now served from here
     past_days = int(gp.get("past_days", 30))
+
+    global ARTISTS, ARTIST_FIXES
+    if artist_links.ARTISTS_JSON.exists():
+        ARTISTS = json.loads(artist_links.ARTISTS_JSON.read_text(encoding="utf-8"))
+    if artist_links.OVERRIDES_JSON.exists():
+        ARTIST_FIXES = {k: v for k, v in json.loads(artist_links.OVERRIDES_JSON.read_text(encoding="utf-8")).items()
+                        if not k.startswith("_")}
 
     events = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
     for e in events:
