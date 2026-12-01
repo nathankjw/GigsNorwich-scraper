@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 15:46",
+ "updated": "2026-12-01 15:56",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -1928,14 +1928,6 @@
    "end": "23:00",
    "age": "14+",
    "description": "Led by brothers Finn (vocals, guitar) and Conor Keogh (bass) and completed by drummer Oli Spackman and guitarist Jimmy Lanwern – Keo’s origins trace back to Plymouth, Portugal, Ireland and the US – with the Keogh brothers spending their youth touring much of the UK, Ireland and…"
-  },
-  "https://www.ueaticketbookings.co.uk/event/latitude-festival-2027/": {
-   "checked": "2026-11-30",
-   "v": 2,
-   "time": "10:00",
-   "doors": "10:00",
-   "age": "All ages",
-   "description": "This website uses Google Analytics to collect anonymous information such as the number of visitors to the site, and the most popular pages."
   },
   "https://www.ueaticketbookings.co.uk/event/laurence-jones/": {
    "checked": "2026-11-25",
