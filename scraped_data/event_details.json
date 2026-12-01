@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 23:48",
+ "updated": "2026-12-01 15:46",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -98,6 +98,14 @@
    "doors": "19:30",
    "age": "All ages",
    "description": "Doors 7:30pm Bay City Rollers are one of the most iconic pop bands of the 70s and became a global sensation with hits like Bye Bye Baby, Saturday Night and Shang-A-Lang."
+  },
+  "https://epic-tv.com/events/event/brian-jonestown-massacre": {
+   "checked": "2026-12-01",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "age": "All ages",
+   "description": "Plus Support Doors 7:30pm “I don’t respect legacy acts that keep playing the same set of songs over and over again,” says Anton Newcombe."
   },
   "https://epic-tv.com/events/event/buzzcocks-50th-anniversary": {
    "checked": "2026-11-25",
@@ -937,7 +945,7 @@
    ]
   },
   "https://ra.co/events/2573368": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1179,7 +1187,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1293,11 +1301,11 @@
    "end": "23:00"
   },
   "https://www.norfolkgigguide.com/band-details/Dirty+Havana": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Henry+Cluney%27s+XSLF+%2B+The+Punktures+%2B+Beef+%26+Onion": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-01",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Mosh+Spice": {
@@ -1349,7 +1357,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-01",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders": {
@@ -1399,11 +1407,6 @@
    "time": "19:30",
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
-  "https://www.revoluciondecuba.com/events/norwich/12615/strictly-salsa-norwich": {
-   "checked": "2026-11-29",
-   "v": 2,
-   "description": "19:00 - 19:45 Beginners £5 - Perfect if you are brand new to salsa or have only done a few lessons!"
-  },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
    "checked": "2026-11-25",
    "v": 2,
@@ -1429,12 +1432,12 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ticketsource.com/null/t-mjzvrmr": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1813,6 +1816,17 @@
    "end": "22:00",
    "age": "14+",
    "description": "Foxymop are the UK’s most authentic tribute to Rock & Roll Hall of Famers Pearl Jam."
+  },
+  "https://www.ueaticketbookings.co.uk/event/g-a-g-christmas/": {
+   "checked": "2026-12-01",
+   "v": 2,
+   "time": "23:00",
+   "doors": "23:00",
+   "age": "18+",
+   "description": "Charli XCX / Pink Pantheress / Zara Larsson / Lorde / Caroline Polachek / Robyn / Dua Lipa / Chappell Roan / Romy / Sabrina Carpenter / Slayyter / Troye Sivan / Kim Petras / The Dare / Shygirl / Ashnikko / Grimes / Doja Cat / ADELA / Addison Rae / FKA Twigs / Princess Nokia /…",
+   "support": [
+    "amsorry2"
+   ]
   },
   "https://www.ueaticketbookings.co.uk/event/gabrielle/": {
    "checked": "2026-11-25",
@@ -2454,18 +2468,6 @@
    "age": "14+",
    "description": "Celebrating The Specials’ classic first single ‘GANGSTERS’ with a live set from The Specials Ltd., the world’s most authentic and original tribute to 2-Tone Records Legends, The Specials."
   },
-  "https://www.ueaticketbookings.co.uk/event/the-temperance-movement/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "end": "23:00",
-   "age": "14+",
-   "description": "ACCESSIBILITY AREA IS FULL. Apologies for any disappointment caused. Please contact boxoffice@uea.ac.uk with any further queries.",
-   "support": [
-    "Davey Horne"
-   ]
-  },
   "https://www.ueaticketbookings.co.uk/event/the-view/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -2611,6 +2613,13 @@
    "time": "20:00",
    "end": "22:30",
    "description": "Dad Manners is a tribute to one of the biggest 2Tone bands to come out of the early 1980’s, Bad Manners, which had a number of hits such as \"Nee Nee Na Na Na Na Nu Nu\", \"My Girl Lollipop\", \"Lip Up Fatty\", \"Can Can\", \"Special Brew\", \"Walking in the Sunshine\" and \"That'll Do…"
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/": {
+   "checked": "2026-12-01",
+   "v": 2,
+   "time": "19:30",
+   "end": "22:00",
+   "description": "Irish, Brighton-based Dessie Magee mixes folk-rock with blues and soul, pairing raw storytelling with a driving energy."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/": {
    "checked": "2026-11-29",

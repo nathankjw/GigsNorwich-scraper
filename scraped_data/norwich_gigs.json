@@ -256,37 +256,12 @@
     "price": "Free"
   },
   {
-    "venue": "Waterfront",
-    "event_name": "The Temperance Movement",
-    "date": "2026-11-30",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-temperance-movement/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/TTM-SQ-1-1-500x500.jpg.webp",
-    "price": "£33.60",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "ACCESSIBILITY AREA IS FULL. Apologies for any disappointment caused. Please contact boxoffice@uea.ac.uk with any further queries.",
-    "support": [
-      "Davey Horne"
-    ]
-  },
-  {
     "venue": "Revolucion de Cuba",
     "event_name": "Strictly Salsa Norwich",
     "date": "2026-11-30",
     "url": "https://www.revoluciondecuba.com/events/norwich/12615/strictly-salsa-norwich",
     "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
-    "price": "£5-£7",
-    "description": "19:00 - 19:45 Beginners £5 - Perfect if you are brand new to salsa or have only done a few lessons!"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Jazz Jam",
-    "date": "2026-11-30",
-    "url": "https://www.instagram.com/lastpubstanding/?hl=en",
-    "image": "",
-    "price": ""
+    "price": "£5-£7"
   },
   {
     "venue": "Arts Centre",
@@ -1650,6 +1625,21 @@
     "doors": "19:00",
     "end": "19:50",
     "description": "ReWork Christmas presents Bag of Cans + Jo Millett + Lottie Gray + Norwich Contemporary Choir"
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "G.A.G – Christmas",
+    "date": "2026-12-19",
+    "url": "https://www.ueaticketbookings.co.uk/event/g-a-g-christmas/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/GAG_Square-500x500.png.webp",
+    "price": "£2.20-£5.50",
+    "time": "23:00",
+    "doors": "23:00",
+    "age": "18+",
+    "description": "Charli XCX / Pink Pantheress / Zara Larsson / Lorde / Caroline Polachek / Robyn / Dua Lipa / Chappell Roan / Romy / Sabrina Carpenter / Slayyter / Troye Sivan / Kim Petras / The Dare / Shygirl / Ashnikko / Grimes / Doja Cat / ADELA / Addison Rae / FKA Twigs / Princess Nokia /…",
+    "support": [
+      "amsorry2"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -3419,6 +3409,14 @@
     "price": ""
   },
   {
+    "venue": "Gibraltar Gardens",
+    "event_name": "Subsection Events Free Day Festival (Flat-T, Dynamic, HA-ZB, Ozzy B, Kronic L)",
+    "date": "2027-02-27",
+    "url": "",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Holloway",
     "event_name": "Niamh Bury + Joe Potter",
     "date": "2027-02-28",
@@ -3449,6 +3447,17 @@
     "end": "23:00",
     "age": "14+",
     "description": "Born on the California Central Coast and raised on punk rock, sun, and beach nights, the Mad Caddies have been mixing ska, punk, reggae, and pure sunshine for over twenty years – without ever feeling like a nostalgia act."
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Dessie Magee",
+    "date": "2027-03-03",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzEvMTEvMy8zOS82MzcvUmFja011bHRpcGFydDIwMjYxMjAxLTYyLXN1d2Y0cC5qcGciXV0?ar=16:9&fit=crop",
+    "price": "",
+    "time": "19:30",
+    "end": "22:00",
+    "description": "Irish, Brighton-based Dessie Magee mixes folk-rock with blues and soul, pairing raw storytelling with a driving energy."
   },
   {
     "venue": "Epic",
@@ -4482,6 +4491,18 @@
     "end": "22:00",
     "age": "14+",
     "description": "Get your boots ready! Nashville’s own Cody Pennington is bringing his country show to a venue near you!"
+  },
+  {
+    "venue": "Epic",
+    "event_name": "Brian Jonestown Massacre",
+    "date": "2027-04-25",
+    "url": "https://epic-tv.com/events/event/brian-jonestown-massacre",
+    "image": "",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:30",
+    "age": "All ages",
+    "description": "Plus Support Doors 7:30pm “I don’t respect legacy acts that keep playing the same set of songs over and over again,” says Anton Newcombe."
   },
   {
     "venue": "Epic",
