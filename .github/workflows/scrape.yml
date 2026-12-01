@@ -55,12 +55,28 @@ jobs:
         run: python3 archive_gigs.py
       - name: Split upcoming gigs into Instagram pages of 11
         run: python3 instagram_pages.py
+      # Looks up the acts on MusicBrainz for their website, Bandcamp, Spotify
+      # and socials (saved in scraped_data/artists.json, so each act is only
+      # looked up once). Capped at 6 minutes a run; it carries on next run.
+      # Allowed to fail: the gig pages just show no artist links.
+      - name: Find artist links on MusicBrainz
+        continue-on-error: true
+        timeout-minutes: 8
+        run: python3 artist_links.py --max-minutes 6
       - name: Pull latest changes before saving
         run: |
           STASHED=$(git stash --include-untracked)
           git pull --rebase origin main
           if [[ "$STASHED" != *"No local changes to save"* ]]; then
-            git stash pop
+            if ! git stash pop; then
+              # Another run saved data while this one was scraping, and both
+              # changed the same file. This run's data is the freshest (it was
+              # just scraped), so keep it rather than stopping.
+              echo "::warning::Data changed on GitHub during this run - keeping this run's fresh copy of: $(git diff --name-only --diff-filter=U | tr '\n' ' ')"
+              git diff --name-only --diff-filter=U | xargs -r git checkout --theirs --
+              git reset -q
+              git stash drop
+            fi
           fi
       - name: Save the new data back to this repo
         uses: stefanzweifel/git-auto-commit-action@v5
