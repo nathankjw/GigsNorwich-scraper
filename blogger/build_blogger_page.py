@@ -219,6 +219,19 @@ def divider_html(y: int, m: int, today: date, cfg: dict) -> str:
     return f'<tr class="month-divider"><td colspan="6">{MONTHS_SHORT[m - 1]} {y}</td></tr>'
 
 
+def month_banner(today: date, cfg: dict) -> str:
+    """The big banner at the top of the home page: this month's image from
+    MONTH_DIVIDER_IMAGES, so it changes by itself on the 1st of each month."""
+    src = (cfg["MONTH_DIVIDER_IMAGES"].get(str(today.month)) or "").strip()
+    if not src:
+        return ""
+    srcset = ", ".join(f"{blogger_img(src, w)} {w}w" for w in (700, 1000, 1400))
+    return (f'<img src="{esc(blogger_img(src, 700))}" srcset="{esc(srcset)}" '
+            f'sizes="(max-width: 720px) 100vw, 680px" '
+            f'alt="Norwich Gigs: live music in Norwich, {MONTHS[today.month - 1]} {today.year}" '
+            f'class="month-image" width="1400" height="300" fetchpriority="high">')
+
+
 def offer(ev: dict, url: str):
     price = (ev.get("price") or "").strip()
     if not price:
@@ -338,6 +351,7 @@ def build_home(today: date, cfg: dict, events: list[dict], gig_base: str | None 
     jsonld = json.dumps({"@context": "https://schema.org", "@graph": graph},
                         ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     label = f"{MONTHS[today.month - 1]} {today.year}"
+    banner = month_banner(today, cfg)
     venues = {e.get("venue", "") for e in shown}
 
     def js_json(d):
@@ -346,6 +360,7 @@ def build_home(today: date, cfg: dict, events: list[dict], gig_base: str | None 
     out = TEMPLATE.read_text(encoding="utf-8")
     for key, val in {
         "%%MONTH_LABEL%%": label,
+        "%%MONTH_BANNER%%": banner,
         "%%EVENT_COUNT%%": str(len(shown)),
         "%%VENUE_COUNT%%": str(len(venues)),
         "%%ROWS%%": "\n".join(rows),
