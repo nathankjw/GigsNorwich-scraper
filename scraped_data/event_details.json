@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 15:56",
+ "updated": "2026-12-02 01:05",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -854,16 +854,6 @@
    "doors": "19:00",
    "description": "This is a ‘Norwich Arts Centre presents’ event at EPIC Studios, 112-114 Magdalen St, Norwich NR3 1JD"
   },
-  "https://norwichartscentre.co.uk/event/tom-moore-quartet/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:00",
-   "description": "Tom Moore is a violist, guitarist and producer who grew up steeped in the traditional folk music of his native Norfolk. An in-demand collaborator, his playing has been described as “irresistible” (The Independent) and “ingenious” (The Guardian).",
-   "support": [
-    "Bushes"
-   ]
-  },
   "https://norwichartscentre.co.uk/event/tom-robinson-band/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -945,7 +935,7 @@
    ]
   },
   "https://ra.co/events/2573368": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-02",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1187,7 +1177,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-02",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1317,7 +1307,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/NIRVANHER+with+HELL+IS+IN+CHAINS": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers": {
@@ -1349,7 +1339,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Southbound": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
@@ -1432,12 +1422,12 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-02",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ticketsource.com/null/t-mjzvrmr": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-02",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1456,7 +1446,7 @@
    "description": "Norwich’s hottest student band is back for another Christmas special! After four years of solo gigs at Voodoo Daddy’s, including a winter gi"
   },
   "https://www.ueasu.org/events/7001/36072/": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-02",
    "v": 2,
    "description": "Get ready for a loud night with our co-headliners OI NAH and WRENCH with support from Delay the Drowning !"
   },

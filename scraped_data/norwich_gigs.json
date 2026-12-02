@@ -264,28 +264,6 @@
     "price": "£5-£7"
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "Tom Moore Quartet",
-    "date": "2026-12-01",
-    "url": "https://norwichartscentre.co.uk/event/tom-moore-quartet/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/07/TMQ-Promo-sept-26-6ac4bc0af0663-scaled-800x450-c-default.jpg",
-    "price": "£12-£14",
-    "time": "20:00",
-    "doors": "19:00",
-    "description": "Tom Moore is a violist, guitarist and producer who grew up steeped in the traditional folk music of his native Norfolk. An in-demand collaborator, his playing has been described as “irresistible” (The Independent) and “ingenious” (The Guardian).",
-    "support": [
-      "Bushes"
-    ]
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Radish Open Decks",
-    "date": "2026-12-01",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Holloway",
     "event_name": "Rudimentary Paste / The Yee-Haws + friends",
     "date": "2026-12-02",
