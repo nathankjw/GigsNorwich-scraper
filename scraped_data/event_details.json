@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 01:05",
+ "updated": "2026-12-03 06:09",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -90,6 +90,14 @@
    "support": [
     "Peche"
    ]
+  },
+  "https://epic-tv.com/events/event/aswad": {
+   "checked": "2026-12-03",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "age": "All ages",
+   "description": "Plus Support Doors 7:30pm After eighteen albums and five decades on the music scene, Aswad remains one of Britain’s best loved reggae bands."
   },
   "https://epic-tv.com/events/event/bay-city-rollers": {
    "checked": "2026-11-25",
@@ -706,6 +714,13 @@
    "doors": "19:30",
    "description": "knitting is the guitar-driven indie rock band of Mischa Dempsey, Sarah Harris, and Andy Mulcair. Emerging from Montreal’s DIY scene, filtering lyrical introspection through a warping, slacker-rock lens."
   },
+  "https://norwichartscentre.co.uk/event/pony-up-presents-the-mink/": {
+   "checked": "2026-12-03",
+   "v": 2,
+   "time": "20:00",
+   "doors": "19:30",
+   "description": "The Mink play angular, guitar-driven art-rock, peppered with dreamlike atmospherics and a love for the surreal."
+  },
   "https://norwichartscentre.co.uk/event/pony-up-presents-the-new-cut/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -935,7 +950,7 @@
    ]
   },
   "https://ra.co/events/2573368": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1177,7 +1192,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1291,11 +1306,11 @@
    "end": "23:00"
   },
   "https://www.norfolkgigguide.com/band-details/Dirty+Havana": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-03",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Henry+Cluney%27s+XSLF+%2B+The+Punktures+%2B+Beef+%26+Onion": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-03",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Mosh+Spice": {
@@ -1347,7 +1362,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-03",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders": {
@@ -1422,12 +1437,12 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ticketsource.com/null/t-mjzvrmr": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -2117,18 +2132,6 @@
    "age": "14+",
    "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February."
   },
-  "https://www.ueaticketbookings.co.uk/event/sevendust/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "end": "23:00",
-   "age": "14+",
-   "description": "Maya Angelou once stated, “People will forget what you said, people will forget what you did, but people will never forget how you made them feel.”",
-   "support": [
-    "Overgrown"
-   ]
-  },
   "https://www.ueaticketbookings.co.uk/event/sham-69-50th-anniversary/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -2794,15 +2797,6 @@
    "time": "19:00",
    "end": "22:00",
    "description": "Tummyache is a fiercely independent, DIY-driven band rooted in community, care, and creative freedom. Together they approach music as a shared space rather than a product —prioritising connection, inclusivity, and honest expression over commercial goals."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/uea-burlesque-society/": {
-   "checked": "2026-11-27",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "22:30",
-   "age": "18+",
-   "description": "Last Christmas we gave you our hearts, and this year we’re ready to do it all over again. As winter settles, ⁠Jack Frost may be nipping at the air, but he’s certainly not nipping at our showbabes cozily clad in stockings and scarves!"
   },
   "https://www.voodoodaddysshowroom.co.uk/event/unsigned-live-2/": {
    "checked": "2026-11-27",

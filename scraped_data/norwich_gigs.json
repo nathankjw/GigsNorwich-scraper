@@ -264,41 +264,12 @@
     "price": "£5-£7"
   },
   {
-    "venue": "Holloway",
-    "event_name": "Rudimentary Paste / The Yee-Haws + friends",
-    "date": "2026-12-02",
-    "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1794591588805-IMG_3708.png?alt=media&token=71a4bc26-a90f-4b53-ae9b-80c0cbe40910",
-    "price": ""
-  },
-  {
     "venue": "Waterfront",
     "event_name": "Sevendust",
     "date": "2026-12-02",
     "url": "https://www.ueaticketbookings.co.uk/event/sevendust/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/Sevendust-support-sq.jpg.webp",
-    "price": "£33.60",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "Maya Angelou once stated, “People will forget what you said, people will forget what you did, but people will never forget how you made them feel.”",
-    "support": [
-      "Overgrown"
-    ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Scarfs, Stocking and Showbabes",
-    "date": "2026-12-02",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/uea-burlesque-society/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTEvMzIvMzIvNTA1L1JhY2tNdWx0aXBhcnQyMDI2MTEwMy02My02cjFqdWguanBnIl1d?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "18+",
-    "description": "Last Christmas we gave you our hearts, and this year we’re ready to do it all over again. As winter settles, ⁠Jack Frost may be nipping at the air, but he’s certainly not nipping at our showbabes cozily clad in stockings and scarves!"
+    "price": "£33.60"
   },
   {
     "venue": "Space",
@@ -2649,7 +2620,7 @@
     "event_name": "Jonah Matranga (onelinedrawing)",
     "date": "2027-02-07",
     "url": "https://www.ueaticketbookings.co.uk/event/jonah-matranga-onelinedrawing/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Jonah-Matranga-SQ-500x500.jpg.webp",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Jonah-Matranga-SQ-support-500x500.png.webp",
     "price": "£16.50",
     "time": "19:00",
     "doors": "19:00",
@@ -3189,7 +3160,7 @@
     "event_name": "Florence Black",
     "date": "2027-02-23",
     "url": "https://www.ueaticketbookings.co.uk/event/florence-black/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Florence-Black-SQ-500x500.png.webp",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Florence-Black-SQ-2.png.webp",
     "price": "£31.08",
     "time": "19:30",
     "doors": "19:30",
@@ -3366,6 +3337,17 @@
     "description": "Featuring the incredible voice of Rob Lamberti, this show has wowed audiences around the country and Europe and lifted them to their feet, in a dynamic show that tactfully and appropriately celebrates the career of one of the most gifted performers of a generation."
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "PONY UP presents The Mink",
+    "date": "2027-02-27",
+    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-the-mink/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-16.23.26-6b1046064f64f-800x450-c-default.png",
+    "price": "£8-£9.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "The Mink play angular, guitar-driven art-rock, peppered with dreamlike atmospherics and a love for the surreal."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "The Doors Alive",
     "date": "2027-02-27",
@@ -3432,7 +3414,7 @@
     "date": "2027-03-03",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzEvMTEvMy8zOS82MzcvUmFja011bHRpcGFydDIwMjYxMjAxLTYyLXN1d2Y0cC5qcGciXV0?ar=16:9&fit=crop",
-    "price": "",
+    "price": "£16",
     "time": "19:30",
     "end": "22:00",
     "description": "Irish, Brighton-based Dessie Magee mixes folk-rock with blues and soul, pairing raw storytelling with a driving energy."
@@ -4904,6 +4886,18 @@
     "end": "22:00",
     "age": "14+",
     "description": "Multi-platinum rapper Professor Green brings his Live and At Your Service tour to Norwich on Saturday 5th June 2027."
+  },
+  {
+    "venue": "Epic",
+    "event_name": "Aswad",
+    "date": "2027-06-06",
+    "url": "https://epic-tv.com/events/event/aswad",
+    "image": "",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:30",
+    "age": "All ages",
+    "description": "Plus Support Doors 7:30pm After eighteen albums and five decades on the music scene, Aswad remains one of Britain’s best loved reggae bands."
   },
   {
     "venue": "Epic",
