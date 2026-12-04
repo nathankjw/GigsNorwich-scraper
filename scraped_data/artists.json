@@ -1,4 +1,21 @@
 {
+ "2nd location": {
+  "mbid": "0d6985a5-3683-474b-a8f6-357cb54fbced",
+  "name": "2nd Location",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/57zf5ItwyISbR4EniZ2QHI"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/2ndlocationeahc/"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "4am kru": {
   "mbid": "ce2348e0-1819-4877-83d3-ed8c43133a5c",
   "name": "4am Kru",
@@ -50,6 +67,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "a different kitchen spineless": {
+  "mbid": null,
+  "name": "A Different Kitchen, SPINELESS",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "a joint effort": {
   "mbid": null,
   "name": "A Joint Effort",
@@ -86,6 +109,43 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "acid mothers temple": {
+  "mbid": "41984dda-1f0e-436d-88d1-decb8d787122",
+  "name": "Acid Mothers Temple & The Melting Paraiso U.F.O.",
+  "type": "Group",
+  "country": "JP",
+  "links": [
+   [
+    "website",
+    "http://acidmothers.com/"
+   ],
+   [
+    "bandcamp",
+    "https://acidmother123.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1IOZiK4LTN0EjjdAogOCE1"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/158187360"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/acidmotherstempleofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/53760"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q341385"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "admt": {
   "mbid": "bdc02a78-7bb1-45c4-81b5-70115abc4508",
@@ -264,6 +324,25 @@
   "name": "amsorry2",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "amy eftekhari": {
+  "mbid": "23421218-f081-4621-ac97-6670007fa44a",
+  "name": "Amy Eftekhari",
+  "type": "Person",
+  "country": "",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/1326049"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "an evening": {
+  "mbid": null,
+  "name": "An Evening",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "ancient infinity orchestra": {
   "mbid": "16a23fe8-97e3-40ee-a5e7-4734e41da6d3",
@@ -527,6 +606,51 @@
   "why": "2 artists with this name",
   "checked": "2026-12-02"
  },
+ "attila the stockbroker": {
+  "mbid": "6cf0eb67-e09a-484d-9e8f-f865cf473bcf",
+  "name": "Attila the Stockbroker",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://attilathestockbroker.com/"
+   ],
+   [
+    "bandcamp",
+    "https://attilathestockbroker.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6MpFXOAwEfGuJFB4xa9Dl5"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/82681338"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@attilastockbroker1"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/attilathestockbroker/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/attilathestockbroker"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/130831"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q320958"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "avire": {
   "mbid": null,
   "name": "Avire",
@@ -538,6 +662,12 @@
   "name": "Babs Romance",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "bad breeding blind eye and haavat": {
+  "mbid": null,
+  "name": "Bad Breeding, Blind Eye & Haavat",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "bag of cans": {
   "mbid": "213d0503-6caa-4eae-8eb1-7b82105ea772",
@@ -575,6 +705,19 @@
   "name": "Basement",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "basht": {
+  "mbid": "eefe0ce9-822e-4814-be32-d5fc0f83db2e",
+  "name": "Basht.",
+  "type": "Group",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0bIaFZHuLgWlw8UiE9qBAE"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "battle beast": {
   "mbid": "d0cb5651-e1f2-4ffb-8ae1-b4b263af75fa",
@@ -627,6 +770,12 @@
   "why": "no exact match",
   "checked": "2026-12-03"
  },
+ "bay city rollers": {
+  "mbid": null,
+  "name": "Bay City Rollers",
+  "why": "that artist has split up or died",
+  "checked": "2026-12-04"
+ },
  "beans on toast": {
   "mbid": "d60583e5-3bb9-4b00-acd6-26e7a6066f3a",
   "name": "Beans on Toast",
@@ -667,6 +816,12 @@
    ]
   ],
   "checked": "2026-12-01"
+ },
+ "beattie": {
+  "mbid": null,
+  "name": "Beattie",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "beautiful dangerous": {
   "mbid": null,
@@ -740,6 +895,23 @@
   "name": "Ben & Tom Waters",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "ben poole": {
+  "mbid": "9c7e3ae6-5511-4d2a-9069-126a6bb93013",
+  "name": "Ben Poole",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.benpooleband.com/"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/2640160"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "ben wegg": {
   "mbid": null,
@@ -864,6 +1036,12 @@
   ],
   "checked": "2026-12-02"
  },
+ "bissi": {
+  "mbid": null,
+  "name": "Bissi",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "black dog music": {
   "mbid": null,
   "name": "Black Dog  Music",
@@ -918,6 +1096,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "blockheads": {
+  "mbid": null,
+  "name": "The Blockheads",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "bloodshot": {
   "mbid": null,
@@ -986,6 +1170,12 @@
   "name": "The Boom Cabaret",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "bootleg boss": {
+  "mbid": null,
+  "name": "Bootleg Boss",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "bore joysey": {
   "mbid": null,
@@ -1062,6 +1252,51 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "buzzcocks": {
+  "mbid": "31e9c35b-2675-4632-8596-f9bd9286f6c8",
+  "name": "Buzzcocks",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://web.archive.org/web/19980203220629/http://www.buzzcocks.demon.co.uk/"
+   ],
+   [
+    "bandcamp",
+    "https://buzzcocks.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2DxlS3lTLFIq70S7ap5H3y"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/468584"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCBkWN-TrMTbV4kd5vaD9NWA"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/the_official_buzzcocks/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/buzzcocksofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/40332"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q939329"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "bywater call": {
   "mbid": "89dbbb37-7991-487b-bcf3-ebe270a70d24",
   "name": "Bywater Call",
@@ -1102,6 +1337,57 @@
   "name": "Candy Cane Cabaret",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "caoilfhionn rose": {
+  "mbid": "5c46a235-aa88-4f83-b0ed-1cd5129664fa",
+  "name": "Caoilfhionn Rose",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.caoilfhionnrose.co.uk/"
+   ],
+   [
+    "bandcamp",
+    "https://caoilfhionnrose.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6YRqlhH88xZ7h2WOhwNYOb"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1123861401"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/caoilfhionnrose"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/keelinmusic/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/caoilfhionnrose"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/6814172"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q132360430"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "castle": {
+  "mbid": null,
+  "name": "Castle",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "chains on velvet": {
   "mbid": null,
@@ -1205,6 +1491,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "commoner and pilot the dune": {
+  "mbid": null,
+  "name": "Commoner & Pilot The Dune",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "conchur white": {
   "mbid": "5d88ba52-2e61-4c77-8fcf-41e2ee3a4f41",
   "name": "Conchúr White",
@@ -1244,6 +1536,47 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "covasettes": {
+  "mbid": "e32880bd-d916-49f7-8e37-e87922cec2e3",
+  "name": "The Covasettes",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://www.thecovasettes.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5dDVWJvBFaoMJrOfI6xnOt"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UC5ZTvLroBFmWU8uw8W3jmKA"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/thecovasettes"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/thecovasettes/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@thecovasettes"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/thecovasettes"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/8034501"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "crystal tides": {
   "mbid": "60861c14-2c94-44a3-9e12-57ea2121aaa5",
   "name": "Crystal Tides",
@@ -1272,6 +1605,90 @@
   "name": "Damage",
   "why": "4 artists with this name",
   "checked": "2026-12-03"
+ },
+ "dan croll": {
+  "mbid": "480801c6-bd47-4d0d-b9fc-c20289529760",
+  "name": "Dan Croll",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://dancroll.com/"
+   ],
+   [
+    "bandcamp",
+    "https://dancrollmusic.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5Rr15NSbi1Xjno1AEP9u21"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/479244282"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/user/dancrollmusic"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/dancrollmusic"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/dancrollmusic/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@dancrollmusic"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/dancroll"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/2793566"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q4166246"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "daoiri farrell": {
+  "mbid": "4af7483f-9380-4b04-ab90-bf1144152789",
+  "name": "Daoirí Farrell",
+  "type": "Person",
+  "country": "IE",
+  "links": [
+   [
+    "website",
+    "http://daoiri.com/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/DaoiriFarrell"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/5433413"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q29043214"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "david cross": {
+  "mbid": null,
+  "name": "David Cross",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "day fever": {
   "mbid": "5186a3af-7290-4a0d-9d19-6d8848e496cf",
@@ -1325,11 +1742,51 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "dessie magee": {
+  "mbid": "688f3411-9e60-422c-8d89-5208a6b930f3",
+  "name": "Dessie Magee",
+  "type": "Person",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1NtRrH5c8GMEcD62fUD8Fm"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/dessie_magee/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/DessieMageeMusic"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "devout": {
   "mbid": null,
   "name": "The Devout",
   "why": "2 artists with this name",
   "checked": "2026-12-03"
+ },
+ "dick and dom": {
+  "mbid": "e25c463e-cbad-42af-a4af-8b4d1ae958c1",
+  "name": "Dick & Dom",
+  "type": "Group",
+  "country": "",
+  "links": [
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q5273586"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "dinosaur pile up": {
+  "mbid": null,
+  "name": "Dinosaur Pile-Up",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "dirty havana": {
   "mbid": null,
@@ -1342,6 +1799,12 @@
   "name": "DJ Dubious",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "dj jake hallam": {
+  "mbid": null,
+  "name": "DJ Jake Hallam",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "dj tritt": {
   "mbid": null,
@@ -1386,6 +1849,77 @@
   ],
   "checked": "2026-12-03"
  },
+ "dog at the opera": {
+  "mbid": "e6806b7a-b236-411c-96c4-73619947a5d4",
+  "name": "Dog at the Opera",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://dogattheopera.bandcamp.com/"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/dogattheopera/"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "dog unit": {
+  "mbid": "99daf211-147c-4e6c-b458-2c8a42832429",
+  "name": "Dog Unit",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://thisisdogunit.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6AgUBiASnQufBjqqNtE3qj"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1513884444"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@dogunitvevo5664"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/thisisdogunit"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/thisisdogunit/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/thisisdogunit"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "doors alive": {
+  "mbid": "95996d9f-a57e-47d7-b688-98e4b6217f8e",
+  "name": "The Doors Alive",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.thedoorsalive.co.uk/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/thedoorsalive"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "dr feelgood": {
   "mbid": "fcc0e623-435b-4a46-b9b3-73823e22e1ec",
   "name": "Dr. Feelgood",
@@ -1424,6 +1958,12 @@
   "name": "dreamcast",
   "why": "3 artists with this name",
   "checked": "2026-12-02"
+ },
+ "dynamic": {
+  "mbid": null,
+  "name": "Dynamic",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "easily dunn": {
   "mbid": null,
@@ -1475,6 +2015,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "ed by": {
+  "mbid": null,
+  "name": "ed by",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "eddie": {
   "mbid": null,
@@ -1614,6 +2160,55 @@
   "why": "no exact match",
   "checked": "2026-12-03"
  },
+ "erol alkan": {
+  "mbid": "80cb9f52-04b5-4084-a2eb-6098c91cb48a",
+  "name": "Erol Alkan",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://erolalkan.co.uk/"
+   ],
+   [
+    "bandcamp",
+    "https://erolalkan.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3jQ8hpdQo3TCEnb5gmOtH5"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/126014028"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/erolalkan"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/erolalkan"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/erolalkan/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/erolalkan"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/117051"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q1361270"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "esoterica": {
   "mbid": null,
   "name": "Esoterica",
@@ -1671,6 +2266,12 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "fabio and grooverider": {
+  "mbid": null,
+  "name": "Fabio & Grooverider",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "faintest idea": {
   "mbid": "8717ffd5-941f-43c4-be21-cb224dd633f3",
   "name": "Faintest Idea",
@@ -1724,6 +2325,14 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "family stereo": {
+  "mbid": "2e941954-f60a-4726-a4d8-4f5b899adc25",
+  "name": "Family Stereo",
+  "type": "Person",
+  "country": "GB",
+  "links": [],
+  "checked": "2026-12-04"
  },
  "fat dog": {
   "mbid": null,
@@ -1817,6 +2426,35 @@
   ],
   "checked": "2026-12-03"
  },
+ "florence black": {
+  "mbid": "033ec4aa-e035-42dd-aff4-fb3be08e33b3",
+  "name": "Florence Black",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://florenceblack.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/7ubhUvkY7FB68rfzz7DmW4"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/887638115"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/florenceblackUK/timeline"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/8638626"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "folk night": {
   "mbid": null,
   "name": "Folk Night",
@@ -1828,6 +2466,51 @@
   "name": "Forever Clapton",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "fratellis": {
+  "mbid": "f4ad883e-9a92-45ed-a540-a49c2d1c36dd",
+  "name": "The Fratellis",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://thefratellis.co.uk/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3M4ThdJR28z9eSMcQHAZ5G"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/80055467"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCKkse0tdbjuqQ7CHy6mfTiA"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/the-fratellis"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/thefratellis/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/thefratellis"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/472288"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q1127565"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "friends": {
   "mbid": null,
@@ -1871,6 +2554,12 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "gans": {
+  "mbid": null,
+  "name": "GANS",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "gecko": {
   "mbid": null,
@@ -1916,6 +2605,14 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "gok wan": {
+  "mbid": "dbe6a56a-60ca-42e2-b3a1-ede5a5c09610",
+  "name": "Gok Wan",
+  "type": "Person",
+  "country": "GB",
+  "links": [],
+  "checked": "2026-12-04"
  },
  "goodbye": {
   "mbid": null,
@@ -1990,11 +2687,75 @@
   ],
   "checked": "2026-12-02"
  },
+ "gulps": {
+  "mbid": "047cb6f6-bc49-4cb8-af36-3b183e36127a",
+  "name": "The Gulps",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/62HCZvFY4HgJLQb7x6fdLD"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1648727529"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/thegulps"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7176573"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "h2low": {
   "mbid": null,
   "name": "H2LOW",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "ha zb": {
+  "mbid": null,
+  "name": "HA-ZB",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
+ "happydaze": {
+  "mbid": "d509d0f6-50d8-4528-aa09-3758f446dc6a",
+  "name": "happydaze",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://happydaze.world/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/572WK6qt9zpRCcN7iS1NMR"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/de/artist/1535274457"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/happydaze"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/happydazeuk/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/happydaze"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "hayden thorpe performs the songs of wild beasts": {
   "mbid": null,
@@ -2026,6 +2787,31 @@
   "why": "3 artists with this name",
   "checked": "2026-12-03"
  },
+ "heavy wild": {
+  "mbid": "c351269f-d746-4884-99ed-30ebdfb8b6ea",
+  "name": "heavy wild",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6dxRf5XUwYZ12ecawKxuJ0"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1632009752"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCEAg3XXglG-eL36OvVhcn8A"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/heavy.wild/"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "hedgemonkeys": {
   "mbid": null,
   "name": "Hedgemonkeys",
@@ -2043,6 +2829,12 @@
   "name": "Hell is in Chains",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "henge": {
+  "mbid": null,
+  "name": "Henge",
+  "why": "2 artists with this name",
+  "checked": "2026-12-04"
  },
  "henry cluney s xslf": {
   "mbid": null,
@@ -2107,6 +2899,12 @@
   "name": "The Hot Rods",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "howlers": {
+  "mbid": null,
+  "name": "The Howlers",
+  "why": "4 artists with this name",
+  "checked": "2026-12-04"
  },
  "hunna": {
   "mbid": "39c6625e-8312-41f6-8cd0-2648e95f8db1",
@@ -2202,11 +3000,34 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "imprint by hazy magazine": {
+  "mbid": null,
+  "name": "imprint by hazy magazine",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "improv mafia jam": {
   "mbid": null,
   "name": "Improv Mafia Jam",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "ines rae": {
+  "mbid": "f4f45ef8-4e97-4536-9975-538ecef1c47d",
+  "name": "Ines Rae",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.inesrae.co.uk/"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/inesraemusic/"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "ingested": {
   "mbid": "5a92705b-5925-4616-b178-c3e60877aa24",
@@ -2349,6 +3170,39 @@
   "links": [],
   "checked": "2026-12-01"
  },
+ "jazz sabbath": {
+  "mbid": "8fd3463c-0cb9-4d87-9691-0d367b249e4e",
+  "name": "Jazz Sabbath",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://jazzsabbath.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/59dGdCSieplkG6HWFQbyYB"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/to/artist/1499010806"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/JazzSabbath1970"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7700142"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q98078050"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "jingle bell rock": {
   "mbid": null,
   "name": "Jingle Bell Rock",
@@ -2366,6 +3220,64 @@
   "name": "Jo Manning",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "joan as police woman": {
+  "mbid": "62773859-b9b9-4108-b814-cfd91459d716",
+  "name": "Joan as Police Woman",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "http://www.joanaspolicewoman.com/"
+   ],
+   [
+    "bandcamp",
+    "https://joanaspolicewoman.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6PBv8t9YTLggA9ZMwpeoqj"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCWFttOTGTtbx613rd9NgTCQ"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/joanaspolicewoman/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/joanaspolicewoman"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/542128"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q84953682"
+   ],
+   [
+    "wikipedia",
+    "https://en.wikipedia.org/wiki/Joan_As_Police_Woman"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "joe potter": {
+  "mbid": "265185ae-801a-4627-901b-cce189f96641",
+  "name": "Joe Potter",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/1899608"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "john otway and wild willy barrett": {
   "mbid": null,
@@ -2435,6 +3347,37 @@
   "why": "no exact match",
   "checked": "2026-12-03"
  },
+ "just radiohead": {
+  "mbid": null,
+  "name": "Just Radiohead",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
+ "kairos": {
+  "mbid": "6ff4ccf2-13e6-4879-b09d-846cb4dde981",
+  "name": "The Kairos",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://www.thekairosband.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6zEu8fRL48KCcp63YVG3qR"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1493007777"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/100063860910502"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "karma effect": {
   "mbid": "85b60957-6862-4c8c-92bb-0aa0929a91ad",
   "name": "The Karma Effect",
@@ -2464,6 +3407,31 @@
   ],
   "checked": "2026-12-03"
  },
+ "keo": {
+  "mbid": "36054deb-a6fa-422e-bfbb-b5b7cae13b3f",
+  "name": "Kéo",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1pgix3hYCiZ9FvMqsvcZse"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UChYwsH5NhYrfj3HOHw4jAjA"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/iamchinafox"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/iamchinafox"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "kezia gill": {
   "mbid": "505171ad-a3d1-4948-8a4c-188de72d393f",
   "name": "Kezia Gill",
@@ -2488,6 +3456,23 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "kidpunk": {
+  "mbid": "10a7bbfe-f19e-4d1a-9fcf-5b952292dff3",
+  "name": "KIDPUNK",
+  "type": "",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6QUkxY9FkBh9XF4qCbaABt"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1547818571"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "killus": {
   "mbid": "155bf8e0-704d-428c-8823-0940c40db982",
@@ -2572,6 +3557,29 @@
   ],
   "checked": "2026-12-02"
  },
+ "konkolo orchestra": {
+  "mbid": "ba283f30-c14f-4473-9734-0b4d0e9a8867",
+  "name": "Konkolo Orchestra",
+  "type": "Group",
+  "country": "CH",
+  "links": [
+   [
+    "bandcamp",
+    "https://konkoloorchestra.bandcamp.com/"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/konkolo_orchestra/"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "kronic l": {
+  "mbid": null,
+  "name": "Kronic L)",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "l u": {
   "mbid": null,
   "name": "L U",
@@ -2624,6 +3632,12 @@
   "name": "Lara Price",
   "why": "2 artists with this name",
   "checked": "2026-12-01"
+ },
+ "lassie": {
+  "mbid": null,
+  "name": "Lassie",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "last dj standing": {
   "mbid": null,
@@ -2682,11 +3696,103 @@
   ],
   "checked": "2026-12-02"
  },
+ "laurence jones": {
+  "mbid": "759ea17f-3eff-4db7-a41d-a9859dd88664",
+  "name": "Laurence Jones",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.laurencejonesmusic.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2vX8hKHgReZ15YguZe3Zxj"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/492392159"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCadwJXMHn4x0WIM83AtH2Qw"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/laurencemusic/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/laurencejonesmusic"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/2197078"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q26884000"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "lazy ghost": {
+  "mbid": "c1388a66-06b8-41cb-b235-bb9ac6b94ece",
+  "name": "Lazy Ghost",
+  "type": "",
+  "country": "CA",
+  "links": [
+   [
+    "bandcamp",
+    "https://lazyghostband.bandcamp.com/"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "lease on life chirstmas show": {
   "mbid": null,
   "name": "Lease on Life Chirstmas Show",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "let the music play": {
+  "mbid": "32698de0-7a8c-40bd-81a5-9d43a3c684a7",
+  "name": "letthemusicplay",
+  "type": "",
+  "country": "",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/2961793"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "letz zep": {
+  "mbid": "95d79f59-9582-4e04-b860-eba7cda5d9fe",
+  "name": "Letz Zep",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.letzzep.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/7uzbL2dC9AXqIIykypao2l"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/user/letzzep"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/pages/Letz-Zep-band-page/148699781847520"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "lfay": {
   "mbid": "0f0b5a1d-b253-4097-ba22-d9ba605c8db1",
@@ -2700,6 +3806,12 @@
    ]
   ],
   "checked": "2026-12-01"
+ },
+ "lilacs": {
+  "mbid": null,
+  "name": "The Lilacs",
+  "why": "3 artists with this name",
+  "checked": "2026-12-04"
  },
  "lily ann": {
   "mbid": "cb951624-693d-4c92-a781-51074e236089",
@@ -2804,6 +3916,51 @@
   ],
   "checked": "2026-12-01"
  },
+ "mad caddies": {
+  "mbid": "cfb1c147-1046-4921-9c53-d3a226ebdb0b",
+  "name": "Mad Caddies",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "https://madcaddiesmusic.com/"
+   ],
+   [
+    "bandcamp",
+    "https://madcaddies.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0cmBbO2sr4w0rRGt3rKvs6"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/45446530"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCqvUYmiuI0hHHBO6jehI3Fg"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/madcaddiesofficial/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/madcaddiesofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/253317"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q1735689"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "maisie adam": {
   "mbid": "84d044c8-19df-4659-96fb-13974a306603",
   "name": "Maisie Adam",
@@ -2831,6 +3988,51 @@
   "why": "4 artists with this name",
   "checked": "2026-12-03"
  },
+ "mallory knox": {
+  "mbid": "94281561-7c6a-48ac-9c71-8f09ce8255ce",
+  "name": "Mallory Knox",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.malloryknox.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/7bHTSvk96ULRLZPZr1SoCZ"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/439560222"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UC4JFS8nUvcYg9kRGechOHwg"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/malloryknoxuk"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/malloryknoxband/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/malloryknoxuk"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/3348883"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q15044899"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "mama oh no": {
   "mbid": "a5422011-2cbb-4d0b-8f34-8c857e894642",
   "name": "Mama Oh No",
@@ -2855,6 +4057,12 @@
   "name": "Maple Ward",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "maquina": {
+  "mbid": null,
+  "name": "Maquina",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "maria uzor": {
   "mbid": "42588244-3b20-4074-bb16-1c4c097b07e3",
@@ -2914,11 +4122,57 @@
   "why": "2 artists with this name",
   "checked": "2026-12-03"
  },
+ "martin stephenson and the daintees": {
+  "mbid": "b75b5e67-10e0-4e7b-ae2f-b9e6f28fdd3b",
+  "name": "Martin Stephenson and the Daintees",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/2312546"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q3755423"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "master charger erronaut": {
   "mbid": null,
   "name": "Master charger, Erronaut",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "matt carmichael": {
+  "mbid": "6aeb65c5-a301-4b5b-9b72-ecf3beb7faa7",
+  "name": "Matt Carmichael",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://www.mattcarmichaelmusic.com/"
+   ],
+   [
+    "bandcamp",
+    "https://mattcarmichaelmusic.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1U7veIfQdOj6xbmc6mWLd0"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/717840725"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/8949823"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "matt embree and vinnie caruana": {
   "mbid": null,
@@ -3019,11 +4273,23 @@
   ],
   "checked": "2026-12-03"
  },
+ "millie manders": {
+  "mbid": null,
+  "name": "Millie Manders",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "milvain": {
   "mbid": null,
   "name": "Milvain",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "mink": {
+  "mbid": null,
+  "name": "The Mink",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "mister pink": {
   "mbid": null,
@@ -3159,6 +4425,35 @@
   "why": "no exact match",
   "checked": "2026-12-03"
  },
+ "negative frame": {
+  "mbid": "347337a0-09f0-41d6-983d-4a827ae397a9",
+  "name": "Negative Frame",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0sME3KYXBpWLvWEKIBgnbI"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@negativeframeldn"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/negativeframeldn/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/NegativeFrameLDN"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/11006492"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "netherwalker": {
   "mbid": "5d22cbfe-60f6-49a6-a96d-08a45c26f481",
   "name": "Netherwalker",
@@ -3179,6 +4474,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "neversaid": {
+  "mbid": null,
+  "name": "neversaid",
+  "why": "2 artists with this name",
+  "checked": "2026-12-04"
  },
  "new cut": {
   "mbid": "cae8d0a4-b1ef-496e-a1f7-f931960316cc",
@@ -3217,6 +4518,12 @@
   ],
   "checked": "2026-12-03"
  },
+ "new years eve": {
+  "mbid": null,
+  "name": "New Year’s Eve",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "ni maxine": {
   "mbid": "d7552587-9aaa-41d9-b15e-891239c36f13",
   "name": "Ni Maxine",
@@ -3250,11 +4557,122 @@
   ],
   "checked": "2026-12-02"
  },
+ "niamh bury": {
+  "mbid": "a99cac37-74a2-4686-8cbd-4cfaeef464a0",
+  "name": "Niamh Bury",
+  "type": "Person",
+  "country": "IE",
+  "links": [
+   [
+    "website",
+    "https://www.niamhbury.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/44VP4ZxUIYVngSNENOGRme"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/au/artist/1657217390"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCUE2Cso9tz77yx6qw9jousg"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/niamh.bury/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@niamh_bury"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/niamh.bury.music"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/6302164"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "nick curly": {
+  "mbid": "ca33090a-4750-4f6b-adc0-9047fbcaa5bf",
+  "name": "Nick Curly",
+  "type": "Person",
+  "country": "DE",
+  "links": [
+   [
+    "website",
+    "http://nick-curly.de/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5WI60lKXG4mP2OPyt8pyQ2"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/214059905"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/nickcurly"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/nick.curly/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/nickcurlyofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/334787"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "nightjar": {
   "mbid": null,
   "name": "Nightjar",
   "why": "7 artists with this name",
   "checked": "2026-12-01"
+ },
+ "nik kershaw": {
+  "mbid": "6286e04b-7bc1-4f22-bca5-fdd34d1b0d93",
+  "name": "Nik Kershaw",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.nikkershaw.net/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/7kCL98rPFsNKjAHDmWrMac"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/3382794"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/OfficialNikKershaw"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/5647"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q453812"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "nirvanher": {
   "mbid": null,
@@ -3292,6 +4710,51 @@
   "name": "Norfolk Blues Society at the Brickmakers",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "nouvelle vague": {
+  "mbid": "b017a7ae-e5ee-4675-bb13-c83346134971",
+  "name": "Nouvelle Vague",
+  "type": "Group",
+  "country": "FR",
+  "links": [
+   [
+    "website",
+    "http://www.nouvellevaguemusic.com/"
+   ],
+   [
+    "bandcamp",
+    "https://nouvellevague.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/4h7NLIlg1oYdEtfQJfyto0"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/32183275"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UC53hOAvsD51G0HfWaPmS8FA"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/nouvellesvagues/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/nouvellevagueofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/212084"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q831029"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "nsf": {
   "mbid": null,
@@ -3394,6 +4857,51 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "opus kink": {
+  "mbid": "6f8c8536-2cb7-4dbc-aab9-38ff9ff5c789",
+  "name": "Opus Kink",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://www.opuskink.com/"
+   ],
+   [
+    "bandcamp",
+    "https://opuskink.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1qDKbZJLaLlsaI7e6mHqm3"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1448494386"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UClETyt__8v0ygjogwHcIRG"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/opuskink/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/opuskink"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7844665"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q124053903"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "origin": {
   "mbid": null,
   "name": "Origin",
@@ -3427,6 +4935,45 @@
   "why": "3 artists with this name",
   "checked": "2026-12-01"
  },
+ "ozzy b": {
+  "mbid": "4248f952-8091-4a8b-a68e-93a5a7e6fb96",
+  "name": "Cruel Santino",
+  "type": "Person",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/15GgEOJiFyjQm4tZ4D7qih"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1514637721"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/MonsterBoysupreme"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/santinosounds"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/10139266"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q108824597"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "pastel": {
+  "mbid": null,
+  "name": "Pastel",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "pat2cool": {
   "mbid": null,
   "name": "pat2cool",
@@ -3451,6 +4998,45 @@
   "name": "Peche",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "pentire": {
+  "mbid": "26643fe4-33e8-4977-8fa7-e5bb0e5eb0ea",
+  "name": "Pentire",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://www.pentireband.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/7oBoHwrzoHVMhlY8T7xOnm"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1467569242"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@pentireband"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/pentirebandofficial/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@pentireband"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "perfectly george": {
+  "mbid": null,
+  "name": "Perfectly George",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "peter t": {
   "mbid": "409d794c-21cf-4dbe-8b24-d09ea9c32239",
@@ -3707,6 +5293,12 @@
   "why": "no exact match",
   "checked": "2026-12-03"
  },
+ "queenz": {
+  "mbid": null,
+  "name": "Queenz",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "quirky": {
   "mbid": "c8f96df4-49cc-4e6c-aec8-e18369e78e67",
   "name": "Quirky",
@@ -3714,6 +5306,40 @@
   "country": "",
   "links": [],
   "checked": "2026-12-03"
+ },
+ "ra ra viper": {
+  "mbid": "2f67ec5c-b031-4937-ad60-ced221dbc494",
+  "name": "Ra Ra Viper",
+  "type": "Group",
+  "country": "AU",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0YkVmTUYQdhgxE8vek7GId"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/au/artist/1458415223"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/ra_ra_viper_band/"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "rachel parris": {
+  "mbid": "4baed48c-c88c-4308-adf5-b8401a141849",
+  "name": "Rachel Parris",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q43050143"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "radish open decks": {
   "mbid": null,
@@ -3767,6 +5393,59 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "rasmus": {
+  "mbid": "012e3432-71d3-4317-9ce5-b60cb6cdc38f",
+  "name": "The Rasmus",
+  "type": "Group",
+  "country": "FI",
+  "links": [
+   [
+    "website",
+    "https://therasmus.com/"
+   ],
+   [
+    "bandcamp",
+    "https://rasmusweirdo.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/32d0B25IiyJMApizC4s4l1"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/fi/artist/6929309"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/user/RasmusOfficial"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/the-rasmus-official"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/therasmusofficial/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@therasmusofficial"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/therasmusofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/228700"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q485679"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "rats as big as dogs": {
   "mbid": "76a9827c-a414-40b8-a955-7524b76b254d",
@@ -3839,6 +5518,12 @@
   ],
   "checked": "2026-12-03"
  },
+ "reeshy": {
+  "mbid": null,
+  "name": "Reeshy",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "rendezvous": {
   "mbid": null,
   "name": "Rendezvous",
@@ -3856,6 +5541,12 @@
   "name": "Rhyme against the machine",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "rhythm of the 90 s": {
+  "mbid": null,
+  "name": "Rhythm of the 90's",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "robben ford": {
   "mbid": "9c17c956-de06-4463-9a87-234652c306dc",
@@ -3901,6 +5592,56 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "rosadocs": {
+  "mbid": "3c96b3c7-ba29-4452-afaa-3ae23519b51f",
+  "name": "The Rosadocs",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://www.therosadocs.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2hqiN72qqxLCWxAOqsxNoP"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/TheRosadocsUk"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
+ "rowena wise": {
+  "mbid": "41a318d7-294a-4aa0-8b8c-5007d10628c3",
+  "name": "Rowena Wise",
+  "type": "Person",
+  "country": "AU",
+  "links": [
+   [
+    "website",
+    "https://rowenawise.com/"
+   ],
+   [
+    "bandcamp",
+    "https://rowenawise.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1cofMlotC1E8kMOfz1yhZC"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/au/artist/964393437"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7229221"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "rudimentary paste the yee haws": {
   "mbid": null,
@@ -3975,6 +5716,47 @@
   "why": "no exact match",
   "checked": "2026-12-03"
  },
+ "scarlet rebels": {
+  "mbid": "a828b69d-c00c-406e-8190-cc25529e7a49",
+  "name": "Scarlet Rebels",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.scarletrebels.com/"
+   ],
+   [
+    "bandcamp",
+    "https://roar-scarletrebels.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1gVWbJsabbAcgkD24oEVR9"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1466928458"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/scarletrebelsofficial/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/ScarletRebels"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7271616"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q111181327"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "seamus fogarty": {
   "mbid": "9aff1965-741d-40fa-8c68-004388439336",
   "name": "Seamus Fogarty",
@@ -3995,6 +5777,35 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "seth lakeman": {
+  "mbid": "7f783b40-1685-4603-b2ce-16c52ba82d8e",
+  "name": "Seth Lakeman",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.sethlakeman.co.uk/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1RwWmRFTkxTaJcEbgqid3Z"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/77508295"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/924711"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q1131249"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "sevendust": {
   "mbid": "52b9e109-44a0-45eb-a197-226c4abab232",
@@ -4056,6 +5867,18 @@
   "name": "Sham 69 ‘50th Anniversary’",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "shiftr": {
+  "mbid": null,
+  "name": "ShiftR",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
+ "shut up": {
+  "mbid": null,
+  "name": "The Shut Up",
+  "why": "no exact match",
+  "checked": "2026-12-04"
  },
  "shy fx": {
   "mbid": null,
@@ -4229,6 +6052,27 @@
   ],
   "checked": "2026-12-03"
  },
+ "sleep broken": {
+  "mbid": "338bb1c0-a7ea-4019-b1da-0503c6fe0aae",
+  "name": "Sleep Broken",
+  "type": "Group",
+  "country": "GB",
+  "links": [],
+  "checked": "2026-12-04"
+ },
+ "sleeper": {
+  "mbid": "ed8a23b4-0489-4b52-9503-e2b4712d7f6d",
+  "name": "Sleeper",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/397119"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "sliced bread": {
   "mbid": "ef7f73d2-6f43-4c66-b958-1cede25980e3",
   "name": "Sliced Bread",
@@ -4236,6 +6080,12 @@
   "country": "GB",
   "links": [],
   "checked": "2026-12-02"
+ },
+ "sofy": {
+  "mbid": null,
+  "name": "Sofy",
+  "why": "2 artists with this name",
+  "checked": "2026-12-04"
  },
  "sophie mccartney": {
   "mbid": null,
@@ -4293,6 +6143,23 @@
   "name": "Southbound",
   "why": "9 artists with this name",
   "checked": "2026-12-01"
+ },
+ "specials ltd": {
+  "mbid": "b1f485fc-89bd-4934-bf7a-3e6a0037ed60",
+  "name": "The Specials Ltd",
+  "type": "Group",
+  "country": "",
+  "links": [
+   [
+    "instagram",
+    "https://www.instagram.com/thespecialsltd/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/thespecialsltd"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "split dogs": {
   "mbid": "7f2b6721-2d04-40e6-b442-47c0c092fcfb",
@@ -4431,6 +6298,18 @@
   "why": "no exact match",
   "checked": "2026-12-03"
  },
+ "sweat and beers": {
+  "mbid": null,
+  "name": "Sweat and Beers",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
+ "swiftogeddon": {
+  "mbid": null,
+  "name": "Swiftogeddon",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
  "synth east": {
   "mbid": null,
   "name": "Synth East",
@@ -4564,6 +6443,35 @@
   ],
   "checked": "2026-12-03"
  },
+ "tara clerkin trio": {
+  "mbid": "b0e0db41-c292-40a1-b5d9-71f587bdabc4",
+  "name": "Tara Clerkin Trio",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://taraclerkintrio.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0fSThWbCstAGqxZFUftX1F"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1496979363"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7630080"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q140611226"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "tee martin": {
   "mbid": null,
   "name": "Tee Martin",
@@ -4625,6 +6533,14 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "toria wooff": {
+  "mbid": "2076da9a-2437-4694-815a-f58057628115",
+  "name": "Toria Wooff",
+  "type": "Person",
+  "country": "GB",
+  "links": [],
+  "checked": "2026-12-04"
  },
  "tracheotomy": {
   "mbid": "76be0537-f892-47c3-8d12-278c2f1df352",
@@ -4704,6 +6620,35 @@
   ],
   "checked": "2026-12-03"
  },
+ "turin brakes": {
+  "mbid": "2ecbd923-9daf-4f18-9250-e482ccec4c28",
+  "name": "Turin Brakes",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://turinbrakes.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1zrBQvkTNhFFby4V5UiK2L"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1385123"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/12635"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q1759211"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "turner and connie": {
   "mbid": null,
   "name": "Turner & Connie",
@@ -4745,6 +6690,19 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "uk pink floyd experience": {
+  "mbid": "d02ca3bd-ab3a-482f-a08a-46a3d687b70c",
+  "name": "UK Pink Floyd Experience",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://ukpinkfloydexperience.com/"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "unsigned live 2": {
   "mbid": null,
   "name": "UNSIGNED Live 2",
@@ -4774,6 +6732,25 @@
   "name": "Uridium",
   "why": "2 artists with this name",
   "checked": "2026-12-02"
+ },
+ "view": {
+  "mbid": null,
+  "name": "The View",
+  "why": "2 artists with this name",
+  "checked": "2026-12-04"
+ },
+ "vikki clayton": {
+  "mbid": "e35bb3db-6d2b-4deb-80dc-1d83cb44d53a",
+  "name": "Vikki Clayton",
+  "type": "Person",
+  "country": "",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/1305263"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "voigtmann": {
   "mbid": "2c7c3733-f888-47c1-bcc6-6d540dc470de",
@@ -4832,6 +6809,25 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "wallopverse": {
+  "mbid": null,
+  "name": "Wallopverse",
+  "why": "no exact match",
+  "checked": "2026-12-04"
+ },
+ "webbo": {
+  "mbid": "35e717e6-cfbe-46e9-946e-8418af9e7252",
+  "name": "Webbo",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/09mCcltkJ8C5iq6XdNEE5P"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "wednesday 13": {
   "mbid": "f4d306f3-e82b-4186-9cca-4e8806db21f8",
@@ -5038,6 +7034,19 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "yaya": {
+  "mbid": "47b1ae4f-4628-4229-bf8e-13dc7c2cbf63",
+  "name": "Yaya",
+  "type": "Person",
+  "country": "FR",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/349061"
+   ]
+  ],
+  "checked": "2026-12-04"
+ },
  "yer blooze": {
   "mbid": "1d9e3f4f-8287-47be-b72f-4b44f4662997",
   "name": "yer blooze",
@@ -5064,6 +7073,55 @@
   "country": "NO",
   "links": [],
   "checked": "2026-12-03"
+ },
+ "zebrahead": {
+  "mbid": "4df5d35b-a9d4-4d4f-91f6-bae55693de31",
+  "name": "Zebrahead",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "https://zebrahead.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6SiyKSeJo6gcsS2NvuAbsl"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/483363"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/Zebraheadofficial"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/zebraheadofficial"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/zebraheadofficial/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@zebraheadofficial"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/Zebrahead"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/266961"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q169472"
+   ]
+  ],
+  "checked": "2026-12-04"
  },
  "ziggarettes the speed of honey and her oscillations": {
   "mbid": null,

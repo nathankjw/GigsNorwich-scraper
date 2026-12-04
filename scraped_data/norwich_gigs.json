@@ -89,14 +89,6 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "ytp presents: Stormo + Believe In Nothing + Pigg + Vermin",
-    "date": "2026-10-27",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/stormo-believe-in-nothing-pig-vermin",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1784210291596-SA7DW0X320P5P01EZ9VJ/WhatsApp+Image+2026-07-16+at+14.25.25+%281%29.jpeg",
-    "price": ""
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "Qwälen + A Horse Called War + Shelf Life",
     "date": "2026-10-28",
     "url": "https://www.deadwaxnorwich.pub/whats-on/qwlen-a-horse-called-war-shelf-life",
@@ -256,105 +248,11 @@
     "price": "Free"
   },
   {
-    "venue": "Revolucion de Cuba",
-    "event_name": "Strictly Salsa Norwich",
-    "date": "2026-11-30",
-    "url": "https://www.revoluciondecuba.com/events/norwich/12615/strictly-salsa-norwich",
-    "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
-    "price": "£5-£7"
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Sevendust",
-    "date": "2026-12-02",
-    "url": "https://www.ueaticketbookings.co.uk/event/sevendust/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/Sevendust-support-sq.jpg.webp",
-    "price": "£33.60"
-  },
-  {
-    "venue": "Space",
-    "event_name": "UEA RAMS - Oi Nah, Wrench, Delay The Drowning",
-    "date": "2026-12-03",
-    "url": "https://www.ueasu.org/events/7001/36072/",
-    "image": "",
-    "price": "",
-    "description": "Get ready for a loud night with our co-headliners OI NAH and WRENCH with support from Delay the Drowning !"
-  },
-  {
-    "venue": "Epic",
-    "event_name": "The Wildhearts",
-    "date": "2026-12-03",
-    "url": "https://epic-tv.com/events/event/the-wildhearts",
-    "image": "",
-    "price": "£33.60",
-    "time": "19:30",
-    "doors": "19:30",
-    "age": "All ages",
-    "description": "Plus Support Doors 7:30pm For three decades, The Wildhearts have remained at the forefront of the UK rock scene; through incendiary, festival-topping live shows and fast-lane frolics, they have cemented their reputation as one of the finest, most prolific, most notorious…"
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "The Allergies (Live)",
-    "date": "2026-12-03",
-    "url": "https://norwichartscentre.co.uk/event/the-allergies-live/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/03/Screenshot-2026-03-16-at-17.07.35-69b838df62cac-800x450-c-default.png",
-    "price": "£21-£24",
-    "time": "20:00",
-    "doors": "19:00",
-    "end": "21:00",
-    "description": "The duo of DJ Moneyshot and Rackabeat have been delighting dance-floors and lighting up the airwaves since forming The Allergies and releasing their debut album in 2016.",
-    "support": [
-      "LFay",
-      "Chrome",
-      "Illinspired"
-    ]
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "The Alehouse Sessions",
-    "date": "2026-12-03",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-alehouse-sessions/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/The-Alehouse-Sessions-norwich-1080x1080-1-500x500.jpg.webp",
-    "price": "£23.31",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "ACCESSIBILITY AREA FULL – please contact boxoffice@uea.ac.uk with any further queries."
-  },
-  {
     "venue": "Voodoos",
     "event_name": "Ormella",
     "date": "2026-12-03",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/ormella/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzgvMTcvMTEvNS81Ny83MDEvUmFja011bHRpcGFydDIwMjYwODE3LTUzLTFnNXluNHUucG5nIl1d?ar=16:9&fit=crop",
-    "price": "£16",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Ormella heads out on her debut UK tour. The London songwriter makes ethereal indie folk that runs darker than it first lets on: close, narrative songs carried by a deeply emotive voice."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "The Blue Lion Band",
-    "date": "2026-12-03",
-    "url": "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Wurds in Progress",
-    "date": "2026-12-03",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "Folk Night with the Old Timers",
-    "date": "2026-12-03",
-    "url": "",
-    "image": "",
     "price": ""
   },
   {
@@ -818,20 +716,6 @@
     "price": ""
   },
   {
-    "venue": "Epic",
-    "event_name": "Artful Dodger",
-    "date": "2026-12-10",
-    "url": "https://epic-tv.com/events/event/artful-dodger",
-    "image": "",
-    "price": "",
-    "time": "19:30",
-    "age": "16+",
-    "description": "+ Support from Peche Artful Dodger is established as the most commercially successful UK Garage act to have emerged fromthe scene to date.",
-    "support": [
-      "Peche"
-    ]
-  },
-  {
     "venue": "Arts Centre",
     "event_name": "Round Midnight presents Ancient Infinity Orchestra",
     "date": "2026-12-10",
@@ -1020,15 +904,6 @@
     "price": "£22.20"
   },
   {
-    "venue": "Revolucion de Cuba",
-    "event_name": "Mambo Kings",
-    "date": "2026-12-11",
-    "url": "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings",
-    "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
-    "price": "",
-    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
-  },
-  {
     "venue": "Last Pub",
     "event_name": "Last DJ Standing: Robyne vs Webbo",
     "date": "2026-12-11",
@@ -1043,6 +918,15 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Revolucion de Cuba",
+    "event_name": "Mambo Kings",
+    "date": "2026-12-11",
+    "url": "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings",
+    "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
+    "price": "",
+    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
   },
   {
     "venue": "Space",
@@ -1516,6 +1400,14 @@
     "description": "Direct from the Royal Albert Hall, A Country Night in Nashville brings the buzz of a downtown honky-tonk to life, capturing the spirit of country music at its finest."
   },
   {
+    "venue": "Last Pub",
+    "event_name": "Step On: Indie Anthems",
+    "date": "2026-12-18",
+    "url": "",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Revolucion de Cuba",
     "event_name": "Tuto Tribe!",
     "date": "2026-12-18",
@@ -1523,14 +1415,6 @@
     "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
     "price": "",
     "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Step On: Indie Anthems",
-    "date": "2026-12-18",
-    "url": "",
-    "image": "",
-    "price": ""
   },
   {
     "venue": "Space",
@@ -1901,6 +1785,18 @@
     "description": "The legendary Channel One Sound System bring their heavyweight bass and roots back to Norwich on New Year’s Eve!"
   },
   {
+    "venue": "Waterfront",
+    "event_name": "New Year’s Eve",
+    "date": "2026-12-31",
+    "url": "https://www.ueaticketbookings.co.uk/event/new-years-eve/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/WF_NYE_26_Square-500x500.png.webp",
+    "price": "£11-£13.20",
+    "time": "21:30",
+    "doors": "21:30",
+    "age": "18+",
+    "description": "🎉🎉We’re seeing the New Year in with a BANG as the Waterfront opens it’s doors to the Fine City on New Year’s Eve!🎉🎉"
+  },
+  {
     "venue": "Dead Wax",
     "event_name": "DEAD WAX 90s nye house party",
     "date": "2026-12-31",
@@ -1964,6 +1860,14 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "On the road again celebrating 50 the years since their hit single Really Free entered the charts, this magnetic bond still holds."
+  },
+  {
+    "venue": "Holloway",
+    "event_name": "Bad Breeding, Blind Eye & Haavat (Anarcho-Punk/Hardcore/Crust)",
+    "date": "2027-01-09",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796369686039-0011486425_10.jpg?alt=media&token=55644eaf-86f2-494e-a63e-1ed1f782e7d6",
+    "price": ""
   },
   {
     "venue": "Arts Centre",
@@ -2032,6 +1936,17 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "Gather round for Winter Gathering, a celebration of the best in local and indie folk music."
+  },
+  {
+    "venue": "Dead Wax",
+    "event_name": "imprint by hazy magazine: a celebration of physical media & local artists",
+    "date": "2027-01-15",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/imprint-by-hazy-magazine-a-celebration-of-physical-media-local-artists",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796312933267-Y61SBJM12OJEC63E8KAU/hazy+deadwax+3+print+out.jpeg",
+    "price": "Free",
+    "time": "19:00",
+    "end": "23:00",
+    "description": "imprint by hazy magazine: a celebration of physical media & local artists Friday, January 15, 2027 7:00 PM 11:00 PM Google Calendar ICS"
   },
   {
     "venue": "Waterfront",
@@ -2576,6 +2491,18 @@
     "description": "Formed in 2024 by members Daisy Miles, Davey Purdie, Craig Harkness and Kylie MacNaughton, the Glasgow based electronic outfit explore themes of love, despair and the uncertainty of the human experience."
   },
   {
+    "venue": "Gonzos",
+    "event_name": "Erol Alkan - All Night Long - To The Rhythm",
+    "date": "2027-02-06",
+    "url": "https://www.fatsoma.com/e/sp4uc0ga/erol-alkan-all-night-long-to-the-rhythm",
+    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTQvNDMvMjMvNjQ3L1JhY2tNdWx0aXBhcnQyMDI2MTEwMy02NC0xOXl3bXRyLmpwZyJdXQ",
+    "price": "£6-£10",
+    "time": "23:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "A party that we have to do each and every year - Erol Alkan all night long. If you haven't been to one of our To The Rhythm parties with Erol Alkan, then bag your ticket now, if you have been - we will see you on the dance floor!"
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Transmission: The Sound of Joy Division",
     "date": "2027-02-06",
@@ -2929,6 +2856,17 @@
       "Fleshwater",
       "Béton Armé"
     ]
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Lazy Ghost",
+    "date": "2027-02-17",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzYvMTIvNDkvNC83NjkvUmFja011bHRpcGFydDIwMjYxMTA2LTU2LWQyMm42Zy5qcGciXV0?ar=16:9&fit=crop",
+    "price": "£12.50",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "Lazy Ghost started in the least surf-rock place imaginable: the snowy mountains of Whistler, Canada. What began as a bunch of mates playing sweaty shows in ski-town bars slowly turned into something much bigger."
   },
   {
     "venue": "Epic",
@@ -3666,6 +3604,17 @@
     "description": "Rowena Wise is a Naarm/Melbourne-based singer-songwriter whose work balances beauty and mess with rare emotional precision, drawing from 60s folk storytelling while grounded in indie rock, garage pop and alt-folk."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Ra Ra Viper",
+    "date": "2027-03-12",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI2LzE0LzU4LzQvMjM5L1JhY2tNdWx0aXBhcnQyMDI2MTEyNi02MC1yampmMncuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£10",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "Born in Fremantle and raised on loud guitars, high-energy shows and close mateship, Ra Ra Viper have built a reputation as an electrifying live act in Australia’s music scene."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "The Howlers",
     "date": "2027-03-13",
@@ -3972,6 +3921,17 @@
       "Webbo",
       "ShiftR"
     ]
+  },
+  {
+    "venue": "Arts Centre",
+    "event_name": "Acid Mothers Temple",
+    "date": "2027-03-31",
+    "url": "https://norwichartscentre.co.uk/event/acid-mothers-temple/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Acid-Mothers-Temple-27-6b11755f994dd-800x450-c-default.jpeg",
+    "price": "£16-£18.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Formed in 1995 by Makoto Kawabata at the same time as the Acid Mothers Temple Soul Collective. The group released its debut album in 1997 on PSF Records (Japan), and it was selected as one of the year’s best albums in the The Wire magazine (UK)."
   },
   {
     "venue": "Waterfront",
@@ -4478,6 +4438,19 @@
   },
   {
     "venue": "Waterfront",
+    "event_name": "Pretty Boy Floyd",
+    "date": "2027-04-28",
+    "url": "https://www.ueaticketbookings.co.uk/event/pretty-boy-floyd/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/imresizer-resize-PBF-1200-X-1350-500x500.jpg.webp",
+    "price": "£19.80",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Not too long ago, when rock was about having a good time, letting your hair down and creating chaos and anarchy, four guys got together in Hollywood and formed a band."
+  },
+  {
+    "venue": "Waterfront",
     "event_name": "The Blow Monkeys",
     "date": "2027-04-29",
     "url": "https://www.ueaticketbookings.co.uk/event/the-blow-monkeys/",
@@ -4512,6 +4485,19 @@
   },
   {
     "venue": "Waterfront",
+    "event_name": "Norwich Craft Beer Festival 2027",
+    "date": "2027-05-02",
+    "url": "https://www.ueaticketbookings.co.uk/event/norwich-craft-beer-festival-2027/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/e91fc5_6dd987f157204ac28c8fda865d3fe3damv2.jpg.webp",
+    "price": "",
+    "time": "12:30",
+    "doors": "12:30",
+    "end": "18:00",
+    "age": "18+",
+    "description": "Norwich Craft Beer Festival returns in May 2027 for its third edition at The Waterfront, Norwich!"
+  },
+  {
+    "venue": "Waterfront",
     "event_name": "The Wedding Present",
     "date": "2027-05-03",
     "url": "https://www.ueaticketbookings.co.uk/event/the-wedding-present/",
@@ -4529,7 +4515,7 @@
     "date": "2027-05-05",
     "url": "https://www.ueaticketbookings.co.uk/event/tom-a-smith/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/TomASMith_Square-1-500x500.png.webp",
-    "price": "",
+    "price": "£15.95",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
@@ -4844,6 +4830,14 @@
   },
   {
     "venue": "Maddermarket",
+    "event_name": "Rak-Su: Pyjamas and Problems Tour",
+    "date": "2027-06-04",
+    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=132801",
+    "image": "https://system.spektrix.com/themaddermarkettheatre/files/1a99c618-e7ab-4338-8a17-5c497c3ffc2c.jpg",
+    "price": ""
+  },
+  {
+    "venue": "Maddermarket",
     "event_name": "Steemy Dan",
     "date": "2027-06-05",
     "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401",
@@ -4924,6 +4918,19 @@
     "description": "“I’m not familiar with that musical institution.” – actual Nicolas Cage ~ The Guardian"
   },
   {
+    "venue": "Waterfront",
+    "event_name": "Live/wire",
+    "date": "2027-06-11",
+    "url": "https://www.ueaticketbookings.co.uk/event/livewire-the-ac-dc-show/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/LiveWire-ACDC-500x500.jpg.webp",
+    "price": "£24.42",
+    "time": "19:00",
+    "doors": "19:00",
+    "end": "22:30",
+    "age": "14+",
+    "description": "AC/DC, arguably the greatest rock band of all time, are brought to life by Live/Wire with the true passion you would expect from professional musicians who share your love of this legendary live act."
+  },
+  {
     "venue": "Epic",
     "event_name": "Man In The Mirror – A Tribute To Michael Jackson - 2027",
     "date": "2027-06-12",
@@ -4947,6 +4954,18 @@
     "end": "22:00",
     "age": "14+",
     "description": "Formed in 1979 by Gary Daly and Eddie Lundon in Liverpool, China Crisis achieved significant success in the 1980s."
+  },
+  {
+    "venue": "Epic",
+    "event_name": "Fleetwood Bac: 50th Anniversary of 'Rumours'",
+    "date": "2027-06-26",
+    "url": "https://epic-tv.com/events/event/fleetwood-bac-50th-anniversary-of-rumours",
+    "image": "",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:30",
+    "age": "14+",
+    "description": "Fleetwood Bac, the UK's Nr 1 Fleetwood Mac Tribute, return to Epic Studios to perform the iconic Album 'RUMOURS' on it's 50th Anniversary plus All The Hits!"
   },
   {
     "venue": "Maddermarket",
@@ -5006,6 +5025,17 @@
     "description": "TRB’s Top 5 début “2-4-6-8 Motorway” became one of the era’s landmark singles and was followed by their “Rising Free” EP featuring Robinson’s LGBT anthem “Sing If You’re Glad To Be Gay”."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "The Deltas + The Go Katz & Big Black Cadillac",
+    "date": "2027-08-21",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-deltas-the-go-katz-big-black-cadillac/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTIvMTYvNDkvNjAyL1JhY2tNdWx0aXBhcnQyMDI2MTIwMy02OS14OHdwbjAuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£15",
+    "time": "17:30",
+    "end": "21:00",
+    "description": "The Deltas London rockabilly blues legends since 1980. Famed for there wild live show. There legendary 1981 album , boogie disease got the ball rolling with other albums since."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "96 Bitter Beings feat Deron Miller (CKY)",
     "date": "2027-09-17",
@@ -5025,6 +5055,17 @@
     "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=99801",
     "image": "https://system.spektrix.com/themaddermarkettheatre/files/885550b0-7ee4-4a16-afe9-c2de879121a0.jpg",
     "price": ""
+  },
+  {
+    "venue": "Epic",
+    "event_name": "The Gorillaz Experience",
+    "date": "2027-09-24",
+    "url": "https://epic-tv.com/events/event/the-gorillaz-experience",
+    "image": "",
+    "price": "",
+    "time": "19:00",
+    "age": "14+",
+    "description": "An immersive live tribute experience to one of the most innovative bands of all time."
   },
   {
     "venue": "Epic",
@@ -5064,6 +5105,19 @@
   },
   {
     "venue": "Waterfront",
+    "event_name": "Antarctic Monkeys",
+    "date": "2027-10-22",
+    "url": "https://www.ueaticketbookings.co.uk/event/antarctic-monkeys/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Antarctic-Monkeys-1080-x-1080-Norwich1-500x500.jpg.webp",
+    "price": "£22.20",
+    "time": "18:30",
+    "doors": "18:30",
+    "end": "22:00",
+    "age": "14+",
+    "description": "Formed in March 2006 from a jamming session, the Antarctic Monkeys became a phenomenon in their own right, travelling the UK and Europe with numerous tours."
+  },
+  {
+    "venue": "Waterfront",
     "event_name": "The Ruts",
     "date": "2027-10-29",
     "url": "https://www.ueaticketbookings.co.uk/event/the-ruts/",
@@ -5074,6 +5128,18 @@
     "end": "22:00",
     "age": "14+",
     "description": "In 1977, The Ruts emerged from London with a sound unlike anybody else around them – the raw urgency of punk colliding with reggae, dub and rock, driven by formidable musicianship and a fierce sense of purpose."
+  },
+  {
+    "venue": "Epic",
+    "event_name": "Newton Faulkner - 20th Anniversary Tour",
+    "date": "2027-11-02",
+    "url": "https://epic-tv.com/events/event/newton-faulkner-20th-anniversary-tour",
+    "image": "",
+    "price": "",
+    "time": "19:00",
+    "doors": "19:00",
+    "age": "14+",
+    "description": "NEWTON FAULKNER'S 20 YEAR ANNIVERSARY TOUR OF 'HAND BUILT BY ROBOTS'"
   },
   {
     "venue": "LCR",

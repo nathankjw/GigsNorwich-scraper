@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 06:09",
+ "updated": "2026-12-04 14:19",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-11-25",
@@ -30,7 +30,7 @@
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=130001": {
-   "checked": "2026-11-25",
+   "checked": "2026-12-04",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801": {
@@ -39,6 +39,10 @@
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401": {
    "checked": "2026-11-30",
+   "v": 2
+  },
+  "https://booking.maddermarket.co.uk/EventAvailability?EventId=132801": {
+   "checked": "2026-12-04",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=99801": {
@@ -80,16 +84,6 @@
    "doors": "19:00",
    "age": "All ages",
    "description": "An intimate evening of songs, stories and silliness in the company of Nik Kershaw."
-  },
-  "https://epic-tv.com/events/event/artful-dodger": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "age": "16+",
-   "description": "+ Support from Peche Artful Dodger is established as the most commercially successful UK Garage act to have emerged fromthe scene to date.",
-   "support": [
-    "Peche"
-   ]
   },
   "https://epic-tv.com/events/event/aswad": {
    "checked": "2026-12-03",
@@ -157,6 +151,14 @@
    "time": "18:00",
    "age": "14+",
    "description": "DUE TO HUGE DEMAND! The Emo Festival is coming BACK to Norwich! The greatest tribute night to the music that was never just a phase…"
+  },
+  "https://epic-tv.com/events/event/fleetwood-bac-50th-anniversary-of-rumours": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "age": "14+",
+   "description": "Fleetwood Bac, the UK's Nr 1 Fleetwood Mac Tribute, return to Epic Studios to perform the iconic Album 'RUMOURS' on it's 50th Anniversary plus All The Hits!"
   },
   "https://epic-tv.com/events/event/g2-definitive-genesis": {
    "checked": "2026-11-28",
@@ -248,6 +250,14 @@
    "time": "19:30",
    "age": "All ages",
    "description": "The Ultimate Festive Live Band Sing-Along MASSAOKE CHRISTMAS returns to Epic Studios and it’s guaranteed to be Christmassiest thing you'll do this year."
+  },
+  "https://epic-tv.com/events/event/newton-faulkner-20th-anniversary-tour": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "age": "14+",
+   "description": "NEWTON FAULKNER'S 20 YEAR ANNIVERSARY TOUR OF 'HAND BUILT BY ROBOTS'"
   },
   "https://epic-tv.com/events/event/nsf-2027-dino-duel": {
    "checked": "2026-11-26",
@@ -381,6 +391,13 @@
    "age": "14+",
    "description": "Doors 7pm The Eminem Experience in Norwich - an explosive live tribute to one of hip-hop’s most iconic artists!"
   },
+  "https://epic-tv.com/events/event/the-gorillaz-experience": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:00",
+   "age": "14+",
+   "description": "An immersive live tribute experience to one of the most innovative bands of all time."
+  },
   "https://epic-tv.com/events/event/the-makings-of-a-murderer-fatal-mistake": {
    "checked": "2026-11-25",
    "v": 2,
@@ -416,14 +433,6 @@
    "time": "19:30",
    "doors": "19:30",
    "description": "The Unthanks In Winter This is a ‘Norwich Arts Centre presents’ event at EPIC Studios, 112-114 Magdalen St, Norwich NR3 1JD Doors: 19:30 Start time: 20:00 Described as ‘the gold standard’ of all winter records alongside Frost and Fire by The Watersons in a five star review from…"
-  },
-  "https://epic-tv.com/events/event/the-wildhearts": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "age": "All ages",
-   "description": "Plus Support Doors 7:30pm For three decades, The Wildhearts have remained at the forefront of the UK rock scene; through incendiary, festival-topping live shows and fast-lane frolics, they have cemented their reputation as one of the finest, most prolific, most notorious…"
   },
   "https://epic-tv.com/events/event/thomas-green": {
    "checked": "2026-11-25",
@@ -467,6 +476,13 @@
    "time": "12:00",
    "end": "20:30",
    "description": "Pat Sharp's Fun House Xmas Special 🎄🔥 Indoors & Heated - We have a top of the range heading system and the Hangar roof will be brought over."
+  },
+  "https://norwichartscentre.co.uk/event/acid-mothers-temple/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "20:00",
+   "doors": "19:30",
+   "description": "Formed in 1995 by Makoto Kawabata at the same time as the Acid Mothers Temple Soul Collective. The group released its debut album in 1997 on PSF Records (Japan), and it was selected as one of the year’s best albums in the The Wire magazine (UK)."
   },
   "https://norwichartscentre.co.uk/event/beans-on-toast/": {
    "checked": "2026-11-25",
@@ -797,19 +813,6 @@
    "doors": "19:30",
    "description": "Tara Clerkin Trio are Pat Benjamin, Sunny Joe Paradisos and Tara Clerkin, three musicians involved in a number of cult Bristol bands over the years before confidently settling down in triangle formation."
   },
-  "https://norwichartscentre.co.uk/event/the-allergies-live/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:00",
-   "end": "21:00",
-   "description": "The duo of DJ Moneyshot and Rackabeat have been delighting dance-floors and lighting up the airwaves since forming The Allergies and releasing their debut album in 2016.",
-   "support": [
-    "LFay",
-    "Chrome",
-    "Illinspired"
-   ]
-  },
   "https://norwichartscentre.co.uk/event/the-anna-mudeka-band/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -950,7 +953,7 @@
    ]
   },
   "https://ra.co/events/2573368": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1012,6 +1015,13 @@
    "time": "19:30",
    "end": "23:00",
    "description": "flashbang: a play by james lewis Thursday, February 25, 2027 7:30 PM 11:00 PM Google Calendar ICS"
+  },
+  "https://www.deadwaxnorwich.pub/whats-on/imprint-by-hazy-magazine-a-celebration-of-physical-media-local-artists": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
+   "description": "imprint by hazy magazine: a celebration of physical media & local artists Friday, January 15, 2027 7:00 PM 11:00 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/m7gwtclwcndfadx4d25ymbzesgbllb": {
    "checked": "2026-11-25",
@@ -1192,7 +1202,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1253,6 +1263,14 @@
    "end": "03:00",
    "age": "18+",
    "description": "Captain Wallop presents Wallopverse When Here, Party Good! Captain Wallop Arty Lily Ann Bring ID"
+  },
+  "https://www.fatsoma.com/e/sp4uc0ga/erol-alkan-all-night-long-to-the-rhythm": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "23:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "A party that we have to do each and every year - Erol Alkan all night long. If you haven't been to one of our To The Rhythm parties with Erol Alkan, then bag your ticket now, if you have been - we will see you on the dance floor!"
   },
   "https://www.fatsoma.com/e/vzrmy3ag/basement-after-hours-end-of-year-party-house-music": {
    "checked": "2026-11-30",
@@ -1322,7 +1340,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/NIRVANHER+with+HELL+IS+IN+CHAINS": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-04",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers": {
@@ -1354,15 +1372,11 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Southbound": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-04",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
    "checked": "2026-11-25",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band": {
-   "checked": "2026-12-03",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders": {
@@ -1437,12 +1451,12 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ticketsource.com/null/t-mjzvrmr": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1459,11 +1473,6 @@
    "time": "20:00",
    "end": "22:00",
    "description": "Norwich’s hottest student band is back for another Christmas special! After four years of solo gigs at Voodoo Daddy’s, including a winter gi"
-  },
-  "https://www.ueasu.org/events/7001/36072/": {
-   "checked": "2026-12-02",
-   "v": 2,
-   "description": "Get ready for a loud night with our co-headliners OI NAH and WRENCH with support from Delay the Drowning !"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
    "checked": "2026-11-26",
@@ -1507,6 +1516,15 @@
     "Battle Beast",
     "Wizardthrone"
    ]
+  },
+  "https://www.ueaticketbookings.co.uk/event/antarctic-monkeys/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "18:30",
+   "doors": "18:30",
+   "end": "22:00",
+   "age": "14+",
+   "description": "Formed in March 2006 from a jamming session, the Antarctic Monkeys became a phenomenon in their own right, travelling the UK and Europe with numerous tours."
   },
   "https://www.ueaticketbookings.co.uk/event/as-everything-unfolds/": {
    "checked": "2026-11-25",
@@ -1946,6 +1964,15 @@
     "Amy Eftekhari"
    ]
   },
+  "https://www.ueaticketbookings.co.uk/event/livewire-the-ac-dc-show/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "22:30",
+   "age": "14+",
+   "description": "AC/DC, arguably the greatest rock band of all time, are brought to life by Live/Wire with the true passion you would expect from professional musicians who share your love of this legendary live act."
+  },
   "https://www.ueaticketbookings.co.uk/event/macbusted/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -2017,6 +2044,14 @@
    "age": "14+",
    "description": "These guys (and girl) are one of the hardest working tributes on the planet, touring the UK, Europe, Brazil and Canada including Lakeside Park for Neil Peart’s family and Massey Hall, Toronto for RUSHfest Canada."
   },
+  "https://www.ueaticketbookings.co.uk/event/new-years-eve/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "21:30",
+   "doors": "21:30",
+   "age": "18+",
+   "description": "🎉🎉We’re seeing the New Year in with a BANG as the Waterfront opens it’s doors to the Fine City on New Year’s Eve!🎉🎉"
+  },
   "https://www.ueaticketbookings.co.uk/event/nic-cage-against-the-machine/": {
    "checked": "2026-11-25",
    "v": 2,
@@ -2052,6 +2087,15 @@
    "end": "22:00",
    "age": "14+",
    "description": "The world’s first and best Fontaines D.C. tribute Nontaines D.C. Return to the fine city for the most faithful recreation of a full headline set from the Irish Post-Punk heroes."
+  },
+  "https://www.ueaticketbookings.co.uk/event/norwich-craft-beer-festival-2027/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "12:30",
+   "doors": "12:30",
+   "end": "18:00",
+   "age": "18+",
+   "description": "Norwich Craft Beer Festival returns in May 2027 for its third edition at The Waterfront, Norwich!"
   },
   "https://www.ueaticketbookings.co.uk/event/nouvelle-vague/": {
    "checked": "2026-11-25",
@@ -2096,6 +2140,15 @@
    "end": "23:00",
    "age": "14+",
    "description": "PleasureInc. are back with Party of the Year 3. Live music, DJs and a fat sack full of Xmas delights."
+  },
+  "https://www.ueaticketbookings.co.uk/event/pretty-boy-floyd/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Not too long ago, when rock was about having a good time, letting your hair down and creating chaos and anarchy, four guys got together in Hollywood and formed a band."
   },
   "https://www.ueaticketbookings.co.uk/event/professor-green/": {
    "checked": "2026-11-25",
@@ -2267,15 +2320,6 @@
    "end": "23:00",
    "age": "14+",
    "description": "NORWICH! Due to popular demand The 9075 – The World’s First Tribute To The 1975 is heading back to the fine city for an extra special ‘Fan Voted Setlist’ show on Friday 18 th December with very special guests TBA."
-  },
-  "https://www.ueaticketbookings.co.uk/event/the-alehouse-sessions/": {
-   "checked": "2026-11-25",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "end": "23:00",
-   "age": "14+",
-   "description": "ACCESSIBILITY AREA FULL – please contact boxoffice@uea.ac.uk with any further queries."
   },
   "https://www.ueaticketbookings.co.uk/event/the-blockheads/": {
    "checked": "2026-11-25",
@@ -2665,6 +2709,13 @@
    "end": "21:00",
    "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
   },
+  "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:00",
+   "end": "22:00",
+   "description": "Lazy Ghost started in the least surf-rock place imaginable: the snowy mountains of Whistler, Canada. What began as a bunch of mates playing sweaty shows in ski-town bars slowly turned into something much bigger."
+  },
   "https://www.voodoodaddysshowroom.co.uk/event/mama-oh-no/": {
    "checked": "2026-11-27",
    "v": 2,
@@ -2700,13 +2751,6 @@
    "end": "22:00",
    "description": "From heavy, Muse-inspired electronic sounds, to emotionally-charged rock epics, to a brand new, genre-defying montage of vibrations, Myopia’s music has evolved quickly and constantly over the years as the band now bring a certain style of music making, and obsessive passion that…"
   },
-  "https://www.voodoodaddysshowroom.co.uk/event/ormella/": {
-   "checked": "2026-11-27",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "description": "Ormella heads out on her debut UK tour. The London songwriter makes ethereal indie folk that runs darker than it first lets on: close, narrative songs carried by a deeply emotive voice."
-  },
   "https://www.voodoodaddysshowroom.co.uk/event/pentire-2/": {
    "checked": "2026-11-27",
    "v": 2,
@@ -2735,6 +2779,13 @@
    "end": "22:30",
    "description": "PILOT THE DUNE Formed in 2020 and hailing from the city of Norwich comes the explosive stoner rock quartet PILOT THE DUNE."
   },
+  "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "19:00",
+   "end": "22:00",
+   "description": "Born in Fremantle and raised on loud guitars, high-energy shows and close mateship, Ra Ra Viper have built a reputation as an electrifying live act in Australia’s music scene."
+  },
   "https://www.voodoodaddysshowroom.co.uk/event/rowena-wise/": {
    "checked": "2026-11-27",
    "v": 2,
@@ -2755,6 +2806,13 @@
    "time": "19:00",
    "end": "22:00",
    "description": "The Boom Cabaret lands in Norwich this December with a sensational Drag & Burlesque show guaranteed to blow your mind! This international boutique production stars elite cabaret talent from across the UK and Europe."
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/the-deltas-the-go-katz-big-black-cadillac/": {
+   "checked": "2026-12-04",
+   "v": 2,
+   "time": "17:30",
+   "end": "21:00",
+   "description": "The Deltas London rockabilly blues legends since 1980. Famed for there wild live show. There legendary 1981 album , boogie disease got the ball rolling with other albums since."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-faith-estate-ziggarettes-the-speed-of-honey-her-oscillations/": {
    "checked": "2026-11-27",
