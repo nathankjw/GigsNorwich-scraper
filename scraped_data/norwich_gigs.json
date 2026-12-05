@@ -248,160 +248,6 @@
     "price": "Free"
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Ormella",
-    "date": "2026-12-03",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/ormella/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzgvMTcvMTEvNS81Ny83MDEvUmFja011bHRpcGFydDIwMjYwODE3LTUzLTFnNXluNHUucG5nIl1d?ar=16:9&fit=crop",
-    "price": ""
-  },
-  {
-    "venue": "Space",
-    "event_name": "Christmas With UEA Grooves",
-    "date": "2026-12-04",
-    "url": "https://www.tickettailor.com/events/ueagrooves/2538371",
-    "image": "",
-    "price": "£6",
-    "time": "20:00",
-    "end": "22:00",
-    "description": "Norwich’s hottest student band is back for another Christmas special! After four years of solo gigs at Voodoo Daddy’s, including a winter gi"
-  },
-  {
-    "venue": "Space",
-    "event_name": "Nightjar + Head Sauna",
-    "date": "2026-12-04",
-    "url": "https://www.tickettailor.com/events/kestrelheights/2518102?ref=sb_linkedin",
-    "image": "",
-    "price": "£6-£11",
-    "time": "22:00",
-    "end": "15:00",
-    "description": "Head Sauna and Nightjar select some of their favorite acts from the year for the December partyincluding: Comb (live) - Man of music, cultur"
-  },
-  {
-    "venue": "Gonzos",
-    "event_name": "Turner & Connie",
-    "date": "2026-12-04",
-    "url": "https://www.fatsoma.com/e/9f8w3u2r/turner-connie",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE1LzE2LzU3LzM3LzgwNy9SYWNrTXVsdGlwYXJ0MjAyNjExMTUtNTctMXMwb2k4aS5wbmciXV0",
-    "price": "£5",
-    "time": "23:00",
-    "end": "03:00",
-    "age": "18+",
-    "description": "A festive love-in, think posh and becks behind the decks, two local legends running things in the booth, the missing piece of the puzzle - Turner and Connie playing all night long!"
-  },
-  {
-    "venue": "Holloway",
-    "event_name": "Citizen Smith + Stones Throw",
-    "date": "2026-12-04",
-    "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1788183878204-IMG_3202.jpeg?alt=media&token=ae2c1570-f5ff-478e-a9fc-6adf422544f1",
-    "price": ""
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "Beans on Toast",
-    "date": "2026-12-04",
-    "url": "https://norwichartscentre.co.uk/event/beans-on-toast/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/07/Screenshot-2026-06-30-at-09.35.29-6a437fd7e8779-800x450-c-default.png",
-    "price": "£20-£23",
-    "time": "20:00",
-    "doors": "19:00",
-    "description": "Celebrated folk troubadour Beans on Toast heads out on his annual winter tour.",
-    "support": [
-      "Gecko"
-    ]
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Dr. Feelgood",
-    "date": "2026-12-04",
-    "url": "https://www.ueaticketbookings.co.uk/event/dr-feelgood/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Dr-Feelgood_Square-500x500.png.webp",
-    "price": "£28.86",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "14+",
-    "description": "We are thrilled to welcome British Rhythm ‘n’ Blues legends Dr. Feelgood along with very special guests Eddie & The Hot Rods.",
-    "support": [
-      "Eddie",
-      "The Hot Rods"
-    ]
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "MacBusted",
-    "date": "2026-12-04",
-    "url": "https://www.ueaticketbookings.co.uk/event/macbusted/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/02/MacBusted-Norwich-1080x1080-1-500x500.jpg.webp",
-    "price": "",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:00",
-    "age": "14+",
-    "description": "Experience the ultimate pop-rock tribute with MacBusted, the one-of-a-kind 5-piece tribute to UK bands McFly and Busted."
-  },
-  {
-    "venue": "LCR",
-    "event_name": "The Hunna",
-    "date": "2026-12-04",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-hunna/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/31862-500x500.jpg.webp",
-    "price": "£33.60",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "After over a decade of music and touring, The Hunna announce their final tour. 2026 will be the final chance to see the band in action and the band themselves are extremely excited to share one last big party with their ever dedicated fan base.",
-    "support": [
-      "morningstar",
-      "Sick Joy"
-    ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Myopia + A Different Kitchen & Crying In Colour",
-    "date": "2026-12-04",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/myopia-a-different-kitchen-crying-in-colour/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzgvMTkvMTAvMTEvMjAvMjE4L1JhY2tNdWx0aXBhcnQyMDI2MDgxOS01OS0xZGJiYWF3LmpwZyJdXQ?ar=16:9&fit=crop",
-    "price": "£6",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "From heavy, Muse-inspired electronic sounds, to emotionally-charged rock epics, to a brand new, genre-defying montage of vibrations, Myopia’s music has evolved quickly and constantly over the years as the band now bring a certain style of music making, and obsessive passion that…"
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Nirvanher With Hell is in Chains",
-    "date": "2026-12-04",
-    "url": "https://www.norfolkgigguide.com/band-details/NIRVANHER+with+HELL+IS+IN+CHAINS",
-    "image": "",
-    "price": "£16.50"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Alcomin",
-    "date": "2026-12-04",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "Jax & Co",
-    "date": "2026-12-04",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Walnut Tree Shades",
-    "event_name": "The He Hews",
-    "date": "2026-12-04",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Space",
     "event_name": "Lease on Life Chirstmas Show",
     "date": "2026-12-05",
@@ -484,9 +330,9 @@
     "url": "https://www.ueaticketbookings.co.uk/event/the-entitled-sons/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/The-Entitled-Sons-SQ-NORWICH-supports-500x500.png.webp",
     "price": "£17.60",
-    "time": "18:30",
-    "doors": "18:30",
-    "end": "22:00",
+    "time": "19:00",
+    "doors": "19:00",
+    "end": "22:30",
     "age": "14+",
     "description": "The Entitled Sons are one of the UK’s most exciting emerging rock bands.",
     "support": [
@@ -977,6 +823,7 @@
     "price": "£21-£24",
     "time": "20:00",
     "doors": "19:30",
+    "end": "21:00",
     "description": "This event is part of ZWA, a series of music & spoken word events taking place across three days and two Norwich venues."
   },
   {
@@ -1186,7 +1033,10 @@
     "price": "£26-£29.50",
     "time": "20:00",
     "doors": "19:30",
-    "description": "Laura Misch is a London-born saxophonist, singer-songwriter, producer, and field recordist known for her immersive electro-acoustic soundscapes that bridge ambient electronic music, jazz, and field recordings."
+    "description": "Laura Misch is a London-born saxophonist, singer-songwriter, producer, and field recordist known for her immersive electro-acoustic soundscapes that bridge ambient electronic music, jazz, and field recordings.",
+    "support": [
+      "Mara Simpson"
+    ]
   },
   {
     "venue": "Brickmakers",
@@ -1344,7 +1194,11 @@
     "doors": "19:00",
     "end": "23:00",
     "age": "14+",
-    "description": "NORWICH! Due to popular demand The 9075 – The World’s First Tribute To The 1975 is heading back to the fine city for an extra special ‘Fan Voted Setlist’ show on Friday 18 th December with very special guests TBA."
+    "description": "NORWICH! Due to popular demand The 9075 – The World’s First Tribute To The 1975 is heading back to the fine city for an extra special ‘Fan Voted Setlist’ show on Friday 18 th December with very special guests TBA.",
+    "support": [
+      "AFTERDRIVE",
+      "The Portland"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -1846,7 +1700,7 @@
     "url": "https://norwichartscentre.co.uk/event/we-are-closed-friday-3-april/",
     "image": "https://norwichartscentre.co.uk/wp-content/uploads/2022/06/We-are-closed-2022-62a8665c70827-800x450-c-default.jpg",
     "price": "",
-    "time": "13:01",
+    "time": "15:10",
     "end": "01:00",
     "description": "Other than opening 7.30pm – 1am for Channel One Sound System on Thursday 31 December, Norwich Arts Centre will be closed between 23 December and 4 January for the Christmas/New Year break."
   },
@@ -1916,7 +1770,10 @@
     "price": "£15-£17.50",
     "time": "20:00",
     "doors": "19:30",
-    "description": "The Pink Stones are an Athens, Georgia band led by singer-songwriter and guitarist Hunter Pinkston. Their sound sits somewhere between cosmic country, Southern rock, Americana, folk, soul and psychedelic rock."
+    "description": "The Pink Stones are an Athens, Georgia band led by singer-songwriter and guitarist Hunter Pinkston. Their sound sits somewhere between cosmic country, Southern rock, Americana, folk, soul and psychedelic rock.",
+    "support": [
+      "Jaded Teeth"
+    ]
   },
   {
     "venue": "Brickmakers",
@@ -2123,7 +1980,8 @@
     "doors": "19:30",
     "description": "A four-piece post-punk band, The New Cut combine the energy of classic groups like The Fall, Wire, and The Monochrome Set with modern themes and contexts.",
     "support": [
-      "Morton Betts"
+      "Morton Betts",
+      "The Danphes"
     ]
   },
   {
@@ -2553,7 +2411,10 @@
     "doors": "19:00",
     "end": "22:30",
     "age": "14+",
-    "description": "Jonah Matranga, the enigmatic singer and creative force of nature from Far, onelinedrawing, New End Original, Gratitude, Camorra, I Is Another, and more (who has also been featured on tracks by Deftones, Thursday, Fort Minor and more), is coming to the UK with a full band for…"
+    "description": "Jonah Matranga, the enigmatic singer and creative force of nature from Far, onelinedrawing, New End Original, Gratitude, Camorra, I Is Another, and more (who has also been featured on tracks by Deftones, Thursday, Fort Minor and more), is coming to the UK with a full band for…",
+    "support": [
+      "Atlas : Empire"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -3104,7 +2965,10 @@
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
-    "description": "FLORENCE BLACK [Planet Rock, Best New Band 2022] are a powerhouse Welsh rock trio—Tristan Thomas (vocals/guitar), Jordan Evans (bass), and Perry Davies (drums)—hailing from Merthyr Tydfil, South Wales."
+    "description": "FLORENCE BLACK [Planet Rock, Best New Band 2022] are a powerhouse Welsh rock trio—Tristan Thomas (vocals/guitar), Jordan Evans (bass), and Perry Davies (drums)—hailing from Merthyr Tydfil, South Wales.",
+    "support": [
+      "Mason Hill"
+    ]
   },
   {
     "venue": "Dead Wax",
@@ -3944,7 +3808,10 @@
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
-    "description": "DINOSAUR PILE-UP ANNOUNCE MARCH 2027 UK HEADLINE TOUR FOLLOWING A SOLD-OUT YEAR OF INTERNATIONAL RUNS AND MASSIVE FESTIVAL SLOTS, THE BRITISH GRUNGE-ROCK TRIO RETURN FOR THEIR BIGGEST UK HEADLINE DATES YET"
+    "description": "DINOSAUR PILE-UP ANNOUNCE MARCH 2027 UK HEADLINE TOUR FOLLOWING A SOLD-OUT YEAR OF INTERNATIONAL RUNS AND MASSIVE FESTIVAL SLOTS, THE BRITISH GRUNGE-ROCK TRIO RETURN FOR THEIR BIGGEST UK HEADLINE DATES YET",
+    "support": [
+      "LOWLIVES"
+    ]
   },
   {
     "venue": "Brickmakers",
@@ -5025,6 +4892,19 @@
     "description": "TRB’s Top 5 début “2-4-6-8 Motorway” became one of the era’s landmark singles and was followed by their “Rising Free” EP featuring Robinson’s LGBT anthem “Sing If You’re Glad To Be Gay”."
   },
   {
+    "venue": "Waterfront",
+    "event_name": "Rock N Roll Circus – Rag ‘N’ Bone Man",
+    "date": "2027-08-19",
+    "url": "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-rag-n-boneman/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Copy-of-RBMAN_TOUR_1080x1080-500x500.png.webp",
+    "price": "£30.25–£108.90",
+    "time": "16:00",
+    "doors": "14:00",
+    "end": "23:00",
+    "age": "All ages",
+    "description": "+ Lottery Winners + Alex Spencer + Modern Oli + Grace Friel + Cillian Brennan + Lydia Cass"
+  },
+  {
     "venue": "Voodoos",
     "event_name": "The Deltas + The Go Katz & Big Black Cadillac",
     "date": "2027-08-21",
@@ -5055,17 +4935,6 @@
     "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=99801",
     "image": "https://system.spektrix.com/themaddermarkettheatre/files/885550b0-7ee4-4a16-afe9-c2de879121a0.jpg",
     "price": ""
-  },
-  {
-    "venue": "Epic",
-    "event_name": "The Gorillaz Experience",
-    "date": "2027-09-24",
-    "url": "https://epic-tv.com/events/event/the-gorillaz-experience",
-    "image": "",
-    "price": "",
-    "time": "19:00",
-    "age": "14+",
-    "description": "An immersive live tribute experience to one of the most innovative bands of all time."
   },
   {
     "venue": "Epic",
@@ -5161,6 +5030,7 @@
     "url": "https://www.ueaticketbookings.co.uk/event/peter-hook-the-light/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Peter-Hook-Light-2027-Norwich_1x1_Grey-500x500.png.webp",
     "price": "£53.44",
+    "time": "18:30",
     "doors": "18:30",
     "end": "22:00",
     "age": "14+",
