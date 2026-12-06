@@ -33,18 +33,18 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "FREE monthly wax #12: Rad pitt + with teeth + blu raspberry and the gosh darnits",
-    "date": "2026-05-12",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/free-monthly-was-12-rad-pitt-with-teeth-blu-raspberry-and-the-gosh-darnits",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796059751935-QQW3NX5SNSW8084OQC4H/FREE+WAX+rad+pitt+with+teeth+blu+rasp.jpg",
-    "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "martin martin (dj)",
     "date": "2026-05-12",
     "url": "https://www.deadwaxnorwich.pub/whats-on/martin-martin-dj",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793641691258-EB07T5RUEPM2XASRTGM4/Martin+Promo+001+%282%29.jpg",
+    "price": "Free"
+  },
+  {
+    "venue": "Dead Wax",
+    "event_name": "FREE monthly wax #12: Rad pitt + with teeth + blu raspberry and the gosh darnits",
+    "date": "2026-05-12",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/free-monthly-was-12-rad-pitt-with-teeth-blu-raspberry-and-the-gosh-darnits",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796059751935-QQW3NX5SNSW8084OQC4H/FREE+WAX+rad+pitt+with+teeth+blu+rasp.jpg",
     "price": "Free"
   },
   {
@@ -89,27 +89,11 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "Qwälen + A Horse Called War + Shelf Life",
-    "date": "2026-10-28",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/qwlen-a-horse-called-war-shelf-life",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791229558112-S2D4H023NQRW9XT530ZT/Qwalen_a3edit.jpg",
-    "price": ""
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "papa hud’s seventies smashers",
     "date": "2026-10-29",
     "url": "https://www.deadwaxnorwich.pub/whats-on/kv8j00viqh3q6ghmdtsx97rdsosbmu",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791229794909-V4QV252HIMTHK1J4NII5/papahuds_seventiessmashersOCT+%281%29.jpg",
     "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
-    "event_name": "Lust for Life Productions: San Vito Ryder + Fabergé Falls + Toast",
-    "date": "2026-10-29",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/dz968yppp4baifx5vzhu0ox775cqo8",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1786994561682-6PIMZ3ZPM46YYR8JUKB6/Screenshot+2026-08-17+at+20.16.44.png",
-    "price": ""
   },
   {
     "venue": "Dead Wax",
@@ -248,64 +232,12 @@
     "price": "Free"
   },
   {
-    "venue": "Space",
-    "event_name": "Lease on Life Chirstmas Show",
-    "date": "2026-12-05",
-    "url": "https://www.eventbrite.co.uk/e/lease-on-life-christmas-show-support-from-read-the-room-tickets-2004653937892?utm_experiment=test_share_listing&aff=ebdsshios",
-    "image": "",
-    "price": "£6.13",
-    "time": "19:30",
-    "end": "22:00",
-    "age": "18+",
-    "description": "This is not going to be a silent night when the chaos of Christmas meets Lease On Life! Join us for a special night of fun!"
-  },
-  {
-    "venue": "Space",
-    "event_name": "Phreq",
-    "date": "2026-12-05",
-    "url": "https://ra.co/events/2573368",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Gonzos",
-    "event_name": "T>I: The Residency - Clipz",
-    "date": "2026-12-05",
-    "url": "https://www.fatsoma.com/e/8l08hndq/t-i-the-residency-clipz",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE4LzE0LzIzLzI1LzIxMC9SYWNrTXVsdGlwYXJ0MjAyNjExMTgtNjMtMWVvbzc0LnBuZyJdXQ",
-    "price": "£7-£12",
-    "time": "23:00",
-    "end": "03:00",
-    "age": "18+",
-    "description": "The final chapter in what has been an immense run of parties this year with local hero T>I!! You know we had to go big for this one and here we go as we invite one of the biggest DJs in the scene to join us - CLIPZ!",
-    "support": [
-      "Limited",
-      "ASH C",
-      "Avire"
-    ]
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "The Electric Swing Circus",
-    "date": "2026-12-05",
-    "url": "https://norwichartscentre.co.uk/event/the-electric-swing-circus/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/02/ESC1-MAIN-cropped-1-698debe1eae0f-800x450-c-default.jpg",
-    "price": "£17-£19.50",
-    "time": "20:00",
-    "doors": "19:00",
-    "description": "The Electric Swing Circus is a live 6-piece fusion of saucy 20’s swing and stomping electro beats."
-  },
-  {
     "venue": "Waterfront",
     "event_name": "Propaganda",
     "date": "2026-12-05",
     "url": "https://www.ueaticketbookings.co.uk/event/propaganda-2/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Lauras-WF-LCR-IG-Template-40-500x500.png.webp",
-    "price": "£6.60",
-    "time": "23:00",
-    "doors": "23:00",
-    "age": "18+",
-    "description": "we’re throwing a massive indie rave with only the hardest sleaze club bangers from justice, charli xcx, wolf alice, gossip, crystal castles and many more."
+    "price": "£6.60"
   },
   {
     "venue": "Waterfront",
@@ -313,15 +245,7 @@
     "date": "2026-12-05",
     "url": "https://www.ueaticketbookings.co.uk/event/the-bon-jovi-experience-motley-crue-tribute-motley-crude/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2025/12/BONJOVIMOTLEYsquare-500x500.png.webp",
-    "price": "£24.98",
-    "time": "18:00",
-    "doors": "18:00",
-    "end": "22:00",
-    "age": "14+",
-    "description": "The Bon Jovi Experience are the world’s first and finest tribute to the great Bon Jovi and are the world’s ONLY tribute to have been requested by and to have performed live on stage with Jon Bon Jovi himself they are also the only tribute to have been featured on the official…",
-    "support": [
-      "on a 1 hour set in support"
-    ]
+    "price": "£24.98"
   },
   {
     "venue": "Waterfront",
@@ -329,16 +253,7 @@
     "date": "2026-12-05",
     "url": "https://www.ueaticketbookings.co.uk/event/the-entitled-sons/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/The-Entitled-Sons-SQ-NORWICH-supports-500x500.png.webp",
-    "price": "£17.60",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "14+",
-    "description": "The Entitled Sons are one of the UK’s most exciting emerging rock bands.",
-    "support": [
-      "The Heretics",
-      "Grace Calver"
-    ]
+    "price": "£17.60"
   },
   {
     "venue": "LCR",
@@ -346,69 +261,7 @@
     "date": "2026-12-05",
     "url": "https://www.ueaticketbookings.co.uk/event/ash/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/ASH-SQ-SUPPORT.png.webp",
-    "price": "£33",
-    "time": "18:30",
-    "doors": "18:30",
-    "end": "22:00",
-    "age": "14+",
-    "description": "ASH announce 30th anniversary edition of seminal debut album 1977 alongside extensive UK and international tour dates.",
-    "support": [
-      "Dead Raze"
-    ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Dad Manners",
-    "date": "2026-12-05",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/dad-manners/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzMvMjIvMTEvMjMvNTEvMzIvUmFja011bHRpcGFydDIwMjYwMzIyLTU3LWszeXd2bC5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£15",
-    "time": "20:00",
-    "end": "22:30",
-    "description": "Dad Manners is a tribute to one of the biggest 2Tone bands to come out of the early 1980’s, Bad Manners, which had a number of hits such as \"Nee Nee Na Na Na Na Nu Nu\", \"My Girl Lollipop\", \"Lip Up Fatty\", \"Can Can\", \"Special Brew\", \"Walking in the Sunshine\" and \"That'll Do…"
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Henry Cluney's XSLF + The Punktures + Beef & Onion",
-    "date": "2026-12-05",
-    "url": "https://www.norfolkgigguide.com/band-details/Henry+Cluney%27s+XSLF+%2B+The+Punktures+%2B+Beef+%26+Onion",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Dirty Havana",
-    "date": "2026-12-05",
-    "url": "https://www.norfolkgigguide.com/band-details/Dirty+Havana",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Hangar",
-    "event_name": "Norwich: Pat Sharp's Fun House Xmas Special - Indoors & Heated | 5th Dec",
-    "date": "2026-12-05",
-    "url": "https://fixr.co/event/norwich-mj-cole-daylight-disco-end-of-summer-day-p-tickets-108678374",
-    "image": "https://fixr-cdn.fixr.co/images/event/2026-10/2d386dbbe26d4a6785871274693d086e.jpeg",
-    "price": "£10",
-    "time": "12:00",
-    "end": "20:30",
-    "description": "Pat Sharp's Fun House Xmas Special 🎄🔥 Indoors & Heated - We have a top of the range heading system and the Hangar roof will be brought over."
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "A Joint Effort",
-    "date": "2026-12-05",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "Replicate Against the Machine + Lara Price",
-    "date": "2026-12-05",
-    "url": "",
-    "image": "",
-    "price": ""
+    "price": "£33"
   },
   {
     "venue": "Waterfront",
@@ -626,7 +479,7 @@
   },
   {
     "venue": "Space",
-    "event_name": "Eliza Delph",
+    "event_name": "Eliza Delf and The Wilderness",
     "date": "2026-12-11",
     "url": "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w",
     "image": "",
@@ -4914,6 +4767,18 @@
     "time": "17:30",
     "end": "21:00",
     "description": "The Deltas London rockabilly blues legends since 1980. Famed for there wild live show. There legendary 1981 album , boogie disease got the ball rolling with other albums since."
+  },
+  {
+    "venue": "Epic",
+    "event_name": "Dave Pearce 90's Dance Anthems",
+    "date": "2027-09-10",
+    "url": "https://epic-tv.com/events/event/dave-pearce-90s-dance-anthems",
+    "image": "",
+    "price": "",
+    "time": "20:00",
+    "end": "00:00",
+    "age": "18+",
+    "description": "Dave Pearce is back for another night of 90s dance and trance anthems!"
   },
   {
     "venue": "Waterfront",

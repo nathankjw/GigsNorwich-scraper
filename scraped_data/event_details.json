@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 15:12",
+ "updated": "2026-12-06 15:11",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
    "checked": "2026-12-05",
@@ -30,7 +30,7 @@
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=130001": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-06",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801": {
@@ -123,6 +123,14 @@
    "time": "14:00",
    "age": "18+",
    "description": "Join us in May as we bring most iconic clubbing brand that has influenced dance culture"
+  },
+  "https://epic-tv.com/events/event/dave-pearce-90s-dance-anthems": {
+   "checked": "2026-12-06",
+   "v": 2,
+   "time": "20:00",
+   "end": "00:00",
+   "age": "18+",
+   "description": "Dave Pearce is back for another night of 90s dance and trance anthems!"
   },
   "https://epic-tv.com/events/event/david-cross-fake-joy-world-tour": {
    "checked": "2026-12-05",
@@ -260,7 +268,7 @@
    "description": "NEWTON FAULKNER'S 20 YEAR ANNIVERSARY TOUR OF 'HAND BUILT BY ROBOTS'"
   },
   "https://epic-tv.com/events/event/nsf-2027-dino-duel": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-06",
    "v": 2,
    "time": "10:30",
    "description": "That’s right, it’s back! One of Norwich Science Festival’s most popular family shows from 2026 makes its return to the city – and it’s not one to miss!"
@@ -462,13 +470,6 @@
    "checked": "2026-12-05",
    "v": 2,
    "description": "Join us this Bank Holiday Sunday for the ultimate Fiesta with The Cuban Brothers! 🇨🇺🎉 After last years sold out show, The Cuban Brothers return this August for another Bank Holiday special."
-  },
-  "https://fixr.co/event/norwich-mj-cole-daylight-disco-end-of-summer-day-p-tickets-108678374": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "12:00",
-   "end": "20:30",
-   "description": "Pat Sharp's Fun House Xmas Special 🎄🔥 Indoors & Heated - We have a top of the range heading system and the Hangar roof will be brought over."
   },
   "https://norwichartscentre.co.uk/event/acid-mothers-temple/": {
    "checked": "2026-12-04",
@@ -831,13 +832,6 @@
    "doors": "19:30",
    "description": "Join musician David Gray and writer and conservationist Mary Colwell MBE at Norwich Arts Centre for an evening of live music and conversation celebrating World Curlew Day and raising funds for Curlew Action."
   },
-  "https://norwichartscentre.co.uk/event/the-electric-swing-circus/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:00",
-   "description": "The Electric Swing Circus is a live 6-piece fusion of saucy 20’s swing and stomping electro beats."
-  },
   "https://norwichartscentre.co.uk/event/the-howlers/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -942,11 +936,6 @@
    "support": [
     "TADI THE GREAT"
    ]
-  },
-  "https://ra.co/events/2573368": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "error": "HTTP 403"
   },
   "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9": {
    "checked": "2026-11-30",
@@ -1063,14 +1052,6 @@
    "end": "17:00",
    "description": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley Sunday, December 13, 2026 2:00 PM 5:00 PM Google Calendar ICS"
   },
-  "https://www.eventbrite.co.uk/e/lease-on-life-christmas-show-support-from-read-the-room-tickets-2004653937892?utm_experiment=test_share_listing&aff=ebdsshios": {
-   "checked": "2026-11-30",
-   "v": 2,
-   "time": "19:30",
-   "end": "22:00",
-   "age": "18+",
-   "description": "This is not going to be a silent night when the chaos of Christmas meets Lease On Life! Join us for a special night of fun!"
-  },
   "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4": {
    "checked": "2026-11-30",
    "v": 2,
@@ -1131,19 +1112,6 @@
    "age": "18+",
    "description": "Two heavyweights in their own right, 9Trane recently relocated to Oz but he is back in the basement for one night only. Only Child is a legend in these parts and we're buzzing to have him back in the club to kick off the festive celebrations!"
   },
-  "https://www.fatsoma.com/e/8l08hndq/t-i-the-residency-clipz": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "The final chapter in what has been an immense run of parties this year with local hero T>I!! You know we had to go big for this one and here we go as we invite one of the biggest DJs in the scene to join us - CLIPZ!",
-   "support": [
-    "Limited",
-    "ASH C",
-    "Avire"
-   ]
-  },
   "https://www.fatsoma.com/e/9kl2h394/t-was-the-last-dance-before-christmas-day-party": {
    "checked": "2026-12-05",
    "v": 2,
@@ -1185,7 +1153,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1229,7 +1197,7 @@
    "description": "A big team of selectors, for the biggest ‘house’ party of the year. We’ve made sure we have a heavy-weight team behind the decks for you: ASH C, no introduction needed, multi genre badman."
   },
   "https://www.fatsoma.com/e/rk2hj4cp/julian-anthony": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-06",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1306,14 +1274,6 @@
    "time": "20:30",
    "end": "23:00"
   },
-  "https://www.norfolkgigguide.com/band-details/Dirty+Havana": {
-   "checked": "2026-12-05",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Henry+Cluney%27s+XSLF+%2B+The+Punktures+%2B+Beef+%26+Onion": {
-   "checked": "2026-12-05",
-   "v": 2
-  },
   "https://www.norfolkgigguide.com/band-details/Mosh+Spice": {
    "checked": "2026-12-05",
    "v": 2
@@ -1351,7 +1311,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Southbound": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-06",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
@@ -1406,13 +1366,13 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
   },
   "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "v": 2,
    "error": "HTTP 404",
    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
@@ -1432,17 +1392,17 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ticketsource.com/null/t-mjzvrmr": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
-   "checked": "2026-11-26",
+   "checked": "2026-12-06",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1504,18 +1464,6 @@
    "support": [
     "PAVÉ",
     "Sunborn"
-   ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/ash/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "18:30",
-   "doors": "18:30",
-   "end": "22:00",
-   "age": "14+",
-   "description": "ASH announce 30th anniversary edition of seminal debut album 1977 alongside extensive UK and international tour dates.",
-   "support": [
-    "Dead Raze"
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/basement/": {
@@ -2114,14 +2062,6 @@
    "age": "14+",
    "description": "Multi-platinum rapper Professor Green brings his Live and At Your Service tour to Norwich on Saturday 5th June 2027."
   },
-  "https://www.ueaticketbookings.co.uk/event/propaganda-2/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "23:00",
-   "doors": "23:00",
-   "age": "18+",
-   "description": "we’re throwing a massive indie rave with only the hardest sleaze club bangers from justice, charli xcx, wolf alice, gossip, crystal castles and many more."
-  },
   "https://www.ueaticketbookings.co.uk/event/r-e-m-by-stipe-the-definitive-tribute/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -2307,18 +2247,6 @@
    "age": "14+",
    "description": "The Blow Monkeys are unique with a career spanning over 40 years. Always making new music, always stretching their own musical boundaries."
   },
-  "https://www.ueaticketbookings.co.uk/event/the-bon-jovi-experience-motley-crue-tribute-motley-crude/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "18:00",
-   "doors": "18:00",
-   "end": "22:00",
-   "age": "14+",
-   "description": "The Bon Jovi Experience are the world’s first and finest tribute to the great Bon Jovi and are the world’s ONLY tribute to have been requested by and to have performed live on stage with Jon Bon Jovi himself they are also the only tribute to have been featured on the official…",
-   "support": [
-    "on a 1 hour set in support"
-   ]
-  },
   "https://www.ueaticketbookings.co.uk/event/the-cheap-thrills/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -2345,19 +2273,6 @@
    "end": "22:00",
    "age": "14+",
    "description": "“To call The Doors Alive merely a tribute act would be a huge disservice to what is the closest thing possible to experiencing a Doors concert without the aid of a flux capacitor and 1.21 gigawatts."
-  },
-  "https://www.ueaticketbookings.co.uk/event/the-entitled-sons/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "22:30",
-   "age": "14+",
-   "description": "The Entitled Sons are one of the UK’s most exciting emerging rock bands.",
-   "support": [
-    "The Heretics",
-    "Grace Calver"
-   ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-fell/": {
    "checked": "2026-12-05",
@@ -2590,13 +2505,6 @@
    "time": "17:00",
    "end": "21:00",
    "description": "Lassie are Emily Winng (UK) and Camille Dávila (USA), together they bring dark Lynchian psychedelic-folk laced with tribal-punk, filtered through lilting melodies and hard-hitting harmonies."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/dad-manners/": {
-   "checked": "2026-11-27",
-   "v": 2,
-   "time": "20:00",
-   "end": "22:30",
-   "description": "Dad Manners is a tribute to one of the biggest 2Tone bands to come out of the early 1980’s, Bad Manners, which had a number of hits such as \"Nee Nee Na Na Na Na Nu Nu\", \"My Girl Lollipop\", \"Lip Up Fatty\", \"Can Can\", \"Special Brew\", \"Walking in the Sunshine\" and \"That'll Do…"
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/": {
    "checked": "2026-12-01",
