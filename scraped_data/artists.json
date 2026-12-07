@@ -909,6 +909,51 @@
   "why": "that artist has split up or died",
   "checked": "2026-12-04"
  },
+ "bayside": {
+  "mbid": "5f821136-9935-403c-abb5-e78ddda35e9f",
+  "name": "Bayside",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "http://baysidebayside.com/"
+   ],
+   [
+    "bandcamp",
+    "https://baysidemusic.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/51J0q8S7W3kIEYHQi3EPqk"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/78024335"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/baysideofficial"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/baysideband/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/bayside"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/373997"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q812627"
+   ]
+  ],
+  "checked": "2026-12-07"
+ },
  "beans on toast": {
   "mbid": "d60583e5-3bb9-4b00-acd6-26e7a6066f3a",
   "name": "Beans on Toast",
@@ -1275,6 +1320,12 @@
   ],
   "checked": "2026-12-06"
  },
+ "black math": {
+  "mbid": null,
+  "name": "Black Math",
+  "why": "3 artists with this name",
+  "checked": "2026-12-07"
+ },
  "black stone cherry": {
   "mbid": "1801bd47-46ae-49ff-bfcd-6e01b562d880",
   "name": "Black Stone Cherry",
@@ -1556,6 +1607,12 @@
   ],
   "checked": "2026-12-05"
  },
+ "brinkmen": {
+  "mbid": null,
+  "name": "The Brinkmen",
+  "why": "no exact match",
+  "checked": "2026-12-07"
+ },
  "bruce foxton": {
   "mbid": "18f3b19a-eeee-4c02-a856-0a4639a693dd",
   "name": "Bruce Foxton",
@@ -1774,6 +1831,12 @@
   ],
   "checked": "2026-12-04"
  },
+ "carpenters experience": {
+  "mbid": null,
+  "name": "The Carpenters Experience",
+  "why": "no exact match",
+  "checked": "2026-12-07"
+ },
  "castle": {
   "mbid": null,
   "name": "Castle",
@@ -1869,6 +1932,12 @@
   "name": "Chrome",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "chubby": {
+  "mbid": null,
+  "name": "Chubby",
+  "why": "no exact match",
+  "checked": "2026-12-07"
  },
  "chubby jams": {
   "mbid": null,
@@ -2287,6 +2356,39 @@
   "country": "",
   "links": [],
   "checked": "2026-12-01"
+ },
+ "death goals": {
+  "mbid": "4e40d2f0-c594-4f25-9063-66aef97c4c99",
+  "name": "Death Goals",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://deathgoals.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/00I2SJI3kqtdl3IWdAPTk5"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1407753812"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCzfVVBhfOf7Q1esVGMPGv0w"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/deathgoals"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7022807"
+   ]
+  ],
+  "checked": "2026-12-07"
  },
  "deirdre o kane": {
   "mbid": "dd615213-acb1-41b9-8d4f-11b38e3e74e4",
@@ -3399,6 +3501,12 @@
   "links": [],
   "checked": "2026-12-04"
  },
+ "golden toad": {
+  "mbid": null,
+  "name": "Golden Toad",
+  "why": "2 artists with this name",
+  "checked": "2026-12-07"
+ },
  "goodbye": {
   "mbid": null,
   "name": "Goodbye",
@@ -3880,6 +3988,12 @@
   ],
   "checked": "2026-12-04"
  },
+ "ing national tours": {
+  "mbid": null,
+  "name": "ing national tours",
+  "why": "no exact match",
+  "checked": "2026-12-07"
+ },
  "ingested": {
   "mbid": "5a92705b-5925-4616-b178-c3e60877aa24",
   "name": "Ingested",
@@ -4167,6 +4281,12 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "johnny campbell": {
+  "mbid": null,
+  "name": "Johnny Campbell",
+  "why": "4 artists with this name",
+  "checked": "2026-12-07"
+ },
  "jonah matranga": {
   "mbid": "5245e5cd-4408-4d9e-a037-c71a53edce83",
   "name": "Jonah Matranga",
@@ -4240,6 +4360,64 @@
   "name": "Just Radiohead",
   "why": "no exact match",
   "checked": "2026-12-04"
+ },
+ "justin hopper": {
+  "mbid": "91ba1527-c815-4ef2-a3a0-a685e0b2350c",
+  "name": "Justin Hopper",
+  "type": "",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1JjnnenIX96zeUvoQEBzdG"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/1392133"
+   ]
+  ],
+  "checked": "2026-12-07"
+ },
+ "kacy and clayton": {
+  "mbid": "e1dbae23-0f9f-4c60-b142-4e31434d8c34",
+  "name": "Kacy & Clayton",
+  "type": "Group",
+  "country": "CA",
+  "links": [
+   [
+    "website",
+    "http://www.kacyandclayton.com/"
+   ],
+   [
+    "bandcamp",
+    "https://kacyandclayton.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/7oJ1EabmX7ejrie3NBzn0p"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/511220828"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/kacyandclayton/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/kacyandclayton"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/4242532"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q51583727"
+   ]
+  ],
+  "checked": "2026-12-07"
  },
  "kairos": {
   "mbid": "6ff4ccf2-13e6-4879-b09d-846cb4dde981",
@@ -4761,6 +4939,12 @@
    ]
   ],
   "checked": "2026-12-01"
+ },
+ "lifter": {
+  "mbid": null,
+  "name": "Lifter",
+  "why": "2 artists with this name",
+  "checked": "2026-12-07"
  },
  "lightning seeds": {
   "mbid": "1ba601a0-3401-4b28-8ddd-9af8203661e8",
@@ -7346,6 +7530,43 @@
   ],
   "checked": "2026-12-03"
  },
+ "secret beach": {
+  "mbid": "eb1152be-9d29-4ecf-85de-a83af1e42aa4",
+  "name": "The Secret Beach",
+  "type": "Person",
+  "country": "CA",
+  "links": [
+   [
+    "website",
+    "http://www.thesecretbeach.ca/"
+   ],
+   [
+    "bandcamp",
+    "https://thesecretbeach.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2BA8RBb2WV5OfaxXELFFe3"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1595586575"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@thesecretbeach"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/songsfromthesecretbeach"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/_thesecretbeach/"
+   ]
+  ],
+  "checked": "2026-12-07"
+ },
  "seth lakeman": {
   "mbid": "7f783b40-1685-4603-b2ce-16c52ba82d8e",
   "name": "Seth Lakeman",
@@ -7435,6 +7656,12 @@
   "name": "Sham 69 ‘50th Anniversary’",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "shelf life": {
+  "mbid": null,
+  "name": "Shelf Life",
+  "why": "2 artists with this name",
+  "checked": "2026-12-07"
  },
  "shiftr": {
   "mbid": null,
@@ -7577,6 +7804,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "slackdaws": {
+  "mbid": null,
+  "name": "Slackdaws",
+  "why": "no exact match",
+  "checked": "2026-12-07"
  },
  "slap rash": {
   "mbid": "0d34bd73-8273-4b05-b806-5f0073e7e103",
@@ -7795,6 +8028,27 @@
   ],
   "checked": "2026-12-04"
  },
+ "spitzer space telescope": {
+  "mbid": "71e3af09-0099-48a0-947e-b83240c43b19",
+  "name": "Spitzer Space Telescope",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "bandcamp",
+    "https://spitzerspacetelescope.bandcamp.com/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/sstmusic"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/6273186"
+   ]
+  ],
+  "checked": "2026-12-07"
+ },
  "split dogs": {
   "mbid": "7f2b6721-2d04-40e6-b442-47c0c092fcfb",
   "name": "Split Dogs",
@@ -7962,6 +8216,12 @@
   "name": "Swiftogeddon",
   "why": "no exact match",
   "checked": "2026-12-04"
+ },
+ "symposium eleven": {
+  "mbid": null,
+  "name": "Symposium Eleven",
+  "why": "no exact match",
+  "checked": "2026-12-07"
  },
  "synth east": {
   "mbid": null,
@@ -8392,6 +8652,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "tunic": {
+  "mbid": null,
+  "name": "Tunic",
+  "why": "4 artists with this name",
+  "checked": "2026-12-07"
  },
  "turin brakes": {
   "mbid": "2ecbd923-9daf-4f18-9250-e482ccec4c28",

@@ -232,83 +232,6 @@
     "price": "Free"
   },
   {
-    "venue": "Waterfront",
-    "event_name": "Propaganda",
-    "date": "2026-12-05",
-    "url": "https://www.ueaticketbookings.co.uk/event/propaganda-2/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Lauras-WF-LCR-IG-Template-40-500x500.png.webp",
-    "price": "£6.60"
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "The Bon Jovi Experience + Mötley Crüe tribute ‘Motley Crude’",
-    "date": "2026-12-05",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-bon-jovi-experience-motley-crue-tribute-motley-crude/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2025/12/BONJOVIMOTLEYsquare-500x500.png.webp",
-    "price": "£24.98"
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "The Entitled Sons",
-    "date": "2026-12-05",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-entitled-sons/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/The-Entitled-Sons-SQ-NORWICH-supports-500x500.png.webp",
-    "price": "£17.60"
-  },
-  {
-    "venue": "LCR",
-    "event_name": "Ash",
-    "date": "2026-12-05",
-    "url": "https://www.ueaticketbookings.co.uk/event/ash/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/ASH-SQ-SUPPORT.png.webp",
-    "price": "£33"
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "The Fell",
-    "date": "2026-12-06",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-fell/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/The-Fell_thefell_squareG-500x500.png.webp",
-    "price": "£27.75",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "14+",
-    "description": "The Fell is a modern rock powerhouse supergroup fronted by dynamic vocalist Toby Rand (Juke Cartel, Rockstar: Supernova), featuring legendary bassist Billy Sheehan (Mr."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Southbound",
-    "date": "2026-12-06",
-    "url": "https://www.norfolkgigguide.com/band-details/Southbound",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Improv Mafia Jam",
-    "date": "2026-12-06",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "Hedgemonkeys",
-    "date": "2026-12-06",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Ribs of Beef",
-    "event_name": "Dirty Havana",
-    "date": "2026-12-06",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Artichoke",
     "event_name": "Unwritten",
     "date": "2026-12-07",
@@ -916,6 +839,14 @@
     "price": "Free"
   },
   {
+    "venue": "Holloway",
+    "event_name": "Symposium Eleven + Slackdaws + The Brinkmen",
+    "date": "2026-12-17",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796660753778-OtQRJPVbNRD3lY3392VlJguzGo2R54.jpg?alt=media&token=201653c6-ea45-4d57-a413-8b96b55f3a2b",
+    "price": ""
+  },
+  {
     "venue": "Epic",
     "event_name": "Massaoke Christmas!",
     "date": "2026-12-17",
@@ -1203,7 +1134,7 @@
     "event_name": "PleasureInc.",
     "date": "2026-12-19",
     "url": "https://www.ueaticketbookings.co.uk/event/pleasureinc/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/POTY-SQ-Sebbuku.png.webp",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Party-of-the-Year-2026-poster-1.4-FULL-LINE-UP-SQUARE-500x500.jpg.webp",
     "price": "£13.20",
     "time": "19:00",
     "doors": "19:00",
@@ -1569,6 +1500,17 @@
     "description": "On the road again celebrating 50 the years since their hit single Really Free entered the charts, this magnetic bond still holds."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Black Math + Shelf Life",
+    "date": "2027-01-08",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/black-math-shelf-life/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzUvMTYvNy81Ny80NTYvUmFja011bHRpcGFydDIwMjYxMjA1LTY5LTFoODNnZG4uanBnIl1d?ar=16:9&fit=crop",
+    "price": "£10",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "BLACK MATH Black Math are bringing their signature brand of Prog-Psych-Punk from the sunny shores of South Africa all the way to the wintery greyscape of the UK this January."
+  },
+  {
     "venue": "Holloway",
     "event_name": "Bad Breeding, Blind Eye & Haavat (Anarcho-Punk/Hardcore/Crust)",
     "date": "2027-01-09",
@@ -1848,7 +1790,7 @@
     "doors": "19:00",
     "end": "23:00",
     "age": "14+",
-    "description": "Sinkhole + Estate + Provisional License + Lunavaria + Big Fat Crocodile + Esoterica + Milly Anna + Yer Blooze"
+    "description": "Sinkhole + Estate + Provisional Licence + Lunavaria + Big Fat Crocodile + Esoterica + Milly Anna + Yer Blooze"
   },
   {
     "venue": "Voodoos",
@@ -1859,7 +1801,10 @@
     "price": "£15.40",
     "time": "19:00",
     "end": "22:00",
-    "description": "Born in London to Congolese parents, Marla Kether is a bassist, producer and DJ."
+    "description": "Born in London to Congolese parents, Marla Kether is an Afro-Latin electronic producer, global-sounds inspired DJ, and bassist for Little Simz - touring worldwide, following her standout performance on Glastonbury’s Pyramid Stage in 2024.",
+    "support": [
+      "ing national tours"
+    ]
   },
   {
     "venue": "Epic",
@@ -2517,6 +2462,7 @@
     "price": "£15",
     "time": "19:00",
     "end": "22:00",
+    "age": "All ages",
     "description": "Big Truck is the sound of Laurie Vincent stepping into a different light. Known for the raw intensity of SOFT PLAY, here he trades abrasion for atmosphere - crafting songs that move between indie-pop melody, cinematic sweep, and offbeat charm."
   },
   {
@@ -3321,17 +3267,6 @@
     "description": "Rowena Wise is a Naarm/Melbourne-based singer-songwriter whose work balances beauty and mess with rare emotional precision, drawing from 60s folk storytelling while grounded in indie rock, garage pop and alt-folk."
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Ra Ra Viper",
-    "date": "2027-03-12",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI2LzE0LzU4LzQvMjM5L1JhY2tNdWx0aXBhcnQyMDI2MTEyNi02MC1yampmMncuanBnIl1d?ar=16:9&fit=crop",
-    "price": "£10",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Born in Fremantle and raised on loud guitars, high-energy shows and close mateship, Ra Ra Viper have built a reputation as an electrifying live act in Australia’s music scene."
-  },
-  {
     "venue": "Arts Centre",
     "event_name": "The Howlers",
     "date": "2027-03-13",
@@ -3786,6 +3721,17 @@
     "description": "He’s ‘the real deal’, said Mark Radcliffe, presenter of the BBC’s ‘Folk Show’ when Dublin’s Daoirí Farrell first appeared on the show back in 2016."
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "Kacy & Clayton with the Secret Beach",
+    "date": "2027-04-08",
+    "url": "https://norwichartscentre.co.uk/event/kacy-clayton-with-the-secret-beach/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Kacy-Clayton-and-Secret-Beach-6b1021cb39fd4-800x450-c-default.jpg",
+    "price": "£17-£19.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "A familial bond and their rolling ranchland home are at the heart of Kacy & Clayton’s music—a timeless amalgamation of British folk rock, classic American country, cross-cultural traditional songs and slightly faded psychedelia."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Basht.",
     "date": "2027-04-08",
@@ -3872,6 +3818,14 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "After 30 years Flook show no sign of letting up in their brilliance, their dynamism, or their inventive flair."
+  },
+  {
+    "venue": "Holloway",
+    "event_name": "Johnny Campbell + Justin Hopper",
+    "date": "2027-04-15",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796654908314-Johnny-Campbell-Press-Shot-3.jpg.webp?alt=media&token=76d6819f-d682-40f6-9ecb-5bbfc11640c2",
+    "price": ""
   },
   {
     "venue": "Arts Centre",
@@ -4085,6 +4039,14 @@
     ]
   },
   {
+    "venue": "Holloway",
+    "event_name": "Death Goals + Tunic (USA) + More!",
+    "date": "2027-04-24",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796655237636-images.jpeg?alt=media&token=ba55c7f0-cf2c-4595-93c6-fe5344d58cf9",
+    "price": ""
+  },
+  {
     "venue": "Epic",
     "event_name": "Oas-is",
     "date": "2027-04-24",
@@ -4183,6 +4145,14 @@
     "description": "The Blow Monkeys are unique with a career spanning over 40 years. Always making new music, always stretching their own musical boundaries."
   },
   {
+    "venue": "Holloway",
+    "event_name": "Lifter + Chubby + More!",
+    "date": "2027-04-30",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796654302146-lifter.jpg?alt=media&token=cb6a99bc-5840-411a-886e-fc3eee79e96b",
+    "price": ""
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Extc",
     "date": "2027-04-30",
@@ -4277,6 +4247,14 @@
     "description": "Beautiful Burnouts presents Warrington Runcorn New Town Development Plan"
   },
   {
+    "venue": "Holloway",
+    "event_name": "Golden Toad (UK PSYCH) + supports",
+    "date": "2027-05-08",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796655189302-images.webp?alt=media&token=830dd168-0381-4319-b59d-6670f4bec8a6",
+    "price": ""
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Jonny Morgan & The Moral Support",
     "date": "2027-05-08",
@@ -4288,6 +4266,17 @@
     "end": "22:00",
     "age": "14+",
     "description": "Despite being fairly new kids on the block, Jonny Morgan & The Moral Support have been years in the making. What began with Morgan’s solo singer-songwriter career has evolved into a full-throttle roots-rock band that oozes vintage vibes, Stones-esque swagger and authenticity."
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Ra Ra Viper",
+    "date": "2027-05-12",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI2LzE0LzU4LzQvMjM5L1JhY2tNdWx0aXBhcnQyMDI2MTEyNi02MC1yampmMncuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£10",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "Born in Fremantle and raised on loud guitars, high-energy shows and close mateship, Ra Ra Viper have built a reputation as an electrifying live act in Australia’s music scene."
   },
   {
     "venue": "Epic",
@@ -4461,6 +4450,14 @@
     "time": "19:00",
     "age": "16+",
     "description": "Deirdre O’Kane grabs the zeitgeist once again with a brand new show in a world that feels decidedly off kilter."
+  },
+  {
+    "venue": "Holloway",
+    "event_name": "Spitzer Space Telescope + Support",
+    "date": "2027-05-23",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796646684581-IMG_3812.jpeg?alt=media&token=04b21c04-488d-4c36-a84b-4d557daf83e2",
+    "price": ""
   },
   {
     "venue": "Epic",
@@ -4696,6 +4693,19 @@
     "price": ""
   },
   {
+    "venue": "Waterfront",
+    "event_name": "Bayside",
+    "date": "2027-07-04",
+    "url": "https://www.ueaticketbookings.co.uk/event/bayside/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Bayside-SQ.png.webp",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "For 25 years, Queens-based Bayside has represented a lifestyle, a counterculture, and a deeply-held commitment to integrity and earnestness."
+  },
+  {
     "venue": "Maddermarket",
     "event_name": "The Ultimate Commitments and Blues Brothers",
     "date": "2027-07-10",
@@ -4727,6 +4737,14 @@
   },
   {
     "venue": "Maddermarket",
+    "event_name": "The Carpenters Experience",
+    "date": "2027-07-31",
+    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201",
+    "image": "https://system.spektrix.com/themaddermarkettheatre/files/a2bfa875-152c-4377-a02d-39fbfa182f75.jpg",
+    "price": ""
+  },
+  {
+    "venue": "Maddermarket",
     "event_name": "This Is Floyd",
     "date": "2027-08-07",
     "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801",
@@ -4745,19 +4763,6 @@
     "description": "TRB’s Top 5 début “2-4-6-8 Motorway” became one of the era’s landmark singles and was followed by their “Rising Free” EP featuring Robinson’s LGBT anthem “Sing If You’re Glad To Be Gay”."
   },
   {
-    "venue": "Waterfront",
-    "event_name": "Rock N Roll Circus – Rag ‘N’ Bone Man",
-    "date": "2027-08-19",
-    "url": "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-rag-n-boneman/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Copy-of-RBMAN_TOUR_1080x1080-500x500.png.webp",
-    "price": "£30.25–£108.90",
-    "time": "16:00",
-    "doors": "14:00",
-    "end": "23:00",
-    "age": "All ages",
-    "description": "+ Lottery Winners + Alex Spencer + Modern Oli + Grace Friel + Cillian Brennan + Lydia Cass"
-  },
-  {
     "venue": "Voodoos",
     "event_name": "The Deltas + The Go Katz & Big Black Cadillac",
     "date": "2027-08-21",
@@ -4767,6 +4772,19 @@
     "time": "17:30",
     "end": "21:00",
     "description": "The Deltas London rockabilly blues legends since 1980. Famed for there wild live show. There legendary 1981 album , boogie disease got the ball rolling with other albums since."
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Rock N Roll Circus – The Darkness",
+    "date": "2027-08-22",
+    "url": "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-the-darkness/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/RNRC27_Norwich_Sun_22_JAugust_1080x1080-500x500.png.webp",
+    "price": "£33–£112.75",
+    "time": "13:00",
+    "doors": "13:00",
+    "end": "23:00",
+    "age": "All ages",
+    "description": "+ The Cult + Skindred + Eagles of Death Metal + Reef + The Subways + Elvana + more!"
   },
   {
     "venue": "Epic",
