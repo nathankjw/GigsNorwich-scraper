@@ -89,14 +89,6 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "papa hud’s seventies smashers",
-    "date": "2026-10-29",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/kv8j00viqh3q6ghmdtsx97rdsosbmu",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791229794909-V4QV252HIMTHK1J4NII5/papahuds_seventiessmashersOCT+%281%29.jpg",
-    "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "Spooky Valentine",
     "date": "2026-10-30",
     "url": "https://www.deadwaxnorwich.pub/whats-on/spooky-valentine-2",
@@ -232,22 +224,6 @@
     "price": "Free"
   },
   {
-    "venue": "Artichoke",
-    "event_name": "Unwritten",
-    "date": "2026-12-07",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Jazz Jam",
-    "date": "2026-12-07",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Maddermarket",
     "event_name": "The Colin Wilsher Quintet",
     "date": "2026-12-08",
@@ -322,7 +298,7 @@
     "date": "2026-12-10",
     "url": "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4",
     "image": "",
-    "price": "£9.38",
+    "price": "",
     "time": "18:00",
     "doors": "17:55",
     "end": "22:00",
@@ -468,7 +444,7 @@
   },
   {
     "venue": "Waterfront",
-    "event_name": "Wednesday 13 + The Birthday Massacre",
+    "event_name": "The Birthday Massacre + Wednesday 13",
     "date": "2026-12-11",
     "url": "https://www.ueaticketbookings.co.uk/event/wednesday-13-the-birthday-massacre/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Wed-13-Bday-Mass.-SQ-500x500.png.webp",
@@ -1261,7 +1237,7 @@
   },
   {
     "venue": "Voodoos",
-    "event_name": "The High Points (Christmas Show)",
+    "event_name": "The High Points (Christmas Show) + Pouch",
     "date": "2026-12-21",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/the-high-points-christmas-show/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzIzLzEwLzIwLzIvMTAyL1JhY2tNdWx0aXBhcnQyMDI2MTEyMy02My1laDdwYWUuanBnIl1d?ar=16:9&fit=crop",
@@ -1625,6 +1601,19 @@
     "description": "OFF BEAT PROMOTIONS presents an evening of gothic rock & post-punk featuring three of the UKs top contempory acts... GROOVING IN GREEN - is a Brighton-based gothic rock band known for blending darkwave atmospheres with post-punk energy and modern alternative influences."
   },
   {
+    "venue": "Waterfront",
+    "event_name": "Palaye Royale",
+    "date": "2027-01-17",
+    "url": "https://www.ueaticketbookings.co.uk/event/palaye-royale/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Lauras-WF-LCR-IG-Template-89.png.webp",
+    "price": "",
+    "time": "19:00",
+    "doors": "19:00",
+    "end": "21:00",
+    "age": "14+",
+    "description": "Rough Trade is very excited to present an outstore performance from Palaye Royale at The Adrian Flux Waterfront, Norwich."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Kezia Gill (solo acoustic)",
     "date": "2027-01-19",
@@ -1876,10 +1865,10 @@
   },
   {
     "venue": "Holloway",
-    "event_name": "(IVW) YUFO + Support",
+    "event_name": "(IVW) YUFO + Supports",
     "date": "2027-01-28",
     "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1793909561313-IMG_3591.jpeg?alt=media&token=ae2792b5-b721-44b2-aa81-ab63085f3b30",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796722726655-C792BD45-A6F2-45FB-8E55-B03D6DAD01E9.jpeg?alt=media&token=2338d2d1-937f-4a31-8112-3ea44a142d3c",
     "price": ""
   },
   {
@@ -2157,6 +2146,14 @@
     "end": "03:00",
     "age": "18+",
     "description": "A party that we have to do each and every year - Erol Alkan all night long. If you haven't been to one of our To The Rhythm parties with Erol Alkan, then bag your ticket now, if you have been - we will see you on the dance floor!"
+  },
+  {
+    "venue": "Holloway",
+    "event_name": "Liam Grant (USA) + Lone Mesa + more!",
+    "date": "2027-02-06",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796667751393-IMG_3820.jpeg?alt=media&token=95f74885-57f7-42f0-96da-d9bbc7e59155",
+    "price": ""
   },
   {
     "venue": "Arts Centre",
@@ -4040,7 +4037,7 @@
   },
   {
     "venue": "Holloway",
-    "event_name": "Death Goals + Tunic (USA) + More!",
+    "event_name": "Death Goals & Tunic (USA) + supports!",
     "date": "2027-04-24",
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796655237636-images.jpeg?alt=media&token=ba55c7f0-cf2c-4595-93c6-fe5344d58cf9",
@@ -4546,6 +4543,17 @@
     "description": "Personal Trainer are an exciting Dutch indie-rock collective from Amsterdam, led by singer, songwriter and guitarist Willem Smit."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Karma Sheen",
+    "date": "2027-05-30",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/karma-sheen/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTIvMjYvOS80NDcvUmFja011bHRpcGFydDIwMjYxMjAzLTY5LTFndjdubmEuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£12.50",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "Karma Sheen return with their highly anticipated second studio album, produced in collaboration with UK Asian underground pioneer Diamond Duggal, marking a bold new chapter for the London-based quintet as they build on growing momentum across the UK and European live circuit."
+  },
+  {
     "venue": "Maddermarket",
     "event_name": "Rak-Su: Pyjamas and Problems Tour",
     "date": "2027-06-04",
@@ -4725,6 +4733,19 @@
     "description": "G2 pay tribute to a vintage period in Genesis’ history with songs from the four-man “Seconds Out” era, and earlier Gabriel years."
   },
   {
+    "venue": "Waterfront",
+    "event_name": "The Fell",
+    "date": "2027-07-20",
+    "url": "https://www.ueaticketbookings.co.uk/event/the-fell/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/38109-500x500.png.webp",
+    "price": "£27.75",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "The Fell is a modern rock powerhouse supergroup fronted by dynamic vocalist Toby Rand (Juke Cartel, Rockstar: Supernova), featuring legendary bassist Billy Sheehan (Mr."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Bootleg Blondie",
     "date": "2027-07-23",
@@ -4772,19 +4793,6 @@
     "time": "17:30",
     "end": "21:00",
     "description": "The Deltas London rockabilly blues legends since 1980. Famed for there wild live show. There legendary 1981 album , boogie disease got the ball rolling with other albums since."
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Rock N Roll Circus – The Darkness",
-    "date": "2027-08-22",
-    "url": "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-the-darkness/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/RNRC27_Norwich_Sun_22_JAugust_1080x1080-500x500.png.webp",
-    "price": "£33–£112.75",
-    "time": "13:00",
-    "doors": "13:00",
-    "end": "23:00",
-    "age": "All ages",
-    "description": "+ The Cult + Skindred + Eagles of Death Metal + Reef + The Subways + Elvana + more!"
   },
   {
     "venue": "Epic",

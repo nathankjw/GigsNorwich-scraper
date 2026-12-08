@@ -2390,6 +2390,12 @@
   ],
   "checked": "2026-12-07"
  },
+ "death goals and tunic": {
+  "mbid": null,
+  "name": "Death Goals & Tunic",
+  "why": "no exact match",
+  "checked": "2026-12-08"
+ },
  "deirdre o kane": {
   "mbid": "dd615213-acb1-41b9-8d4f-11b38e3e74e4",
   "name": "Deirdre O'Kane",
@@ -4473,6 +4479,43 @@
   ],
   "checked": "2026-12-03"
  },
+ "karma sheen": {
+  "mbid": "9c08af79-ffd1-4aa0-ba14-2957ddd527ac",
+  "name": "Karma Sheen",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://karmasheen.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5jKjC91GYS58L8hhnDiC4j"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCXK7WNZJ5q-2GINOn2bh4Xw/featured?view_as=subscriber"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/karmasheenband"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/karma_sheen/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/KarmaSheenband"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7558041"
+   ]
+  ],
+  "checked": "2026-12-08"
+ },
  "keo": {
   "mbid": "36054deb-a6fa-422e-bfbb-b5b7cae13b3f",
   "name": "Kéo",
@@ -4940,6 +4983,43 @@
   ],
   "checked": "2026-12-01"
  },
+ "liam grant": {
+  "mbid": "87cb7943-97d6-4634-a6cf-7f5a58d4c785",
+  "name": "Liam Grant",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "https://liamgrant.sound-o-mat.com/"
+   ],
+   [
+    "bandcamp",
+    "https://liamgrant.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1zIwmMBZWPJBXFaJ0Mn9tR"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1593272788"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/liamgrant-apg"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/liamgrant.a.p.g/"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/10189156"
+   ]
+  ],
+  "checked": "2026-12-08"
+ },
  "lifter": {
   "mbid": null,
   "name": "Lifter",
@@ -5064,6 +5144,31 @@
   "name": "LivingSpite",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "lone mesa": {
+  "mbid": "a0c05565-20d9-45bd-9b0d-1c8a451940d3",
+  "name": "Lone Mesa",
+  "type": "",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://lonemesa.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/29pMzcKWc2zpq5wxuSD8RB"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1656456426"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/lonemesa/"
+   ]
+  ],
+  "checked": "2026-12-08"
  },
  "loris ensemble": {
   "mbid": null,
@@ -6362,6 +6467,55 @@
   ],
   "checked": "2026-12-04"
  },
+ "palaye royale": {
+  "mbid": "669b08a0-2144-4800-a446-1522cfef228c",
+  "name": "Palaye Royale",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "http://www.palayeroyale.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0hAd6zwEgt9ILuMDY1prcI"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/508487574"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCmtnvb5ParBm8yTuNROr6XQ"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/palaye-royale"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/palayeroyale/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@palayeroyale"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/PalayeRoyale"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/5153346"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q48699789"
+   ]
+  ],
+  "checked": "2026-12-08"
+ },
  "pastel": {
   "mbid": null,
   "name": "Pastel",
@@ -6666,6 +6820,12 @@
   "name": "The Portland",
   "why": "no exact match",
   "checked": "2026-12-05"
+ },
+ "pouch": {
+  "mbid": null,
+  "name": "Pouch",
+  "why": "that artist has split up or died",
+  "checked": "2026-12-08"
  },
  "power promotions present the brickmaker": {
   "mbid": null,

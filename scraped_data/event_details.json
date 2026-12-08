@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 18:22",
+ "updated": "2026-12-08 17:39",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -34,7 +34,7 @@
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=130001": {
-   "checked": "2026-12-06",
+   "checked": "2026-12-08",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801": {
@@ -173,7 +173,7 @@
    "description": "Fleetwood Bac, the UK's Nr 1 Fleetwood Mac Tribute, return to Epic Studios to perform the iconic Album 'RUMOURS' on it's 50th Anniversary plus All The Hits!"
   },
   "https://epic-tv.com/events/event/g2-definitive-genesis": {
-   "checked": "2026-11-28",
+   "checked": "2026-12-08",
    "v": 2,
    "time": "18:15",
    "age": "14+",
@@ -471,7 +471,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/bank-holiday-fiesta-w-the-cuban-brothers-sunday-30-tickets-727244475": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-08",
    "v": 2,
    "description": "Join us this Bank Holiday Sunday for the ultimate Fiesta with The Cuban Brothers! 🇨🇺🎉 After last years sold out show, The Cuban Brothers return this August for another Bank Holiday special."
   },
@@ -1164,7 +1164,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1310,7 +1310,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/RATTLESNAKES+-+REGIONAL+ONE+-+CHAOS+PRINCIPAL": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-08",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Ska+Souls": {
@@ -1318,7 +1318,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Skatopia": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-08",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
@@ -1373,13 +1373,13 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
   },
   "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "v": 2,
    "error": "HTTP 404",
    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
@@ -1399,12 +1399,12 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ticketsource.com/null/t-mjzvrmr": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -2042,6 +2042,15 @@
    "age": "14+",
    "description": "With their ever-mutating brand of jazz-and-country-laced punk, Opus Kink have always cut a singular figure in a saturated landscape."
   },
+  "https://www.ueaticketbookings.co.uk/event/palaye-royale/": {
+   "checked": "2026-12-08",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "21:00",
+   "age": "14+",
+   "description": "Rough Trade is very excited to present an outstore performance from Palaye Royale at The Adrian Flux Waterfront, Norwich."
+  },
   "https://www.ueaticketbookings.co.uk/event/peter-hook-the-light/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -2086,15 +2095,6 @@
    "end": "22:00",
    "age": "14+",
    "description": "R.E.M. formed in 1980, in Athens, Georgia and by the mid-nineties earned the tagline ‘the biggest band on the planet’ from the music press."
-  },
-  "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-the-darkness/": {
-   "checked": "2026-12-07",
-   "v": 2,
-   "time": "13:00",
-   "doors": "13:00",
-   "end": "23:00",
-   "age": "All ages",
-   "description": "+ The Cult + Skindred + Eagles of Death Metal + Reef + The Subways + Elvana + more!"
   },
   "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/": {
    "checked": "2026-12-05",
@@ -2289,6 +2289,15 @@
    "end": "22:00",
    "age": "14+",
    "description": "“To call The Doors Alive merely a tribute act would be a huge disservice to what is the closest thing possible to experiencing a Doors concert without the aid of a flux capacitor and 1.21 gigawatts."
+  },
+  "https://www.ueaticketbookings.co.uk/event/the-fell/": {
+   "checked": "2026-12-08",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "The Fell is a modern rock powerhouse supergroup fronted by dynamic vocalist Toby Rand (Juke Cartel, Rockstar: Supernova), featuring legendary bassist Billy Sheehan (Mr."
   },
   "https://www.ueaticketbookings.co.uk/event/the-fratellis/": {
    "checked": "2026-12-05",
@@ -2508,7 +2517,7 @@
    "description": "CASTLE is an American heavy/doom metal band formed in 2009 in San Francisco, California."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/chimer/": {
-   "checked": "2026-11-28",
+   "checked": "2026-12-08",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2586,6 +2595,13 @@
    "time": "18:00",
    "end": "21:00",
    "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/karma-sheen/": {
+   "checked": "2026-12-08",
+   "v": 2,
+   "time": "18:00",
+   "end": "21:00",
+   "description": "Karma Sheen return with their highly anticipated second studio album, produced in collaboration with UK Asian underground pioneer Diamond Duggal, marking a bold new chapter for the London-based quintet as they build on growing momentum across the UK and European live circuit."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/": {
    "checked": "2026-12-04",
