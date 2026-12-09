@@ -3448,6 +3448,47 @@
   "why": "no exact match",
   "checked": "2026-12-04"
  },
+ "gardna": {
+  "mbid": "ae0b034c-579e-4556-8cc8-438a16a71da4",
+  "name": "Gardna",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://gardnaman.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/4thIP9ruwthrnBaBU9Wz8U"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/519013255"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCJNGLewi5KRZSFF5G_jjXxg"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/gardna"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/gardnauk/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/gardnauk"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/4712643"
+   ]
+  ],
+  "checked": "2026-12-09"
+ },
  "gecko": {
   "mbid": null,
   "name": "Gecko",
@@ -3518,6 +3559,12 @@
   "name": "Goodbye",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "goodbye and the portland": {
+  "mbid": null,
+  "name": "Goodbye & The Portland",
+  "why": "no exact match",
+  "checked": "2026-12-09"
  },
  "grace calver": {
   "mbid": "1bf71f3d-e1ad-4ff1-8a52-ed8ae3d9c7ac",
@@ -5820,6 +5867,12 @@
   ],
   "checked": "2026-12-03"
  },
+ "mungo s hi fi": {
+  "mbid": null,
+  "name": "Mungo's Hi-Fi",
+  "why": "no exact match",
+  "checked": "2026-12-09"
+ },
  "murmurations": {
   "mbid": "19559681-83d2-4ca3-8355-3aec40e51375",
   "name": "Murmurations",
@@ -6591,6 +6644,51 @@
   "name": "Personal Trainer",
   "why": "2 artists with this name",
   "checked": "2026-12-06"
+ },
+ "pete tong": {
+  "mbid": "b9585df2-bb26-4523-83fa-53d18b754d5b",
+  "name": "Pete Tong",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.petetong.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6n1t55WMsSIUFHrAL4mUsB"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/364601381"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCTwpnL8nWyTWdBmWCITp_OQ"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/petetong"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/petetongofficial/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/petetong"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/12285"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q947180"
+   ]
+  ],
+  "checked": "2026-12-09"
  },
  "peter": {
   "mbid": "b4ce8f8f-72f9-48f0-92be-606095d4b6e0",
@@ -8171,6 +8269,19 @@
   "why": "9 artists with this name",
   "checked": "2026-12-01"
  },
+ "space": {
+  "mbid": "f6dc79f3-6e5a-4424-8fb9-da99af9d74a0",
+  "name": "Space",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/760346"
+   ]
+  ],
+  "checked": "2026-12-09"
+ },
  "specials ltd": {
   "mbid": "b1f485fc-89bd-4934-bf7a-3e6a0037ed60",
   "name": "The Specials Ltd",
@@ -8287,6 +8398,12 @@
    ]
   ],
   "checked": "2026-12-01"
+ },
+ "stoomfest": {
+  "mbid": null,
+  "name": "StoomFest",
+  "why": "no exact match",
+  "checked": "2026-12-09"
  },
  "sucker love": {
   "mbid": null,
@@ -9162,6 +9279,12 @@
    ]
   ],
   "checked": "2026-12-05"
+ },
+ "waw carols and carnage": {
+  "mbid": null,
+  "name": "WAW Carols & Carnage",
+  "why": "no exact match",
+  "checked": "2026-12-09"
  },
  "webbo": {
   "mbid": "35e717e6-cfbe-46e9-946e-8418af9e7252",

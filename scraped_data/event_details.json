@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 17:39",
+ "updated": "2026-12-09 19:57",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -31,10 +31,6 @@
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=125801": {
    "checked": "2026-12-05",
-   "v": 2
-  },
-  "https://booking.maddermarket.co.uk/EventAvailability?EventId=130001": {
-   "checked": "2026-12-08",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801": {
@@ -263,6 +259,15 @@
    "age": "All ages",
    "description": "The Ultimate Festive Live Band Sing-Along MASSAOKE CHRISTMAS returns to Epic Studios and it’s guaranteed to be Christmassiest thing you'll do this year."
   },
+  "https://epic-tv.com/events/event/mungos-hi-fi-gardna": {
+   "checked": "2026-12-09",
+   "v": 2,
+   "time": "20:00",
+   "doors": "20:00",
+   "end": "00:00",
+   "age": "18+",
+   "description": "Plus Support Doors 8pm Curfew 12am Mungo's Hi-Fi We love soundsystem culture to the core – from its Jamaican roots to raves, clubs and festivals."
+  },
   "https://epic-tv.com/events/event/newton-faulkner-20th-anniversary-tour": {
    "checked": "2026-12-04",
    "v": 2,
@@ -469,6 +474,14 @@
    "time": "19:00",
    "age": "All ages",
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
+  },
+  "https://epic-tv.com/events/event/waw-carols-carnage": {
+   "checked": "2026-12-09",
+   "v": 2,
+   "time": "14:30",
+   "doors": "14:30",
+   "age": "All ages",
+   "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
   },
   "https://fixr.co/event/bank-holiday-fiesta-w-the-cuban-brothers-sunday-30-tickets-727244475": {
    "checked": "2026-12-08",
@@ -1063,15 +1076,6 @@
    "end": "17:00",
    "description": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley Sunday, December 13, 2026 2:00 PM 5:00 PM Google Calendar ICS"
   },
-  "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4": {
-   "checked": "2026-11-30",
-   "v": 2,
-   "time": "18:00",
-   "doors": "17:55",
-   "end": "22:00",
-   "age": "18+",
-   "description": "A relaxing christmassy evening to have a drink and make a silly penguin! I will provide detailed instructions and a range of materials!"
-  },
   "https://www.eventbrite.com/e/omega-bad-hometown-show-special-guests-tickets-2003993346044?utm_experiment=test_share_listing&aff=ebdsshios&sg=4f99fcf2d93d2a44c2ca1b3f1af175d4c60de871816c3a916fac97b4041cddea4946154829987d0432c91dc2e6d17dc1e6b30f902579954decb32e60753cc3e5e2be28bbf74ac1d9ab992e1fd516": {
    "checked": "2026-11-30",
    "v": 2,
@@ -1164,7 +1168,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1181,7 +1185,7 @@
    "description": "MERRY RIFTMAS It's the end of 2026 and what better way to celebrate the festive season than stomping the cold away at RIFT 23!"
   },
   "https://www.fatsoma.com/e/k4q9k0n5/nick-curly": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1234,6 +1238,14 @@
    "age": "18+",
    "description": "A party that we have to do each and every year - Erol Alkan all night long. If you haven't been to one of our To The Rhythm parties with Erol Alkan, then bag your ticket now, if you have been - we will see you on the dance floor!"
   },
+  "https://www.fatsoma.com/e/ti0ufcsc/pete-tong": {
+   "checked": "2026-12-09",
+   "v": 2,
+   "time": "23:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "We loved it so much we had to go again, Pete Tong in the cage for round 2! Support - Only Child Bring ID"
+  },
   "https://www.fatsoma.com/e/vzrmy3ag/basement-after-hours-end-of-year-party-house-music": {
    "checked": "2026-11-30",
    "v": 2,
@@ -1262,7 +1274,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Black+Dog++Music": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Bootleg+Boss": {
@@ -1302,7 +1314,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Open+Mic+with+Peter+T": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...++%40the+Brickmaker": {
@@ -1326,7 +1338,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders": {
-   "checked": "2026-12-07",
+   "checked": "2026-12-09",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
@@ -1373,13 +1385,13 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
   },
   "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "v": 2,
    "error": "HTTP 404",
    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
@@ -1399,12 +1411,12 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "v": 2,
    "error": "HTTP 403"
   },
   "https://www.ticketsource.com/null/t-mjzvrmr": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -2199,6 +2211,14 @@
     "Mouth Culture"
    ]
   },
+  "https://www.ueaticketbookings.co.uk/event/space/": {
+   "checked": "2026-12-09",
+   "v": 2,
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Space are a band from Liverpool, England, who formed in 1992 initially as a trio of Tommy Scott (vocals, bass, guitar), Jamie Murphy (vocals, guitar) and Jamie Island (drums), who was later replaced by Andy Parle in 1993."
+  },
   "https://www.ueaticketbookings.co.uk/event/split-dogs/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -2538,7 +2558,7 @@
    "description": "Irish, Brighton-based Dessie Magee mixes folk-rock with blues and soul, pairing raw storytelling with a driving energy."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/": {
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
@@ -2689,6 +2709,13 @@
    "time": "19:00",
    "end": "22:00",
    "description": "Consisting of Anna Sutherland and Caspar Holloway, Sandhouse carve out a sound that folds together grunge guitars, bleary trip-hop production, warped psychedelia and nocturnal alt-pop."
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/": {
+   "checked": "2026-12-09",
+   "v": 2,
+   "time": "18:00",
+   "end": "21:00",
+   "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-boom-cabaret/": {
    "checked": "2026-12-07",

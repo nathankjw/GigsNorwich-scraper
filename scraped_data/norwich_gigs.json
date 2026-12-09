@@ -224,14 +224,6 @@
     "price": "Free"
   },
   {
-    "venue": "Maddermarket",
-    "event_name": "The Colin Wilsher Quintet",
-    "date": "2026-12-08",
-    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=130001",
-    "image": "https://system.spektrix.com/themaddermarkettheatre/files/150da03f-7fca-43a7-b47b-81f3c52cb464.jpeg",
-    "price": ""
-  },
-  {
     "venue": "Space",
     "event_name": "Fever Rouge",
     "date": "2026-12-09",
@@ -253,7 +245,7 @@
     "date": "2026-12-09",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/essa-j-felix-present-the-fifth-foundation-ryan-skillit-amy-nomvula/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzE1LzEyLzE1LzI5LzY0OS9SYWNrTXVsdGlwYXJ0MjAyNjEwMTUtNjEtMWM3amk5dS5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£5-£25",
+    "price": "",
     "time": "19:00",
     "end": "22:00",
     "description": "The Fifth Foundation bring their explosive live experience to Norwich, mixing timeless soul, jazz, funk and rap sounds.",
@@ -296,14 +288,9 @@
     "venue": "Space",
     "event_name": "Sip + Sew",
     "date": "2026-12-10",
-    "url": "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4",
+    "url": "https://www.spacestudiosnorwich.com",
     "image": "",
-    "price": "",
-    "time": "18:00",
-    "doors": "17:55",
-    "end": "22:00",
-    "age": "18+",
-    "description": "A relaxing christmassy evening to have a drink and make a silly penguin! I will provide detailed instructions and a range of materials!"
+    "price": ""
   },
   {
     "venue": "Holloway",
@@ -1198,6 +1185,18 @@
     "price": ""
   },
   {
+    "venue": "Epic",
+    "event_name": "WAW Carols & Carnage",
+    "date": "2026-12-20",
+    "url": "https://epic-tv.com/events/event/waw-carols-carnage",
+    "image": "",
+    "price": "",
+    "time": "14:30",
+    "doors": "14:30",
+    "age": "All ages",
+    "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
+  },
+  {
     "venue": "Dead Wax",
     "event_name": "Festive Cat Life Drawing workshop",
     "date": "2026-12-20",
@@ -1944,11 +1943,11 @@
   },
   {
     "venue": "Voodoos",
-    "event_name": "Martial Arts + Goodbye",
+    "event_name": "Martial Arts + Goodbye & The Portland",
     "date": "2027-01-29",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/martial-arts-goodbye/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI3LzExLzE0LzU0LzExOC9SYWNrTXVsdGlwYXJ0MjAyNjEwMjctNTQtMXJzdm1vdy5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£13.20",
+    "price": "£12",
     "time": "18:30",
     "end": "22:00",
     "description": "Gigs can be a semi-religious experience, Martial Arts shows are transcendent affairs, with their dual frontmen Jim Marson and Matty Pearce often down on the floor with the crowd."
@@ -3227,6 +3226,18 @@
     "price": ""
   },
   {
+    "venue": "Gonzos",
+    "event_name": "Pete Tong",
+    "date": "2027-03-12",
+    "url": "https://www.fatsoma.com/e/ti0ufcsc/pete-tong",
+    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzkvMTQvNDAvMzYvNDYyL1JhY2tNdWx0aXBhcnQyMDI2MTIwOS01OS1ibXlqNTYucG5nIl1d",
+    "price": "£10-£15",
+    "time": "23:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "We loved it so much we had to go again, Pete Tong in the cage for round 2! Support - Only Child Bring ID"
+  },
+  {
     "venue": "Epic",
     "event_name": "Swiftogeddon - The Reputation Special",
     "date": "2027-03-12",
@@ -3821,7 +3832,7 @@
     "event_name": "Johnny Campbell + Justin Hopper",
     "date": "2027-04-15",
     "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796654908314-Johnny-Campbell-Press-Shot-3.jpg.webp?alt=media&token=76d6819f-d682-40f6-9ecb-5bbfc11640c2",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796755303424-IMG_3822.jpeg?alt=media&token=fb00d984-6639-4371-8cd6-93c7de935f5d",
     "price": ""
   },
   {
@@ -3852,6 +3863,19 @@
       "The Test Tube Babies",
       "Knock Off"
     ]
+  },
+  {
+    "venue": "Epic",
+    "event_name": "Mungo's Hi-Fi + Gardna",
+    "date": "2027-04-16",
+    "url": "https://epic-tv.com/events/event/mungos-hi-fi-gardna",
+    "image": "",
+    "price": "",
+    "time": "20:00",
+    "doors": "20:00",
+    "end": "00:00",
+    "age": "18+",
+    "description": "Plus Support Doors 8pm Curfew 12am Mungo's Hi-Fi We love soundsystem culture to the core – from its Jamaican roots to raves, clubs and festivals."
   },
   {
     "venue": "Maddermarket",
@@ -4263,6 +4287,29 @@
     "end": "22:00",
     "age": "14+",
     "description": "Despite being fairly new kids on the block, Jonny Morgan & The Moral Support have been years in the making. What began with Morgan’s solo singer-songwriter career has evolved into a full-throttle roots-rock band that oozes vintage vibes, Stones-esque swagger and authenticity."
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Space",
+    "date": "2027-05-08",
+    "url": "https://www.ueaticketbookings.co.uk/event/space/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Space_-02-500x500.png.webp",
+    "price": "",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Space are a band from Liverpool, England, who formed in 1992 initially as a trio of Tommy Scott (vocals, bass, guitar), Jamie Murphy (vocals, guitar) and Jamie Island (drums), who was later replaced by Andy Parle in 1993."
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "StoomFest",
+    "date": "2027-05-08",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzgvMjEvMjkvMzkvNTUwL1JhY2tNdWx0aXBhcnQyMDI2MTIwOC01My0xNnZ3MGozLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£12",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
   },
   {
     "venue": "Voodoos",
@@ -4706,7 +4753,7 @@
     "date": "2027-07-04",
     "url": "https://www.ueaticketbookings.co.uk/event/bayside/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Bayside-SQ.png.webp",
-    "price": "",
+    "price": "£25.53",
     "time": "19:30",
     "doors": "19:30",
     "end": "23:00",
