@@ -7,6 +7,8 @@
 .fa,.fas{font-family:'Font Awesome 6 Free';font-weight:900}
 .fab{font-family:'Font Awesome 6 Brands';font-weight:400}
 .fa-apple::before{content:"\f179"}
+.fa-arrow-down::before{content:"\f063"}
+.fa-arrow-right::before{content:"\f061"}
 .fa-bandcamp::before{content:"\f2d5"}
 .fa-beer::before{content:"\f0fc"}
 .fa-box-archive::before{content:"\f187"}
@@ -20,6 +22,7 @@
 .fa-chevron-left::before{content:"\f053"}
 .fa-chevron-right::before{content:"\f054"}
 .fa-clock::before{content:"\f017"}
+.fa-clone::before{content:"\f24d"}
 .fa-cocktail::before{content:"\f561"}
 .fa-ellipsis-h::before{content:"\f141"}
 .fa-eye::before{content:"\f06e"}
@@ -36,8 +39,10 @@
 .fa-music::before{content:"\f001"}
 .fa-parking::before{content:"\f540"}
 .fa-pizza-slice::before{content:"\f818"}
+.fa-play::before{content:"\f04b"}
 .fa-record-vinyl::before{content:"\f8d9"}
 .fa-search::before{content:"\f002"}
+.fa-share::before{content:"\f064"}
 .fa-soundcloud::before{content:"\f1be"}
 .fa-spotify::before{content:"\f1bc"}
 .fa-star::before{content:"\f005"}

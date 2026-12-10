@@ -92,5 +92,9 @@
       "Tadi the great": "Tadi the Great",
       "Peter T": "Peter Turrell"
     }
+  },
+  "INSTAGRAM": {
+    "_how_to_use": "Paste your Behold JSON feed address below (behold.so > your feed > Feed URL). Leave it empty to hide the Latest on Instagram box.",
+    "behold_feed_url": ""
   }
 }

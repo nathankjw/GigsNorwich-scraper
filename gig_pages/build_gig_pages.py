@@ -42,6 +42,7 @@ from build_blogger_page import (  # noqa: E402  (shared with the home page build
 
 sys.path.insert(0, str(ROOT))
 import artist_links  # noqa: E402  (artist names -> MusicBrainz links)
+import instagram_latest  # noqa: E402  (newest @gigsnorwich post, for the home page)
 
 EVENTS_JSON = ROOT / "scraped_data" / "norwich_gigs.json"
 ARTISTS: dict = {}       # artist_links.py's saved lookups (set in main)
@@ -105,19 +106,55 @@ def site_link(home_url: str, path: str) -> str:
     return path if path.startswith("http") else home_url.rstrip("/") + "/" + path
 
 
+# The newest year round-up (/2026-in-gigs/) gets a menu link and a home page
+# banner in December and January only; the footer links to it all year. (Set in main.)
+YEAR_PROMO: tuple[int, str] | None = None     # (year, "/2026-in-gigs/")
+
+
 def header_html(home_url: str) -> str:
-    menu = "".join(f'<li><a href="{esc(site_link(home_url, p))}">{esc(t)}</a></li>' for t, p in MENU)
+    items = list(MENU)
+    if YEAR_PROMO:
+        at = next((i + 1 for i, (t, _) in enumerate(items) if t == "Archive"), len(items))
+        items.insert(at, (f"{YEAR_PROMO[0]} in gigs", YEAR_PROMO[1].strip("/") + "/"))
+    menu = "".join(f'<li><a href="{esc(site_link(home_url, p))}">{esc(t)}</a></li>' for t, p in items)
     return f"""<header class="site-header">
   <a class="logo" href="{esc(home_url)}">{LOGO_IMG}</a>
 </header>
 <nav class="menu-bar" aria-label="Main menu"><ul>{menu}</ul></nav>"""
 
 
-def sidebar_html(home_url: str) -> str:
+def instagram_widget(post: dict | None) -> str:
+    """"Latest on Instagram": the newest @gigsnorwich post, linking to it on Instagram."""
+    if not post:
+        return ""
+    mark = {"carousel": '<i class="fas fa-clone" aria-hidden="true"></i>',
+            "video": '<i class="fas fa-play" aria-hidden="true"></i>',
+            "reel": '<i class="fas fa-play" aria-hidden="true"></i>'}.get(post["type"], "")
+    when = ""
+    try:
+        d = date.fromisoformat(post["date"])
+        when = f'<p class="ig-date">Posted {d.day} {MONTHS[d.month - 1]}</p>'
+    except ValueError:
+        pass
+    alt = post["alt"] or (f"Latest Instagram post: {post['caption']}" if post["caption"] else "Latest Instagram post from Norwich Gigs")
+    caption = f'<p class="ig-cap">{esc(post["caption"])}</p>' if post["caption"] else ""
+    return f"""<div class="widget ig-widget">
+    <span class="badge">Latest on Instagram</span>
+    <a class="ig-post" href="{esc(post['url'])}" rel="noopener" data-ga="instagram_post">
+      <img src="{esc(post['image'])}" alt="{esc(alt)}" width="{post['width']}" height="{post['height']}" loading="lazy" decoding="async">
+      {f'<span class="ig-mark">{mark}</span>' if mark else ''}
+    </a>
+    {caption}{when}
+    <a class="cta" href="https://instagram.com/gigsnorwich" rel="noopener" data-ga="instagram_follow"><i class="fab fa-instagram" aria-hidden="true"></i> Follow @gigsnorwich</a>
+  </div>"""
+
+
+def sidebar_html(home_url: str, top: str = "") -> str:
     photos = "".join(f'<img src="{esc(src)}" alt="{esc(name)}" loading="lazy">' for name, src in TEAM_PHOTOS)
     perks = "".join(f"<li>{STAR}{esc(t)}</li>" for t in
                     ("Instagram carousel slides", "Instagram stories", "Monthly sponsorship", "Every gig still listed free"))
     return f"""<aside class="sidebar">
+  {top}
   <div class="widget about-widget">
     <span class="badge">About Us</span>
     <p>Norwich Gig List is a social enterprise highlighting the fantastic music talent across the fine city -
@@ -148,8 +185,9 @@ def bottom_nav_html(home_url: str, index_href: str, page_path: str = "") -> str:
         items.append(f'<a href="{esc(site_link(home_url, path))}"{" class=active aria-current=page" if on else ""}>'
                      f'<i class="fas {icon}"></i><span>{esc(label)}</span></a>')
     more_lit = not any_lit and bool(page_path)
+    more_items = ([("fas fa-star", f"{YEAR_PROMO[0]} in gigs", YEAR_PROMO[1])] if YEAR_PROMO else []) + MORE_NAV
     more = "".join(f'<a href="{esc(href)}"{" rel=noopener target=_blank" if href.startswith("http") else ""}>'
-                   f'<i class="{icon}"></i>{esc(label)}</a>' for icon, label, href in MORE_NAV)
+                   f'<i class="{icon}"></i>{esc(label)}</a>' for icon, label, href in more_items)
     items.append(f'<button type="button" class="more-btn{" active" if more_lit else ""}" aria-expanded="false" '
                  f'aria-controls="moreNav"><i class="fas fa-ellipsis-h"></i><span>More</span></button>')
     return f"""<div class="more-panel" id="moreNav" hidden><nav aria-label="More pages">{more}</nav></div>
@@ -430,7 +468,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
                og_image: str = "", extra_head: str = "", noindex: bool = False,
                home_url: str = "/", index_href: str = "/gigs/", crumbs: bool = True,
                analytics: bool = True, bottom_nav: bool = True, css: str = "/assets/style.css",
-               trail: list | None = None) -> str:
+               trail: list | None = None, sidebar_top: str = "") -> str:
     """Every page of the site: logo header, menu bar, main column + sidebar,
     footer and (on phones) the bottom bar. The home page turns off the parts its
     own template already has (analytics tag, bottom bar)."""
@@ -464,7 +502,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
 {breadcrumbs(trail, canonical) if trail else (crumbs_html(home_url, index_href) if crumbs else "")}
 {body}
 </main>
-{sidebar_html(home_url)}
+{sidebar_html(home_url, sidebar_top)}
 </div>
 <footer class="site-footer">
   <p>Gig details come from venues and promoters and can change. Please check with the venue before you go.</p>
@@ -1656,9 +1694,26 @@ def home_page(cfg: dict, events: list, today: date, *, site_url: str, home_url: 
     body = "\n".join(line for line in body.splitlines()
                      if not (line.strip().startswith(("<link", "<noscript><link"))
                              and (line.strip() in HEAD_LINKS or THIRD_PARTY_FONT_RE.search(line))))
+    banner = year_promo_banner()
+    if banner:
+        body = body.replace('<div class="events-container">', banner + '\n<div class="events-container">', 1)
     return page_shell(title=meta["title"], description=meta["description"], canonical=f"{site_url}/",
                       body=f'<div class="home-card">{body}</div>', og_image=site_url + LOGO,
-                      home_url=home_url, crumbs=False, analytics=False)
+                      home_url=home_url, crumbs=False, analytics=False,
+                      sidebar_top=instagram_widget(instagram_latest.latest_post(
+                          cfg.get("INSTAGRAM", {}).get("behold_feed_url", ""))))
+
+
+def year_promo_banner() -> str:
+    """Home page banner for the year round-up (December and January)."""
+    if not YEAR_PROMO:
+        return ""
+    y, path = YEAR_PROMO
+    return (f'<a class="ygp" href="{esc(path)}" data-ga="year_banner">'
+            f'<span class="ygp-new">New!</span>'
+            f'<span class="ygp-words"><span class="ygp-stk ygp-green">Norwich&rsquo;s</span>'
+            f'<span class="ygp-stk ygp-ink">{y}</span><span class="ygp-stk ygp-yellow">in gigs!</span></span>'
+            f'<span class="ygp-go">The year in numbers <i class="fas fa-arrow-right" aria-hidden="true"></i></span></a>')
 
 
 def site_pages(home_url: str, site_url: str, fill: dict | None = None) -> list[tuple[str, str]]:
@@ -1790,10 +1845,12 @@ def main() -> int:
     home_url = "/"   # the whole site is now served from here
     past_days = int(gp.get("past_days", 30))
 
-    global ARTISTS, ARTIST_FIXES, YEAR_FOOTER
-    if year_page_years(today):
+    global ARTISTS, ARTIST_FIXES, YEAR_FOOTER, YEAR_PROMO
+    if year_page_years(today) and ARCHIVE_JSON.exists():
         newest = year_page_years(today)[-1]
         YEAR_FOOTER = f' · <a href="{year_page_path(newest)}">{newest} in gigs</a>'
+        if today.month in (12, 1):
+            YEAR_PROMO = (newest, year_page_path(newest))
     if artist_links.ARTISTS_JSON.exists():
         ARTISTS = json.loads(artist_links.ARTISTS_JSON.read_text(encoding="utf-8"))
     if artist_links.OVERRIDES_JSON.exists():
