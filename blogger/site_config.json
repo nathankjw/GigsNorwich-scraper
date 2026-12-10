@@ -82,5 +82,15 @@
     "link_from_home": true,
     "past_days": 30,
     "web3forms_key": "be406160-54c7-4bba-9821-286de04ac8fc"
+  },
+  "YEAR_IN_GIGS": {
+    "_how_to_use": "Settings for the year round-up page (/2026-in-gigs/). hide_acts: names to leave out of 'played Norwich the most' (jam nights, residencies that aren't a band). same_act: count different spellings as one act, shown with the spelling on the right.",
+    "hide_acts": [
+      "Chubby Jams"
+    ],
+    "same_act": {
+      "Tadi the great": "Tadi the Great",
+      "Peter T": "Peter Turrell"
+    }
   }
 }

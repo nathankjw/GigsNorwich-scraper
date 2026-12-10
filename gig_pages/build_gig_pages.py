@@ -470,7 +470,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
   <p>Gig details come from venues and promoters and can change. Please check with the venue before you go.</p>
   <p><a href="/tonight/">Gigs in Norwich tonight</a> · <a href="/this-weekend/">This weekend</a> ·
   <a href="/gigs/">All upcoming gigs</a> · <a href="/p/music-venues-in-our-city.html">Music venues</a> ·
-  <a href="/archive/">Gig archive</a> · <a href="/p/advertise.html">Advertise</a></p>
+  <a href="/archive/">Gig archive</a>{YEAR_FOOTER} · <a href="/p/advertise.html">Advertise</a></p>
   <p>Copyright &copy; {date.today().year} <a href="{esc(home_url)}">Norwich Gigs</a> ·
   <a href="https://instagram.com/gigsnorwich" rel="noopener">Instagram</a> ·
   <a href="mailto:norwichgigs@gmail.com">norwichgigs@gmail.com</a></p>
@@ -941,6 +941,7 @@ VENUE_CARD_FOR = {
 }
 # Not venues (festivals and one-off events filed under a "venue" name).
 NOT_A_VENUE = re.compile(r"festival|summer sessions", re.I)
+YEAR_FOOTER = ""                          # footer link to the newest year page (set in main)
 VENUE_PAGE_URLS: dict[str, str] = {}     # gig data venue name -> /venues/<slug>/ (set in main)
 # The home page's card / search styles, saved once as /assets/cards.css (in main)
 # and shared by the gig, venue and archive pages.
@@ -1219,6 +1220,354 @@ def weekend_days(d: date) -> list[date]:
     return [fri, fri + timedelta(days=1), fri + timedelta(days=2)]
 
 
+# ── The year in gigs (/2026-in-gigs/) ─────────────────────────────────────────
+# A big, colourful, one-stat-per-screen round-up of the year, built from the
+# archive. A year's page appears from 1 December and updates daily until New
+# Year; past years stay up. Settings in site_config.json, under YEAR_IN_GIGS:
+#   "hide_acts": names left out of the "played Norwich the most" list (jam nights...)
+#   "same_act":  {"Peter T": "Peter Turrell"} counts spellings as one act
+
+YEAR_FIRST = 2026            # the first full year in the archive
+YEAR_SKIP_ACTS = {"support", "supports", "more", "and more", "guests", "special guests",
+                  "an evening", "tba", "tbc", "dj", "djs", "residents", "all night long",
+                  "all night", "b2b", "dj set", "live set"}
+
+
+def year_page_years(today: date) -> list[int]:
+    last = today.year if today.month == 12 else today.year - 1
+    return list(range(YEAR_FIRST, last + 1))
+
+
+def year_page_path(year: int) -> str:
+    return f"/{year}-in-gigs/"
+
+
+def year_stats(year: int, today: date, cfg: dict) -> dict | None:
+    """Everything the year page shows, counted the same way as the archive page."""
+    if not ARCHIVE_JSON.exists():
+        return None
+    settings = cfg.get("YEAR_IN_GIGS", {})
+    hide = {artist_links.norm(a) for a in settings.get("hide_acts", [])} | YEAR_SKIP_ACTS
+    same = {artist_links.norm(k): v for k, v in settings.get("same_act", {}).items()}
+    keep_out = _event_filter()
+    rows, seen = [], set()
+    for g in json.loads(ARCHIVE_JSON.read_text(encoding="utf-8")).get("gigs", []):
+        if not g.get("date", "").startswith(str(year)) or g.get("removed_early"):
+            continue
+        try:
+            d = date.fromisoformat(g["date"])
+        except ValueError:          # a venue's typo, like 31 September
+            continue
+        if keep_out and any(keep_out(n) for n in [g.get("event_name", ""), *g.get("also_listed_as", [])]):
+            continue
+        name = clean_name(g.get("event_name", ""))[0].strip()
+        if not name or (d, g.get("venue"), name.lower()) in seen:
+            continue
+        seen.add((d, g.get("venue"), name.lower()))
+        rows.append((d, g, name))
+    if not rows:
+        return None
+
+    total = len(rows)
+    venue_n: dict[str, int] = {}
+    venue_code: dict[str, str] = {}
+    full_names = cfg.get("VENUE_NAMES", {})
+    for _, g, _ in rows:
+        v = full_names.get(g["venue"]) or ARCHIVE_VENUE_NAMES.get(g["venue"], g["venue"])
+        venue_n[v] = venue_n.get(v, 0) + 1
+        venue_code.setdefault(v, g["venue"])
+    month_n = [0] * 12
+    day_n: dict[date, int] = {}
+    weekday_n = [0] * 7
+    for d, _, _ in rows:
+        month_n[d.month - 1] += 1
+        day_n[d] = day_n.get(d, 0) + 1
+        weekday_n[d.weekday()] += 1
+    top_day = max(day_n.values())
+
+    acts: dict[str, int] = {}
+    spelling: dict[str, dict[str, int]] = {}
+    for _, g, name in rows:
+        on_bill = set()
+        if artist_links.NOT_A_GIG.search(name):     # open mics, jam nights: the host isn't the act
+            continue
+        for act in artist_links.split_acts(title_acts(name) + support_acts(g)):
+            v = artist_links.act_variants(act)
+            if not v:
+                continue
+            key = artist_links.norm(v[0])
+            if key in same:
+                v, key = [same[key]], artist_links.norm(same[key])
+            if key in hide or len(key) < 2:
+                continue
+            on_bill.add(key)
+            spelling.setdefault(key, {})
+            spelling[key][v[0]] = spelling[key].get(v[0], 0) + 1
+        for key in on_bill:
+            acts[key] = acts.get(key, 0) + 1
+    def shown_name(key):   # the most used spelling, in title case if it was all capitals or all small
+        s = max(spelling[key].items(), key=lambda kv: kv[1])[0]
+        return s.title() if (s.isupper() and len(s) > 4) or s.islower() else s
+
+    return {
+        "year": year, "total": total, "still_to_come": sum(1 for d, _, _ in rows if d >= today),
+        "days": 366 if year % 4 == 0 else 365,
+        "venues": sorted(venue_n.items(), key=lambda kv: (-kv[1], kv[0])),
+        "venue_code": venue_code,
+        "months": month_n,
+        "top_days": sorted(d for d, n in day_n.items() if n == top_day)[:3], "top_day_n": top_day,
+        "weekdays": weekday_n,
+        "acts": len(acts),
+        "top_acts": [(shown_name(k), n) for k, n in sorted(acts.items(), key=lambda kv: (-kv[1], kv[0]))[:5]],
+    }
+
+
+def _about(x: float) -> str:
+    """5.8 -> "nearly 6", 6.2 -> "over 6", 6.0 -> "6"."""
+    whole = int(x)
+    if x - whole >= 0.5:
+        return f"nearly {whole + 1}"
+    return f"over {whole}" if x - whole >= 0.1 else str(whole)
+
+
+def _and(items: list[str]) -> str:
+    return items[0] if len(items) == 1 else ", ".join(items[:-1]) + " and " + items[-1]
+
+
+def year_page(st: dict, *, site_url: str, home_url: str) -> str:
+    y = st["year"]
+    path = year_page_path(y)
+    total, n_venues = st["total"], len(st["venues"])
+    per_day = total / st["days"]
+    bars = lambda n, top: f'style="--w:{max(4, round(100 * n / top))}%"'   # noqa: E731
+
+    top_v = st["venues"][:5]
+    venue_rows = "".join(
+        f'<li><span class="yg-rank">{i}</span>'
+        + (f'<a href="{esc(VENUE_PAGE_URLS[st["venue_code"][v]])}">{esc(v)}</a>'
+           if VENUE_PAGE_URLS.get(st["venue_code"][v]) else f'<span>{esc(v)}</span>')
+        + f'<span class="yg-bar" {bars(n, top_v[0][1])}></span><b>{n}</b></li>'
+        for i, (v, n) in enumerate(top_v, 1))
+
+    months = st["months"]
+    busiest = max(range(12), key=lambda i: months[i])
+    active = [i for i in range(12) if months[i]]
+    quietest = min(active, key=lambda i: months[i])
+    month_bars = "".join(
+        f'<li class="{"yg-hot" if i == busiest else ""}"><span class="yg-col" '
+        f'style="--i:{i};--h:{max(3, round(100 * months[i] / months[busiest]))}%"></span>'
+        f'<span class="yg-m">{MONTHS[i][:1]}</span><span class="sr-only">{MONTHS[i]}: {months[i]} gigs</span></li>'
+        for i in range(12))
+
+    wd = st["weekdays"]
+    top_wd = max(range(7), key=lambda i: wd[i])
+    low_wd = min(range(7), key=lambda i: wd[i])
+    weekday_rows = "".join(
+        f'<li class="{"yg-hot" if i == top_wd else ""}"><span>{WEEKDAYS[i][:3]}</span>'
+        f'<span class="yg-bar" {bars(wd[i], wd[top_wd])}></span><b>{wd[i]}</b></li>' for i in range(7))
+
+    nights = [f"{WEEKDAYS[d.weekday()]} {d.day} {MONTHS[d.month - 1]}" for d in st["top_days"]]
+    night_note = ("on one night" if len(nights) == 1 else
+                  "each on one night" if len(nights) == 2 else "on each of those nights")
+
+    act_rows = "".join(f'<li><span class="yg-rank">{i}</span><span>{esc(a)}</span><b>{n} gigs</b></li>'
+                       for i, (a, n) in enumerate(st["top_acts"], 1))
+    to_come = (f'<p class="yg-note">Including {st["still_to_come"]} still to come before New Year, '
+               f'so this keeps counting every day</p>' if st["still_to_come"] else "")
+    weekend = round(100 * (wd[4] + wd[5]) / total)
+
+    def card(cls, inner, label):
+        return f'<section class="yg-card {cls}" aria-label="{esc(label)}"><div class="yg-in">{inner}</div></section>'
+
+    logo = ('<img class="yg-logo" src="/assets/norwichgigs-logo-480.webp" '
+            'srcset="/assets/norwichgigs-logo-360.webp 360w, /assets/norwichgigs-logo-480.webp 480w" '
+            'sizes="240px" width="480" height="220" alt="Norwich Gig List">')
+    stk = lambda text, cls="": f'<span class="yg-stk {cls}">{text}</span>'   # noqa: E731
+    cards = [
+        card("yg-c0", f"""{logo}
+<p class="yg-kicker">presents</p>
+<h1 class="yg-title">{stk("Norwich&rsquo;s", "k-green")} {stk(str(y), "k-ink")} {stk("in gigs!", "k-yellow")}</h1>
+<p class="yg-lede">Every gig we listed this year, counted up!</p>
+<a class="yg-down" href="#yg-1" aria-label="Start">Let&rsquo;s go <i class="fas fa-arrow-down" aria-hidden="true"></i></a>""",
+             f"Norwich's {y} in gigs"),
+        card("yg-c1", f"""<p class="yg-kicker">This year Norwich put on</p>
+<p class="yg-big"><span class="yg-count" data-to="{total}">{total:,}</span></p>
+<p class="yg-unit">{stk("gigs!", "k-ink")}</p>
+<p class="yg-text">That&rsquo;s {_about(per_day)} every single day!</p>{to_come}""", "Total gigs"),
+        card("yg-c2", f"""<p class="yg-kicker">Spread across</p>
+<p class="yg-big"><span class="yg-count" data-to="{n_venues}">{n_venues}</span></p>
+<p class="yg-unit">{stk("venues", "k-yellow")}</p>
+<p class="yg-text">The ones that put on the most</p>
+<ol class="yg-list">{venue_rows}</ol>""", "Venues"),
+        card("yg-c3", f"""<p class="yg-kicker">The busiest month was</p>
+<p class="yg-word">{stk(MONTHS[busiest], "k-yellow")}</p>
+<p class="yg-text"><b>{months[busiest]}</b> gigs! {MONTHS[quietest]} was the quietest, with {months[quietest]}</p>
+<ol class="yg-months" aria-label="Gigs each month">{month_bars}</ol>""", "Busiest month"),
+        card("yg-c4", f"""<p class="yg-kicker">The biggest night{'s' if len(nights) > 1 else ''} of the year</p>
+<p class="yg-word yg-dates">{''.join(stk(esc(n), ("k-ink", "k-green", "k-yellow")[i % 3]) for i, n in enumerate(nights))}</p>
+<p class="yg-text"><b class="yg-count" data-to="{st['top_day_n']}">{st['top_day_n']}</b> gigs {night_note}! Good luck choosing</p>""",
+             "Biggest night"),
+        card("yg-c5", f"""<p class="yg-kicker">The best night out?</p>
+<p class="yg-word">{stk(WEEKDAYS[top_wd], "k-yellow")}</p>
+<p class="yg-text">{wd[top_wd]} gigs on {WEEKDAYS[top_wd]}s, and {weekend}% of the year&rsquo;s gigs fell on a Friday
+or Saturday! {WEEKDAYS[low_wd]} was the quiet one</p>
+<ol class="yg-list yg-days">{weekday_rows}</ol>""", "Gigs by day of the week"),
+        card("yg-c6", f"""<p class="yg-kicker">On stage this year</p>
+<p class="yg-big"><span class="yg-count" data-to="{st['acts']}">{st['acts']:,}</span></p>
+<p class="yg-unit">{stk("different acts!", "k-green")}</p>
+<p class="yg-text">The ones who played Norwich the most</p>
+<ol class="yg-list yg-acts">{act_rows}</ol>""", "Acts"),
+        card("yg-c7", f"""{logo}
+<p class="yg-kicker">That&rsquo;s {y}!</p>
+<h2 class="yg-title">{stk("Here&rsquo;s to", "k-yellow")} {stk(str(y + 1), "k-green")}</h2>
+<p class="yg-lede">Thanks to every venue, band, promoter and person who turned up!</p>
+<div class="yg-ctas">
+<a class="yg-btn yg-btn-main" href="/gigs/">What&rsquo;s on next</a>
+<a class="yg-btn" href="/archive/?year={y}">Every gig from {y}</a>
+<a class="yg-btn" href="https://instagram.com/gigsnorwich" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> Follow us</a>
+<button class="yg-btn" type="button" id="yg-share"><i class="fas fa-share" aria-hidden="true"></i> Share this</button>
+</div>""", f"Here's to {y + 1}"),
+    ]
+    cards[1] = cards[1].replace('<section class="yg-card yg-c1"', '<section id="yg-1" class="yg-card yg-c1"', 1)
+
+    body = f"""<div class="yg">{''.join(cards)}</div>
+<script>
+(function(){{
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window);
+  var cards = document.querySelectorAll('.yg-card');
+  if (!still) {{
+    var io = new IntersectionObserver(function(es){{ es.forEach(function(e){{
+      if (!e.isIntersecting) return;
+      var c = e.target; io.unobserve(c); c.classList.add('yg-on');
+      c.querySelectorAll('.yg-count').forEach(function(n){{
+        var to = +n.dataset.to, t0 = null;
+        function step(t){{ t0 = t0 || t; var p = Math.min(1, (t - t0) / 1100);
+          n.textContent = Math.round(to * (1 - Math.pow(1 - p, 3))).toLocaleString('en-GB');
+          if (p < 1) requestAnimationFrame(step); }}
+        requestAnimationFrame(step);
+      }});
+    }}); }}, {{threshold: 0.35}});
+    document.documentElement.classList.add('yg-anim');
+    cards.forEach(function(c){{ io.observe(c); }});
+  }}
+  var b = document.getElementById('yg-share');
+  b && b.addEventListener('click', function(){{
+    var d = {{title: document.title, url: location.href.split('#')[0]}};
+    if (navigator.share) {{ navigator.share(d).catch(function(){{}}); return; }}
+    navigator.clipboard && navigator.clipboard.writeText(d.url).then(function(){{ b.textContent = 'Link copied'; }});
+  }});
+}})();
+</script>"""
+    ld = {"@context": "https://schema.org", "@type": "Article",
+          "headline": f"Norwich's {y} in gigs", "inLanguage": "en-GB",
+          "about": "Live music in Norwich", "url": f"{site_url}{path}",
+          "author": {"@type": "Organization", "name": "Norwich Gigs", "url": f"{site_url}/"},
+          "publisher": {"@id": f"{site_url}/#organization"},
+          "image": f"{site_url}{LOGO}"}
+    return page_shell(
+        title=f"Norwich's {y} in Gigs: The Year in Live Music | Norwich Gigs",
+        description=(f"{total:,} gigs at {n_venues} venues: Norwich's {y} in live music, from the busiest "
+                     f"venues and nights to the acts who played the most."),
+        canonical=f"{site_url}{path}", body=body, og_image=f"{site_url}{LOGO}",
+        extra_head=(f'<style>{YEAR_CSS}</style>\n<script type="application/ld+json">'
+                    + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>"),
+        home_url=home_url, trail=[("Home", "/"), (f"{y} in gigs", None)])
+
+
+YEAR_CSS = """
+/* Site colours only: yellow, green, dark green, black, white. Fonts as the front page:
+   Archivo Black for the big blocky words, Plus Jakarta Sans for everything else. */
+.yg { display: grid; gap: 14px; margin: 6px 0 10px; font-family: 'Plus Jakarta Sans', sans-serif; }
+.yg-card { position: relative; overflow: hidden; min-height: min(86vh, 760px); display: flex; align-items: center;
+  border: 2px solid #000; border-radius: 22px; padding: 36px 24px; scroll-margin-top: 12px; isolation: isolate; }
+.yg-in { position: relative; z-index: 1; width: 100%; max-width: 560px; margin: 0 auto; container-type: inline-size; }
+.yg-card::before, .yg-card::after { content: ""; position: absolute; z-index: 0; border-radius: 50%; pointer-events: none; border: 2px solid #000; }
+.yg-card::before { width: min(70vmin, 340px); height: min(70vmin, 340px); right: max(-22vmin, -110px); top: max(-24vmin, -130px); }
+.yg-card::after { width: min(46vmin, 220px); height: min(46vmin, 220px); left: max(-16vmin, -80px); bottom: max(-18vmin, -90px); }
+.yg-logo { display: block; width: min(240px, 60%); height: auto; margin: 0 0 14px; background: #fff;
+  border: 2px solid #000; border-radius: 14px; padding: 8px 12px; transform: rotate(-2deg); }
+.yg-kicker { font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: 14px; margin: 0 0 10px; }
+.yg-stk { display: inline-block; font-family: 'Archivo Black', sans-serif; font-weight: 400; line-height: .92;
+  padding: .04em .2em .02em; text-transform: uppercase; letter-spacing: -0.02em; transform: rotate(var(--r, -2deg)); }
+.yg-stk:nth-child(2n) { --r: 1.8deg; } .yg-stk:nth-child(3n) { --r: -1deg; }
+.k-yellow { background: var(--yellow); color: #141414; }
+.k-ink { background: #141414; color: var(--yellow); }
+.k-green { background: var(--green); color: #fff; }
+.yg-title { font-size: clamp(30px, 13cqi, 70px); line-height: 1; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.yg-lede { font-size: 19px; font-weight: 700; margin: 0 0 22px; max-width: 30ch; }
+.yg-big { font-family: 'Archivo Black', sans-serif; font-size: clamp(60px, 28cqi, 168px); line-height: .9;
+  letter-spacing: -0.04em; margin: 0; font-variant-numeric: tabular-nums; }
+.yg-unit { font-size: clamp(26px, 8cqi, 46px); margin: 14px 0 16px; }
+.yg-word { font-size: clamp(26px, 13.5cqi, 100px); margin: 4px 0 18px; white-space: nowrap; }
+.yg-dates { font-size: clamp(22px, 9.5cqi, 56px); white-space: normal; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.yg-text { font-size: 18px; font-weight: 700; margin: 12px 0 14px; max-width: 34ch; }
+.yg-note { font-size: 13px; font-weight: 700; margin: 0; }
+.yg-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.yg-list li { display: grid; grid-template-columns: 30px minmax(0, 11em) 1fr auto; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 16px; }
+.yg-list a, .yg-list span { color: inherit; line-height: 1.25; overflow-wrap: anywhere; }
+.yg-rank { font-family: 'Archivo Black', sans-serif; font-size: 20px; }
+.yg-bar { display: block; height: 14px; width: var(--w); border: 2px solid #000; border-radius: 99px; background: currentColor; }
+.yg-days li { grid-template-columns: 44px 1fr auto; }
+.yg-acts li { grid-template-columns: 30px 1fr auto; }
+.yg-months { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(12, 1fr); gap: 5px; height: 170px; align-items: end; }
+.yg-months li { display: flex; flex-direction: column; justify-content: flex-end; height: 100%; text-align: center; font-weight: 800; font-size: 12px; }
+.yg-col { display: block; height: var(--h); border: 2px solid var(--yellow); border-radius: 8px 8px 3px 3px; background: transparent; }
+.yg-hot .yg-col { background: var(--yellow); }
+.yg-m { margin-top: 4px; }
+.yg-down { display: inline-flex; gap: 8px; align-items: center; font-weight: 800; color: #000; background: var(--yellow);
+  text-decoration: none; border: 2px solid #000; border-radius: 99px; padding: 9px 20px; }
+.yg-ctas { display: flex; flex-wrap: wrap; gap: 10px; }
+.yg-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border: 2px solid #000; border-radius: 99px;
+  background: #fff; color: #000; font: 800 15px 'Plus Jakarta Sans', sans-serif; text-decoration: none; cursor: pointer; }
+.yg-btn-main { background: var(--yellow); }
+.yg-btn:hover { background: var(--yellow); }
+.yg-btn:focus-visible, .yg-down:focus-visible, .yg-list a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 6px #000; }
+/* Colours: one background per card, shapes from the same five colours */
+.yg-c0 { background: #fff; color: #141414; }
+.yg-c0::before { background: var(--yellow); } .yg-c0::after { background: var(--green); }
+.yg-c1 { background: var(--yellow); color: #141414; }
+.yg-c1::before { background: var(--green); } .yg-c1::after { background: #fff; }
+.yg-c2 { background: var(--green); color: #fff; }
+.yg-c2::before { background: var(--green-dark); } .yg-c2::after { background: var(--yellow); }
+.yg-c2 .yg-bar { color: var(--yellow); }
+.yg-c3 { background: #141414; color: #fff; }
+.yg-c3::before { background: var(--green); } .yg-c3::after { background: var(--yellow); }
+.yg-c3 .yg-kicker, .yg-c3 .yg-m { color: var(--yellow); }
+.yg-c4 { background: #fff; color: #141414; }
+.yg-c4::before { background: var(--green); } .yg-c4::after { background: var(--yellow); }
+.yg-c5 { background: var(--green-dark); color: #fff; }
+.yg-c5::before { background: var(--yellow); } .yg-c5::after { background: var(--green); }
+.yg-c5 .yg-bar { color: #fff; } .yg-c5 .yg-hot .yg-bar { color: var(--yellow); }
+.yg-c6 { background: var(--yellow); color: #141414; }
+.yg-c6::before { background: #141414; } .yg-c6::after { background: var(--green); }
+.yg-c7 { background: #141414; color: #fff; }
+.yg-c7::before { background: var(--yellow); } .yg-c7::after { background: var(--green); }
+.yg-c7 .yg-kicker { color: var(--yellow); }
+/* Motion: things slide in the first time a card comes into view */
+.yg-anim .yg-card .yg-in > * { opacity: 0; transform: translateY(26px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.8,.2,1); }
+.yg-anim .yg-card.yg-on .yg-in > * { opacity: 1; transform: none; }
+.yg-anim .yg-card .yg-in > .yg-logo { transform: translateY(26px) rotate(-2deg); }
+.yg-anim .yg-card.yg-on .yg-in > .yg-logo { transform: rotate(-2deg); }
+.yg-anim .yg-on .yg-in > :nth-child(2) { transition-delay: .12s; } .yg-anim .yg-on .yg-in > :nth-child(3) { transition-delay: .24s; }
+.yg-anim .yg-on .yg-in > :nth-child(4) { transition-delay: .36s; } .yg-anim .yg-on .yg-in > :nth-child(n+5) { transition-delay: .48s; }
+.yg-anim .yg-card::before, .yg-anim .yg-card::after { transform: scale(.6); transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
+.yg-anim .yg-card.yg-on::before, .yg-anim .yg-card.yg-on::after { transform: none; }
+.yg-anim .yg-bar { width: 0; transition: width 1s cubic-bezier(.2,.8,.2,1) .5s; }
+.yg-anim .yg-on .yg-bar { width: var(--w); }
+.yg-anim .yg-col { height: 0; transition: height .9s cubic-bezier(.2,.8,.2,1); }
+.yg-anim .yg-on .yg-col { height: var(--h); transition-delay: calc(.45s + var(--i, 0) * 40ms); }
+@media (max-width: 600px) {
+  .yg-card { min-height: calc(100svh - 150px); padding: 30px 18px; border-radius: 18px; }
+  .yg-list li { grid-template-columns: 24px minmax(0, 9em) 1fr auto; font-size: 15px; gap: 8px; }
+  .yg-days li { grid-template-columns: 40px 1fr auto; }
+  .yg-acts li { grid-template-columns: 24px 1fr auto; }
+  .yg-months { height: 140px; gap: 3px; }
+}
+"""
+
+
+
 def when_page(kind: str, upcoming: list, cfg: dict, today: date, *, site_url: str, home_url: str, slug_of) -> str:
     """/tonight/ and /this-weekend/: the gigs for that time, rendered for the build
     day (what search engines see) and re-checked in the browser against the
@@ -1441,7 +1790,10 @@ def main() -> int:
     home_url = "/"   # the whole site is now served from here
     past_days = int(gp.get("past_days", 30))
 
-    global ARTISTS, ARTIST_FIXES
+    global ARTISTS, ARTIST_FIXES, YEAR_FOOTER
+    if year_page_years(today):
+        newest = year_page_years(today)[-1]
+        YEAR_FOOTER = f' · <a href="{year_page_path(newest)}">{newest} in gigs</a>'
     if artist_links.ARTISTS_JSON.exists():
         ARTISTS = json.loads(artist_links.ARTISTS_JSON.read_text(encoding="utf-8"))
     if artist_links.OVERRIDES_JSON.exists():
@@ -1539,6 +1891,12 @@ def main() -> int:
             archive_page(arch_stats, cfg, home_css, site_url=site_url, home_url=home_url,
                          data_url="/archive/gigs.json"),
             encoding="utf-8")
+    year_urls = []
+    for year in year_page_years(today):
+        st = year_stats(year, today, cfg)
+        if st:
+            write_page(year_page_path(year), year_page(st, site_url=site_url, home_url=home_url))
+            year_urls.append((f"{site_url}{year_page_path(year)}", today.isoformat() if year == today.year else None))
     for kind, path in (("tonight", "/tonight/"), ("weekend", "/this-weekend/")):
         write_page(path, when_page(kind, upcoming, cfg, today, site_url=site_url, home_url=home_url,
                                    slug_of=slug_of))
@@ -1574,7 +1932,7 @@ def main() -> int:
         if u:
             venue_mod[u] = max(venue_mod.get(u, ""), gig_mod[slug_of(e)])
     urls = ([(f"{site_url}/", t), (f"{site_url}/gigs/", t)] + ([(f"{site_url}/archive/", t)] if arch_rows else [])
-            + [(f"{site_url}/tonight/", t), (f"{site_url}/this-weekend/", t)]
+            + [(f"{site_url}/tonight/", t), (f"{site_url}/this-weekend/", t)] + year_urls
             + [(f"{site_url}{v['url']}", venue_mod.get(v["url"])) for v in venues]
             + [(f"{site_url}{a}", None) for a, _ in extra_pages]
             + [(f"{site_url}/gigs/{slug_of(e)}/", gig_mod[slug_of(e)]) for e in upcoming])

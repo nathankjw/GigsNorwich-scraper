@@ -5,6 +5,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from archive_gigs import Archive  # noqa: E402
+import archive_gigs as ag  # noqa: E402
+import json  # noqa: E402
 import import_sheets  # noqa: E402
 from datetime import date  # noqa: E402
 
@@ -183,3 +185,11 @@ class SheetReadingTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RealDateTests(unittest.TestCase):
+    def test_impossible_dates_are_dropped(self):
+        rows = json.dumps([{"date": "2026-09-31", "venue": "Last Pub", "event_name": "Halloween Bash"},
+                           {"date": "2026-10-31", "venue": "Last Pub", "event_name": "Halloween Bash"}])
+        self.assertEqual([e["date"] for e in ag.load_listings(rows)], ["2026-10-31"])
+

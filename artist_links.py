@@ -50,7 +50,7 @@ MIN_SCORE = 90                 # MusicBrainz's own search score (0-100)
 NOT_A_GIG = re.compile(
     r"\b(open mic|quiz|karaoke|bingo|cinema|screening|a play|comedy|panto|pantomime|"
     r"workshop|fitness|club ?night|silent disco|tribute|cover band|the sound of|the music of|"
-    r"plays the music|in their eyes|closed|life drawing)\b", re.I)
+    r"plays the music|in their eyes|closed|life drawing|jazz jam|jam night|jam session|open decks)\b", re.I)
 # Words that make one part of a title an event name rather than an act
 # ("Norwich Jazz Festival: Red Snapper" -> the act is after the colon).
 NOT_AN_ACT = re.compile(

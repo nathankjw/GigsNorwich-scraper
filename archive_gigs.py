@@ -358,6 +358,7 @@ class Archive:
         self.gigs, self._index = kept, index
 
     def save(self) -> None:
+        self.gigs = [g for g in self.gigs if real_date(g.get("date"))]
         self.tidy()
         self.merge_renames()
         self.mark_removed_early()
@@ -375,9 +376,19 @@ class Archive:
         self.path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def real_date(d) -> bool:
+    """False for dates that don't exist, like a venue's "31 September"."""
+    try:
+        date.fromisoformat(str(d))
+        return True
+    except ValueError:
+        return False
+
+
 def load_listings(text: str) -> list[dict]:
     data = json.loads(text)
-    return data if isinstance(data, list) else data.get("events", [])
+    listings = data if isinstance(data, list) else data.get("events", [])
+    return [e for e in listings if real_date(e.get("date"))]
 
 
 def from_git(archive: Archive) -> None:
