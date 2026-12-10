@@ -10,11 +10,6 @@
   "price": "£36.40"
  },
  {
-  "name": "An Evening with The Magic Numbers",
-  "date": "2026-11-27",
-  "price": "£32.19"
- },
- {
   "name": "ADMT",
   "date": "2027-02-07",
   "price": "£33.60"
@@ -23,21 +18,6 @@
   "name": "As Everything Unfolds",
   "date": "2027-02-18",
   "price": "£22.20"
- },
- {
-  "name": "Ash",
-  "date": "2026-12-05",
-  "price": "£33"
- },
- {
-  "name": "Atlas&i",
-  "date": "2026-11-28",
-  "price": "£12.10"
- },
- {
-  "name": "Avatar",
-  "date": "2026-11-27",
-  "price": "£37.52"
  },
  {
   "name": "Basement",
@@ -85,19 +65,9 @@
   "price": "£27.75"
  },
  {
-  "name": "Cinema Stereo",
-  "date": "2026-12-03",
-  "price": "£19.25"
- },
- {
   "name": "Dan Croll",
   "date": "2027-03-14",
   "price": "£17.60"
- },
- {
-  "name": "Dave Rowntree: No One You Know",
-  "date": "2026-11-25",
-  "price": "£22.76"
  },
  {
   "name": "Day Fever",
@@ -110,11 +80,6 @@
   "price": "£22.20"
  },
  {
-  "name": "Discharge",
-  "date": "2026-11-27",
-  "price": "£24.42"
- },
- {
   "name": "Dog Unit",
   "date": "2027-02-25",
   "price": "£11"
@@ -123,11 +88,6 @@
   "name": "Downloaded",
   "date": "2027-04-24",
   "price": "£19.80"
- },
- {
-  "name": "Dr. Feelgood",
-  "date": "2026-12-04",
-  "price": "£28.86"
  },
  {
   "name": "Esprit D'Air",
@@ -195,19 +155,9 @@
   "price": "£21.65"
  },
  {
-  "name": "London Calling Play The Clash",
-  "date": "2026-11-27",
-  "price": "£24.98"
- },
- {
   "name": "Mad Caddies",
   "date": "2027-03-02",
   "price": "£31.36"
- },
- {
-  "name": "Magnolia",
-  "date": "2026-11-28",
-  "price": "£10"
  },
  {
   "name": "Maquina",
@@ -230,11 +180,6 @@
   "price": "£18.15"
  },
  {
-  "name": "NIRVANHER + HELL IS IN CHAINS",
-  "date": "2026-12-04",
-  "price": "£16.50"
- },
- {
   "name": "Noasis",
   "date": "2027-01-30",
   "price": "£18.15"
@@ -250,11 +195,6 @@
   "price": "£28.60"
  },
  {
-  "name": "Parker Barrow",
-  "date": "2026-11-26",
-  "price": "£22.20"
- },
- {
   "name": "Peter Hook & The Light",
   "date": "2027-12-04",
   "price": "£53.44"
@@ -263,11 +203,6 @@
   "name": "PleasureInc.",
   "date": "2026-12-19",
   "price": "£13.20"
- },
- {
-  "name": "Propaganda",
-  "date": "2026-12-05",
-  "price": "£6.60"
  },
  {
   "name": "R.E.M By Stipe - The Definitive Tribute",
@@ -288,11 +223,6 @@
   "name": "Scarlet Rebels",
   "date": "2027-02-22",
   "price": "£22.20"
- },
- {
-  "name": "Sevendust",
-  "date": "2026-12-02",
-  "price": "£33.60"
  },
  {
   "name": "Sham 69 ‘50th Anniversary’",
@@ -330,24 +260,9 @@
   "price": "£19.80"
  },
  {
-  "name": "The Allergies (Live)",
-  "date": "2026-12-03",
-  "price": "£27.20"
- },
- {
   "name": "The Blockheads",
   "date": "2027-03-05",
   "price": "£31.08"
- },
- {
-  "name": "The Bon Jovi Experience + Mötley Crüe tribute ‘Motley Crude'",
-  "date": "2026-12-05",
-  "price": "£24.98"
- },
- {
-  "name": "The Boys Are Back Again - East 17",
-  "date": "2026-11-25",
-  "price": "£36.40–£112"
  },
  {
   "name": "The Devout",
@@ -360,24 +275,9 @@
   "price": "£23.87"
  },
  {
-  "name": "The Entitled Sons",
-  "date": "2026-12-05",
-  "price": "£17.60"
- },
- {
-  "name": "The Fell",
-  "date": "2026-12-06",
-  "price": "£27.75"
- },
- {
   "name": "The Gig List Book - The Waterfront",
   "date": "2027-01-03",
   "price": "£19.42"
- },
- {
-  "name": "The Hunna",
-  "date": "2026-12-04",
-  "price": "£33.60"
  },
  {
   "name": "The Karma Effect",
@@ -388,11 +288,6 @@
   "name": "The Lilacs",
   "date": "2027-04-01",
   "price": "£19.80"
- },
- {
-  "name": "The Love Buzz",
-  "date": "2026-11-25",
-  "price": "£11"
  },
  {
   "name": "The Pogue Traders",
@@ -415,19 +310,9 @@
   "price": "£22.20"
  },
  {
-  "name": "The Snuts",
-  "date": "2026-11-29",
-  "price": "£36.40"
- },
- {
   "name": "The Specials Ltd",
   "date": "2027-03-20",
   "price": "£27.75"
- },
- {
-  "name": "The Temperance Movement",
-  "date": "2026-11-30",
-  "price": "£33.60"
  },
  {
   "name": "The Unthanks In Winter",
@@ -438,16 +323,6 @@
   "name": "The View",
   "date": "2027-03-11",
   "price": "£33.60"
- },
- {
-  "name": "The Wildhearts",
-  "date": "2026-12-03",
-  "price": "£33.60"
- },
- {
-  "name": "These Wicked Rivers",
-  "date": "2026-11-28",
-  "price": "£23.31"
  },
  {
   "name": "Toria Wooff",
@@ -465,11 +340,6 @@
   "price": "£22.20"
  },
  {
-  "name": "Uncle Acid And The Deadbeats",
-  "date": "2026-11-28",
-  "price": "£25.53"
- },
- {
   "name": "Wednesday 13 + The Birthday Massacre",
   "date": "2026-12-11",
   "price": "£27.75"
@@ -483,11 +353,6 @@
   "name": "Faintest Idea",
   "date": "2026-12-19",
   "price": "£22.20"
- },
- {
-  "name": "G.A.G",
-  "date": "2026-11-28",
-  "price": "£2.20–£5.50"
  },
  {
   "name": "Keo",
@@ -515,11 +380,6 @@
   "price": "£32.75"
  },
  {
-  "name": "Drum & Bass Classics",
-  "date": "2026-11-27",
-  "price": "£16.50–£19.80"
- },
- {
   "name": "Moments of Pleasure: The Music Of Kate Bush",
   "date": "2027-05-15",
   "price": "£22.40"
@@ -528,11 +388,6 @@
   "name": "Nontaines D.C.",
   "date": "2027-04-17",
   "price": "£11–£16.50"
- },
- {
-  "name": "The Alehouse Sessions",
-  "date": "2026-12-03",
-  "price": "£23.31"
  },
  {
   "name": "The Hot One Two + AETHORIA",
@@ -768,5 +623,105 @@
   "name": "The Kairos",
   "date": "2027-03-26",
   "price": "£16.50"
+ },
+ {
+  "name": "96 Bitter Beings feat Deron Miller (CKY)",
+  "date": "2027-09-17",
+  "price": "£22.20"
+ },
+ {
+  "name": "Antarctic Monkeys",
+  "date": "2027-10-22",
+  "price": "£22.20"
+ },
+ {
+  "name": "ASWAD",
+  "date": "2027-06-06",
+  "price": "£33.60"
+ },
+ {
+  "name": "Bayside",
+  "date": "2027-07-04",
+  "price": "£25.53"
+ },
+ {
+  "name": "Bureau De Change",
+  "date": "2027-04-21",
+  "price": "£12.10"
+ },
+ {
+  "name": "Buzzcocks",
+  "date": "2027-03-20",
+  "price": "£39.20"
+ },
+ {
+  "name": "Chimer",
+  "date": "2027-05-15",
+  "price": "£11"
+ },
+ {
+  "name": "Dan Byrne",
+  "date": "2027-04-10",
+  "price": "£19.80"
+ },
+ {
+  "name": "G.A.G - Christmas",
+  "date": "2026-12-19",
+  "price": "£2.20–£5.50"
+ },
+ {
+  "name": "Livewire The AC/DC Show",
+  "date": "2027-06-11",
+  "price": "£24.42"
+ },
+ {
+  "name": "LOVE/HATE",
+  "date": "2027-08-20",
+  "price": "£23.87"
+ },
+ {
+  "name": "Mama Oh No (Christmas Show)",
+  "date": "2026-12-11",
+  "price": "£13.20"
+ },
+ {
+  "name": "New Year's Eve",
+  "date": "2026-12-31",
+  "price": "£11–£13.20"
+ },
+ {
+  "name": "Palaye Royale",
+  "date": "2027-01-17",
+  "price": "£16"
+ },
+ {
+  "name": "Pretty Boy Floyd",
+  "date": "2027-04-28",
+  "price": "£19.80"
+ },
+ {
+  "name": "Rock N Roll Circus - Rag 'N' Bone Man",
+  "date": "2027-08-19",
+  "price": "£30.25–£108.90"
+ },
+ {
+  "name": "The Brian Jonestown Massacre",
+  "date": "2027-04-25",
+  "price": "£37.52"
+ },
+ {
+  "name": "The Faith Estate",
+  "date": "2027-02-19",
+  "price": "£8"
+ },
+ {
+  "name": "The Fell",
+  "date": "2027-07-20",
+  "price": "£27.75"
+ },
+ {
+  "name": "Tom A. Smith",
+  "date": "2027-05-05",
+  "price": "£15.95"
  }
 ]
