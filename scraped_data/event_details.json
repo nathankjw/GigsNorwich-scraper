@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 18:42",
+ "updated": "2026-12-10 21:23",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -779,14 +779,6 @@
    "doors": "19:00",
    "end": "19:50",
    "description": "ReWork Christmas presents Bag of Cans + Jo Millett + Lottie Gray + Norwich Contemporary Choir"
-  },
-  "https://norwichartscentre.co.uk/event/round-midnight-presents-ancient-infinity-orchestra/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:30",
-   "end": "21:50",
-   "description": "Ancient Infinity Orchestra 8 – 8.45pm Interval Ancient Infinity Orchestra 9.05 – 9.50pm"
   },
   "https://norwichartscentre.co.uk/event/round-midnight-presents-caoilfhionn-rose/": {
    "checked": "2026-12-05",
