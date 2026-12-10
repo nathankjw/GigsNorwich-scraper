@@ -827,6 +827,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "aviva wellbeing choir": {
+  "mbid": null,
+  "name": "Aviva Wellbeing Choir",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "babs romance": {
   "mbid": null,
   "name": "Babs Romance",
@@ -2123,6 +2129,23 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "conor o brien": {
+  "mbid": "c3f9430f-adc4-4ad2-9fde-803833cd85ac",
+  "name": "Conor J. O'Brien",
+  "type": "Person",
+  "country": "IE",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/514632"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q16633331"
+   ]
+  ],
+  "checked": "2026-12-10"
  },
  "corella": {
   "mbid": null,
@@ -3924,6 +3947,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "henry comb": {
+  "mbid": null,
+  "name": "Henry Comb",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "heretics": {
   "mbid": "a0a49ca0-d568-46fe-a3ae-3ad6341c824e",
   "name": "The Heretics",
@@ -3981,6 +4010,12 @@
   "name": "The Hot Rods",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "house band": {
+  "mbid": null,
+  "name": "House Band",
+  "why": "no exact match",
+  "checked": "2026-12-10"
  },
  "howlers": {
   "mbid": null,
@@ -4447,6 +4482,12 @@
   ],
   "checked": "2026-12-04"
  },
+ "joey garande": {
+  "mbid": null,
+  "name": "Joey Garande",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "john otway and wild willy barrett": {
   "mbid": null,
   "name": "John Otway & Wild Willy Barrett",
@@ -4786,6 +4827,12 @@
   ],
   "checked": "2026-12-02"
  },
+ "kingy": {
+  "mbid": null,
+  "name": "Kingy",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "knats": {
   "mbid": "aad6524c-2922-4d4a-82fd-7693d8f96653",
   "name": "Knats",
@@ -4906,6 +4953,12 @@
   "name": "L U",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "l u and ross collins": {
+  "mbid": null,
+  "name": "L U & Ross Collins",
+  "why": "no exact match",
+  "checked": "2026-12-10"
  },
  "laetitia sadier": {
   "mbid": "9710d91f-bfbd-4f84-9c54-cb04f2a464b1",
@@ -5135,6 +5188,12 @@
    ]
   ],
   "checked": "2026-12-04"
+ },
+ "levi and havez": {
+  "mbid": null,
+  "name": "Levi & Havez",
+  "why": "no exact match",
+  "checked": "2026-12-10"
  },
  "lfay": {
   "mbid": "0f0b5a1d-b253-4097-ba22-d9ba605c8db1",
@@ -6042,6 +6101,12 @@
   ],
   "checked": "2026-12-03"
  },
+ "mustard hot club": {
+  "mbid": null,
+  "name": "The Mustard Hot Club",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "myopia": {
   "mbid": "96dc1385-ec08-4720-9d3f-93fc26e70469",
   "name": "ϒ-Myopia",
@@ -6386,6 +6451,12 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "norfolk garden gospel and jazz collective": {
+  "mbid": null,
+  "name": "The Norfolk Garden Gospel and Jazz Collective",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "nouvelle vague": {
   "mbid": "b017a7ae-e5ee-4675-bb13-c83346134971",
   "name": "Nouvelle Vague",
@@ -6552,6 +6623,12 @@
   "name": "Open  mic  night",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "open piano wednesdays": {
+  "mbid": null,
+  "name": "Open Piano Wednesdays",
+  "why": "no exact match",
+  "checked": "2026-12-10"
  },
  "opus kink": {
   "mbid": "6f8c8536-2cb7-4dbc-aab9-38ff9ff5c789",
@@ -6929,6 +7006,12 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "phoebe blay": {
+  "mbid": null,
+  "name": "Phoebe Blay",
+  "why": "no exact match",
+  "checked": "2026-12-10"
  },
  "phoebe troup album launch": {
   "mbid": null,
@@ -7640,6 +7723,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "reuben ard": {
+  "mbid": null,
+  "name": "Reuben Ard",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "rhododendron": {
   "mbid": null,
   "name": "Rhododendron",
@@ -7805,6 +7894,12 @@
  "s to be announced soon": {
   "mbid": null,
   "name": "s to be announced soon",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
+ "samu": {
+  "mbid": null,
+  "name": "Samu",
   "why": "no exact match",
   "checked": "2026-12-10"
  },
@@ -8142,6 +8237,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "siobhan o reilly": {
+  "mbid": null,
+  "name": "Siobhan O'Reilly",
+  "why": "no exact match",
+  "checked": "2026-12-10"
  },
  "sip": {
   "mbid": "57accdb0-ca92-4fda-af55-1e0d0574fca4",
@@ -9019,6 +9120,51 @@
   "name": "Triple B & Dub",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "tristan": {
+  "mbid": "8e3fbfcf-e072-47d0-80cb-a01700ea90c9",
+  "name": "Tristan",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.djtristan.com/"
+   ],
+   [
+    "bandcamp",
+    "https://djtristan.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/4dksllH87LsrZgin0ee2uc"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/347950071"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCYvjlI9m5GEhtvMz8cFMojA"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/djtristan"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/djtristanofficial/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/djtristanfanpage"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/18710"
+   ]
+  ],
+  "checked": "2026-12-10"
  },
  "trout": {
   "mbid": null,

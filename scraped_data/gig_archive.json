@@ -1,8 +1,8 @@
 {
  "about": "Every gig the Norwich Gigs scraper has seen. Gigs dated before 'updated' have happened. See archive_gigs.py.",
  "updated": "2026-12-10",
- "total_gigs": 4118,
- "past_gigs": 3671,
+ "total_gigs": 4142,
+ "past_gigs": 3672,
  "gigs": [
   {
    "date": "2025-03-09",
@@ -57872,6 +57872,26 @@
   },
   {
    "date": "2026-12-09",
+   "venue": "The Church",
+   "event_name": "Open Piano Wednesdays",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-09-open-piano-wednesdays-the-church"
+   ]
+  },
+  {
+   "date": "2026-12-09",
    "venue": "Voodoos",
    "event_name": "Essa & J-Felix Present: The Fifth Foundation + Ryan Skillit, Amy Nomvula",
    "support": [
@@ -58029,6 +58049,26 @@
     "2026-12-10-uea-ems-last-pub"
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "date": "2026-12-10",
+   "venue": "Next Door",
+   "event_name": "Christmas Jazz with House Band",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "23:00",
+   "price": "£10-£20",
+   "age": "18+",
+   "description": "The Band… Toby Ungless, Walter Pass, Alina Bistricka, Tom Tarbuck, Lizzie Blissett (+ guests) Some of our favourite regulars improvising with some smooth, modern soul and a few more classical jazzy numbers.",
+   "url": "https://www.fatsoma.com/e/wpezfqnr/christmas-jazz-with-house-band",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzEwLzEyLzMwLzM3LzUwMi9SYWNrTXVsdGlwYXJ0MjAyNjExMTAtNTYtMW8zbGN1aC5wbmciXV0",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-10-christmas-jazz-with-house-band-next-door"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -58259,6 +58299,26 @@
   },
   {
    "date": "2026-12-11",
+   "venue": "Next Door",
+   "event_name": "An evening with Henry Comb",
+   "support": "",
+   "time": "20:00",
+   "doors": "",
+   "end": "01:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector Comb will be spinning tunes from 8pm. Henry Comb is a familiar face to see when you hear music playing in the city.",
+   "url": "https://www.fatsoma.com/e/2v095911/an-evening-with-henry-comb",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzEzLzEwLzUxLzM5LzUwMC9SYWNrTXVsdGlwYXJ0MjAyNjExMTMtNTgtcXVueDNhLnBuZyJdXQ",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-11-an-evening-with-henry-comb-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-11",
    "venue": "Reindeer",
    "event_name": "Offbeat Collective",
    "support": "",
@@ -58338,6 +58398,26 @@
     "2026-12-11-eliza-delf-the-wilderness-space"
    ],
    "updated": "2026-12-10"
+  },
+  {
+   "date": "2026-12-11",
+   "venue": "The Church",
+   "event_name": "Siobhan O'Reilly",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-11-siobhan-o-reilly-the-church"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -58610,6 +58690,26 @@
   },
   {
    "date": "2026-12-12",
+   "venue": "Next Door",
+   "event_name": "An evening with L U",
+   "support": "",
+   "time": "20:00",
+   "doors": "",
+   "end": "01:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector L U will be spinning tunes from 8pm. L U takes to the stage, bringing her high spirits and feel good melodies, a space to share her sound and deep dive into the sounds of disco for the evening.",
+   "url": "https://www.fatsoma.com/e/s8uoe7a6/an-evening-with-l-u",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzEzLzEwLzQ5LzMxLzg4L1JhY2tNdWx0aXBhcnQyMDI2MTExMy02MC0xbjNzcTFnLnBuZyJdXQ",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-12-an-evening-with-l-u-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-12",
    "venue": "Reindeer",
    "event_name": "Dirty Havana",
    "support": "",
@@ -58647,6 +58747,26 @@
     "2026-12-12-rift-sessions-space"
    ],
    "updated": "2026-11-30"
+  },
+  {
+   "date": "2026-12-12",
+   "venue": "The Church",
+   "event_name": "Phoebe Blay",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-12-phoebe-blay-the-church"
+   ]
   },
   {
    "date": "2026-12-12",
@@ -58886,6 +59006,26 @@
   },
   {
    "date": "2026-12-13",
+   "venue": "The Church",
+   "event_name": "The Norfolk Garden Gospel and Jazz Collective",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-13-the-norfolk-garden-gospel-and-jazz-collective-the-church"
+   ]
+  },
+  {
+   "date": "2026-12-13",
    "venue": "Voodoos",
    "event_name": "Annotations Of An Autopsy",
    "support": "",
@@ -59047,6 +59187,46 @@
    "removed_early": true
   },
   {
+   "date": "2026-12-16",
+   "venue": "Next Door",
+   "event_name": "A Charlie Brown Christmas - Inspired Jazz with House Band - Wednesday 16th - Additional Date",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "23:00",
+   "price": "£10-£20",
+   "age": "18+",
+   "description": "The last one sold out so quick we thought that we best add an extra date!! The Band… Jon Mapp, Alina Bistricka, Simon Taylor, Chris Lee (+ guests) It’s a Charlie Brown Christmas special!",
+   "url": "https://www.fatsoma.com/e/l69038l8/a-charlie-brown-christmas-inspired-jazz-with-house-band-wednesday-16th-additional-date",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI2LzkvNTIvMTMvMzU5L1JhY2tNdWx0aXBhcnQyMDI2MTEyNi01NS0xNGlncWllLnBuZyJdXQ",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-16-a-charlie-brown-christmas-inspired-jazz-with-house-band-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "venue": "The Church",
+   "event_name": "Open Piano Wednesdays",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-16-open-piano-wednesdays-the-church"
+   ]
+  },
+  {
    "date": "2026-12-17",
    "venue": "Arts Centre",
    "event_name": "Tone presents Jordan Smart",
@@ -59172,6 +59352,26 @@
   },
   {
    "date": "2026-12-17",
+   "venue": "Next Door",
+   "event_name": "A Charlie Brown Christmas - Inspired Jazz with House Band",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "23:00",
+   "price": "£10-£20",
+   "age": "18+",
+   "description": "The Band… Jake Taylor, Jon Mapp, Alina Bistricka, Simon Taylor, Chris Lee (+ guests) It’s a Charlie Brown Christmas special!",
+   "url": "https://www.fatsoma.com/e/oh3ednx0/a-charlie-brown-christmas-inspired-jazz-with-house-band",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzEwLzEyLzMzLzYvNDkvUmFja011bHRpcGFydDIwMjYxMTEwLTU1LW56MnIxNC5wbmciXV0",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-17-a-charlie-brown-christmas-inspired-jazz-with-house-band-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-17",
    "venue": "Reindeer",
    "event_name": "Folk Night with the Old Timers",
    "support": "",
@@ -59209,6 +59409,26 @@
     "2026-12-17-art-exhibition-space"
    ],
    "updated": "2026-11-30"
+  },
+  {
+   "date": "2026-12-17",
+   "venue": "The Church",
+   "event_name": "Joey Garande",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-17-joey-garande-the-church"
+   ]
   },
   {
    "date": "2026-12-17",
@@ -59444,6 +59664,26 @@
   },
   {
    "date": "2026-12-18",
+   "venue": "Next Door",
+   "event_name": "An evening with Anna B",
+   "support": "",
+   "time": "20:00",
+   "doors": "",
+   "end": "01:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector Anna B will be spinning tunes from 8pm.",
+   "url": "https://www.fatsoma.com/e/bxqjfscx/an-evening-with-anna-b",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE3LzEyLzQ5LzM0LzQyOS9SYWNrTXVsdGlwYXJ0MjAyNjExMTctNjMtZmlraTRlLnBuZyJdXQ",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-18-an-evening-with-anna-b-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-18",
    "venue": "Revolucion de Cuba",
    "event_name": "Tuto Tribe!",
    "support": "",
@@ -59482,6 +59722,26 @@
     "2026-12-18-origin-the-2026-send-off-space"
    ],
    "updated": "2026-12-10"
+  },
+  {
+   "date": "2026-12-18",
+   "venue": "The Church",
+   "event_name": "Aviva Wellbeing Choir",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-18-aviva-wellbeing-choir-the-church"
+   ]
   },
   {
    "date": "2026-12-18",
@@ -59711,6 +59971,26 @@
   },
   {
    "date": "2026-12-19",
+   "venue": "Next Door",
+   "event_name": "An evening with Kingy",
+   "support": "",
+   "time": "18:00",
+   "doors": "",
+   "end": "01:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector Kingy will be spinning tunes from 6pm. One of the best evenings of the year, so it is only right that we have Kingy in the booth to match the festive cheer.",
+   "url": "https://www.fatsoma.com/e/1l7hifxg/an-evening-with-kingy",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI2LzkvNDkvNTMvOTYyL1JhY2tNdWx0aXBhcnQyMDI2MTEyNi02Mi0xcWw2ZnZpLnBuZyJdXQ",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-19-an-evening-with-kingy-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-19",
    "venue": "Reindeer",
    "event_name": "Welcome to Messijoes",
    "support": "",
@@ -59768,6 +60048,26 @@
     "2026-12-19-the-space-christmas-party-space"
    ],
    "updated": "2026-11-30"
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "The Church",
+   "event_name": "The Mustard Hot Club",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-19-the-mustard-hot-club-the-church"
+   ]
   },
   {
    "date": "2026-12-19",
@@ -59937,6 +60237,26 @@
   },
   {
    "date": "2026-12-20",
+   "venue": "Next Door",
+   "event_name": "An evening with Samu",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "00:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector Samu will be spinning tunes from 8pm.Samu is a Norwich selector and percussionist with a deep crate of global groove.",
+   "url": "https://www.fatsoma.com/e/ifl76i38/an-evening-with-samu",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzYvMTgvMzcvMjkvNzg1L1JhY2tNdWx0aXBhcnQyMDI2MTIwNi02My1oMDhta3YucG5nIl1d",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-20-an-evening-with-samu-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-20",
    "venue": "Reindeer",
    "event_name": "Rumdogs",
    "support": "",
@@ -59974,6 +60294,26 @@
     "2026-12-20-those-deadbeat-cats-ribs-of-beef"
    ],
    "updated": "2026-11-26"
+  },
+  {
+   "date": "2026-12-20",
+   "venue": "The Church",
+   "event_name": "Reuben Ard",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-20-reuben-ard-the-church"
+   ]
   },
   {
    "date": "2026-12-21",
@@ -60057,6 +60397,26 @@
   },
   {
    "date": "2026-12-21",
+   "venue": "Next Door",
+   "event_name": "An evening with Conor O'Brien",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "00:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector Conor O'Brien will be spinning tunes from 8pm. A regular at Next Door, Conor packs a record box full of the good stuff, keeping us warm throughout the cold festive season, a seasoned expert when it comes to balearic.",
+   "url": "https://www.fatsoma.com/e/7ziamv52/an-evening-with-conor-o-brien",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTMvMzYvNDEvODU4L1JhY2tNdWx0aXBhcnQyMDI2MTIwMy01NC0xbGkxaXQzLnBuZyJdXQ",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-21-an-evening-with-conor-o-brien-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-21",
    "venue": "Voodoos",
    "event_name": "The High Points (Christmas Show) + Pouch",
    "support": "",
@@ -60095,6 +60455,26 @@
     "2026-12-22-ben-wegg-lydia-cass-dead-wax"
    ],
    "updated": "2026-11-26"
+  },
+  {
+   "date": "2026-12-22",
+   "venue": "Next Door",
+   "event_name": "An evening with Tristan",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "00:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector Tristan will be spinning tunes from 8pm.",
+   "url": "https://www.fatsoma.com/e/3oqrr8dg/an-evening-with-tristan",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTMvMzgvOC81MzkvUmFja011bHRpcGFydDIwMjYxMjAzLTYxLTFoNXNraS5wbmciXV0",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-22-an-evening-with-tristan-next-door"
+   ]
   },
   {
    "date": "2026-12-23",
@@ -60137,6 +60517,26 @@
    "updated": "2026-11-30"
   },
   {
+   "date": "2026-12-23",
+   "venue": "The Church",
+   "event_name": "Christmas Open Piano",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-23-christmas-open-piano-the-church"
+   ]
+  },
+  {
    "date": "2026-12-24",
    "venue": "Brickmakers",
    "event_name": "Beautiful Dangerous",
@@ -60176,6 +60576,26 @@
     "2026-12-27-tba-uridium-bloodshot-atarka-goat-monsoon-psy-brickmakers"
    ],
    "updated": "2026-11-26"
+  },
+  {
+   "date": "2026-12-27",
+   "venue": "Next Door",
+   "event_name": "An evening with Lily Ann",
+   "support": "",
+   "time": "20:00",
+   "doors": "",
+   "end": "01:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selector Lily Ann will be spinning tunes from 6pm. Grab a seat as Lily Ann joins us at Next Door, a well respected tastemaker with an exceptional ear for a good tune.",
+   "url": "https://www.fatsoma.com/e/mr3ticlm/an-evening-with-lily-ann",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE3LzEzLzIvNDUvOTQ0L1JhY2tNdWx0aXBhcnQyMDI2MTExNy02MC0xbzBiNWZkLnBuZyJdXQ",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-27-an-evening-with-lily-ann-next-door"
+   ]
   },
   {
    "date": "2026-12-27",
@@ -60236,6 +60656,26 @@
     "2026-12-28-jazz-jam-last-pub"
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "date": "2026-12-28",
+   "venue": "Next Door",
+   "event_name": "An evening with Levi & Havez",
+   "support": "",
+   "time": "20:00",
+   "doors": "",
+   "end": "01:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selectors Levi & Havez will be spinning tunes from 6pm. A good excuse to get out of the house in that timeless space between Christmas and NYE.",
+   "url": "https://www.fatsoma.com/e/ihejowhv/an-evening-with-levi-havez",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE3LzEzLzUvNTAvMjQ2L1JhY2tNdWx0aXBhcnQyMDI2MTExNy02My1wbjhobnYucG5nIl1d",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-28-an-evening-with-levi-havez-next-door"
+   ]
   },
   {
    "date": "2026-12-30",
@@ -60382,6 +60822,26 @@
   },
   {
    "date": "2026-12-31",
+   "venue": "Next Door",
+   "event_name": "A New Years Eve with L U & Ross Collins",
+   "support": "",
+   "time": "20:00",
+   "doors": "",
+   "end": "01:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "Come and see in the new year with us at Next Door. For the first time we will be clearing out some of the seats, creating the perfect dance floor, illuminated by the beautiful disco ball.",
+   "url": "https://www.fatsoma.com/e/od95l7z6/a-new-years-eve-with-l-u-ross-collins",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzYvMTgvMzgvNC85NzcvUmFja011bHRpcGFydDIwMjYxMjA2LTYxLTE5ZWV4Ni5wbmciXV0",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-31-a-new-years-eve-with-l-u-ross-collins-next-door"
+   ]
+  },
+  {
+   "date": "2026-12-31",
    "venue": "Reindeer",
    "event_name": "Luke Adam",
    "support": "",
@@ -60419,6 +60879,26 @@
     "2026-12-31-new-years-eve-party-space"
    ],
    "updated": "2026-11-30"
+  },
+  {
+   "date": "2026-12-31",
+   "venue": "The Church",
+   "event_name": "New Year's Eve",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://www.thechurchpianobar.co.uk/calendar",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-31-new-year-s-eve-the-church"
+   ]
   },
   {
    "date": "2026-12-31",
@@ -69210,10 +69690,12 @@
    "LCR",
    "Last Pub",
    "Maddermarket",
+   "Next Door",
    "Reindeer",
    "Revolucion de Cuba",
    "Ribs of Beef",
    "Space",
+   "The Church",
    "The Halls",
    "Voodoos",
    "Walnut Tree Shades",

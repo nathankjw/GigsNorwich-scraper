@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 21:23",
+ "updated": "2026-12-10 21:33",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -1097,6 +1097,30 @@
    "age": "18+",
    "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Crying In Colour!"
   },
+  "https://www.fatsoma.com/e/1l7hifxg/an-evening-with-kingy": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "18:00",
+   "end": "01:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Kingy will be spinning tunes from 6pm. One of the best evenings of the year, so it is only right that we have Kingy in the booth to match the festive cheer."
+  },
+  "https://www.fatsoma.com/e/2v095911/an-evening-with-henry-comb": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "20:00",
+   "end": "01:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Comb will be spinning tunes from 8pm. Henry Comb is a familiar face to see when you hear music playing in the city."
+  },
+  "https://www.fatsoma.com/e/3oqrr8dg/an-evening-with-tristan": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "19:00",
+   "end": "00:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Tristan will be spinning tunes from 8pm."
+  },
   "https://www.fatsoma.com/e/3y8joozg/resident-rave": {
    "checked": "2026-12-05",
    "v": 2,
@@ -1137,6 +1161,14 @@
    "age": "18+",
    "description": "Two heavyweights in their own right, 9Trane recently relocated to Oz but he is back in the basement for one night only. Only Child is a legend in these parts and we're buzzing to have him back in the club to kick off the festive celebrations!"
   },
+  "https://www.fatsoma.com/e/7ziamv52/an-evening-with-conor-o-brien": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "19:00",
+   "end": "00:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Conor O'Brien will be spinning tunes from 8pm. A regular at Next Door, Conor packs a record box full of the good stuff, keeping us warm throughout the cold festive season, a seasoned expert when it comes to balearic."
+  },
   "https://www.fatsoma.com/e/9kl2h394/t-was-the-last-dance-before-christmas-day-party": {
    "checked": "2026-12-05",
    "v": 2,
@@ -1152,6 +1184,14 @@
    "end": "03:00",
    "age": "18+",
    "description": "A.M.C Grassroots Energy: NorwichTouchbase proudly bring A.M.C + Phantom to Norwich, Gonzo's Two room as part of the Grassroots Energy tour, supporting small independent venues and promoters across the U.K.Support from: Origin Events Takeover (TN) + JC1."
+  },
+  "https://www.fatsoma.com/e/bxqjfscx/an-evening-with-anna-b": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "20:00",
+   "end": "01:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Anna B will be spinning tunes from 8pm."
   },
   "https://www.fatsoma.com/e/cujnqdye/globex-corp-tim-reaper-dwarde": {
    "checked": "2026-12-05",
@@ -1185,6 +1225,22 @@
    "age": "18+",
    "description": "A long awaited welcome for Reeshy!!"
   },
+  "https://www.fatsoma.com/e/ifl76i38/an-evening-with-samu": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "19:00",
+   "end": "00:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Samu will be spinning tunes from 8pm.Samu is a Norwich selector and percussionist with a deep crate of global groove."
+  },
+  "https://www.fatsoma.com/e/ihejowhv/an-evening-with-levi-havez": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "20:00",
+   "end": "01:00",
+   "age": "18+",
+   "description": "An evening of music with local selectors Levi & Havez will be spinning tunes from 6pm. A good excuse to get out of the house in that timeless space between Christmas and NYE."
+  },
   "https://www.fatsoma.com/e/jsgivomd/rift-23-all-techno-all-night-xmas-special": {
    "checked": "2026-12-10",
    "v": 2,
@@ -1204,6 +1260,38 @@
    "support": [
     "YAYA"
    ]
+  },
+  "https://www.fatsoma.com/e/l69038l8/a-charlie-brown-christmas-inspired-jazz-with-house-band-wednesday-16th-additional-date": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
+   "age": "18+",
+   "description": "The last one sold out so quick we thought that we best add an extra date!! The Band… Jon Mapp, Alina Bistricka, Simon Taylor, Chris Lee (+ guests) It’s a Charlie Brown Christmas special!"
+  },
+  "https://www.fatsoma.com/e/mr3ticlm/an-evening-with-lily-ann": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "20:00",
+   "end": "01:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Lily Ann will be spinning tunes from 6pm. Grab a seat as Lily Ann joins us at Next Door, a well respected tastemaker with an exceptional ear for a good tune."
+  },
+  "https://www.fatsoma.com/e/od95l7z6/a-new-years-eve-with-l-u-ross-collins": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "20:00",
+   "end": "01:00",
+   "age": "18+",
+   "description": "Come and see in the new year with us at Next Door. For the first time we will be clearing out some of the seats, creating the perfect dance floor, illuminated by the beautiful disco ball."
+  },
+  "https://www.fatsoma.com/e/oh3ednx0/a-charlie-brown-christmas-inspired-jazz-with-house-band": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
+   "age": "18+",
+   "description": "The Band… Jake Taylor, Jon Mapp, Alina Bistricka, Simon Taylor, Chris Lee (+ guests) It’s a Charlie Brown Christmas special!"
   },
   "https://www.fatsoma.com/e/osd0qjtz/blue-blue-blues-christmas-with-lunavaria": {
    "checked": "2026-12-10",
@@ -1256,6 +1344,14 @@
    "age": "18+",
    "description": "Captain Wallop presents Wallopverse When Here, Party Good! Captain Wallop Arty Lily Ann Bring ID"
   },
+  "https://www.fatsoma.com/e/s8uoe7a6/an-evening-with-l-u": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "20:00",
+   "end": "01:00",
+   "age": "18+",
+   "description": "An evening of music with local selector L U will be spinning tunes from 8pm. L U takes to the stage, bringing her high spirits and feel good melodies, a space to share her sound and deep dive into the sounds of disco for the evening."
+  },
   "https://www.fatsoma.com/e/sp4uc0ga/erol-alkan-all-night-long-to-the-rhythm": {
    "checked": "2026-12-04",
    "v": 2,
@@ -1279,6 +1375,14 @@
    "end": "03:00",
    "age": "18+",
    "description": "Basement: After Hours is back for one last show of the year, Ft."
+  },
+  "https://www.fatsoma.com/e/wpezfqnr/christmas-jazz-with-house-band": {
+   "checked": "2026-12-10",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
+   "age": "18+",
+   "description": "The Band… Toby Ungless, Walter Pass, Alina Bistricka, Tom Tarbuck, Lizzie Blissett (+ guests) Some of our favourite regulars improvising with some smooth, modern soul and a few more classical jazzy numbers."
   },
   "https://www.fatsoma.com/e/z9wd2hpt/voigtmann": {
    "checked": "2026-12-05",
