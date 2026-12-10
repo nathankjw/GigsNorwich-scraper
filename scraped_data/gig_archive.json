@@ -1,8 +1,8 @@
 {
  "about": "Every gig the Norwich Gigs scraper has seen. Gigs dated before 'updated' have happened. See archive_gigs.py.",
- "updated": "2026-12-09",
- "total_gigs": 4114,
- "past_gigs": 3666,
+ "updated": "2026-12-10",
+ "total_gigs": 4118,
+ "past_gigs": 3671,
  "gigs": [
   {
    "date": "2025-03-09",
@@ -23581,7 +23581,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/big-time-open-mic-2",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791230297455-WZAKGICPYQH12SK5Y0W7/BIGTIMEnov.jpg",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-01-11-big-time-open-mic-dead-wax"
    ],
@@ -28587,7 +28587,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/rondell-dj",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793644015641-KFXUE13PIU5YXL5N3XYL/rondel_DEC.jpg",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-03-12-rondel-dj-dead-wax"
    ],
@@ -31547,7 +31547,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/swt-x-with-teeth-double-headliner-hellga",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793625591301-CYAUFYI2VE9BFVCKP7ZC/SOWT+TEETH+Socials.jpeg",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-04-11-swt-x-with-teeth-double-headliner-hellga-dead-wax"
    ],
@@ -34238,7 +34238,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/ems-on-a-mission",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793625628685-C615E9GT8MJSWLTAPU4Z/Screenshot+2026-11-01+at+15.16.50.png",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-05-11-ems-on-a-mission-dead-wax"
    ],
@@ -34394,7 +34394,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/free-monthly-was-12-rad-pitt-with-teeth-blu-raspberry-and-the-gosh-darnits",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796059751935-QQW3NX5SNSW8084OQC4H/FREE+WAX+rad+pitt+with+teeth+blu+rasp.jpg",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-05-12-free-monthly-wax-12-rad-pitt-with-teeth-blu-raspberry-and-dead-wax"
    ],
@@ -34414,7 +34414,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/martin-martin-dj",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793641691258-EB07T5RUEPM2XASRTGM4/Martin+Promo+001+%282%29.jpg",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-05-12-martin-martin-dj-dead-wax"
    ],
@@ -37842,7 +37842,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/bim-skala-bim-rebelation",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791230512849-BAS838DP7JJVW6IH0GR4/bim+shala+bim.jpeg",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-06-11-bim-skala-bim-rebelation-dead-wax"
    ],
@@ -40128,7 +40128,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/ad-infinitum-dj",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793546799018-N67XR06HEE8KJUYV7SEM/adinfinitum.jpg",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-07-11-ad-infinitum-dj-dead-wax"
    ],
@@ -40148,7 +40148,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/hemiptera-supports",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791230717089-F7N8UURU4O0CWFSRMY0Q/hemiptera.webp",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-07-11-hemiptera-supports-dead-wax"
    ],
@@ -42091,7 +42091,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/the-wameki-police-cops-more-tba",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791824732473-XL3U1VSBNT75I63TQXPQ/THE_WAMEKI_insta+copy.jpg",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-08-11-the-wameki-police-cops-more-tba-dead-wax"
    ],
@@ -47474,22 +47474,6 @@
    "last_seen": "2026-09-30"
   },
   {
-   "date": "2026-09-31",
-   "venue": "Last Pub",
-   "event_name": "Halloween Bash",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "",
-   "age": "",
-   "description": "",
-   "url": "https://lpsnorwich.co.uk/",
-   "image": "",
-   "first_seen": "2026-09-28",
-   "last_seen": "2026-09-30"
-  },
-  {
    "date": "2026-10-01",
    "venue": "Arts Centre",
    "event_name": "Ballads and Songs: Sam Carter sings Nic Jones",
@@ -49237,7 +49221,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/phage-records-and-reaper-agency-present-oakenthrone",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1788194660933-UU04GHQKG5E75J39TXRK/Oakenthrone+Poster.png",
    "first_seen": "2026-09-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-10-12-phage-records-reaper-agency-present-oakenthrone-dead-wax"
    ],
@@ -51788,7 +51772,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/l9c1dlja4c353m9sr8qc06zdxrpon8",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791229903132-BXTLALXJ2JOWRX5AZBNL/chrome_OCT.jpg",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-10-30-chrome-dj-set-dead-wax"
@@ -51809,7 +51793,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/spooky-valentine-2",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793029045702-XLIVM9O2510QPKZZ4MNI/Spooky+Valentine+Halloween+weekend.jpg",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-10-30-spooky-valentine-dead-wax"
    ],
@@ -52102,7 +52086,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/star-children-invites-soul-stew",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791823441855-Z1ADJ4CE7PHYWPYAZBXK/SC_A3_FORPRINT_0011.jpg",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-10-31-star-children-invites-soul-stew-dead-wax"
@@ -53547,7 +53531,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/dub-sweat-beers-presents-lionpulse-dub-cavern-dsb-selectas",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795025527267-C3QIYLIKNHZJB9BO8011/Screenshot+2026-11-18+at+18.08.11.png",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-11-12-dub-sweat-beers-presents-lionpulse-dub-cavern-dsb-selectas-dead-wax"
    ],
@@ -53567,7 +53551,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/girls-gays-theys-ft-glitter-gloom-djs",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1787079682395-OHWVIFYINQ235XX51F1D/Screenshot+2026-08-18+at+19.21.52.png",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-11-12-postponed-girls-gays-theys-ft-glitter-gloom-djs-dead-wax"
    ],
@@ -53823,7 +53807,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/the-cain-pit-w-east-town-pirates",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1780401532334-PA6G1NOJGENJG7QN88ZC/Cain+Pit+deadwaxsquare.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-11-13-the-cain-pit-w-east-town-pirates-dead-wax"
@@ -54106,7 +54090,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/free-monthly-wax-sootsprite-suds-reno-dakota",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791827410179-TO4NYZ2TI2CP2JEFTU2F/Freemonthlywax_SOOTSPRITEa3.jpg",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "also_listed_as": [
     "Soot Sprite + Suds"
    ],
@@ -54410,7 +54394,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/rhyme-against-the-machine-5",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1792427974327-N81YB8OWPHSX6FMWBL9G/RHYME_MONTHLY+%281%29+%281%29.jpg",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-11-16-rhyme-against-the-machine-dead-wax"
@@ -54673,7 +54657,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/dreamcast-5",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793643670685-5TZCGALW5ELC8BAAHMBW/dreamcast_FIRSTBIRTHDAYcollage.jpg",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-11-19-dreamcast-dead-wax"
@@ -54871,7 +54855,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/bone-machine-a-proper-indie-disco",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795018397541-ER7B6IY9JQGK4R7ENBGH/bonemachine-NOV2.jpg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-11-20-bone-machine-a-proper-indie-disco-dead-wax"
    ],
@@ -54891,7 +54875,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/chrome-dj-set-1",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795022672788-AAMDTY8RLJR5SU85GMF1/chrome_20thnov.jpg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-11-20-chrome-dj-set-dead-wax"
    ],
@@ -55085,7 +55069,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/dreams-from-83-1",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795019105863-422YYYD7YJNK0FP0AXGA/Screenshot+2026-11-18+at+16.18.10.png",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-11-21-dreams-from-83-dead-wax"
    ],
@@ -55368,7 +55352,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/draw-some-paws-2",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1792345891072-2B92BG9UYSK8BZ1Z9HNW/pet+life+drawing.png",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-11-22-draw-some-paws-dead-wax"
@@ -55615,7 +55599,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/delay-the-drowning-niche-godkill",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793041775182-YSD2CJEN2HQCG48KJM1I/DTD+poster+A4+%284%29.png",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "also_listed_as": [
     "Delay the drowning + Niche"
    ],
@@ -55891,7 +55875,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/pocket-sam-russo-self-torque-hello-pedro",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795023158882-PBW650JTC0QKT6980IQF/POCKET_DW_A4_Poster.jpg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "also_listed_as": [
     "Pocket + Sam Russo"
    ],
@@ -56250,7 +56234,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/star-children",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795023506649-30DSK9B2DIZ5TIJTXIH3/star+children+november.jpeg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "also_listed_as": [
     "Darby + Tadi the great"
    ],
@@ -56546,7 +56530,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/raqoiqjzzydoju4sf5t1c43yswlvws",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795024343742-PGQN1VR0UXGA60YNIJVL/BIGTIME+generic.jpg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-11-29-big-time-open-mic-dead-wax"
@@ -57922,7 +57906,7 @@
    "url": "https://norwichartscentre.co.uk/event/round-midnight-presents-ancient-infinity-orchestra/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/07/Ancient-Infinity-Orchestra-web-6a5f8e0c75efc-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-10-round-midnight-presents-ancient-infinity-orchestra-arts-centre"
@@ -57943,7 +57927,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Open+Mic+with+Peter+T",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-open-mic-with-peter-t-brickmakers"
    ],
@@ -58020,7 +58004,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1794844861075-IMG_3723.png?alt=media&token=08215046-3894-4af1-9103-41cb5f8d3844",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-tiny-little-robots-ep-launch-yer-blooze-molly-willis-holloway"
    ],
@@ -58040,7 +58024,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-uea-ems-last-pub"
    ],
@@ -58060,7 +58044,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-el-reno-open-mic-reindeer"
    ],
@@ -58078,15 +58062,15 @@
    "end": "22:30",
    "price": "£8.30",
    "age": "18+",
-   "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Asleep At The Helm.",
+   "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Crying In Colour!",
    "url": "https://www.eventbrite.com/e/omega-bad-hometown-show-special-guests-tickets-2003993346044?utm_experiment=test_share_listing&aff=ebdsshios&sg=4f99fcf2d93d2a44c2ca1b3f1af175d4c60de871816c3a916fac97b4041cddea4946154829987d0432c91dc2e6d17dc1e6b30f902579954decb32e60753cc3e5e2be28bbf74ac1d9ab992e1fd516",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-omega-band-special-guests-space"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-10"
   },
   {
    "date": "2026-12-10",
@@ -58099,14 +58083,14 @@
    "price": "£9.38",
    "age": "18+",
    "description": "A relaxing christmassy evening to have a drink and make a silly penguin! I will provide detailed instructions and a range of materials!",
-   "url": "https://www.spacestudiosnorwich.com",
+   "url": "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-sip-sew-space"
    ],
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   },
   {
    "date": "2026-12-10",
@@ -58122,7 +58106,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/unsigned-live-2/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMS8xMC85LzI5Lzg3NS9SYWNrTXVsdGlwYXJ0MjAyNjA5MDEtNTQtNzRnMGdhLmpwZWciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-unsigned-live-2-voodoos"
    ],
@@ -58144,7 +58128,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/sumo-cyco/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/SumoCyco_Square-500x500.png.webp",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-10-sumo-cyco-waterfront"
    ],
@@ -58166,7 +58150,7 @@
    "url": "https://norwichartscentre.co.uk/event/zwa-presents-ni-maxine/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/NI_MAXINE_ARTWORKALT_2000px-6acfa05c00b6a-e1796048917461-800x450-c-default.jpg",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-zwa-presents-ni-maxine-arts-centre"
    ],
@@ -58186,7 +58170,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-the-pogue-traders-brickmakers"
    ],
@@ -58206,7 +58190,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/bland-bizarro-variety-presents-bradley-taylor-maxine-meixner-abbie-neale-squat-lobster",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1788446636366-FJQQURVPK5MRXCF99CHD/bland+nov.jpeg",
    "first_seen": "2026-09-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-bland-bizarro-variety-presents-bradley-taylor-maxine-dead-wax"
    ],
@@ -58226,7 +58210,7 @@
    "url": "https://www.fatsoma.com/e/bfbqe1v4/a-m-c-grassroots-energy-norwich",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzYvMjQvOS8xMC8yMC84NjQvUmFja011bHRpcGFydDIwMjYwNjI0LTU1LTF2bDYyZzcucG5nIl1d",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-11-a-m-c-grassroots-energy-norwich-gonzos"
@@ -58247,7 +58231,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795551556669-IMG_3764.webp?alt=media&token=164f92ba-df3d-4486-958c-b3bc5607bb6b",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-nua-presents-your-home-is-a-banana-peel-holloway"
    ],
@@ -58267,7 +58251,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-last-dj-standing-robyne-vs-webbo-last-pub"
    ],
@@ -58287,7 +58271,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-offbeat-collective-reindeer"
    ],
@@ -58307,7 +58291,7 @@
    "url": "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings",
    "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-mambo-kings-revolucion-de-cuba"
    ],
@@ -58327,7 +58311,7 @@
    "url": "https://www.fatsoma.com/e/vzrmy3ag/basement-after-hours-end-of-year-party-house-music",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-basement-sessions-space"
    ],
@@ -58336,7 +58320,7 @@
   {
    "date": "2026-12-11",
    "venue": "Space",
-   "event_name": "Eliza Delf and The Wilderness",
+   "event_name": "Eliza Delf + The Wilderness",
    "support": "",
    "time": "",
    "doors": "",
@@ -58347,12 +58331,13 @@
    "url": "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-eliza-delph-space",
-    "2026-12-11-eliza-delf-and-the-wilderness-space"
+    "2026-12-11-eliza-delf-and-the-wilderness-space",
+    "2026-12-11-eliza-delf-the-wilderness-space"
    ],
-   "updated": "2026-12-06"
+   "updated": "2026-12-10"
   },
   {
    "date": "2026-12-11",
@@ -58368,7 +58353,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/mama-oh-no/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzkvMTgvMzUvMzgvOTgxL1JhY2tNdWx0aXBhcnQyMDI2MTEwOS01Ny11a2gzNXMuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-mama-oh-no-voodoos"
    ],
@@ -58388,7 +58373,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/chains-on-velvet/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/CoV-Dec-26-square-500x500.jpg.webp",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-chains-on-velvet-waterfront"
    ],
@@ -58410,7 +58395,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/wednesday-13-the-birthday-massacre/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Wed-13-Bday-Mass.-SQ-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-11-wednesday-13-the-birthday-massacre-waterfront",
     "2026-12-11-the-birthday-massacre-wednesday-13-waterfront"
@@ -58431,7 +58416,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/zz-toppd-the-uks-no-1-tribute-to-zz-top/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/Dianas-WF-AND-LCR-MASTERS-USE-THESE-3-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-11-zz-toppd-the-uks-no-1-tribute-to-zz-top-waterfront"
@@ -58452,7 +58437,7 @@
    "url": "https://norwichartscentre.co.uk/event/zwa-presents-dennis-bovell-x-rebel-lion-sound-system/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Dennis1-6acfa47ea988f-800x450-c-default.jpg",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-zwa-presents-dennis-bovell-x-rebel-lion-sound-system-arts-centre"
    ],
@@ -58472,7 +58457,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/RATTLESNAKES+-+REGIONAL+ONE+-+CHAOS+PRINCIPAL",
    "image": "",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-rattlesnakes-regional-one-chaos-principal-brickmakers"
    ],
@@ -58492,7 +58477,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Skatopia",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-12-skatopia-brickmakers"
@@ -58513,7 +58498,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/punk-rock-stars-in-their-eyes",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795025212480-OOE166WSB5ERJOG4TIIQ/punkrockstars_A3EDIT.jpg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-punk-rock-stars-in-their-eyes-2026-dead-wax"
    ],
@@ -58533,7 +58518,7 @@
    "url": "https://epic-tv.com/events/event/heart-club-classics-the-christmas-bash-with-toby-anstis",
    "image": "",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-heart-club-classics-the-christmas-bash-with-toby-anstis-epic"
    ],
@@ -58556,7 +58541,7 @@
    "url": "https://www.fatsoma.com/e/gnwpq6jj/system-olympia",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI4LzE1LzE3LzI0LzIyMC9SYWNrTXVsdGlwYXJ0MjAyNjEwMjgtNTktMTlpeDZtYS5wbmciXV0",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-system-olympia-gonzos"
    ],
@@ -58576,7 +58561,7 @@
    "url": "https://fixr.co/event/bank-holiday-fiesta-w-the-cuban-brothers-sunday-30-tickets-727244475",
    "image": "https://fixr-cdn.fixr.co/images/event/2026-06/df5bb64196a04047a3c2d41cc1633046.jpeg",
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-bank-holiday-fiesta-w-the-cuban-brothers-sunday-30th-august-hangar"
    ],
@@ -58596,7 +58581,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-rendezvous-last-pub"
    ],
@@ -58616,7 +58601,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/belle-sebastian/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/Belle-Sebastian-2026-Full-Tour-1080x1080-1-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-12-belle-sebastian-lcr"
@@ -58637,7 +58622,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-dirty-havana-reindeer"
    ],
@@ -58657,7 +58642,7 @@
    "url": "https://www.fatsoma.com/e/jsgivomd/rift-23-all-techno-all-night-xmas-special",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-rift-sessions-space"
    ],
@@ -58677,7 +58662,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/candy-cane-cabaret/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzYvOC8xMC8zOC84MjkvUmFja011bHRpcGFydDIwMjYxMDA2LTU4LTFvcnV2bmYuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-candy-cane-cabaret-voodoos"
    ],
@@ -58697,7 +58682,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-after-thougt-walnut-tree-shades"
    ],
@@ -58717,7 +58702,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-jo-manning-walnut-tree-shades"
    ],
@@ -58737,7 +58722,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/meltdown-presents-jingle-bell-rock/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/JingleBellRock-02-500x500.png.webp",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-12-meltdown-presents-jingle-bell-rock-waterfront"
    ],
@@ -58760,7 +58745,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/sham-69-50th-anniversary/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/Sham-69-SQ-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-12-sham-69-50th-anniversary-waterfront"
@@ -58799,7 +58784,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/zwa-poetry-spoken-word-with-courtney-conrad-shumba-maasai-ashley",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796061463782-FYHD8DDXYSE90EJ430Z5/Screenshot+2026-11-30+at+17.55.24.png",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-13-zwa-poetry-spoken-word-with-courtney-conrad-shumba-maasai-dead-wax"
    ],
@@ -58853,7 +58838,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-13-chubby-jams-last-pub"
    ],
@@ -58873,7 +58858,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-13-mister-pink-reindeer"
    ],
@@ -58893,7 +58878,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-13-the-funky-stuff-band-ribs-of-beef"
    ],
@@ -58913,7 +58898,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/annotations-of-an-autopsy/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTIvMTkvNDAvMzUvMzQwL1JhY2tNdWx0aXBhcnQyMDI2MDkxMi02NC00em9zYzYuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-09-14",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-13-annotations-of-an-autopsy-voodoos"
    ],
@@ -58933,7 +58918,7 @@
    "url": "https://norwichartscentre.co.uk/event/the-unthanks-in-winter-at-epic-studios/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/06/The-Unthanks-In-Winter-Photo-2-_-COLOUR-_-RGB-16x9-6a2fd7592b2e4-scaled-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-14-the-unthanks-in-winter-at-epic-studios-arts-centre"
@@ -58954,7 +58939,7 @@
    "url": "https://epic-tv.com/events/event/the-unthanks-in-winter",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-14-the-unthanks-in-winter-epic"
@@ -58975,7 +58960,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-14-jazz-jam-last-pub"
    ],
@@ -58997,7 +58982,7 @@
    "url": "https://norwichartscentre.co.uk/event/round-midnight-presents-laura-misch/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-09-22-at-14.28.49-6ab282961471a-800x450-c-default.png",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-16-round-midnight-presents-laura-misch-arts-centre"
    ],
@@ -59017,7 +59002,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-16-the-psychedelic-circus-brickmakers"
@@ -59038,7 +59023,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-16-beer-and-carols-catherine-wheel"
    ],
@@ -59075,7 +59060,7 @@
    "url": "https://norwichartscentre.co.uk/event/tone-presents-jordan-smart/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/08/DSC08599-6a79b0785ca43-scaled-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-17-tone-presents-jordan-smart-arts-centre"
@@ -59096,7 +59081,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/wwetybmsb5te2ccpkzf7fy2fjr8dxe",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795026224536-EZAIHA8JON2L02RILZJ6/dream_june2.png",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-17-dreamcast-dead-wax"
    ],
@@ -59116,7 +59101,7 @@
    "url": "https://epic-tv.com/events/event/massaoke-christmas",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-17-massaoke-christmas-epic"
@@ -59159,7 +59144,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796660753778-OtQRJPVbNRD3lY3392VlJguzGo2R54.jpg?alt=media&token=201653c6-ea45-4d57-a413-8b96b55f3a2b",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2026-12-17-symposium-eleven-slackdaws-the-brinkmen-holloway"
@@ -59179,7 +59164,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-17-easily-dunn-last-pub"
    ],
@@ -59199,7 +59184,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-17-folk-night-with-the-old-timers-reindeer"
    ],
@@ -59219,7 +59204,7 @@
    "url": "https://www.spacestudiosnorwich.com",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-17-art-exhibition-space"
    ],
@@ -59239,7 +59224,7 @@
    "url": "https://www.norwich.gov.uk/thehalls/evening-dickens-christmas-carol",
    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-09/Dickens.jpg?itok=nBiLDE4k",
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-17-an-evening-of-dickens-a-christmas-carol-the-halls"
    ],
@@ -59259,7 +59244,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-boom-cabaret/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzcvOS81MC8yNi8zMjcvUmFja011bHRpcGFydDIwMjYxMDA3LTYxLWN4cGlvLmpwZWciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-17-the-boom-cabaret-voodoos"
    ],
@@ -59296,7 +59281,7 @@
    "url": "https://norwichartscentre.co.uk/event/the-anna-mudeka-band/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/08/Screenshot-2026-08-21-at-10.13.54-6a8816daa7aeb-800x450-c-default.png",
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-the-anna-mudeka-band-arts-centre"
    ],
@@ -59333,7 +59318,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Counterfeit+Brits",
    "image": "",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-counterfeit-brits-brickmakers"
    ],
@@ -59353,7 +59338,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/qi0aahbv8pgv422767q94lbajjiwb1",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795026814992-Z6HO5NSRCXECUX0LVUJ8/Screenshot+2026-11-18+at+18.31.14.png",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-a-klubhaus-christmas-dead-wax"
    ],
@@ -59373,7 +59358,7 @@
    "url": "https://epic-tv.com/events/event/too-much-too-young-a-night-of-2-tone-ska-and-beyond",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-18-too-much-too-young-a-night-of-2-tone-ska-and-beyond-epic"
@@ -59394,7 +59379,7 @@
    "url": "https://www.fatsoma.com/e/3y8joozg/resident-rave",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI5LzE3LzIzLzU3Lzg4Mi9SYWNrTXVsdGlwYXJ0MjAyNjEwMjktNTUtMWZiMjg5di5wbmciXV0",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-resident-rave-gonzos"
    ],
@@ -59431,7 +59416,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795605807147-073D30CF-1F99-427B-9F50-0A20B05DF2F2.jpeg?alt=media&token=89357ce5-52b2-4203-a31a-dcf43444fa84",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-lunavaria-esoterica-tee-martin-free-show-holloway"
    ],
@@ -59451,7 +59436,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-step-on-indie-anthems-last-pub"
    ],
@@ -59471,7 +59456,7 @@
    "url": "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe",
    "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-tuto-tribe-revolucion-de-cuba"
    ],
@@ -59480,22 +59465,23 @@
   {
    "date": "2026-12-18",
    "venue": "Space",
-   "event_name": "Origin",
+   "event_name": "Origin - The 2026 Send OFf",
    "support": "",
-   "time": "",
+   "time": "23:00",
    "doors": "",
-   "end": "",
-   "price": "",
-   "age": "",
-   "description": "",
-   "url": "https://www.spacestudiosnorwich.com",
+   "end": "03:00",
+   "price": "£3.50-£7",
+   "age": "18+",
+   "description": "ORIGIN — THE 2026 SEND-OFF One final dance before the year is done. Origin returns for the final time in 2026, bringing one last night of drum & bass to close out the year properly.",
+   "url": "https://www.fatsoma.com/e/rkz4nhmb/the-2026-send-off",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
-    "2026-12-18-origin-space"
+    "2026-12-18-origin-space",
+    "2026-12-18-origin-the-2026-send-off-space"
    ],
-   "updated": "2026-11-30"
+   "updated": "2026-12-10"
   },
   {
    "date": "2026-12-18",
@@ -59511,7 +59497,7 @@
    "url": "https://www.norwich.gov.uk/thehalls/country-night-nashville",
    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-05/Nashville.png?h=5fb92bf9&itok=LUvCb6bK",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-18-a-country-night-in-nashville-the-halls"
@@ -59532,7 +59518,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/pilot-the-dune-master-charger-erronaut/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzYvMTQvMTAvNTkvNDgvMjkvUmFja011bHRpcGFydDIwMjYwNjE0LTU5LTE4ams0b2QuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-18-pilot-the-dune-master-charger-erronaut-voodoos"
@@ -59553,7 +59539,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-900/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/The-900_Square-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-the-900-tony-hawks-pro-skater-cover-band-waterfront"
    ],
@@ -59576,7 +59562,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-9075-the-worlds-first-tribute-to-the-1975/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/imresizer-resize-The9075-Square-Norwich-Supports-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-18-the-9075-the-worlds-first-tribute-to-the-1975-waterfront"
    ],
@@ -59596,7 +59582,7 @@
    "url": "https://norwichartscentre.co.uk/event/rework-christmas-presents-bag-of-cans/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-09-15-at-13.29.56-6aa93a4a6acba-800x450-c-default.png",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-rework-christmas-presents-bag-of-cans-arts-centre"
    ],
@@ -59616,7 +59602,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Xmas+Rox+Off",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-19-xmas-rox-off-brickmakers"
@@ -59637,7 +59623,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/nivmsenb9umrx1cevv9qjdxe10ccc9",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795023657198-J89V44CL2NKQ6SNMQUG6/star+children+december.jpeg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-star-children-invites-love-break-dead-wax"
    ],
@@ -59657,7 +59643,7 @@
    "url": "https://www.fatsoma.com/e/4rtxgsl0/9trane-only-child",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE1LzE3LzIvNTAvMjEyL1JhY2tNdWx0aXBhcnQyMDI2MTExNS02My0xaDBlNjBiLnBuZyJdXQ",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-9trane-only-child-gonzos"
    ],
@@ -59677,7 +59663,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795001039492-0E7D0C3C-CD02-4059-AE83-96D07A1E92D5.jpeg?alt=media&token=a3ca8ca9-bcad-4b2d-8163-2cd118a9bc30",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-holloway-xmas-party-holloway"
    ],
@@ -59697,7 +59683,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-fifi-g-last-pub"
    ],
@@ -59717,7 +59703,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/day-fever/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Day-Fever-SQ-Sleigh-Fever-500x500.png.webp",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-day-fever-lcr"
    ],
@@ -59737,11 +59723,31 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-welcome-to-messijoes-reindeer"
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "date": "2026-12-19",
+   "venue": "Space",
+   "event_name": "Lunavaria Blues Christmas Jam",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "22:00",
+   "price": "",
+   "age": "18+",
+   "description": "Lunavaria host a special Christmas jam night. Message @lunavaria.music on Instagram to play and grab a free ticket if you just want to enjoy the festivities!",
+   "url": "https://www.fatsoma.com/e/osd0qjtz/blue-blue-blues-christmas-with-lunavaria",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2026-12-19-lunavaria-blues-christmas-jam-space"
+   ]
   },
   {
    "date": "2026-12-19",
@@ -59757,7 +59763,7 @@
    "url": "https://www.spacestudiosnorwich.com/event-details-registration/the-space-christmas-party-1",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-the-space-christmas-party-space"
    ],
@@ -59777,7 +59783,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/tripl3-b-the-troubl3makers-xmas-party-dj-dubious-dj-tritt-ethobeat/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMzAvMTYvMTAvMTcvNDc2L1JhY2tNdWx0aXBhcnQyMDI2MDkzMC02My13ZjhlNWsucG5nIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-tripl3-b-the-troubl3makers-xmas-party-dj-dubious-dj-tritt-voodoos"
    ],
@@ -59800,7 +59806,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/faintest-idea/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Lauras-WF-LCR-IG-Template-49-500x500.png.webp",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-19-faintest-idea-waterfront"
    ],
@@ -59822,7 +59828,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/g-a-g-christmas/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/GAG_Square-500x500.png.webp",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-01",
    "pages": [
     "2026-12-19-g-a-g-christmas-waterfront"
@@ -59842,7 +59848,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/pleasureinc/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Party-of-the-Year-2026-poster-1.4-FULL-LINE-UP-SQUARE-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-19-pleasureinc-waterfront"
@@ -59863,7 +59869,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/festive-cat-life-drawing-class",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795027245773-LEBEZ7N3GCRFKSG2S602/draw+some+paws.jpg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-20-festive-cat-life-drawing-workshop-dead-wax"
    ],
@@ -59883,7 +59889,7 @@
    "url": "https://epic-tv.com/events/event/waw-carols-carnage",
    "image": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-09",
    "pages": [
     "2026-12-20-waw-carols-carnage-epic"
@@ -59903,7 +59909,7 @@
    "url": "https://www.fatsoma.com/e/9kl2h394/t-was-the-last-dance-before-christmas-day-party",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzIwLzExLzQzLzU3LzYyL1JhY2tNdWx0aXBhcnQyMDI2MTEyMC02MS0xaXp0OGp6LnBuZyJdXQ",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-20-t-was-the-last-dance-before-christmas-day-party-gonzos"
    ],
@@ -59923,7 +59929,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1794217767461-IMG_3654.jpeg?alt=media&token=bb73ac4f-086a-478e-a95d-14bfd2311649",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-20-chu-presents-karaokpen-mic-christmas-special-holloway"
    ],
@@ -59943,7 +59949,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-20-rumdogs-reindeer"
    ],
@@ -59963,7 +59969,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-20-those-deadbeat-cats-ribs-of-beef"
    ],
@@ -59983,7 +59989,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-21-beer-and-carols-artichoke"
    ],
@@ -60003,7 +60009,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/m7gwtclwcndfadx4d25ymbzesgbllb",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795027600552-DRGK2B15STH7DKLOB6MW/RHYME_MONTHLY+%281%29.jpg",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-21-rhyme-against-the-machine-dead-wax"
    ],
@@ -60023,7 +60029,7 @@
    "url": "https://epic-tv.com/events/event/the-santa-show",
    "image": "",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-21-the-santa-show-epic"
    ],
@@ -60043,7 +60049,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-21-jazz-jam-last-pub"
    ],
@@ -60063,7 +60069,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-high-points-christmas-show/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzIzLzEwLzIwLzIvMTAyL1JhY2tNdWx0aXBhcnQyMDI2MTEyMy02My1laDdwYWUuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-21-the-high-points-christmas-show-voodoos",
     "2026-12-21-the-high-points-christmas-show-pouch-voodoos"
@@ -60084,7 +60090,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/ben-wegg-lydia-cass",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791823274345-7LAPYY3VYZQICUA3KEUH/IMG_9936.jpeg",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-22-ben-wegg-lydia-cass-dead-wax"
    ],
@@ -60104,7 +60110,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/dead-wax-office-xmas-party",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796061826729-KT2R5YER72MLM7HQB8Z7/office+party+dead+wax.jpeg",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-23-dead-wax-office-xmas-party-dead-wax"
    ],
@@ -60124,7 +60130,7 @@
    "url": "https://www.spacestudiosnorwich.com",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-23-sliced-bread-space"
    ],
@@ -60144,7 +60150,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Beautiful+Dangerous",
    "image": "",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-24-beautiful-dangerous-brickmakers"
    ],
@@ -60164,7 +60170,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2026-12-27-tba-uridium-bloodshot-atarka-goat-monsoon-psy-brickmakers"
@@ -60185,7 +60191,7 @@
    "url": "https://www.spacestudiosnorwich.com",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-27-testonic-space"
    ],
@@ -60205,7 +60211,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Ska+Souls",
    "image": "",
    "first_seen": "2026-09-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-28-ska-souls-brickmakers"
    ],
@@ -60225,7 +60231,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-28-jazz-jam-last-pub"
    ],
@@ -60245,7 +60251,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-30-revinyl-sessions-all-dayer-last-pub"
    ],
@@ -60265,7 +60271,7 @@
    "url": "https://norwichartscentre.co.uk/event/channel-one-sound-system/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2025/07/Channel-One-25-crop-6877ba2e1e105-800x450-c-default.png",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-31-channel-one-sound-system-arts-centre"
    ],
@@ -60285,7 +60291,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Wiggy+Stardust+and+the+Ciders+from+Jars",
    "image": "",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-31-wiggy-stardust-and-the-ciders-from-jars-brickmakers"
    ],
@@ -60305,7 +60311,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/dead-wax-90s-nye-house-party",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795609407950-Q6G4XA55XB5NSSGOYTAD/90sNYE_a3.jpg",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-31-dead-wax-90s-nye-house-party-dead-wax"
    ],
@@ -60325,7 +60331,7 @@
    "url": "https://www.fatsoma.com/e/qou6tsr5/nye-house-party-two-room-basement",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzUvOC81OC8xNS83NjMvUmFja011bHRpcGFydDIwMjYxMTA1LTU3LTFuZG90Nm4ucG5nIl1d",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-31-nye-house-party-two-room-basement-gonzos"
    ],
@@ -60345,7 +60351,7 @@
    "url": "https://www.fatsoma.com/e/oyq3ii63/nye-special-tea-room-lounge-voodoo-daddy-s",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzUvOC81OC8zOS81NzEvUmFja011bHRpcGFydDIwMjYxMTA1LTU3LTFkaXRweXMucG5nIl1d",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "also_listed_as": [
     "NYE w Josh Roberts & Tim Zee - Tea Room"
    ],
@@ -60368,7 +60374,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-31-nye-three-more-tunes-amsorry2-more-last-pub"
    ],
@@ -60388,7 +60394,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-31-luke-adam-reindeer"
    ],
@@ -60408,7 +60414,7 @@
    "url": "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2026-12-31-new-years-eve-party-space"
    ],
@@ -60428,7 +60434,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/new-years-eve/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/WF_NYE_26_Square-500x500.png.webp",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2026-12-31-new-years-eve-waterfront"
@@ -60448,7 +60454,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-03-norfolk-blues-society-at-the-brickmakers-brickmakers"
    ],
@@ -60485,7 +60491,7 @@
    "url": "https://norwichartscentre.co.uk/event/we-are-closed-friday-3-april/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2022/06/We-are-closed-2022-62a8665c70827-800x450-c-default.jpg",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-04-we-are-closed-23-dec-4-jan-arts-centre"
    ],
@@ -60505,7 +60511,7 @@
    "url": "https://norwichartscentre.co.uk/event/john-otway-wild-willy-barrett/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-15.03.17-6abbc52a8cf39-800x450-c-default.png",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-08-john-otway-wild-willy-barrett-arts-centre"
    ],
@@ -60525,7 +60531,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/black-math-shelf-life/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzUvMTYvNy81Ny80NTYvUmFja011bHRpcGFydDIwMjYxMjA1LTY5LTFoODNnZG4uanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2027-01-08-black-math-shelf-life-voodoos"
@@ -60548,7 +60554,7 @@
    "url": "https://norwichartscentre.co.uk/event/phoebe-troup-album-launch/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/PT-Album-Launch-2-6aec5d1f1ab35-800x450-c-default.jpg",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-09-phoebe-troup-album-launch-arts-centre"
    ],
@@ -60568,7 +60574,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796369686039-0011486425_10.jpg?alt=media&token=55644eaf-86f2-494e-a63e-1ed1f782e7d6",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-01-09-bad-breeding-blind-eye-haavat-anarcho-punk-hardcore-crust-holloway"
@@ -60588,7 +60594,7 @@
    "url": "https://www.norwich.gov.uk/thehalls/music-luther-vandross-candlelight-concert",
    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-10/Luther-Vandross.jpg?h=3031d7b2&itok=EkwUOSwf",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-09-the-music-of-luther-vandross-the-candlelight-concert-the-halls"
    ],
@@ -60625,7 +60631,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/matt-embree-vinnie-caruana/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/EMBREE-CARUANA-SQ-500x500.png.webp",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-10-matt-embree-vinnie-caruana-waterfront"
    ],
@@ -60647,7 +60653,7 @@
    "url": "https://norwichartscentre.co.uk/event/the-pink-stones/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Band-promo-1-6a82e18485692-scaled-800x450-c-default.jpg",
    "first_seen": "2026-09-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-14-the-pink-stones-arts-centre"
    ],
@@ -60667,7 +60673,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Open++mic++night+with+Peter+Turrell",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-14-open-mic-night-with-peter-turrell-brickmakers"
    ],
@@ -60687,7 +60693,7 @@
    "url": "https://norwichartscentre.co.uk/event/winter-gathering-loris-ensemble-bore-joysey-lydia-cass-maple-ward/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Website-image-winter-gathering-15.10.39-6adf6d8dad92d-scaled-800x450-c-default.jpg",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-15-winter-gathering-loris-ensemble-bore-joysey-lydia-cass-arts-centre"
    ],
@@ -60707,7 +60713,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/imprint-by-hazy-magazine-a-celebration-of-physical-media-local-artists",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796312933267-Y61SBJM12OJEC63E8KAU/hazy+deadwax+3+print+out.jpeg",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-01-15-imprint-by-hazy-magazine-a-celebration-of-physical-media-dead-wax"
@@ -60727,7 +60733,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/grooving-in-green-the-glass-house-museum-velocette/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzIvMTUvMzYvMjUvOTQyL1JhY2tNdWx0aXBhcnQyMDI2MTEwMi02Mi0xcDI0MG4zLnBuZyJdXQ?ar=16:9&fit=crop",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-16-grooving-in-green-the-glass-house-museum-velocette-voodoos"
    ],
@@ -60747,7 +60753,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/r-e-m-by-stipe-the-definitive-tribute/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/REM-by-Stipe-SQ.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-01-16-r-e-m-by-stipe-the-definitive-tribute-waterfront"
@@ -60768,7 +60774,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/palaye-royale/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Lauras-WF-LCR-IG-Template-89.png.webp",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-08",
    "pages": [
     "2027-01-17-palaye-royale-waterfront"
@@ -60788,7 +60794,7 @@
    "url": "https://norwichartscentre.co.uk/event/kezia-gill-solo-acoustic/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/KEZIA-GILL-FB-EVENT-NORWICH-6af5e4a6e31aa-800x450-c-default.jpg",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-19-kezia-gill-solo-acoustic-arts-centre"
    ],
@@ -60810,7 +60816,7 @@
    "url": "https://norwichartscentre.co.uk/event/billy-lubach/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Press6-6afc1d6513951-scaled-800x450-c-default.jpg",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-21-billy-lubach-arts-centre"
    ],
@@ -60830,7 +60836,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/perrl-presents-chuck-ragan-plus-special-guests/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzYvMjMvMTcvMjMvMTgvNjA1L1JhY2tNdWx0aXBhcnQyMDI2MDYyMy02Ni1qY2p1ZTAucG5nIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-01-21-perrl-presents-chuck-ragan-plus-special-guests-voodoos"
@@ -60853,7 +60859,7 @@
    "url": "https://norwichartscentre.co.uk/event/laetitia-sadier-stereolab/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Laetitia-sadier-Press-Photo-10-6ada1b29271af-800x450-c-default.png",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-22-laetitia-sadier-stereolab-arts-centre"
    ],
@@ -60875,7 +60881,7 @@
    "url": "https://www.fatsoma.com/e/4d4n7x0f/eats-everything",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE4LzE0LzExLzQwLzEwMy9SYWNrTXVsdGlwYXJ0MjAyNjExMTgtNTktajc1ZjRuLnBuZyJdXQ",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-22-eats-everything-gonzos"
    ],
@@ -60898,7 +60904,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/alestorm/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Alestorm-2027-full-tour-1x1-1-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-01-22-alestorm-lcr"
@@ -60936,7 +60942,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1792449080287-IMG_3448.jpeg?alt=media&token=6bb6d171-a366-4f1d-81f0-2907eceae1f8",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-23-offbeat-presents-break-them-heelturn-livingspite-holloway"
    ],
@@ -60956,7 +60962,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=125801",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/9a7a9479-f9d1-49a9-a15f-94375a2b0bb7.jpeg",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-23-the-jive-aces-roots-of-the-king-show-maddermarket"
    ],
@@ -60976,7 +60982,7 @@
    "url": "https://epic-tv.com/events/event/little-lifts-fitness-festival-w-tribe-collective",
    "image": "",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-24-little-lifts-fitness-festival-w-tribe-collective-epic"
    ],
@@ -61017,7 +61023,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1789716201019-IMG_3289.jpeg?alt=media&token=44a63c40-9596-44a4-91bf-d28ed83181e5",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "also_listed_as": [
     "(IVW) Seamus Fogarty + Dr Clyde"
    ],
@@ -61040,7 +61046,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/tummyache/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzEzLzEyLzEzLzcvODkvUmFja011bHRpcGFydDIwMjYxMDEzLTYzLTFkZzE0bTMuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-25-tummyache-prom-takeda-voodoos"
    ],
@@ -61063,7 +61069,7 @@
    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-the-new-cut/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/The-New-Cut-IVW-6ab692e2de14e-800x450-c-default.jpg",
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-26-pony-up-presents-the-new-cut-arts-centre"
    ],
@@ -61083,7 +61089,7 @@
    "url": "https://epic-tv.com/events/event/sleemo-ivw-2027",
    "image": "",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-26-sleemo-ivw-2027-epic"
    ],
@@ -61105,7 +61111,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/marla-kether/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTcvMzgvNy8xNjUvUmFja011bHRpcGFydDIwMjYxMTAzLTU4LTFhdzFheTAuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-26-marla-kether-voodoos"
    ],
@@ -61125,7 +61131,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/battle-of-the-bands/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DP-WF-LCR-.png.webp",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-26-battle-of-the-bands-waterfront"
    ],
@@ -61145,7 +61151,7 @@
    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-heartworms/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Heartworms-6afc99c9f2075-800x450-c-default.jpg",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-27-pony-up-presents-heartworms-arts-centre"
    ],
@@ -61165,7 +61171,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-27-norfolk-blues-society-at-the-brickmakers-brickmakers"
    ],
@@ -61187,7 +61193,7 @@
    "url": "https://epic-tv.com/events/event/girl-group-ivw-2027",
    "image": "",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-27-girl-group-ivw-2027-epic"
    ],
@@ -61207,7 +61213,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/girl-group/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzcvMi8xOC80My8zOC81OTUvUmFja011bHRpcGFydDIwMjYwNzAyLTU3LTFlcDR4N2cucG5nIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-27-girl-group-voodoos",
     "2027-01-27-girl-group-scarlet-gorey-voodoos"
@@ -61228,7 +61234,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/sandhouse/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzExLzkvMTUvMTIvNjg4L1JhY2tNdWx0aXBhcnQyMDI2MTExMS01OC0xZGN3NzU1LmpwZyJdXQ?ar=16:9&fit=crop",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-27-sandhouse-voodoos"
    ],
@@ -61248,7 +61254,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/skinny-living/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/SkinnyLiving_Poster_RGB_SQ-500x500.png.webp",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-27-skinny-living-waterfront"
    ],
@@ -61268,7 +61274,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Open++mic++night+with+Peter+Turrell",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-28-open-mic-night-with-peter-turrell-brickmakers"
    ],
@@ -61305,7 +61311,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796722726655-C792BD45-A6F2-45FB-8E55-B03D6DAD01E9.jpeg?alt=media&token=2338d2d1-937f-4a31-8112-3ea44a142d3c",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-28-ivw-yufo-support-holloway",
     "2027-01-28-ivw-yufo-supports-holloway"
@@ -61326,7 +61332,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/fat-dog/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/DP-WF-LCR-12-500x500.jpg.webp",
    "first_seen": "2026-09-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-28-fat-dog-lcr"
    ],
@@ -61350,7 +61356,8 @@
    "pages": [
     "2027-01-28-slap-rash-waterfront"
    ],
-   "updated": "2026-11-26"
+   "updated": "2026-11-26",
+   "removed_early": true
   },
   {
    "date": "2027-01-29",
@@ -61368,7 +61375,7 @@
    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-do-nothing/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Do-Nothing-IVW-logo-6acdfe833b6d9-scaled-800x450-c-default.jpg",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-29-pony-up-presents-do-nothing-arts-centre"
    ],
@@ -61388,7 +61395,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Chemistry+-+A+Tribute+to+Rush",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-29-chemistry-a-tribute-to-rush-brickmakers"
    ],
@@ -61410,7 +61417,7 @@
    "url": "https://www.fatsoma.com/e/z9wd2hpt/voigtmann",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE5LzkvNTgvMjcvNDkxL1JhY2tNdWx0aXBhcnQyMDI2MTExOS01OS1oaGM2NmYucG5nIl1d",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-29-voigtmann-gonzos"
    ],
@@ -61430,7 +61437,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1792055304339-IMG_3428.jpeg?alt=media&token=084408c0-338f-4d0c-b690-d1b3416a4b08",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-29-ivw-ravenous-hounds-rats-as-big-as-dogs-holloway"
    ],
@@ -61450,7 +61457,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/martial-arts-goodbye/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI3LzExLzE0LzU0LzExOC9SYWNrTXVsdGlwYXJ0MjAyNjEwMjctNTQtMXJzdm1vdy5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-29-martial-arts-goodbye-voodoos",
     "2027-01-29-martial-arts-goodbye-the-portland-voodoos"
@@ -61473,7 +61480,7 @@
    "url": "https://norwichartscentre.co.uk/event/pigeon/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/06/Pigeon-with-IVW-logo-6ad637fddc66d-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-01-30-pigeon-arts-centre"
@@ -61511,7 +61518,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1786637117957-IMG_3091.jpeg?alt=media&token=16caa51e-591d-412a-99e9-c142741638e7",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-30-ivw-mptl-microplastics-supports-holloway"
    ],
@@ -61531,7 +61538,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/noasis/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Noasis-Norwich-SQ-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-01-30-noasis-waterfront"
@@ -61552,7 +61559,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/simulation-muse-sucker-love/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Simulation-Muse_Square-500x500.png",
    "first_seen": "2026-09-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-30-simulation-muse-sucker-love-waterfront"
    ],
@@ -61572,7 +61579,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-01-31-hillbilly-goats-gruff-ribs-of-beef"
    ],
@@ -61592,7 +61599,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-cheap-thrills/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Lauras-WF-LCR-IG-Template-47-500x500.png.webp",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-01-the-cheap-thrills-waterfront"
    ],
@@ -61612,7 +61619,7 @@
    "url": "https://epic-tv.com/events/event/tangerine-dream-level-tour-2027",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-02-02-tangerine-dream-level-tour-2027-epic"
@@ -61633,7 +61640,7 @@
    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-knitting/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-09-09-at-13.20.27-6aa14f11abba2-800x450-c-default.png",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-03-pony-up-presents-knitting-arts-centre"
    ],
@@ -61653,7 +61660,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/black-stone-cherry/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2025/12/Dianas-WF-AND-LCR-MASTERS-USE-THESE-43-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-03-black-stone-cherry-lcr"
    ],
@@ -61673,7 +61680,7 @@
    "url": "https://epic-tv.com/events/event/robben-ford",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-04-robben-ford-epic"
    ],
@@ -61693,7 +61700,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/nubiyan-twist/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Nubiyan-Twist-SQ-500x500.png.webp",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-04-nubiyan-twist-waterfront"
    ],
@@ -61715,7 +61722,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/split-dogs/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/SPLOT-DOGS-SQ-500x500.png.webp",
    "first_seen": "2026-09-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-04-split-dogs-waterfront"
    ],
@@ -61735,7 +61742,7 @@
    "url": "https://norwichartscentre.co.uk/event/tone-presents-mercy-girl/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Copia-di-Mercy-Girl-Press-Pic-1-crop-6aabea8d152a7-800x450-c-default.jpg",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-05-tone-presents-mercy-girl-arts-centre"
    ],
@@ -61759,7 +61766,7 @@
    "url": "https://epic-tv.com/events/event/shy-fx",
    "image": "",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-05-shy-fx-epic"
    ],
@@ -61779,7 +61786,7 @@
    "url": "https://norwichartscentre.co.uk/event/transmission-the-sound-of-joy-division/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Screenshot-2026-11-05-at-14.58.45-6aec9a258bbe2-800x450-c-default.png",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-06-transmission-the-sound-of-joy-division-arts-centre"
    ],
@@ -61799,7 +61806,7 @@
    "url": "https://www.fatsoma.com/e/sp4uc0ga/erol-alkan-all-night-long-to-the-rhythm",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTQvNDMvMjMvNjQ3L1JhY2tNdWx0aXBhcnQyMDI2MTEwMy02NC0xOXl3bXRyLmpwZyJdXQ",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-02-06-erol-alkan-all-night-long-to-the-rhythm-gonzos"
@@ -61819,7 +61826,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796667751393-IMG_3820.jpeg?alt=media&token=95f74885-57f7-42f0-96da-d9bbc7e59155",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-08",
    "pages": [
     "2027-02-06-liam-grant-usa-lone-mesa-more-holloway"
@@ -61841,7 +61848,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/bywater-call/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/03/Bywater-Call-1080-x-1080-Norwich-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-06-bywater-call-waterfront"
    ],
@@ -61861,7 +61868,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/admt/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/ADMT-WATERFRONT-1080X1080-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-07-admt-waterfront"
    ],
@@ -61883,7 +61890,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/jonah-matranga-onelinedrawing/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Jonah-Matranga-SQ-support-500x500.png.webp",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-07-jonah-matranga-onelinedrawing-waterfront"
    ],
@@ -61903,7 +61910,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/esprit-dair/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/imresizer-resize-Esprit-DAir-Tour-Square-500x500.jpg.webp",
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-08-esprit-dair-waterfront"
    ],
@@ -61923,7 +61930,7 @@
    "url": "https://norwichartscentre.co.uk/event/eliza-carthy-the-restitution/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-09-09-at-13.14.07-6aa14d947d8e8-800x450-c-default.png",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-09-eliza-carthy-the-restitution-arts-centre"
    ],
@@ -61943,7 +61950,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795016501459-IMG_3733.png?alt=media&token=c7e888a6-9734-45c9-bdd9-95c32d841e0d",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-09-nadeem-din-gabisi-maria-uzor-tadi-the-great-holloway"
    ],
@@ -61963,7 +61970,7 @@
    "url": "https://epic-tv.com/events/event/malevolence-united-kingdom-of-chaos-27",
    "image": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-10-malevolence-united-kingdom-of-chaos-27-epic"
    ],
@@ -61985,7 +61992,7 @@
    "url": "https://norwichartscentre.co.uk/event/ben-tom-waters/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Ben-and-Tom-colour-6af1f49dadda8-scaled-800x450-c-default.jpg",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-11-ben-tom-waters-arts-centre"
    ],
@@ -62005,7 +62012,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Open++mic++night+with+Peter+Turrell",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-11-open-mic-night-with-peter-turrell-brickmakers"
    ],
@@ -62025,7 +62032,7 @@
    "url": "https://epic-tv.com/events/event/4am-kru-from-the-ground-up-tour-27",
    "image": "",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-11-4am-kru-from-the-ground-up-tour-27-epic"
    ],
@@ -62050,7 +62057,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/wonk-unit-project-mork-gourds/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI2LzEwLzM2LzQxLzIzMC9SYWNrTXVsdGlwYXJ0MjAyNjEwMjYtNjQtMWV6dXh1Zy5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-11-wonk-unit-project-mork-gourds-voodoos"
    ],
@@ -62070,7 +62077,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/ADTR+-+A+Day+to+Remember+UK",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-12-adtr-a-day-to-remember-uk-brickmakers"
    ],
@@ -62093,7 +62100,7 @@
    "url": "https://www.fatsoma.com/e/cujnqdye/globex-corp-tim-reaper-dwarde",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzE2LzUzLzIvODI2L1JhY2tNdWx0aXBhcnQyMDI2MTEyNC01Ny04dmtkODEucG5nIl1d",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-12-globex-corp-tim-reaper-dwarde-gonzos"
    ],
@@ -62113,7 +62120,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=120201",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/a430c242-3dc5-44e0-8928-3d8b76bdacb8.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-02-12-forever-clapton-unplugged-maddermarket"
@@ -62134,7 +62141,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/big-wett/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/BIgWett_Poster-SQ-500x500.png.webp",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-12-big-wett-waterfront"
    ],
@@ -62158,7 +62165,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/ingested/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Ingested-SQ-500x500.png.webp",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-12-ingested-waterfront"
    ],
@@ -62178,7 +62185,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Damage",
    "image": "",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-13-damage-brickmakers"
    ],
@@ -62198,7 +62205,7 @@
    "url": "https://epic-tv.com/events/event/sophie-mccartney-back-in-the-day-rave",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-13-sophie-mccartney-back-in-the-day-rave-epic"
    ],
@@ -62220,7 +62227,7 @@
    "url": "https://www.fatsoma.com/e/rk2hj4cp/julian-anthony",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzE3LzQzLzE5LzY2MS9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNjEtMTRkcHowZS5wbmciXV0",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-13-julian-anthony-gonzos"
    ],
@@ -62240,7 +62247,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=122401",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/3364c674-d642-420b-95fe-701b7533e854.jpg",
    "first_seen": "2026-09-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-13-women-in-rock-maddermarket"
    ],
@@ -62260,7 +62267,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-devout/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/The-Devout-Norwich-SQ-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-02-13-the-devout-waterfront"
@@ -62283,7 +62290,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-karma-effect/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/03/imresizer-TheKarmaEffect-02-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-13-the-karma-effect-waterfront"
    ],
@@ -62303,7 +62310,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1785586531565-IMG_3007.jpeg?alt=media&token=8fb0def1-704d-4ddc-a4b5-481727f6881e",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "also_listed_as": [
     "Old Saw (Henry Birdsey) + Feld + more!",
     "Old Saw (Henry Birdsey) + supports"
@@ -62328,7 +62335,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/big-truck/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMS8xMC81OC8zMi82MDAvUmFja011bHRpcGFydDIwMjYwOTAxLTY3LW9ydGlpMC5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-09-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-14-big-truck-voodoos",
     "2027-02-14-big-truck-ashaine-white-voodoos"
@@ -62349,7 +62356,7 @@
    "url": "https://norwichartscentre.co.uk/event/hayden-thorpe-performs-the-songs-of-wild-beasts/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/07/Screenshot-2026-07-07-at-11.09.45-6a4cd0915807c-800x450-c-default.png",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-02-16-hayden-thorpe-performs-the-songs-of-wild-beasts-arts-centre"
@@ -62370,7 +62377,7 @@
    "url": "https://epic-tv.com/events/event/nsf-2027-dino-duel",
    "image": "",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-16-nsf-2027-dino-duel-epic"
    ],
@@ -62392,7 +62399,7 @@
    "url": "https://norwichartscentre.co.uk/event/corella/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Screenshot-2026-09-25-at-14.28.18-6ab676ffb560c-800x450-c-default.png",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-17-corella-arts-centre"
    ],
@@ -62415,7 +62422,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/basement/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Basement-Socials-SQ-500x500.jpg.webp",
    "first_seen": "2026-08-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-17-basement-lcr"
    ],
@@ -62435,7 +62442,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzYvMTIvNDkvNC83NjkvUmFja011bHRpcGFydDIwMjYxMTA2LTU2LWQyMm42Zy5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-02-17-lazy-ghost-voodoos"
@@ -62457,7 +62464,7 @@
    "url": "https://norwichartscentre.co.uk/event/the-bones-of-jr-jones/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/05/Screenshot-2026-05-22-at-15.48.41-6a106cfac9ca1-800x450-c-default.png",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-18-the-bones-of-j-r-jones-arts-centre"
    ],
@@ -62477,7 +62484,7 @@
    "url": "https://epic-tv.com/events/event/maisie-adam-whatsherface",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-18-maisie-adam-whatsherface-epic"
    ],
@@ -62500,7 +62507,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/as-everything-unfolds/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/imresizer-resize-AEU_Square-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-18-as-everything-unfolds-waterfront"
    ],
@@ -62520,7 +62527,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/jamie-lenman/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/JamieLenman_SQ-500x500.png.webp",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-18-jamie-lenman-waterfront"
    ],
@@ -62540,7 +62547,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...++%40the+Brickmaker",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-19-power-promotions-present-the-brickmaker-brickmakers"
    ],
@@ -62560,7 +62567,7 @@
    "url": "https://epic-tv.com/events/event/elvana-elvis-fronted-nirvana",
    "image": "",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-19-elvana-elvis-fronted-nirvana-epic"
    ],
@@ -62582,7 +62589,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/south-arcade/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/SA-SQ-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-19-south-arcade-lcr"
    ],
@@ -62602,7 +62609,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-faith-estate-ziggarettes-the-speed-of-honey-her-oscillations/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzEyLzEzLzE5LzQzLzU1Ny9SYWNrTXVsdGlwYXJ0MjAyNjExMTItNTctYXFpdnRwLmpwZyJdXQ?ar=16:9&fit=crop",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-19-the-faith-estate-ziggarettes-the-speed-of-honey-her-voodoos"
    ],
@@ -62622,7 +62629,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/beux-gris-gris-the-apocalypse/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/imresizer-Beaux-Gris-and-the-Apocalypse-Digital_Square-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-19-beux-gris-gris-the-apocalypse-waterfront"
    ],
@@ -62642,7 +62649,7 @@
    "url": "https://norwichartscentre.co.uk/event/synth-east-factory-floor-immersion/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Screenshot-2026-11-03-at-15.32.10-6ae9fe82375c7-800x450-c-default.png",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-20-synth-east-factory-floor-immersion-arts-centre"
    ],
@@ -62662,7 +62669,7 @@
    "url": "https://epic-tv.com/events/event/absolute-bowie",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-20-absolute-bowie-epic"
    ],
@@ -62682,7 +62689,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/green-shuck-presents-monkeyfist-triple-b-dub-sweat-and-beers/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzEwLzQwLzUwLzUyNy9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNTktbHBuYmc2LmpwZWciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-20-green-shuck-presents-monkeyfist-triple-b-dub-sweat-and-beers-voodoos"
    ],
@@ -62702,7 +62709,7 @@
    "url": "https://norwichartscentre.co.uk/event/synth-east-electronic-cabaret/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Screenshot-2026-11-03-at-15.32.10-6ae9fe82375c7-800x450-c-default.png",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-21-synth-east-electronic-cabaret-arts-centre"
    ],
@@ -62722,7 +62729,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/maquina/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvMTEvMTUvNi82NDQvUmFja011bHRpcGFydDIwMjYwOTE2LTU1LXo1NWZoZC5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-09-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-21-maquina-voodoos"
    ],
@@ -62742,7 +62749,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/ben-poole/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/Ben-Poole-Digital_Square-1-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-21-ben-poole-waterfront"
    ],
@@ -62762,7 +62769,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/DP-WF-LCR-8.jpg.webp",
    "first_seen": "2026-09-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-22-scarlet-rebels-waterfront"
    ],
@@ -62785,7 +62792,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/zebrahead/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/ZEBRAHEAD-SQ-NORWICH.png.webp",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-22-zebrahead-waterfront"
    ],
@@ -62805,7 +62812,7 @@
    "url": "https://norwichartscentre.co.uk/event/joan-as-police-woman/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/03/Joan-As-Police-Woman-Real-Life--69ca8f711cc04-scaled-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-23-joan-as-police-woman-arts-centre"
    ],
@@ -62827,7 +62834,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/florence-black/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Florence-Black-SQ-2.png.webp",
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-23-florence-black-waterfront"
    ],
@@ -62847,7 +62854,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-24-norfolk-blues-society-at-the-brickmakers-brickmakers"
    ],
@@ -62867,7 +62874,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795437303871-OUHCNEJ0SV8XYNZE3PQN/DM+Poster+Touring+Poster+1.png",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-24-flashbang-a-play-by-james-lewis-dead-wax"
    ],
@@ -62887,7 +62894,7 @@
    "url": "https://norwichartscentre.co.uk/event/round-midnight-presents-caoilfhionn-rose/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/7-Caoilfhionn-Rose-Press-Shot-Wide-Credit-Rich-Williams-WEB-RES-6acdef1009b04-800x450-c-default.webp",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-25-round-midnight-presents-caoilfhionn-rose-arts-centre"
    ],
@@ -62907,7 +62914,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Open++mic++night+with+Peter+Turrell",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-25-open-mic-night-with-peter-turrell-brickmakers"
    ],
@@ -62927,7 +62934,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis-1",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795437422578-NPDHVM3U3F6Y96S3L1WX/DM+Poster+Touring+Poster+1.png",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-25-flashbang-a-play-by-james-lewis-dead-wax"
    ],
@@ -62947,7 +62954,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/dog-unit/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvOS8yMi8yOS85MjIvUmFja011bHRpcGFydDIwMjYwOTE2LTYwLWVvejNoNy5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-25-dog-unit-voodoos"
    ],
@@ -62967,7 +62974,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/mallory-knox/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DP-WF-LCR-16-500x500.jpg.webp",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-25-mallory-knox-waterfront"
    ],
@@ -62989,7 +62996,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795619359048-T8EOOEG5N55EP2YFD8KD/1000027439.jpg",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-26-offbeat-presents-negative-frame-2nd-location-neversaid-dead-wax"
    ],
@@ -63009,7 +63016,7 @@
    "url": "https://epic-tv.com/events/event/the-rasmus-support",
    "image": "https://epicwebsite20241120.z33.web.core.windows.net/d94515dd-cc90-48a2-935b-580a7f3f7180",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-26-the-rasmus-support-epic"
    ],
@@ -63029,7 +63036,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1791388305070-cjipplbu4a106eavwclkkrsjojnl.avif?alt=media&token=b3c4df87-a6b7-4263-87f2-1b0f131f8789",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-26-an-evening-with-attila-the-stockbroker-holloway"
    ],
@@ -63049,7 +63056,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/keo/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Keo-Socials-1080-x-1080-500x500.jpg.webp",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-26-keo-lcr"
    ],
@@ -63069,7 +63076,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzIwLzE1LzQxLzM0LzYyMS9SYWNrTXVsdGlwYXJ0MjAyNjExMjAtNjEtN3c3M2liLmpwZyJdXQ?ar=16:9&fit=crop",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-26-dog-at-the-opera-a-different-kitchen-spineless-voodoos"
    ],
@@ -63091,7 +63098,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/dick-dom-dnb-rave/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/DicknDom_2027-SQ-500x500.png.webp",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-26-dick-dom-dnb-rave-waterfront"
    ],
@@ -63111,7 +63118,7 @@
    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-the-mink/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-16.23.26-6b1046064f64f-800x450-c-default.png",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-03",
    "pages": [
     "2027-02-27-pony-up-presents-the-mink-arts-centre"
@@ -63131,7 +63138,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Bootleg+Boss",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-27-bootleg-boss-brickmakers"
    ],
@@ -63151,7 +63158,7 @@
    "url": "https://epic-tv.com/events/event/rob-lamberti-presents-perfectly-george",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-02-27-rob-lamberti-presents-perfectly-george-epic"
@@ -63172,7 +63179,7 @@
    "url": "",
    "image": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-01",
    "pages": [
     "2027-02-27-subsection-events-free-day-festival-flat-t-dynamic-ha-zb-gibraltar-gardens"
@@ -63192,7 +63199,7 @@
    "url": "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzE3LzI4LzMvNTkxL1JhY2tNdWx0aXBhcnQyMDI2MTEyNC01Ny0xNTVmZWEuanBnIl1d",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-27-reeshy-all-night-long-tour-gonzos"
    ],
@@ -63212,7 +63219,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-doors-alive/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Doors-Alive-2027-Norwich-1x1-UEA-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-02-27-the-doors-alive-waterfront"
@@ -63233,7 +63240,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1793900039277-IMG_3638.jpeg?alt=media&token=c57263c9-3e28-41e9-897f-bac3723e0c84",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-28-niamh-bury-joe-potter-holloway"
    ],
@@ -63253,7 +63260,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/citizen-smith-lassie/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzcvOS81NC8yMS83NTcvUmFja011bHRpcGFydDIwMjYxMDA3LTYxLTEyYzhycGQucG5nIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-02-28-citizen-smith-lassie-voodoos"
    ],
@@ -63273,7 +63280,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/mad-caddies/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/imresizer-resize-MadCaddies-02-500x500.jpg.webp",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-02-mad-caddies-waterfront"
    ],
@@ -63293,7 +63300,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzEvMTEvMy8zOS82MzcvUmFja011bHRpcGFydDIwMjYxMjAxLTYyLXN1d2Y0cC5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-03",
    "pages": [
     "2027-03-03-dessie-magee-voodoos"
@@ -63313,7 +63320,7 @@
    "url": "https://epic-tv.com/events/event/queenz-battle-of-the-divas",
    "image": "",
    "first_seen": "2026-10-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-04-queenz-battle-of-the-divas-epic"
    ],
@@ -63333,7 +63340,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/castle/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzUvMTcvMjgvNTAvODM1L1JhY2tNdWx0aXBhcnQyMDI2MTAwNS03MS1rcTF1NHMuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-04-castle-commoner-pilot-the-dune-voodoos"
    ],
@@ -63353,7 +63360,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/family-stereo/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/SQUARE-2-500x500.png.webp",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-04-family-stereo-waterfront"
    ],
@@ -63373,7 +63380,7 @@
    "url": "https://norwichartscentre.co.uk/event/tara-clerkin-trio/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/TCT-WEB-Press-Shot-2026-credit-Peter-Eason-Daniels-6aec9f8167b86-800x450-c-default.jpg",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-05-tara-clerkin-trio-arts-centre"
    ],
@@ -63393,7 +63400,7 @@
    "url": "https://epic-tv.com/events/event/bay-city-rollers",
    "image": "",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-05-bay-city-rollers-epic"
    ],
@@ -63413,7 +63420,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/heavy-wild/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTQvNDAvMjkvNDcwL1JhY2tNdWx0aXBhcnQyMDI2MTEwMy02MS0xZDlpamcxLmpwZyJdXQ?ar=16:9&fit=crop",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-05-heavy-wild-voodoos"
    ],
@@ -63433,7 +63440,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-blockheads/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/The-Blockheads_Square-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-05-the-blockheads-waterfront"
    ],
@@ -63455,7 +63462,7 @@
    "url": "https://www.fatsoma.com/e/k4q9k0n5/nick-curly",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI5LzE2LzIyLzgvMjEvUmFja011bHRpcGFydDIwMjYxMTI5LTY0LTFmOWJheG8ucG5nIl1d",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-06-nick-curly-gonzos"
    ],
@@ -63475,7 +63482,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/pentire-2/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzExLzUzLzI0Lzg3Mi9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNTctcjZibTBmLmpwZyJdXQ?ar=16:9&fit=crop",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-07-pentire-voodoos"
    ],
@@ -63495,7 +63502,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/nouvelle-vague/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/NouvelleVague-03-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-07-nouvelle-vague-waterfront"
    ],
@@ -63515,7 +63522,7 @@
    "url": "https://norwichartscentre.co.uk/event/round-midnight-presents-matt-carmichael/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/08/Matt-BNW-1-photo-by-Camille-Lemoine-6a71bef8b415d-scaled-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "from_sheet": true,
    "pages": [
     "2027-03-10-round-midnight-presents-matt-carmichael-arts-centre"
@@ -63536,7 +63543,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Black+Dog++Music",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-10-black-dog-music-brickmakers"
    ],
@@ -63556,7 +63563,7 @@
    "url": "https://epic-tv.com/events/event/an-evening-with-nik-kershaw-musings-and-lyrics",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-10-an-evening-with-nik-kershaw-musings-and-lyrics-epic"
    ],
@@ -63576,7 +63583,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Open++mic++night+with+Peter+Turrell",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-11-open-mic-night-with-peter-turrell-brickmakers"
    ],
@@ -63598,7 +63605,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-fratellis/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/02/The-Fratellis-2027-Costello-Music-Norwich3-002-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-11-the-fratellis-lcr"
    ],
@@ -63620,7 +63627,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/happydaze/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/imresizer-resize-Happydaze_Square_-Norwich-500x500.jpg.webp",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-11-happydaze-waterfront"
    ],
@@ -63643,7 +63650,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-view/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/The-View-SQ-supports.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-11-the-view-waterfront"
    ],
@@ -63663,7 +63670,7 @@
    "url": "https://epic-tv.com/events/event/swiftogeddon-the-reputation-special",
    "image": "",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-12-swiftogeddon-the-reputation-special-epic"
    ],
@@ -63683,7 +63690,7 @@
    "url": "https://www.fatsoma.com/e/ti0ufcsc/pete-tong",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzkvMTQvNDAvMzYvNDYyL1JhY2tNdWx0aXBhcnQyMDI2MTIwOS01OS1ibXlqNTYucG5nIl1d",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-09",
    "pages": [
     "2027-03-12-pete-tong-gonzos"
@@ -63724,7 +63731,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/rowena-wise/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvOS8yMi81Ni80OS9SYWNrTXVsdGlwYXJ0MjAyNjA5MTYtNjItMWh0aDhvZy5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-12-rowena-wise-voodoos"
    ],
@@ -63744,7 +63751,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/opus-kink/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/OPUS-KINK-1X1-500x500.png.webp",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-12-opus-kink-waterfront"
    ],
@@ -63764,7 +63771,7 @@
    "url": "https://norwichartscentre.co.uk/event/the-howlers/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/05/Howlers-web-6a0f174dd752e-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-13-the-howlers-arts-centre"
    ],
@@ -63784,7 +63791,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/just-radiohead/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/just-radiohead-sq.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-13-just-radiohead-waterfront"
    ],
@@ -63806,7 +63813,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/laurence-jones/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/03/LaurenceJones-Square-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-13-laurence-jones-waterfront"
    ],
@@ -63826,7 +63833,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/dan-croll/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Lauras-WF-LCR-IG-Template-500x500.png.webp",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-14-dan-croll-waterfront"
    ],
@@ -63846,7 +63853,7 @@
    "url": "https://norwichartscentre.co.uk/event/seth-lakeman/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Seth-Lakeman-2026-c-Dom-Moore-1-6af32b083f8be-scaled-e1794321220636-800x450-c-default.jpg",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-16-seth-lakeman-arts-centre"
    ],
@@ -63866,7 +63873,7 @@
    "url": "https://epic-tv.com/events/event/david-cross-fake-joy-world-tour",
    "image": "",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-16-david-cross-fake-joy-world-tour-epic"
    ],
@@ -63888,7 +63895,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/sofy/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/sofy-0-sq-500x500.png.webp",
    "first_seen": "2026-08-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-17-sofy-waterfront"
    ],
@@ -63908,7 +63915,7 @@
    "url": "https://epic-tv.com/events/event/uk-pink-floyd-experience",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-18-uk-pink-floyd-experience-epic"
    ],
@@ -63928,7 +63935,7 @@
    "url": "https://www.fatsoma.com/e/rna2glkb/captain-wallop-presents-wallopverse",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzE2LzI2LzMzLzY5MS9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNjMtMXlwMXdpai5wbmciXV0",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-19-captain-wallop-presents-wallopverse-gonzos"
    ],
@@ -63948,7 +63955,7 @@
    "url": "https://www.norwich.gov.uk/thehalls/fleetwood-mac-songbook-ultimate-tribute-fleetwood-mac",
    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-09/Horizontal%20Website%20Hero%20Banner%20-%20The%20FM%20Songbook%20-%20V1.png?h=e85cf720&itok=7htkZb5c",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-19-the-fleetwood-mac-songbook-the-halls"
    ],
@@ -63968,7 +63975,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/sleep-broken/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/34463-500x500.png.webp",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-19-sleep-broken-waterfront"
    ],
@@ -63988,7 +63995,7 @@
    "url": "https://norwichartscentre.co.uk/event/konkolo-orchestra/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/KONKOLO_ORCHESTRA_credits_Dylan_Moore-6acdf93f59da6-scaled-800x450-c-default.jpg",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-20-konkolo-orchestra-arts-centre"
    ],
@@ -64008,7 +64015,7 @@
    "url": "https://epic-tv.com/events/event/buzzcocks-50th-anniversary",
    "image": "",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-20-buzzcocks-50th-anniversary-epic"
    ],
@@ -64028,7 +64035,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/indiepalooza-festival/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/02/WF-AND-LCR-MASTERS-USE-THESE-2-500x500.png.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-20-indiepalooza-festival-lcr"
    ],
@@ -64048,7 +64055,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-specials-ltd/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/18122-002-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-20-the-specials-ltd-waterfront"
    ],
@@ -64068,7 +64075,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/henge/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/imresizer-Henge-Poster-A3-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-21-henge-waterfront"
    ],
@@ -64088,7 +64095,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/toria-wooff/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvMTEvMzAvNTkvNjcxL1JhY2tNdWx0aXBhcnQyMDI2MDkxNi02Ni1wcnp5N3MuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-09-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-23-toria-wooff-voodoos"
    ],
@@ -64108,7 +64115,7 @@
    "url": "https://norwichartscentre.co.uk/event/form-presents-gans/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/GANS-crop-6ada16f73319f-800x450-c-default.jpg",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-24-form-presents-gans-arts-centre"
    ],
@@ -64128,7 +64135,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-24-the-psychedelic-circus-brickmakers"
    ],
@@ -64148,7 +64155,7 @@
    "url": "https://epic-tv.com/events/event/rachel-parris-the-rachel-parris-songbook-date-venue-change",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-24-rachel-parris-the-rachel-parris-songbook-date-venue-change-epic"
    ],
@@ -64168,7 +64175,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Open++mic++night+with+Peter+Turrell",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-25-open-mic-night-with-peter-turrell-brickmakers"
    ],
@@ -64188,7 +64195,7 @@
    "url": "https://norwichartscentre.co.uk/event/liqueur-a-tribute-to-the-cure/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/fullbandlive-6ae07c24bfb5a-scaled-800x450-c-default.jpg",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-26-liqueur-a-tribute-to-the-cure-arts-centre"
    ],
@@ -64208,7 +64215,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1789658610792-IMG_3285.jpeg?alt=media&token=55b50da7-8c4d-4e54-af8f-1390d52fe866",
    "first_seen": "2026-09-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-26-an-evening-with-vikki-clayton-holloway"
    ],
@@ -64228,7 +64235,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-kairos/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DP-WF-LCR-19.jpg.webp",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-26-the-kairos-waterfront"
    ],
@@ -64248,7 +64255,7 @@
    "url": "https://epic-tv.com/events/event/gok-wan-isolation-nation",
    "image": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-27-gok-wan-isolation-nation-epic"
    ],
@@ -64272,7 +64279,7 @@
    "url": "https://www.fatsoma.com/e/49i06zhu/fabio-grooverider-up-close-personal-easter-sunday-day-rave",
    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzIwLzExLzM0LzMzLzEyNC9SYWNrTXVsdGlwYXJ0MjAyNjExMjAtNjMtMTNlbXpyZy5wbmciXV0",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-28-fabio-grooverider-up-close-personal-easter-sunday-day-rave-gonzos"
    ],
@@ -64292,7 +64299,7 @@
    "url": "https://norwichartscentre.co.uk/event/acid-mothers-temple/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Acid-Mothers-Temple-27-6b11755f994dd-800x450-c-default.jpeg",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-03-31-acid-mothers-temple-arts-centre"
@@ -64312,7 +64319,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers",
    "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-31-norfolk-blues-society-at-the-brickmakers-brickmakers"
    ],
@@ -64334,7 +64341,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/dinosaur-pile-up/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/DPU_UKTour_2027_1x1-1-500x500.jpg.webp",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-03-31-dinosaur-pile-up-waterfront"
    ],
@@ -64354,7 +64361,7 @@
    "url": "https://epic-tv.com/events/event/letz-zep-greatest-hits-show",
    "image": "",
    "first_seen": "2026-10-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-01-letz-zep-greatest-hits-show-epic"
    ],
@@ -64376,7 +64383,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-lilacs/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/Lilacs-Tour-Support-Socials-SQ-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-01-the-lilacs-waterfront"
    ],
@@ -64396,7 +64403,7 @@
    "url": "https://epic-tv.com/events/event/rhythm-of-the-90s",
    "image": "",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-02-rhythm-of-the-90-s-epic"
    ],
@@ -64418,7 +64425,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/sleeper/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Sleeper-2027-Norwich-1080x1080-1-500x500.jpg.webp",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-02-sleeper-lcr"
    ],
@@ -64438,7 +64445,7 @@
    "url": "https://www.norwich.gov.uk/thehalls/let-music-play-celebration-barry-white",
    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-10/Barry%20White%201630x1051%20.png?itok=8Hd1jMKk",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-02-let-the-music-play-a-celebration-of-barry-white-the-halls"
    ],
@@ -64458,7 +64465,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/ines-rae/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMwLzEyLzU3LzU2Lzg2OS9SYWNrTXVsdGlwYXJ0MjAyNjExMzAtNjMtOHU4d2xyLmpwZWciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-02-ines-rae-voodoos"
    ],
@@ -64478,7 +64485,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/nirvana-tribute/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Nirvana-Tribute-SQ.png.webp",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-03-the-ultimate-nirvana-tribute-waterfront"
    ],
@@ -64498,7 +64505,7 @@
    "url": "https://norwichartscentre.co.uk/event/jazz-sabbath/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2025/12/Jazz-Sabbath-WEB-photo-Jason-Gilchrist-693ae8ab620ee-800x450-c-default.jpg",
    "first_seen": "2026-09-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-06-jazz-sabbath-arts-centre"
    ],
@@ -64518,7 +64525,7 @@
    "url": "https://norwichartscentre.co.uk/event/daoiri-farrell/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Daoiri-Farrell-_2_photo-credit-Eddie-Cavanagh-6ab1398132c31-scaled-800x450-c-default.jpg",
    "first_seen": "2026-10-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-07-daoiri-farrell-arts-centre"
    ],
@@ -64538,7 +64545,7 @@
    "url": "https://norwichartscentre.co.uk/event/kacy-clayton-with-the-secret-beach/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Kacy-Clayton-and-Secret-Beach-6b1021cb39fd4-800x450-c-default.jpg",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2027-04-08-kacy-clayton-with-the-secret-beach-arts-centre"
@@ -64558,7 +64565,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/basht/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Lauras-WF-LCR-IG-Template-67-500x500.png.webp",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-08-basht-waterfront"
    ],
@@ -64578,7 +64585,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Motorheadache",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-09-motorheadache-brickmakers"
    ],
@@ -64598,7 +64605,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/vic-allen/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzIvMTMvMjYvNS8zNDQvUmFja011bHRpcGFydDIwMjYxMDAyLTYwLXpuNjhxbC5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-09-vic-allen-voodoos"
    ],
@@ -64618,7 +64625,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/martin-stephenson-the-daintees/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/MSTD-SQ-1080-x-1080-Norwich-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-09-martin-stephenson-the-daintees-waterfront"
    ],
@@ -64641,7 +64648,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/dan-byrne/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DANBRYNE_SQUARE-500x500.png.webp",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-10-dan-byrne-waterfront"
    ],
@@ -64663,7 +64670,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/gabrielle/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Gabrielle__socials_new-dates-solus_1080-x-10803-1-500x500.jpg.webp",
    "first_seen": "2026-08-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-12-gabrielle-lcr"
    ],
@@ -64683,7 +64690,7 @@
    "url": "https://norwichartscentre.co.uk/event/flook/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Flook-by-Eddie-Kavanagh-scaled-6ab12c3b922ca-800x450-c-default.jpg",
    "first_seen": "2026-09-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-14-flook-arts-centre"
    ],
@@ -64703,7 +64710,7 @@
    "url": "https://norwichartscentre.co.uk/event/willie-j-healey/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Screenshot-2026-10-19-at-15.18.45-6ad626ca6a7aa-800x450-c-default.png",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-15-willie-j-healey-arts-centre"
    ],
@@ -64723,7 +64730,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796755303424-IMG_3822.jpeg?alt=media&token=fb00d984-6639-4371-8cd6-93c7de935f5d",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-09",
    "pages": [
     "2027-04-15-johnny-campbell-justin-hopper-holloway"
@@ -64747,7 +64754,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/uk-subs/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/UK-Subs-Norwich-Sq-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-15-uk-subs-waterfront"
    ],
@@ -64767,7 +64774,7 @@
    "url": "https://norwichartscentre.co.uk/event/the-cain-pit/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/07/514372878_724945413609173_4385502089203534910_n-6a59fc0da8651-scaled-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-16-the-cain-pit-arts-centre"
    ],
@@ -64787,7 +64794,7 @@
    "url": "https://epic-tv.com/events/event/mungos-hi-fi-gardna",
    "image": "",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-09",
    "pages": [
     "2027-04-16-mungo-s-hi-fi-gardna-epic"
@@ -64807,11 +64814,33 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/d10ed3ca-3c77-4b99-8934-16b476a45733.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-16-voodoo-room-a-night-of-hendrix-clapton-and-cream-maddermarket"
    ],
    "updated": "2026-11-26"
+  },
+  {
+   "date": "2027-04-16",
+   "venue": "Waterfront",
+   "event_name": "Ducking Punches",
+   "support": [
+    "s to be announced soon"
+   ],
+   "time": "19:30",
+   "doors": "19:00",
+   "end": "22:30",
+   "price": "",
+   "age": "14+",
+   "description": "Norwich punk rock starlets, Ducking Punches, reunite after a long hiatus to punch you in the chest with their trademark sorrowful singalongs.",
+   "url": "https://www.ueaticketbookings.co.uk/event/ducking-punches/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Ducking-Punches-SQ.png.webp",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2027-04-16-ducking-punches-waterfront"
+   ]
   },
   {
    "date": "2027-04-16",
@@ -64827,7 +64856,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/slomosa/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/SLOMOSA-SQ-500x500.png.webp",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-16-slomosa-waterfront"
    ],
@@ -64847,7 +64876,7 @@
    "url": "https://norwichartscentre.co.uk/event/tone-presents-halina-rice/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Halina-Rice-live-HERE-at-Outernet-London-UK-7430-6ad61b65545d9-scaled-800x450-c-default.jpg",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-17-tone-presents-halina-rice-arts-centre"
    ],
@@ -64867,7 +64896,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=120401",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/54680c6a-6ba4-46cb-97af-4d2807c3a38b.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-17-the-uk-bee-gees-maddermarket"
    ],
@@ -64887,7 +64916,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/dave-finnegans-the-commitments/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Dave-Finnegan-the-commitments-SQ-NORWICH-500x500.png.webp",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-17-dave-finnegans-the-commitments-waterfront"
    ],
@@ -64907,7 +64936,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/nontaines-d-c/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/nontaines-DC-SQ-500x500.png.webp",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-17-nontaines-d-c-waterfront"
    ],
@@ -64927,7 +64956,7 @@
    "url": "https://norwichartscentre.co.uk/event/the-curlews-call-an-evening-with-david-gray-and-mary-colwell/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/The-Curlews-6ae32a7f3a074-800x450-c-default.jpg",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-20-the-curlews-call-an-evening-with-david-gray-and-mary-colwell-arts-centre"
    ],
@@ -64947,7 +64976,7 @@
    "url": "https://www.deadwaxnorwich.pub/whats-on/phaseshifter-x-dead-wax-presents-rhododendron-kulk",
    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795525831293-8PJT4L44TRDT29FCMDXJ/WhatsApp+Image+2026-11-24+at+11.40.15.jpeg",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-20-phaseshifter-x-dead-wax-present-rhododendron-kulk-dead-wax"
    ],
@@ -64967,7 +64996,7 @@
    "url": "https://epic-tv.com/events/event/scott-bennett-stuff",
    "image": "",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-21-scott-bennett-stuff-epic"
    ],
@@ -64987,7 +65016,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/pica-pica-pica-pica-presents-bureau-de-change-supports-tba/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzIxLzExLzI5LzUzLzQ2My9SYWNrTXVsdGlwYXJ0MjAyNjExMjEtNjAtMXYyOXFsZS5qcGciXV0?ar=16:9&fit=crop",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-21-pica-pica-pica-pica-presents-bureau-de-change-supports-tba-voodoos"
    ],
@@ -65007,7 +65036,7 @@
    "url": "https://norwichartscentre.co.uk/event/first-time-flyers/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/FTF-NORWICH-FB-EVENT-6ab0f0b8d4b5d-800x450-c-default.jpg",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-23-first-time-flyers-arts-centre"
    ],
@@ -65027,7 +65056,7 @@
    "url": "https://epic-tv.com/events/event/prince-tribute-endorphinmachine-feat-jolan-greatest-hits-show",
    "image": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-23-prince-tribute-endorphinmachine-feat-jolan-greatest-hits-epic"
    ],
@@ -65047,7 +65076,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1793894369938-IMG_3637.jpeg?alt=media&token=566916f3-cd83-465d-b3f6-9178b399069b",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-23-pictish-trail-support-holloway"
    ],
@@ -65069,7 +65098,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/999/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/999-SQ.png.webp",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-23-999-waterfront"
    ],
@@ -65089,7 +65118,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/moving-pictures-a-tribute-to-rush/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/M-Pictures-2027-Norwich-1x1-UEA-500x500.jpg.webp",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-23-moving-pictures-a-tribute-to-rush-waterfront"
    ],
@@ -65109,7 +65138,7 @@
    "url": "https://norwichartscentre.co.uk/event/ibibio-sound-machine/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-08-26-at-15.51.34-6a8efd7c32ee6-800x450-c-default.png",
    "first_seen": "2026-09-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-24-ibibio-sound-machine-arts-centre"
    ],
@@ -65129,7 +65158,7 @@
    "url": "https://epic-tv.com/events/event/oas-is",
    "image": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-24-oas-is-epic"
    ],
@@ -65138,7 +65167,7 @@
   {
    "date": "2027-04-24",
    "venue": "Holloway",
-   "event_name": "Death Goals & Tunic (USA) + supports!",
+   "event_name": "Death Goals & Tunic (USA) + Mountain Peaks + more!",
    "support": "",
    "time": "",
    "doors": "",
@@ -65149,13 +65178,15 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796655237636-images.jpeg?alt=media&token=ba55c7f0-cf2c-4595-93c6-fe5344d58cf9",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "updated": "2026-12-08",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
    "pages": [
     "2027-04-24-death-goals-tunic-usa-more-holloway",
-    "2027-04-24-death-goals-tunic-usa-supports-holloway"
+    "2027-04-24-death-goals-tunic-usa-supports-holloway",
+    "2027-04-24-death-goals-tunic-usa-mountain-peaks-more-holloway"
    ],
    "also_listed_as": [
+    "Death Goals & Tunic (USA) + supports!",
     "Death Goals + Tunic (USA) + More!"
    ]
   },
@@ -65173,7 +65204,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/cody-pennington-country-show/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Cody-Pennington-Norwich-Square-500x500.jpeg.webp",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-24-cody-pennington-lcr"
    ],
@@ -65193,7 +65224,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/downloaded/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/Downloaded-Norwich-square-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-24-downloaded-waterfront"
    ],
@@ -65213,10 +65244,30 @@
    "url": "https://epic-tv.com/events/event/brian-jonestown-massacre",
    "image": "",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-01",
    "pages": [
     "2027-04-25-brian-jonestown-massacre-epic"
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "venue": "Arts Centre",
+   "event_name": "A Hawk and a Hacksaw",
+   "support": "",
+   "time": "20:00",
+   "doors": "19:00",
+   "end": "",
+   "price": "£16-£18.50",
+   "age": "",
+   "description": "A Hawk and a Hacksaw are an American experimental folk duo led by Jeremy Barnes (of Neutral Milk Hotel) and Heather Trost, blending Balkan and Eastern European folk traditions with adventurous, cinematic instrumentation.",
+   "url": "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/",
+   "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/A-Hawk-and-A-Hacksaw-promo-pic_1_Land-Jeremy-Campos-6b1951b9e9456-800x450-c-default.jpg",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2027-04-28-a-hawk-and-a-hacksaw-arts-centre"
    ]
   },
   {
@@ -65233,7 +65284,7 @@
    "url": "https://epic-tv.com/events/event/lucy-spraggan",
    "image": "",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-28-lucy-spraggan-epic"
    ],
@@ -65253,10 +65304,30 @@
    "url": "https://www.ueaticketbookings.co.uk/event/pretty-boy-floyd/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/imresizer-resize-PBF-1200-X-1350-500x500.jpg.webp",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-04-28-pretty-boy-floyd-waterfront"
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "venue": "Epic",
+   "event_name": "DJ Yoda: \"50 Years of Star Wars\" AV Set",
+   "support": "",
+   "time": "19:30",
+   "doors": "19:30",
+   "end": "23:00",
+   "price": "",
+   "age": "16+",
+   "description": "DJ Yoda is a world-class turntablist, music producer, and trailblazing video artist.",
+   "url": "https://epic-tv.com/events/event/dj-yoda-50-years-of-star-wars-av-set",
+   "image": "",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2027-04-29-dj-yoda-50-years-of-star-wars-av-set-epic"
    ]
   },
   {
@@ -65273,7 +65344,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-blow-monkeys/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/TBM-40th-1x1-V1-500x500.jpg.webp",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-29-the-blow-monkeys-waterfront"
    ],
@@ -65293,7 +65364,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796654302146-lifter.jpg?alt=media&token=cb6a99bc-5840-411a-886e-fc3eee79e96b",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2027-04-30-lifter-chubby-more-holloway"
@@ -65313,7 +65384,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/extc/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/EXTC_Square-500x500.png.webp",
    "first_seen": "2026-08-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-04-30-extc-waterfront"
    ],
@@ -65367,7 +65438,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795513573180-IMG_3751.jpeg?alt=media&token=2f9674dd-e7c6-4cfc-95a9-1f7bc75602ed",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-01-the-sprigs-tba-tba-holloway"
    ],
@@ -65387,7 +65458,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/norwich-craft-beer-festival-2027/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/e91fc5_6dd987f157204ac28c8fda865d3fe3damv2.jpg.webp",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-05-02-norwich-craft-beer-festival-2027-waterfront"
@@ -65407,7 +65478,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-wedding-present/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/TWP-SQUARE-NORWICH-500x500.png.webp",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-03-the-wedding-present-waterfront"
    ],
@@ -65427,7 +65498,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/chvrches/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Image-500x500.jpeg.webp",
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-05-chvrches-lcr"
    ],
@@ -65438,7 +65509,7 @@
    "venue": "Waterfront",
    "event_name": "Tom A. Smith",
    "support": "",
-   "time": "",
+   "time": "19:30",
    "doors": "19:30",
    "end": "23:00",
    "price": "£15.95",
@@ -65447,11 +65518,11 @@
    "url": "https://www.ueaticketbookings.co.uk/event/tom-a-smith/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/TomASMith_Square-1-500x500.png.webp",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-05-tom-a-smith-waterfront"
    ],
-   "updated": "2026-12-04"
+   "updated": "2026-12-10"
   },
   {
    "date": "2027-05-06",
@@ -65484,7 +65555,7 @@
    "url": "https://norwichartscentre.co.uk/event/warrington-runcorn-new-town-development-plan/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/08/portrait-2026.jpg-6a917af662b5a-800x450-c-default.webp",
    "first_seen": "2026-09-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-07-warrington-runcorn-new-town-development-plan-arts-centre"
    ],
@@ -65504,7 +65575,7 @@
    "url": "https://epic-tv.com/events/event/an-acoustic-evening-with-ward-thomas",
    "image": "",
    "first_seen": "2026-09-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-07-an-acoustic-evening-with-ward-thomas-epic"
    ],
@@ -65524,7 +65595,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796655189302-images.webp?alt=media&token=830dd168-0381-4319-b59d-6670f4bec8a6",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2027-05-08-golden-toad-uk-psych-supports-holloway"
@@ -65544,7 +65615,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzgvMjEvMjkvMzkvNTUwL1JhY2tNdWx0aXBhcnQyMDI2MTIwOC01My0xNnZ3MGozLmpwZyJdXQ?ar=16:9&fit=crop",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-09",
    "pages": [
     "2027-05-08-stoomfest-voodoos"
@@ -65564,7 +65635,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/jonny-morgan-the-moral-support/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DP-WF-LCR-17.jpg.webp",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-08-jonny-morgan-the-moral-support-waterfront"
    ],
@@ -65584,7 +65655,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/space/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Space_-02-500x500.png.webp",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-09",
    "pages": [
     "2027-05-08-space-waterfront"
@@ -65604,7 +65675,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI2LzE0LzU4LzQvMjM5L1JhY2tNdWx0aXBhcnQyMDI2MTEyNi02MC1yampmMncuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2027-05-12-ra-ra-viper-voodoos"
@@ -65624,7 +65695,7 @@
    "url": "https://epic-tv.com/events/event/emo-fest",
    "image": "",
    "first_seen": "2026-09-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-14-emo-fest-epic"
    ],
@@ -65644,7 +65715,7 @@
    "url": "https://epic-tv.com/events/event/the-eminem-experience-may-2027",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-15-the-eminem-experience-may-2027-epic"
    ],
@@ -65664,7 +65735,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/chimer/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzcvMTAvMzkvMzMvNjYvUmFja011bHRpcGFydDIwMjYxMTA3LTU5LTFteG1uNHkuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-15-chimer-voodoos"
    ],
@@ -65684,7 +65755,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/moments-of-pleasure-the-music-of-kate-bush/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Moments-Of-Pleasure-1080-x-1080-Norwich-500x500.jpg.webp",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-15-moments-of-pleasure-the-music-of-kate-bush-waterfront"
    ],
@@ -65704,7 +65775,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/ultimate-coldplay/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Ultimate-Coldplay-Waterfront-Norwich-Square-2026-500x500.jpg.webp",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-15-ultimate-coldplay-waterfront"
    ],
@@ -65724,7 +65795,7 @@
    "url": "https://norwichartscentre.co.uk/event/norwich-jazz-festival-red-snapper/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Red-Snapper-with-logo-6ac4c0fc2e760-e1791298823526-800x450-c-default.jpg",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-16-norwich-jazz-festival-red-snapper-arts-centre"
    ],
@@ -65744,7 +65815,7 @@
    "url": "https://epic-tv.com/events/event/lindisfarne",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-16-lindisfarne-epic"
    ],
@@ -65764,7 +65835,7 @@
    "url": "https://norwichartscentre.co.uk/event/norwich-jazz-festival-emma-rawicz/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Emma-Rawicz-with-logo-6ac4c10aa586a-e1791298985335-800x450-c-default.jpg",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-18-norwich-jazz-festival-emma-rawicz-arts-centre"
    ],
@@ -65784,7 +65855,7 @@
    "url": "https://norwichartscentre.co.uk/event/norwich-jazz-festival-fergus-mccreadie/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Fergus-McCreadie-with-logo-6ac4c0ebacc87-e1791298887382-800x450-c-default.jpg",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-20-norwich-jazz-festival-fergus-mccreadie-arts-centre"
    ],
@@ -65804,7 +65875,7 @@
    "url": "https://epic-tv.com/events/event/thomas-green",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-20-thomas-green-epic"
    ],
@@ -65826,7 +65897,7 @@
    "url": "https://norwichartscentre.co.uk/event/norwich-jazz-festival-knats/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Knats-with-logo-6ac4bfdb53e43-e1791298947908-800x450-c-default.jpg",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-21-norwich-jazz-festival-knats-arts-centre"
    ],
@@ -65846,7 +65917,7 @@
    "url": "https://www.norfolkgigguide.com/band-details/Mosh+Spice",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-21-mosh-spice-brickmakers"
    ],
@@ -65866,7 +65937,7 @@
    "url": "https://epic-tv.com/events/event/the-tumbling-paddies",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-21-the-tumbling-paddies-epic"
    ],
@@ -65886,7 +65957,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/bruce-foxton/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Lauras-WF-LCR-IG-Template-33-500x500.png",
    "first_seen": "2026-09-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-21-bruce-foxton-waterfront"
    ],
@@ -65906,7 +65977,7 @@
    "url": "https://epic-tv.com/events/event/deirdre-okane-all-the-rage",
    "image": "",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-22-deirdre-o-kane-all-the-rage-epic"
    ],
@@ -65926,7 +65997,7 @@
    "url": "https://epic-tv.com/events/event/the-makings-of-a-murderer-fatal-mistake",
    "image": "",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-23-the-makings-of-a-murderer-fatal-mistake-epic"
    ],
@@ -65946,7 +66017,7 @@
    "url": "https://thehollowaynorwich.com/events",
    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796646684581-IMG_3812.jpeg?alt=media&token=04b21c04-488d-4c36-a84b-4d557daf83e2",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2027-05-23-spitzer-space-telescope-support-holloway"
@@ -65966,7 +66037,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/black-flag/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/BlackFlag_Norwich_Sq-500x500.png.webp",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-26-black-flag-waterfront"
    ],
@@ -66003,7 +66074,7 @@
    "url": "https://epic-tv.com/events/event/tom-meighan-the-original-voice-of-kasabian",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-28-tom-meighan-the-original-voice-of-kasabian-epic"
    ],
@@ -66023,7 +66094,7 @@
    "url": "https://epic-tv.com/events/event/cream-classics-norwich",
    "image": "",
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-29-cream-classics-norwich-epic"
    ],
@@ -66043,7 +66114,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-rattlebacks/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzE5LzE1LzkvNy80NDUvUmFja011bHRpcGFydDIwMjYxMDE5LTU5LTFtMnk4cGYuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-29-the-rattlebacks-voodoos"
    ],
@@ -66065,7 +66136,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-smyths/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/The-Smyths-Norwich-SQ-500x500.jpg.webp",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-29-the-smyths-waterfront"
    ],
@@ -66085,7 +66156,7 @@
    "url": "https://norwichartscentre.co.uk/event/personal-trainer/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Screenshot-2026-11-16-at-11.27.12-6afae8a85b94f-800x450-c-default.png",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-05-30-personal-trainer-arts-centre"
    ],
@@ -66105,7 +66176,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/karma-sheen/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTIvMjYvOS80NDcvUmFja011bHRpcGFydDIwMjYxMjAzLTY5LTFndjdubmEuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-08",
    "pages": [
     "2027-05-30-karma-sheen-voodoos"
@@ -66125,7 +66196,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=132801",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/1a99c618-e7ab-4338-8a17-5c497c3ffc2c.jpg",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-06-04-rak-su-pyjamas-and-problems-tour-maddermarket"
@@ -66145,7 +66216,7 @@
    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-black-doldrums/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Horiz-1-6aedf27e9fc83-scaled-800x450-c-default.jpg",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-05-pony-up-presents-black-doldrums-arts-centre"
    ],
@@ -66165,7 +66236,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/professor-green/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Prof-Green-2027-Tour-Artwork-1080x1080-1-500x500.jpg.webp",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-05-professor-green-lcr"
    ],
@@ -66185,7 +66256,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/5ea8b33c-56d2-4da5-b752-2fdd125fc241.jpg",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-05-steemy-dan-maddermarket"
    ],
@@ -66205,7 +66276,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/when-waterfront-was-young/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/WWWY27_Square-500x500.png.webp",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-05-when-waterfront-was-young-waterfront"
    ],
@@ -66225,7 +66296,7 @@
    "url": "https://epic-tv.com/events/event/aswad",
    "image": "",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-03",
    "pages": [
     "2027-06-06-aswad-epic"
@@ -66245,7 +66316,7 @@
    "url": "https://epic-tv.com/events/event/the-beat-ft-ranking-jr",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-11-the-beat-ft-ranking-jr-epic"
    ],
@@ -66265,7 +66336,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/livewire-the-ac-dc-show/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/LiveWire-ACDC-500x500.jpg.webp",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-06-11-live-wire-waterfront"
@@ -66285,7 +66356,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/nic-cage-against-the-machine/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/270611-Core.-Presents-Nic-Cage-Against-The-Machine-Adrian-Flux-Waterfront-Studio-Norwich-Event-Image-500x500.jpg.webp",
    "first_seen": "2026-09-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-11-nic-cage-against-the-machine-waterfront"
    ],
@@ -66305,7 +66376,7 @@
    "url": "https://epic-tv.com/events/event/man-in-the-mirror-a-tribute-to-michael-jackson-2027",
    "image": "",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-12-man-in-the-mirror-a-tribute-to-michael-jackson-2027-epic"
    ],
@@ -66325,7 +66396,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/china-crisis/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/China-Crisis_The-Waterfront_Square-1-500x500.jpg.webp",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-18-china-crisis-waterfront"
    ],
@@ -66362,7 +66433,7 @@
    "url": "https://epic-tv.com/events/event/fleetwood-bac-50th-anniversary-of-rumours",
    "image": "",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-06-26-fleetwood-bac-50th-anniversary-of-rumours-epic"
@@ -66382,7 +66453,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=124201",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/5dc622ad-f4f4-4b60-ab8c-65461f373ab7.jpg",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-06-27-tom-glover-did-you-watch-that-reel-i-sent-you-maddermarket"
    ],
@@ -66402,7 +66473,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/bayside/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Bayside-SQ.png.webp",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-09",
    "pages": [
     "2027-07-04-bayside-waterfront"
@@ -66422,7 +66493,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=120601",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/5fa692d6-9cbc-44a9-898a-127ccbea2ba2.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-07-10-the-ultimate-commitments-and-blues-brothers-maddermarket"
    ],
@@ -66442,7 +66513,7 @@
    "url": "https://epic-tv.com/events/event/g2-definitive-genesis",
    "image": "",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-07-18-g2-definitive-genesis-epic"
    ],
@@ -66462,7 +66533,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-fell/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/38109-500x500.png.webp",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-08",
    "pages": [
     "2027-07-20-the-fell-waterfront"
@@ -66503,7 +66574,7 @@
    "url": "https://norwichartscentre.co.uk/event/bootleg-blondie/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2023/02/Bootleg-BlondieDebbie-Harris-stage-crop-2-2023-63f78b403defb-800x450-c-default.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-07-23-bootleg-blondie-arts-centre"
    ],
@@ -66523,7 +66594,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/a2bfa875-152c-4377-a02d-39fbfa182f75.jpg",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-07",
    "pages": [
     "2027-07-31-the-carpenters-experience-maddermarket"
@@ -66543,7 +66614,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/4d702727-5ea6-4eb7-8951-bde1e874c06a.jpg",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-08-07-this-is-floyd-maddermarket"
    ],
@@ -66563,7 +66634,7 @@
    "url": "https://norwichartscentre.co.uk/event/tom-robinson-band/",
    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/TRB-Norwich-Square-6af735e307288-800x450-c-default.jpg",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-08-08-tom-robinson-band-arts-centre"
    ],
@@ -66625,7 +66696,7 @@
    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-deltas-the-go-katz-big-black-cadillac/",
    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTIvMTYvNDkvNjAyL1JhY2tNdWx0aXBhcnQyMDI2MTIwMy02OS14OHdwbjAuanBnIl1d?ar=16:9&fit=crop",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-08-21-the-deltas-the-go-katz-big-black-cadillac-voodoos"
@@ -66666,7 +66737,7 @@
    "url": "https://epic-tv.com/events/event/dave-pearce-90s-dance-anthems",
    "image": "",
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-06",
    "pages": [
     "2027-09-10-dave-pearce-90-s-dance-anthems-epic"
@@ -66686,11 +66757,31 @@
    "url": "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/96BB_Digital_SQUARE-500x500.png.webp",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-09-17-96-bitter-beings-feat-deron-miller-cky-waterfront"
    ],
    "updated": "2026-11-27"
+  },
+  {
+   "date": "2027-09-18",
+   "venue": "Waterfront",
+   "event_name": "Troy Redfern",
+   "support": "",
+   "time": "18:30",
+   "doors": "18:30",
+   "end": "22:00",
+   "price": "",
+   "age": "14+",
+   "description": "Troy Redfern brings his explosive blues rock set to The Waterfront Studio Norwich in 2027!",
+   "url": "https://www.ueaticketbookings.co.uk/event/troy-redfern/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Troyredfern_Social_Square-500x500.png.webp",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "updated": "2026-12-10",
+   "pages": [
+    "2027-09-18-troy-redfern-waterfront"
+   ]
   },
   {
    "date": "2027-09-19",
@@ -66706,7 +66797,7 @@
    "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=99801",
    "image": "https://system.spektrix.com/themaddermarkettheatre/files/885550b0-7ee4-4a16-afe9-c2de879121a0.jpg",
    "first_seen": "2026-08-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-09-19-legends-of-motown-maddermarket"
    ],
@@ -66747,7 +66838,7 @@
    "url": "https://epic-tv.com/events/event/a-night-of-sade-in-norwich",
    "image": "",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-09-25-a-night-of-sade-in-norwich-epic"
    ],
@@ -66767,7 +66858,7 @@
    "url": "https://epic-tv.com/events/event/sophie-mccartney-queenage-dirtbag",
    "image": "",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-09-26-sophie-mccartney-queenage-dirtbag-epic"
    ],
@@ -66787,7 +66878,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/foxymop-a-tribute-to-pearl-jam/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Foxymop-2027-Digital-Graphics_1080x1080-1-1-Square_Waterfront-500x500.jpg.webp",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-10-02-foxymop-a-tribute-to-pearl-jam-waterfront"
    ],
@@ -66807,7 +66898,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/antarctic-monkeys/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Antarctic-Monkeys-1080-x-1080-Norwich1-500x500.jpg.webp",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "updated": "2026-12-04",
    "pages": [
     "2027-10-22-antarctic-monkeys-waterfront"
@@ -66827,7 +66918,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-ruts/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/The-Ruts-1080-x-1080-500x500.jpg.webp",
    "first_seen": "2026-09-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-10-29-the-ruts-waterfront"
    ],
@@ -66847,7 +66938,7 @@
    "url": "https://epic-tv.com/events/event/newton-faulkner-20th-anniversary-tour",
    "image": "",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-11-02-newton-faulkner-20th-anniversary-tour-epic"
    ],
@@ -66867,7 +66958,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/the-lightning-seeds/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/LightningSeeds_National_socials_x3_V4_1080-x-1080-500x500.jpg.webp",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-12-03-the-lightning-seeds-lcr"
    ],
@@ -66887,7 +66978,7 @@
    "url": "https://www.ueaticketbookings.co.uk/event/peter-hook-the-light/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Peter-Hook-Light-2027-Norwich_1x1_Grey-500x500.png.webp",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "pages": [
     "2027-12-04-peter-hook-the-light-lcr"
    ],
@@ -69095,6 +69186,29 @@
    "LCR",
    "Last Pub",
    "Leopard",
+   "Maddermarket",
+   "Reindeer",
+   "Revolucion de Cuba",
+   "Ribs of Beef",
+   "Space",
+   "The Halls",
+   "Voodoos",
+   "Walnut Tree Shades",
+   "Waterfront"
+  ],
+  "2026-12-10": [
+   "Artichoke",
+   "Arts Centre",
+   "Brickmakers",
+   "Catherine Wheel",
+   "Dead Wax",
+   "Epic",
+   "Gibraltar Gardens",
+   "Gonzos",
+   "Hangar",
+   "Holloway",
+   "LCR",
+   "Last Pub",
    "Maddermarket",
    "Reindeer",
    "Revolucion de Cuba",

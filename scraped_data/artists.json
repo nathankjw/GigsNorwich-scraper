@@ -108,6 +108,43 @@
   "why": "no exact match",
   "checked": "2026-12-04"
  },
+ "a hawk and a hacksaw": {
+  "mbid": "b7cef615-5d43-463f-9032-5d3bc0d96b7f",
+  "name": "A Hawk and a Hacksaw",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "http://www.ahawkandahacksaw.net/"
+   ],
+   [
+    "bandcamp",
+    "https://ahawkandahacksaw.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6ErV6lPlwldDFGzb26sKua"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCWgKrQU4ybQFDzWYHb3uoSQ"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/a-Hawk-and-a-Hacksaw-347708213947"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/241907"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q3297764"
+   ]
+  ],
+  "checked": "2026-12-10"
+ },
  "a joint effort": {
   "mbid": null,
   "name": "A Joint Effort",
@@ -2522,6 +2559,39 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "dj yoda": {
+  "mbid": "c266a7ab-7b9f-478f-a26d-91c5f8f04c7c",
+  "name": "DJ Yoda",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.djyoda.co.uk/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/134rP599PLJMjrccfctkmX"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCt2BRx1sfIlhYkyBiMWlftg"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/dj-yoda-uk"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/64692"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q3011359"
+   ]
+  ],
+  "checked": "2026-12-10"
+ },
  "do nothing": {
   "mbid": "5fabd96a-db39-4698-8098-b9de5062ee79",
   "name": "Do Nothing",
@@ -2675,6 +2745,47 @@
   "why": "3 artists with this name",
   "checked": "2026-12-02"
  },
+ "ducking punches": {
+  "mbid": "1dcb7a66-c9d1-4b94-b8dd-492f81740be0",
+  "name": "Ducking Punches",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://duckingpunches.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0GMwjEjIPIP4188Hyrjm69"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/540103008"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCuGjNcx0r5VbEBhEceGZ1GA"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/yoursweetlegacy"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/duckingpunches/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/duckingpunchesuk"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/1809050"
+   ]
+  ],
+  "checked": "2026-12-10"
+ },
  "dynamic": {
   "mbid": null,
   "name": "Dynamic",
@@ -2801,6 +2912,14 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "eliza delf": {
+  "mbid": "6932cb2c-4841-445c-b75f-afc66accf255",
+  "name": "Eliza Delf",
+  "type": "Person",
+  "country": "",
+  "links": [],
+  "checked": "2026-12-10"
  },
  "eliza delf and the wilderness": {
   "mbid": "17c7675c-2f1b-4ec4-9043-6bf0f9289936",
@@ -5813,6 +5932,31 @@
   ],
   "checked": "2026-12-05"
  },
+ "mountain peaks": {
+  "mbid": "06c65f9d-0781-4e6d-8729-529ca5b4dd35",
+  "name": "mountain peaks",
+  "type": "Group",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3u3ahaV33JSAvIjMoFxS4n"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1657859492"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@mountainpeaksband"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/mountain.peaks.band/"
+   ]
+  ],
+  "checked": "2026-12-10"
+ },
  "mouth culture": {
   "mbid": "08d71fb5-af78-4e5b-b54b-0b5c7587d152",
   "name": "Mouth Culture",
@@ -7658,6 +7802,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "s to be announced soon": {
+  "mbid": null,
+  "name": "s to be announced soon",
+  "why": "no exact match",
+  "checked": "2026-12-10"
+ },
  "sandhouse": {
   "mbid": "82510cff-d816-43a1-8236-fd6ea4301230",
   "name": "Sandhouse",
@@ -8876,6 +9026,19 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "troy redfern": {
+  "mbid": "cde2b464-c5b6-4bde-a508-e7725da29902",
+  "name": "Troy Redfern",
+  "type": "Person",
+  "country": "",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7318735"
+   ]
+  ],
+  "checked": "2026-12-10"
+ },
  "tumbling paddies": {
   "mbid": "4d0f7344-02a4-476b-b2bf-d8e8d8374e20",
   "name": "The Tumbling Paddies",
@@ -9394,6 +9557,12 @@
   "name": "Wiggy Stardust and the Ciders from Jars",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "wilderness": {
+  "mbid": null,
+  "name": "The Wilderness",
+  "why": "5 artists with this name",
+  "checked": "2026-12-10"
  },
  "wildhearts": {
   "mbid": "d0d93f12-bb1a-4053-99f7-bcf5e63cf844",

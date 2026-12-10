@@ -225,52 +225,6 @@
   },
   {
     "venue": "Space",
-    "event_name": "Fever Rouge",
-    "date": "2026-12-09",
-    "url": "https://www.ticketsource.com/null/t-mjzvrmr",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Holloway",
-    "event_name": "Love From The River + A Pile Fabric Primer",
-    "date": "2026-12-09",
-    "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795717402645-IMG_3774.png?alt=media&token=429c2abd-e8ab-42f3-b5ed-99f0fad25e4a",
-    "price": "£5"
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Essa & J-Felix Present: The Fifth Foundation + Ryan Skillit, Amy Nomvula",
-    "date": "2026-12-09",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/essa-j-felix-present-the-fifth-foundation-ryan-skillit-amy-nomvula/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzE1LzEyLzE1LzI5LzY0OS9SYWNrTXVsdGlwYXJ0MjAyNjEwMTUtNjEtMWM3amk5dS5qcGciXV0?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "The Fifth Foundation bring their explosive live experience to Norwich, mixing timeless soul, jazz, funk and rap sounds.",
-    "support": [
-      "From"
-    ]
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Black Dog  Music",
-    "date": "2026-12-09",
-    "url": "https://www.norfolkgigguide.com/band-details/Black+Dog++Music",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Leopard",
-    "event_name": "Beer and Carols",
-    "date": "2026-12-09",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Space",
     "event_name": "Omega Band + Special Guests",
     "date": "2026-12-10",
     "url": "https://www.eventbrite.com/e/omega-bad-hometown-show-special-guests-tickets-2003993346044?utm_experiment=test_share_listing&aff=ebdsshios&sg=4f99fcf2d93d2a44c2ca1b3f1af175d4c60de871816c3a916fac97b4041cddea4946154829987d0432c91dc2e6d17dc1e6b30f902579954decb32e60753cc3e5e2be28bbf74ac1d9ab992e1fd516",
@@ -279,16 +233,13 @@
     "time": "19:00",
     "end": "22:30",
     "age": "18+",
-    "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Asleep At The Helm.",
-    "support": [
-      "Asleep At The Helm"
-    ]
+    "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Crying In Colour!"
   },
   {
     "venue": "Space",
     "event_name": "Sip + Sew",
     "date": "2026-12-10",
-    "url": "https://www.spacestudiosnorwich.com",
+    "url": "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4",
     "image": "",
     "price": ""
   },
@@ -365,7 +316,7 @@
   },
   {
     "venue": "Space",
-    "event_name": "Eliza Delf and The Wilderness",
+    "event_name": "Eliza Delf + The Wilderness",
     "date": "2026-12-11",
     "url": "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w",
     "image": "",
@@ -881,11 +832,15 @@
   },
   {
     "venue": "Space",
-    "event_name": "Origin",
+    "event_name": "Origin - The 2026 Send OFf",
     "date": "2026-12-18",
-    "url": "https://www.spacestudiosnorwich.com",
+    "url": "https://www.fatsoma.com/e/rkz4nhmb/the-2026-send-off",
     "image": "",
-    "price": ""
+    "price": "£3.50-£7",
+    "time": "23:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "ORIGIN — THE 2026 SEND-OFF One final dance before the year is done. Origin returns for the final time in 2026, bringing one last night of drum & bass to close out the year properly."
   },
   {
     "venue": "Gonzos",
@@ -1016,6 +971,18 @@
     "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
     "price": "",
     "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
+  },
+  {
+    "venue": "Space",
+    "event_name": "Lunavaria Blues Christmas Jam",
+    "date": "2026-12-19",
+    "url": "https://www.fatsoma.com/e/osd0qjtz/blue-blue-blues-christmas-with-lunavaria",
+    "image": "",
+    "price": "",
+    "time": "19:00",
+    "end": "22:00",
+    "age": "18+",
+    "description": "Lunavaria host a special Christmas jam night. Message @lunavaria.music on Instagram to play and grab a free ticket if you just want to enjoy the festivities!"
   },
   {
     "venue": "Space",
@@ -1869,19 +1836,6 @@
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796722726655-C792BD45-A6F2-45FB-8E55-B03D6DAD01E9.jpeg?alt=media&token=2338d2d1-937f-4a31-8112-3ea44a142d3c",
     "price": ""
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Slap Rash",
-    "date": "2027-01-28",
-    "url": "https://www.ueaticketbookings.co.uk/event/slap-rash/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Lauras-WF-LCR-IG-Template-61-1-500x500.png.webp",
-    "price": "£12.10",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "Manchester-based, Somerset-born sibling duo SLAP RASH deliver an unrelenting live assault of frantic noise rock."
   },
   {
     "venue": "LCR",
@@ -3910,6 +3864,22 @@
     "description": "Slomosa is a Norwegian rock band from Bergen, Norway, established in 2016. Their sound is inspired by stoner rock and the desert rock scene."
   },
   {
+    "venue": "Waterfront",
+    "event_name": "Ducking Punches",
+    "date": "2027-04-16",
+    "url": "https://www.ueaticketbookings.co.uk/event/ducking-punches/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Ducking-Punches-SQ.png.webp",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:00",
+    "end": "22:30",
+    "age": "14+",
+    "description": "Norwich punk rock starlets, Ducking Punches, reunite after a long hiatus to punch you in the chest with their trademark sorrowful singalongs.",
+    "support": [
+      "s to be announced soon"
+    ]
+  },
+  {
     "venue": "Maddermarket",
     "event_name": "The UK Bee Gees",
     "date": "2027-04-17",
@@ -4061,7 +4031,7 @@
   },
   {
     "venue": "Holloway",
-    "event_name": "Death Goals & Tunic (USA) + supports!",
+    "event_name": "Death Goals & Tunic (USA) + Mountain Peaks + more!",
     "date": "2027-04-24",
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796655237636-images.jpeg?alt=media&token=ba55c7f0-cf2c-4595-93c6-fe5344d58cf9",
@@ -4140,6 +4110,17 @@
     "description": "For over a decade, Lucy Spraggan's career has been built on one thing: the people who turn up. Now she's calling them to action."
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "A Hawk and a Hacksaw",
+    "date": "2027-04-28",
+    "url": "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/A-Hawk-and-A-Hacksaw-promo-pic_1_Land-Jeremy-Campos-6b1951b9e9456-800x450-c-default.jpg",
+    "price": "£16-£18.50",
+    "time": "20:00",
+    "doors": "19:00",
+    "description": "A Hawk and a Hacksaw are an American experimental folk duo led by Jeremy Barnes (of Neutral Milk Hotel) and Heather Trost, blending Balkan and Eastern European folk traditions with adventurous, cinematic instrumentation."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Pretty Boy Floyd",
     "date": "2027-04-28",
@@ -4151,6 +4132,19 @@
     "end": "23:00",
     "age": "14+",
     "description": "Not too long ago, when rock was about having a good time, letting your hair down and creating chaos and anarchy, four guys got together in Hollywood and formed a band."
+  },
+  {
+    "venue": "Epic",
+    "event_name": "DJ Yoda: \"50 Years of Star Wars\" AV Set",
+    "date": "2027-04-29",
+    "url": "https://epic-tv.com/events/event/dj-yoda-50-years-of-star-wars-av-set",
+    "image": "",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "16+",
+    "description": "DJ Yoda is a world-class turntablist, music producer, and trailblazing video artist."
   },
   {
     "venue": "Waterfront",
@@ -4227,6 +4221,7 @@
     "url": "https://www.ueaticketbookings.co.uk/event/tom-a-smith/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/TomASMith_Square-1-500x500.png.webp",
     "price": "£15.95",
+    "time": "19:30",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
@@ -4865,6 +4860,19 @@
     "end": "22:30",
     "age": "14+",
     "description": "96 Bitter Beings is an American progressive rock and metal band from Los Angeles, formed in 2016 by vocalist and guitarist Deron Miller…original founder and frontman of West Chester skater rock band CKY Deron Miller, the prolific guitarist, vocalist, and songwriter behind…"
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Troy Redfern",
+    "date": "2027-09-18",
+    "url": "https://www.ueaticketbookings.co.uk/event/troy-redfern/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Troyredfern_Social_Square-500x500.png.webp",
+    "price": "",
+    "time": "18:30",
+    "doors": "18:30",
+    "end": "22:00",
+    "age": "14+",
+    "description": "Troy Redfern brings his explosive blues rock set to The Waterfront Studio Norwich in 2027!"
   },
   {
     "venue": "Maddermarket",
