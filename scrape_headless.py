@@ -86,6 +86,8 @@ DEFAULT_ALIASES: dict[str, str] = {
     "The Hangar Norwich":         "Hangar",
     "Revolución de Cuba Norwich": "Revolucion de Cuba",
     "Revolucion de Cuba Norwich": "Revolucion de Cuba",
+    "The Church Piano Bar":       "The Church",
+    "Next Door, Norwich":         "Next Door",
 }
 
 # Default venue → ticket-link URL, used by the HTML Export tab to build
@@ -110,6 +112,8 @@ DEFAULT_VENUE_LINKS: dict[str, str] = {
     "The Halls":    "https://www.norwich.gov.uk/thehalls/whats",
     "Hangar":       "https://fixr.co/venue/the-hangar-norwich-26779",
     "Revolucion de Cuba": "https://www.revoluciondecuba.com/events/?location=Norwich&type=Live+Music",
+    "Next Door":    "https://www.fatsoma.com/p/next-door/events",
+    "The Church":   "https://www.thechurchpianobar.co.uk/calendar",
 }
 
 
@@ -1632,8 +1636,20 @@ def scrape_lcr(session, log) -> list[dict]:
 
 
 def scrape_gonzos(driver, log) -> list[dict]:
+    """Gonzo's Tea Room on Fatsoma."""
+    return _scrape_fatsoma_profile(driver, log, "Gonzo's Tea Room",
+                                   "https://www.fatsoma.com/p/gonzostworoom/events")
+
+
+def scrape_next_door(driver, log) -> list[dict]:
+    """Next Door — hidden cocktail bar with jazz and DJs ("selectors"), on Fatsoma."""
+    return _scrape_fatsoma_profile(driver, log, "Next Door",
+                                   "https://www.fatsoma.com/p/next-door/events")
+
+
+def _scrape_fatsoma_profile(driver, log, VENUE: str, BASE_URL: str) -> list[dict]:
     """
-    Gonzo's Tea Room — Fatsoma (Selenium + incremental JSON-LD harvesting).
+    A venue's Fatsoma page — Fatsoma (Selenium + incremental JSON-LD harvesting).
 
     Fatsoma client-side renders most events, AND uses virtual scrolling that
     removes off-screen DOM nodes. Two-stage strategy:
@@ -1653,9 +1669,6 @@ def scrape_gonzos(driver, log) -> list[dict]:
     read by _price_from_offers().
     """
     import json as _json
-
-    VENUE    = "Gonzo's Tea Room"
-    BASE_URL = "https://www.fatsoma.com/p/gonzostworoom/events"
 
     log(f"\n{'─'*48}", "dim")
     log(f"  Scraping {VENUE} (Fatsoma)", "plain")
@@ -1758,7 +1771,7 @@ def scrape_gonzos(driver, log) -> list[dict]:
     events = list(all_seen.values())
     for ev in events:
         log(f"  ✓  {ev['date']}  {ev['event_name']}", "ok")
-    log(f"  → {len(events)} Gonzos event(s) total", "dim")
+    log(f"  → {len(events)} {VENUE} event(s) total", "dim")
     return events
 
 
@@ -2706,6 +2719,103 @@ def scrape_revolucion_de_cuba(session, log) -> list[dict]:
     log(f"  → {len(events)} {VENUE} event(s)", "dim")
     return events
 
+_CHURCH_MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+_CHURCH_DATE = re.compile(
+    r"\b(?:mon|tues?|wednes|wed|thurs?|fri|satur|sat|sun)(?:day)?\b[\s,*]*"
+    r"(?:(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3,9})|([a-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?)\b", re.I)
+# Calendar entries that aren't gigs: drinks offers, private parties, closures.
+_CHURCH_NOT_A_GIG = re.compile(
+    r"\d+\s*% off|\boff all\b|\boffer\b|happy hour|birthday party|private (?:party|hire|event|function)|"
+    r"\bclosed\b|room hire", re.I)
+
+
+def _church_date(m, today) -> str | None:
+    day = m.group(1) or m.group(4)
+    month = _CHURCH_MONTHS.get((m.group(2) or m.group(3) or "")[:3].lower())
+    if not month:
+        return None
+    # The calendar has no years: take the date's next occurrence, allowing
+    # for entries from the last few weeks that haven't been taken down yet.
+    from datetime import date as _date
+    for year in (today.year - 1, today.year, today.year + 1):
+        try:
+            d = _date(year, month, int(day))
+        except ValueError:
+            continue
+        if (d - today).days >= -45:
+            return d.isoformat()
+    return None
+
+
+def parse_church_calendar(html: str, today) -> list[dict]:
+    """The Church Piano Bar's calendar is one long list: a date heading
+    ("Wednesday december 9th", "SUNDAY DECEMBER 13th - 7-8pm"), then the
+    act as a heading, then a description. No years, links or pictures."""
+    soup = BeautifulSoup(html, "lxml")
+    block_tags = ("h1", "h2", "h3", "h4", "h5", "h6", "p", "li")
+    blocks = []
+    for el in soup.find_all(block_tags):
+        if el.find_parent(block_tags):
+            continue
+        text = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip(" *")
+        if text:
+            blocks.append(text)
+    is_date = lambda t: len(t) <= 60 and _CHURCH_DATE.search(t)  # noqa: E731
+    events, i = [], 0
+    while i < len(blocks):
+        m = is_date(blocks[i])
+        if not m:
+            i += 1
+            continue
+        date_str = _church_date(m, today)
+        j, title = i + 1, ""
+        while j < len(blocks) and not is_date(blocks[j]):
+            if not title and blocks[j].upper() not in ("PLUS", "PLUS:"):
+                title = blocks[j]
+            j += 1
+        details = " ".join(blocks[i:j])
+        i = j
+        if not date_str or not title or len(title) > 120 or _CHURCH_NOT_A_GIG.search(title):
+            continue
+        events.append({"date": date_str, "event_name": title, "details": details})
+    return events
+
+
+def scrape_church_piano_bar(session, log) -> list[dict]:
+    """
+    The Church Piano Bar — piano bar in St Michael-at-Plea, Redwell Street
+    (BaseKit site, static HTML; see parse_church_calendar).
+    """
+    from datetime import date as _date
+    URL   = "https://www.thechurchpianobar.co.uk/calendar"
+    VENUE = "The Church Piano Bar"
+
+    log(f"\n{'─'*48}", "dim")
+    log(f"  Scraping {VENUE}", "plain")
+    log(f"{'─'*48}", "dim")
+
+    events = []
+    try:
+        resp = None
+        for attempt in range(3):               # the site sometimes answers 503 at first
+            resp = session.get(URL, timeout=20)
+            if resp.status_code == 200:
+                break
+            time.sleep(3 * (attempt + 1))
+        if resp is None or resp.status_code != 200:
+            raise RuntimeError(f"HTTP {resp.status_code if resp is not None else '?'}")
+        for e in parse_church_calendar(resp.text, _date.today()):
+            events.append({"venue": VENUE, "event_name": e["event_name"], "date": e["date"],
+                           "url": URL, "image": None, "price": _extract_price(e["details"])})
+            log(f"  ✓  {e['date']}  {e['event_name']}", "ok")
+    except Exception as e:
+        log(f"  ✗  {VENUE} failed: {e}", "err")
+
+    log(f"  → {len(events)} event(s)", "dim")
+    return events
+
+
 def load_manual_events(log) -> list[dict]:
     """
     Load hand-added events from manual_events.csv, which lives in the same
@@ -3062,7 +3172,7 @@ def run_all_scrapers(log, on_complete, stop_flag: threading.Event):
             events += scrape_space_studios(driver, log)
 
         # Selenium scrapers (JS-rendered sites)
-        for fn in [scrape_gonzos, scrape_holloway, scrape_epic_studios,
+        for fn in [scrape_gonzos, scrape_next_door, scrape_holloway, scrape_epic_studios,
                    scrape_brickmakers_website, scrape_madder_market]:
             if _check():
                 break
@@ -3081,6 +3191,7 @@ def run_all_scrapers(log, on_complete, stop_flag: threading.Event):
                 scrape_the_halls,
                 scrape_hangar_fixr,
                 scrape_revolucion_de_cuba,
+                scrape_church_piano_bar,
             ]:
                 if _check():
                     break

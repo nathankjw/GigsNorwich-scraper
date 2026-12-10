@@ -52,6 +52,9 @@ CONFIG = ROOT / "blogger" / "site_config.json"
 CSS = HERE / "style.css"
 FONTS_CSS = HERE / "fonts.css"
 FONTS_DIR = HERE / "assets" / "fonts"
+# Nathan's hand-drawn icons: assets/hand-icons/<font awesome name>.svg (e.g. music.svg
+# replaces "fas fa-music" everywhere). Any icon without a drawing stays Font Awesome.
+HAND_ICONS_DIR = HERE / "assets" / "hand-icons"
 PAGE_CSS = ""  # style sheet put inside every page (set in main) - saves a request before first paint
 DIST = HERE / "dist"
 
@@ -824,7 +827,7 @@ def archive_page(stats: dict, cfg: dict, home_css: str, *, site_url: str, home_u
 .arch-empty {{ text-align: center; padding: 30px 10px; font-weight: 600; }}
 </style>
 <div class="search-container">
-  <label for="archQ" class="search-label"><i class="fas fa-magic"></i> Search the archive:</label>
+  <label for="archQ" class="sr-only">Search the archive</label>
   <div class="search-wrapper">
     <i class="fas fa-search search-icon"></i>
     <input type="text" id="archQ" class="search-box" placeholder="Search by artist, venue or month..." autocomplete="off">
@@ -1716,6 +1719,22 @@ def year_promo_banner() -> str:
             f'<span class="ygp-go">The year in numbers <i class="fas fa-arrow-right" aria-hidden="true"></i></span></a>')
 
 
+def hand_icons_css() -> str:
+    """Swap Font Awesome icons for the hand-drawn ones. Each drawing is used as a
+    mask over the text colour, so it takes the colour of wherever it sits, just
+    like the font icons did."""
+    names = sorted(f.stem for f in HAND_ICONS_DIR.glob("*.svg")) if HAND_ICONS_DIR.exists() else []
+    if not names:
+        return ""
+    sel = ",".join(f".fa-{n}::before" for n in names)
+    rules = "".join(f'.fa-{n}::before{{-webkit-mask-image:url(/assets/hand-icons/{n}.svg);'
+                    f'mask-image:url(/assets/hand-icons/{n}.svg)}}' for n in names)
+    return ("\n/* Hand-drawn icons (see HAND_ICONS_DIR in build_gig_pages.py) */\n"
+            f'{sel}{{content:"";display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.2em;'
+            "background-color:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}"
+            + rules + "\n")
+
+
 def site_pages(home_url: str, site_url: str, fill: dict | None = None) -> list[tuple[str, str]]:
     """Pages kept in site_pages/ (copied from Blogger by import_blogger_backup.py,
     then edited by hand), each put inside the site's header, menu and sidebar.
@@ -1878,11 +1897,14 @@ def main() -> int:
         shutil.rmtree(DIST)
     (DIST / "assets").mkdir(parents=True)
     global PAGE_CSS
-    css_text = (FONTS_CSS.read_text(encoding="utf-8") if FONTS_CSS.exists() else "") + CSS.read_text(encoding="utf-8")
+    css_text = ((FONTS_CSS.read_text(encoding="utf-8") if FONTS_CSS.exists() else "")
+                + CSS.read_text(encoding="utf-8") + hand_icons_css())
     (DIST / "assets" / "style.css").write_text(css_text, encoding="utf-8")
     PAGE_CSS = css_text
     if FONTS_DIR.exists():
         shutil.copytree(FONTS_DIR, DIST / "assets" / "fonts", dirs_exist_ok=True)
+    if HAND_ICONS_DIR.exists():
+        shutil.copytree(HAND_ICONS_DIR, DIST / "assets" / "hand-icons", dirs_exist_ok=True)
     # Site icons (browser tabs, Google results, phone home screens) go at the site root.
     for asset in (HERE / "assets").glob("norwichgigs-logo*"):
         shutil.copyfile(asset, DIST / "assets" / asset.name)

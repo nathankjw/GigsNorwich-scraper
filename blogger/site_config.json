@@ -15,7 +15,9 @@
     "Dead Wax": "https://www.deadwaxnorwich.pub/whats-on",
     "First Draft": "https://www.firstdraftkitchen.com/",
     "Maddermarket": "https://booking.maddermarket.co.uk/Events",
-    "The Halls": "https://www.norwich.gov.uk/thehalls/whats"
+    "The Halls": "https://www.norwich.gov.uk/thehalls/whats",
+    "Next Door": "https://www.fatsoma.com/p/next-door/events",
+    "The Church": "https://www.thechurchpianobar.co.uk/calendar"
   },
   "VENUE_LOGOS": {
     "Waterfront": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwuZB2zP1s8FUNJvdjbPqn41wLK5hy-Fe02sc1BcAuzA&s",
@@ -59,7 +61,9 @@
     "Maddermarket": "Maddermarket Theatre",
     "The Halls": "The Halls",
     "Hangar": "Hangar",
-    "Revolucion de Cuba": "Revolución de Cuba"
+    "Revolucion de Cuba": "Revolución de Cuba",
+    "Next Door": "Next Door",
+    "The Church": "The Church Piano Bar"
   },
   "MONTH_DIVIDER_IMAGES": {
     "1": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilMaqMYIhERp_fvudZ_a3Lt5166ohgEx-L-WbSs2wNSN2TmlIX19YrDjVRNxm2vrLOr28aHBLoiaISTFwgBkE0W-G-9Kd_5gmPzVfcVME4ouX9RdhCSTLaV9ttkQOiUvpPZHGU5tQbb_j_WK5qUDNJBJqRYS2CxPILpUDKQdqDkIL3s7Dn1bLL23bpPLk/s1400/1.jpg",
