@@ -733,9 +733,8 @@ body, input, button, select, textarea,
 }
       
 .month-container {
-    display: inline-block;
+    display: block;
     max-width: 100%;
-    position: center;
 }
 
 .month-link {
@@ -1242,10 +1241,7 @@ window.addEventListener('load',function(){setTimeout(function(){
     <div class="events-container">
     <div class="events-container">
         <div class="search-container">
-            <label for="searchInput" class="search-label">
-                <i class="fas fa-magic"></i>
-                Find an event here:
-            </label>
+            <label for="searchInput" class="sr-only">Search gigs</label>
             
             <div class="search-wrapper">
                 <i class="fas fa-search search-icon"></i>

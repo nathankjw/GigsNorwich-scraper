@@ -606,3 +606,7 @@ footer.site-footer {
 /* Rows a page has filtered out stay hidden (the card styles would otherwise show them). */
 .events-table tbody tr[hidden] { display: none !important; }
 .ng-hero .mission { max-width: 600px; margin: 0 auto; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.15rem; font-weight: 500; line-height: 1.5; }
+
+/* A grid column grows to fit its widest content unless told otherwise; without
+   this, the home page's 1400px-wide month banner stretched the page on phones. */
+.main-col { min-width: 0; }
