@@ -97,14 +97,6 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "chrome (Dj set)",
-    "date": "2026-10-30",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/l9c1dlja4c353m9sr8qc06zdxrpon8",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791229903132-BXTLALXJ2JOWRX5AZBNL/chrome_OCT.jpg",
-    "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "star children invites: soul stew",
     "date": "2026-10-31",
     "url": "https://www.deadwaxnorwich.pub/whats-on/star-children-invites-soul-stew",
@@ -224,97 +216,6 @@
     "price": "Free"
   },
   {
-    "venue": "The Church",
-    "event_name": "Open Piano Wednesdays",
-    "date": "2026-12-09",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Space",
-    "event_name": "Omega Band + Special Guests",
-    "date": "2026-12-10",
-    "url": "https://www.eventbrite.com/e/omega-bad-hometown-show-special-guests-tickets-2003993346044?utm_experiment=test_share_listing&aff=ebdsshios&sg=4f99fcf2d93d2a44c2ca1b3f1af175d4c60de871816c3a916fac97b4041cddea4946154829987d0432c91dc2e6d17dc1e6b30f902579954decb32e60753cc3e5e2be28bbf74ac1d9ab992e1fd516",
-    "image": "",
-    "price": "",
-    "time": "19:00",
-    "end": "22:30",
-    "age": "18+",
-    "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Crying In Colour!"
-  },
-  {
-    "venue": "Space",
-    "event_name": "Sip + Sew",
-    "date": "2026-12-10",
-    "url": "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Next Door",
-    "event_name": "Christmas Jazz with House Band",
-    "date": "2026-12-10",
-    "url": "https://www.fatsoma.com/e/wpezfqnr/christmas-jazz-with-house-band",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzEwLzEyLzMwLzM3LzUwMi9SYWNrTXVsdGlwYXJ0MjAyNjExMTAtNTYtMW8zbGN1aC5wbmciXV0",
-    "price": "£10-£20",
-    "time": "19:00",
-    "end": "23:00",
-    "age": "18+",
-    "description": "The Band… Toby Ungless, Walter Pass, Alina Bistricka, Tom Tarbuck, Lizzie Blissett (+ guests) Some of our favourite regulars improvising with some smooth, modern soul and a few more classical jazzy numbers."
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Sumo Cyco",
-    "date": "2026-12-10",
-    "url": "https://www.ueaticketbookings.co.uk/event/sumo-cyco/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/SumoCyco_Square-500x500.png.webp",
-    "price": "£19.80",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "Sumo Cyco is a genre-smashing rock band from Ontario, Canada, fusing heavy riffs, punk energy, and pop hooks with a wildly cinematic DIY flair.",
-    "support": [
-      "Hyro The Hero"
-    ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "UNSIGNED Live 2",
-    "date": "2026-12-10",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/unsigned-live-2/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMS8xMC85LzI5Lzg3NS9SYWNrTXVsdGlwYXJ0MjAyNjA5MDEtNTQtNzRnMGdhLmpwZWciXV0?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "UNSIGNED// LIVE is back and bigger than ever. Due to overwhelming popularity from the last event, Music Production Society are back showcasing all our incredibly talented members."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Open Mic with Peter T",
-    "date": "2026-12-10",
-    "url": "https://www.norfolkgigguide.com/band-details/Open+Mic+with+Peter+T",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Uea Ems",
-    "date": "2026-12-10",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "El Reno Open Mic",
-    "date": "2026-12-10",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Space",
     "event_name": "Eliza Delf + The Wilderness",
     "date": "2026-12-11",
@@ -359,28 +260,6 @@
     "description": "An evening of music with local selector Comb will be spinning tunes from 8pm. Henry Comb is a familiar face to see when you hear music playing in the city."
   },
   {
-    "venue": "Holloway",
-    "event_name": "NUA Presents Your Home is a Banana Peel",
-    "date": "2026-12-11",
-    "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795551556669-IMG_3764.webp?alt=media&token=164f92ba-df3d-4486-958c-b3bc5607bb6b",
-    "price": ""
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "ZWA presents Ni Maxine",
-    "date": "2026-12-11",
-    "url": "https://norwichartscentre.co.uk/event/zwa-presents-ni-maxine/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/NI_MAXINE_ARTWORKALT_2000px-6acfa05c00b6a-e1796048917461-800x450-c-default.jpg",
-    "price": "£15-£15.50",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "This event is part of ZWA, a series of music & spoken word events taking place across three days and two Norwich venues.",
-    "support": [
-      "TADI THE GREAT"
-    ]
-  },
-  {
     "venue": "Waterfront",
     "event_name": "Chains on Velvet",
     "date": "2026-12-11",
@@ -398,7 +277,7 @@
     "date": "2026-12-11",
     "url": "https://www.ueaticketbookings.co.uk/event/wednesday-13-the-birthday-massacre/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/Wed-13-Bday-Mass.-SQ-500x500.png.webp",
-    "price": "£27.75",
+    "price": "",
     "time": "17:30",
     "doors": "17:30",
     "end": "22:00",
@@ -420,17 +299,6 @@
     "end": "22:30",
     "age": "14+",
     "description": "This two hour plus show features all the greatest hits and more from the bands 50+ year career. Complete with beards, costume changes and the famous furry, spinning guitars, this is a show you don’t want to miss."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Mama Oh No",
-    "date": "2026-12-11",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/mama-oh-no/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzkvMTgvMzUvMzgvOTgxL1JhY2tNdWx0aXBhcnQyMDI2MTEwOS01Ny11a2gzNXMuanBnIl1d?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Mama Oh No are a family 4-piece from Norfolk, England. Taking inspiration from Old Soul, Blues, and surf music, the band delivers their own unique blend of swampy guitar, clanging bass, fuzz and spring reverb."
   },
   {
     "venue": "Dead Wax",
@@ -457,7 +325,7 @@
     "date": "2026-12-11",
     "url": "https://www.thechurchpianobar.co.uk/calendar",
     "image": "",
-    "price": ""
+    "price": "Free"
   },
   {
     "venue": "Last Pub",
@@ -706,7 +574,7 @@
     "date": "2026-12-13",
     "url": "https://www.thechurchpianobar.co.uk/calendar",
     "image": "",
-    "price": ""
+    "price": "Free"
   },
   {
     "venue": "Last Pub",
@@ -761,6 +629,17 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Voodoo Daddy’s Open Mic",
+    "date": "2026-12-15",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/voodoo-daddys-open-mic-14/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzExLzE2LzM0LzU0LzMwMC9SYWNrTXVsdGlwYXJ0MjAyNjA5MDYtNTYtdDVobWYuanBnIl1d?ar=16:9&fit=crop",
+    "price": "",
+    "time": "19:00",
+    "end": "23:00",
+    "description": "Bring your weird. Anything goes – music, poetry, stand-up comedy, dance, drag, burlesque, mime, keepie-uppies, circus, magic, sketch shows, performance art, kung fu, theatre or anything else you can think of FREE ENTRY Starts at 7pm, signups from 6.30."
   },
   {
     "venue": "Next Door",
@@ -1514,6 +1393,18 @@
     "price": ""
   },
   {
+    "venue": "Next Door",
+    "event_name": "An evening with Ross Collins",
+    "date": "2026-12-29",
+    "url": "https://www.fatsoma.com/e/rhftd38a/an-evening-with-ross-collins",
+    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzgvMTgvMjcvNDcvMTYyL1JhY2tNdWx0aXBhcnQyMDI2MTIwOC01NS1oY2ttYnQucG5nIl1d",
+    "price": "£20",
+    "time": "19:00",
+    "end": "00:00",
+    "age": "18+",
+    "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
+  },
+  {
     "venue": "Last Pub",
     "event_name": "Revinyl Sessions All Dayer",
     "date": "2026-12-30",
@@ -1689,7 +1580,7 @@
     "event_name": "Phoebe Troup Album Launch",
     "date": "2027-01-09",
     "url": "https://norwichartscentre.co.uk/event/phoebe-troup-album-launch/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/PT-Album-Launch-2-6aec5d1f1ab35-800x450-c-default.jpg",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/PT-Album-Launch-2-6aec5d1f1ab35-e1796982546749-800x450-c-default.jpg",
     "price": "£10-£12",
     "time": "20:00",
     "doors": "19:30",
@@ -1808,7 +1699,7 @@
     "event_name": "Kezia Gill (solo acoustic)",
     "date": "2027-01-19",
     "url": "https://norwichartscentre.co.uk/event/kezia-gill-solo-acoustic/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/KEZIA-GILL-FB-EVENT-NORWICH-6af5e4a6e31aa-800x450-c-default.jpg",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/ZEZIA-FB-EVENT-NORWICH-NEW-6b1bdff08e5f3-800x450-c-default.jpg",
     "price": "£26-£29.50",
     "time": "20:00",
     "doors": "19:30",
@@ -2055,7 +1946,7 @@
   },
   {
     "venue": "Holloway",
-    "event_name": "(IVW) YUFO + Supports",
+    "event_name": "(IVW) YUFO + Hellga + more!",
     "date": "2027-01-28",
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796722726655-C792BD45-A6F2-45FB-8E55-B03D6DAD01E9.jpeg?alt=media&token=2338d2d1-937f-4a31-8112-3ea44a142d3c",
@@ -2419,6 +2310,19 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "Eliza Carthy returns with Frenemies, a new album created with her long-standing band, The Restitution."
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Obie Trice",
+    "date": "2027-02-09",
+    "url": "https://www.ueaticketbookings.co.uk/event/obie-trice/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/ObieTrice_Square-500x500.png",
+    "price": "£27.75",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Obie Trice, real name, no gimmicks! That’s right legendary Detroit rapper Obie Trice is heading to Norwich for an intimate show at The Waterfront Studio in February."
   },
   {
     "venue": "Epic",
@@ -3384,7 +3288,7 @@
     "event_name": "The Fratellis",
     "date": "2027-03-11",
     "url": "https://www.ueaticketbookings.co.uk/event/the-fratellis/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/02/The-Fratellis-2027-Costello-Music-Norwich3-002-500x500.jpg.webp",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/02/The-Fratellis-2026-Costello-Music-Norwich-1080x1080-1-500x500.jpg.webp",
     "price": "",
     "time": "19:30",
     "doors": "19:30",
@@ -3427,6 +3331,17 @@
     "end": "01:00",
     "age": "18+",
     "description": "Swiftogeddon - The Reputation Special Doors: 8pm Runtime: 8pm-1am BABY LET THE GAMES BEGIN The club night that worships at the altar of Taylor Swift proudly presents a series of Reputation-themed specials celebrating 10 years since the release of the iconic record."
+  },
+  {
+    "venue": "Arts Centre",
+    "event_name": "Tone presents Plaid",
+    "date": "2027-03-12",
+    "url": "https://norwichartscentre.co.uk/event/tone-presents-plaid/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/27-2-6b1aac0e954ae-800x450-c-default.jpg",
+    "price": "£18-£20.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Plaid, aka Ed Handley and Andy Turner, have been an institution since the late 80s. They’re monumental cornerstones for any self-respecting electronic music fan; mainly as Plaid, but also under aliases including The Black Dog and Balil – not to mention their work with Bjork."
   },
   {
     "venue": "Waterfront",
@@ -4093,7 +4008,7 @@
     "date": "2027-04-16",
     "url": "https://www.ueaticketbookings.co.uk/event/ducking-punches/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Ducking-Punches-SQ.png.webp",
-    "price": "",
+    "price": "£16.50",
     "time": "19:30",
     "doors": "19:00",
     "end": "22:30",
@@ -4513,7 +4428,7 @@
     "date": "2027-05-08",
     "url": "https://www.ueaticketbookings.co.uk/event/space/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Space_-02-500x500.png.webp",
-    "price": "",
+    "price": "£27.20",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
@@ -5050,6 +4965,18 @@
     "description": "TRB’s Top 5 début “2-4-6-8 Motorway” became one of the era’s landmark singles and was followed by their “Rising Free” EP featuring Robinson’s LGBT anthem “Sing If You’re Glad To Be Gay”."
   },
   {
+    "venue": "Epic",
+    "event_name": "I Want It All - The Ultimate Queen Experience",
+    "date": "2027-08-21",
+    "url": "https://epic-tv.com/events/event/i-want-it-all-the-ultimate-queen-experience",
+    "image": "",
+    "price": "",
+    "time": "19:00",
+    "doors": "19:00",
+    "age": "14+",
+    "description": "Get ready to experience the music, magic and sheer energy of one of rock’s greatest bands with I Want It All – The Ultimate Queen Experience."
+  },
+  {
     "venue": "Voodoos",
     "event_name": "The Deltas + The Go Katz & Big Black Cadillac",
     "date": "2027-08-21",
@@ -5091,7 +5018,7 @@
     "date": "2027-09-18",
     "url": "https://www.ueaticketbookings.co.uk/event/troy-redfern/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Troyredfern_Social_Square-500x500.png.webp",
-    "price": "",
+    "price": "£16.50",
     "time": "18:30",
     "doors": "18:30",
     "end": "22:00",

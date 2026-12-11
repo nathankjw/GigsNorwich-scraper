@@ -3935,6 +3935,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "hellga": {
+  "mbid": null,
+  "name": "Hellga",
+  "why": "no exact match",
+  "checked": "2026-12-11"
+ },
  "henge": {
   "mbid": null,
   "name": "Henge",
@@ -4104,6 +4110,12 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "i want it all": {
+  "mbid": null,
+  "name": "I Want It All",
+  "why": "no exact match",
+  "checked": "2026-12-11"
  },
  "ibibio sound machine": {
   "mbid": "0ece139d-19a4-44c6-85e6-0406e8055a21",
@@ -6566,6 +6578,31 @@
   ],
   "checked": "2026-12-05"
  },
+ "obie trice": {
+  "mbid": "c0f98b1d-1133-46d6-ab05-723a95cb5453",
+  "name": "Obie Trice",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "http://www.obietrice.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2XnnxQzxFZG8qEPjakokPM"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/126157"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q313146"
+   ]
+  ],
+  "checked": "2026-12-11"
+ },
  "offbeat collective": {
   "mbid": null,
   "name": "Offbeat Collective",
@@ -7125,6 +7162,51 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "plaid": {
+  "mbid": "7e54d133-2525-4bc0-ae94-65584145a386",
+  "name": "Plaid",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.plaidmusic.co.uk/"
+   ],
+   [
+    "bandcamp",
+    "https://plaid.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5akVqMzdZOdbMYbE4vNZWD"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCj_N3cY01lMhGHJlUfrl3gw"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/plaid"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/plaidmusic/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/plaidofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/762"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q1072372"
+   ]
+  ],
+  "checked": "2026-12-11"
  },
  "pleasureinc": {
   "mbid": "cab09ee1-c493-4c2d-af81-4fcf4df5a474",
@@ -7837,6 +7919,12 @@
    ]
   ],
   "checked": "2026-12-04"
+ },
+ "ross collins": {
+  "mbid": null,
+  "name": "Ross Collins",
+  "why": "no exact match",
+  "checked": "2026-12-11"
  },
  "rowena wise": {
   "mbid": "41a318d7-294a-4aa0-8b8c-5007d10628c3",

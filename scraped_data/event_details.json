@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 21:57",
+ "updated": "2026-12-11 22:51",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -102,7 +102,7 @@
    "description": "Doors 7:30pm Bay City Rollers are one of the most iconic pop bands of the 70s and became a global sensation with hits like Bye Bye Baby, Saturday Night and Shang-A-Lang."
   },
   "https://epic-tv.com/events/event/brian-jonestown-massacre": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-11",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -208,6 +208,14 @@
    "time": "19:30",
    "age": "18+",
    "description": "Toby Anstis is one of the UK's most recognisable presenters and DJs, with decades of experience across radio, television and live events."
+  },
+  "https://epic-tv.com/events/event/i-want-it-all-the-ultimate-queen-experience": {
+   "checked": "2026-12-11",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "age": "14+",
+   "description": "Get ready to experience the music, magic and sheer energy of one of rock’s greatest bands with I Want It All – The Ultimate Queen Experience."
   },
   "https://epic-tv.com/events/event/letz-zep-greatest-hits-show": {
    "checked": "2026-12-05",
@@ -916,6 +924,13 @@
    "doors": "19:30",
    "description": "Formed in 2024 by members Daisy Miles, Davey Purdie, Craig Harkness and Kylie MacNaughton, the Glasgow based electronic outfit explore themes of love, despair and the uncertainty of the human experience."
   },
+  "https://norwichartscentre.co.uk/event/tone-presents-plaid/": {
+   "checked": "2026-12-11",
+   "v": 2,
+   "time": "20:00",
+   "doors": "19:30",
+   "description": "Plaid, aka Ed Handley and Andy Turner, have been an institution since the late 80s. They’re monumental cornerstones for any self-respecting electronic music fan; mainly as Plaid, but also under aliases including The Black Dog and Balil – not to mention their work with Bjork."
+  },
   "https://norwichartscentre.co.uk/event/transmission-the-sound-of-joy-division/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -958,16 +973,6 @@
    "doors": "19:30",
    "end": "21:00",
    "description": "This event is part of ZWA, a series of music & spoken word events taking place across three days and two Norwich venues."
-  },
-  "https://norwichartscentre.co.uk/event/zwa-presents-ni-maxine/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:30",
-   "description": "This event is part of ZWA, a series of music & spoken word events taking place across three days and two Norwich venues.",
-   "support": [
-    "TADI THE GREAT"
-   ]
   },
   "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9": {
    "checked": "2026-12-10",
@@ -1083,19 +1088,6 @@
    "time": "14:00",
    "end": "17:00",
    "description": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley Sunday, December 13, 2026 2:00 PM 5:00 PM Google Calendar ICS"
-  },
-  "https://www.eventbrite.co.uk/e/sip-sew-sock-penguin-making-workshop-tickets-2005085470618?utm_experiment=test_share_listing&aff=ebdsshios&sg=87f64440263e524abada7e987480db52ff05afe402c0e1fcd1961e5b9fee0633bf14ff6bf3127e9be7a6ab5aa7d0226cc58d541368f3b1d355a7103510a27954ee93ae293c22df56b4bd030ca5a4": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "error": "HTTP 404"
-  },
-  "https://www.eventbrite.com/e/omega-bad-hometown-show-special-guests-tickets-2003993346044?utm_experiment=test_share_listing&aff=ebdsshios&sg=4f99fcf2d93d2a44c2ca1b3f1af175d4c60de871816c3a916fac97b4041cddea4946154829987d0432c91dc2e6d17dc1e6b30f902579954decb32e60753cc3e5e2be28bbf74ac1d9ab992e1fd516": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:30",
-   "age": "18+",
-   "description": "Omega Bad are set for an their most intimate hometown show in Norwich on Thursday 10th December with special guests, Crying In Colour!"
   },
   "https://www.fatsoma.com/e/1l7hifxg/an-evening-with-kingy": {
    "checked": "2026-12-10",
@@ -1218,7 +1210,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1317,6 +1309,14 @@
    "age": "18+",
    "description": "A big team of selectors, for the biggest ‘house’ party of the year. We’ve made sure we have a heavy-weight team behind the decks for you: ASH C, no introduction needed, multi genre badman."
   },
+  "https://www.fatsoma.com/e/rhftd38a/an-evening-with-ross-collins": {
+   "checked": "2026-12-11",
+   "v": 2,
+   "time": "19:00",
+   "end": "00:00",
+   "age": "18+",
+   "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
+  },
   "https://www.fatsoma.com/e/rk2hj4cp/julian-anthony": {
    "checked": "2026-12-06",
    "v": 2,
@@ -1375,14 +1375,6 @@
    "end": "03:00",
    "age": "18+",
    "description": "Basement: After Hours is back for one last show of the year, Ft."
-  },
-  "https://www.fatsoma.com/e/wpezfqnr/christmas-jazz-with-house-band": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "age": "18+",
-   "description": "The Band… Toby Ungless, Walter Pass, Alina Bistricka, Tom Tarbuck, Lizzie Blissett (+ guests) Some of our favourite regulars improvising with some smooth, modern soul and a few more classical jazzy numbers."
   },
   "https://www.fatsoma.com/e/z9wd2hpt/voigtmann": {
    "checked": "2026-12-05",
@@ -1443,10 +1435,6 @@
    "checked": "2026-12-05",
    "v": 2
   },
-  "https://www.norfolkgigguide.com/band-details/Open+Mic+with+Peter+T": {
-   "checked": "2026-12-09",
-   "v": 2
-  },
   "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...++%40the+Brickmaker": {
    "checked": "2026-12-05",
    "v": 2
@@ -1468,7 +1456,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-11",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
@@ -1515,13 +1503,13 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
   },
   "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "v": 2,
    "error": "HTTP 404",
    "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
@@ -1541,7 +1529,7 @@
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "v": 2,
    "error": "HTTP 403"
   },
@@ -1914,7 +1902,7 @@
    "description": "Foxymop are the UK’s most authentic tribute to Rock & Roll Hall of Famers Pearl Jam."
   },
   "https://www.ueaticketbookings.co.uk/event/g-a-g-christmas/": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-11",
    "v": 2,
    "time": "23:00",
    "doors": "23:00",
@@ -2182,6 +2170,15 @@
    "age": "14+",
    "description": "Expect ultra-tight musicianship and unstoppable energy as Nubiyan Twist bring their electrifying blend of jazz, afrobeat, soul, hip-hop and dance music to the stage with a brand new line-up and live show for 2027."
   },
+  "https://www.ueaticketbookings.co.uk/event/obie-trice/": {
+   "checked": "2026-12-11",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Obie Trice, real name, no gimmicks! That’s right legendary Detroit rapper Obie Trice is heading to Norwich for an intimate show at The Waterfront Studio in February."
+  },
   "https://www.ueaticketbookings.co.uk/event/opus-kink/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -2357,18 +2354,6 @@
    "description": "In 2025 Split Dogs played 90 shows across the UK and Europe, to audiences of over 30,000 people. This included sold-out UK headline dates, a sold-out European headline run, and 22 festival appearances.",
    "support": [
     "Bruise Control"
-   ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/sumo-cyco/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "end": "23:00",
-   "age": "14+",
-   "description": "Sumo Cyco is a genre-smashing rock band from Ontario, Canada, fusing heavy riffs, punk energy, and pop hooks with a wildly cinematic DIY flair.",
-   "support": [
-    "Hyro The Hero"
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-900/": {
@@ -2689,7 +2674,7 @@
    "description": "Lassie are Emily Winng (UK) and Camille Dávila (USA), together they bring dark Lynchian psychedelic-folk laced with tribal-punk, filtered through lilting melodies and hard-hitting harmonies."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-11",
    "v": 2,
    "time": "19:30",
    "end": "22:00",
@@ -2757,13 +2742,6 @@
    "time": "19:00",
    "end": "22:00",
    "description": "Lazy Ghost started in the least surf-rock place imaginable: the snowy mountains of Whistler, Canada. What began as a bunch of mates playing sweaty shows in ski-town bars slowly turned into something much bigger."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/mama-oh-no/": {
-   "checked": "2026-12-07",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "description": "Mama Oh No are a family 4-piece from Norfolk, England. Taking inspiration from Old Soul, Blues, and surf music, the band delivers their own unique blend of swampy guitar, clanging bass, fuzz and spring reverb."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/maquina/": {
    "checked": "2026-12-07",
@@ -2901,19 +2879,19 @@
    "end": "22:00",
    "description": "Tummyache is a fiercely independent, DIY-driven band rooted in community, care, and creative freedom. Together they approach music as a shared space rather than a product —prioritising connection, inclusivity, and honest expression over commercial goals."
   },
-  "https://www.voodoodaddysshowroom.co.uk/event/unsigned-live-2/": {
-   "checked": "2026-12-07",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "description": "UNSIGNED// LIVE is back and bigger than ever. Due to overwhelming popularity from the last event, Music Production Society are back showcasing all our incredibly talented members."
-  },
   "https://www.voodoodaddysshowroom.co.uk/event/vic-allen/": {
    "checked": "2026-12-07",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
    "description": "Launching her highly-anticipated second album, which was fan-funded in just 6 days, Vic Allen takes \"The Bright Side\" on the road this April."
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/voodoo-daddys-open-mic-14/": {
+   "checked": "2026-12-11",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
+   "description": "Bring your weird. Anything goes – music, poetry, stand-up comedy, dance, drag, burlesque, mime, keepie-uppies, circus, magic, sketch shows, performance art, kung fu, theatre or anything else you can think of FREE ENTRY Starts at 7pm, signups from 6.30."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/wonk-unit-project-mork-gourds/": {
    "checked": "2026-12-07",
