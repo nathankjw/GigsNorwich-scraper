@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 22:51",
+ "updated": "2026-12-12 21:32",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -201,13 +201,6 @@
    "end": "21:00",
    "age": "18+",
    "description": "Gok Wan comes to Norwich with his highly anticipated Isolation Nation party!"
-  },
-  "https://epic-tv.com/events/event/heart-club-classics-the-christmas-bash-with-toby-anstis": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "19:30",
-   "age": "18+",
-   "description": "Toby Anstis is one of the UK's most recognisable presenters and DJs, with decades of experience across radio, television and live events."
   },
   "https://epic-tv.com/events/event/i-want-it-all-the-ultimate-queen-experience": {
    "checked": "2026-12-11",
@@ -501,7 +494,7 @@
    "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
   },
   "https://fixr.co/event/bank-holiday-fiesta-w-the-cuban-brothers-sunday-30-tickets-727244475": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "v": 2,
    "description": "Join us this Bank Holiday Sunday for the ultimate Fiesta with The Cuban Brothers! 🇨🇺🎉 After last years sold out show, The Cuban Brothers return this August for another Bank Holiday special."
   },
@@ -966,14 +959,6 @@
    "doors": "19:30",
    "description": "Gather round for Winter Gathering, a celebration of the best in local and indie folk music."
   },
-  "https://norwichartscentre.co.uk/event/zwa-presents-dennis-bovell-x-rebel-lion-sound-system/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:30",
-   "end": "21:00",
-   "description": "This event is part of ZWA, a series of music & spoken word events taking place across three days and two Norwich venues."
-  },
   "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9": {
    "checked": "2026-12-10",
    "v": 2,
@@ -990,13 +975,6 @@
    "time": "19:30",
    "end": "23:00",
    "description": "Ben Wegg + Lydia Cass Tuesday, December 22, 2026 7:30 PM 11:00 PM Google Calendar ICS"
-  },
-  "https://www.deadwaxnorwich.pub/whats-on/bland-bizarro-variety-presents-bradley-taylor-maxine-meixner-abbie-neale-squat-lobster": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "description": "BLAND - Bizarro’ Variety Presents: Bradley Taylor, Maxine Meixner, Abbie Neale, & Squat Lobster Thursday, November 12, 2026 7:00 PM 11:00 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/dead-wax-90s-nye-house-party": {
    "checked": "2026-12-05",
@@ -1097,14 +1075,6 @@
    "age": "18+",
    "description": "An evening of music with local selector Kingy will be spinning tunes from 6pm. One of the best evenings of the year, so it is only right that we have Kingy in the booth to match the festive cheer."
   },
-  "https://www.fatsoma.com/e/2v095911/an-evening-with-henry-comb": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "age": "18+",
-   "description": "An evening of music with local selector Comb will be spinning tunes from 8pm. Henry Comb is a familiar face to see when you hear music playing in the city."
-  },
   "https://www.fatsoma.com/e/3oqrr8dg/an-evening-with-tristan": {
    "checked": "2026-12-10",
    "v": 2,
@@ -1169,14 +1139,6 @@
    "age": "18+",
    "description": "T'was the last dance before christmas and all through the building, nothing was silent, not even a room, all four floors were moving and shaking full of Decks balloons, 6 of our finest residents ready, all USB's plugged and loaded!"
   },
-  "https://www.fatsoma.com/e/bfbqe1v4/a-m-c-grassroots-energy-norwich": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "A.M.C Grassroots Energy: NorwichTouchbase proudly bring A.M.C + Phantom to Norwich, Gonzo's Two room as part of the Grassroots Energy tour, supporting small independent venues and promoters across the U.K.Support from: Origin Events Takeover (TN) + JC1."
-  },
   "https://www.fatsoma.com/e/bxqjfscx/an-evening-with-anna-b": {
    "checked": "2026-12-10",
    "v": 2,
@@ -1210,7 +1172,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1368,14 +1330,6 @@
    "age": "18+",
    "description": "We loved it so much we had to go again, Pete Tong in the cage for round 2! Support - Only Child Bring ID"
   },
-  "https://www.fatsoma.com/e/vzrmy3ag/basement-after-hours-end-of-year-party-house-music": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "Basement: After Hours is back for one last show of the year, Ft."
-  },
   "https://www.fatsoma.com/e/z9wd2hpt/voigtmann": {
    "checked": "2026-12-05",
    "v": 2,
@@ -1440,7 +1394,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/RATTLESNAKES+-+REGIONAL+ONE+-+CHAOS+PRINCIPAL": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Ska+Souls": {
@@ -1448,19 +1402,15 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Skatopia": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-12",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
    "checked": "2026-12-05",
    "v": 2
   },
-  "https://www.norfolkgigguide.com/band-details/The+Pogue+Traders": {
-   "checked": "2026-12-11",
-   "v": 2
-  },
   "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-12",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Wiggy+Stardust+and+the+Ciders+from+Jars": {
@@ -1503,16 +1453,10 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
-  },
-  "https://www.revoluciondecuba.com/events/norwich/12946/mambo-kings": {
-   "checked": "2026-12-11",
-   "v": 2,
-   "error": "HTTP 404",
-   "description": "A combo of the best Latin musicians in the UK. Every performance is a high-energy spectacle performing live in Revolucion de Cuba Norwich - we hope you're ready to dance!"
   },
   "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space": {
    "checked": "2026-12-10",
@@ -1527,11 +1471,6 @@
    "time": "21:00",
    "end": "03:00",
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
-  },
-  "https://www.ticketsource.com/elizadelfthewilderness?fbclid=PAVERFWAVhkb5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUSCPK1SFVxh4nim1t_43OFEsq8iQNHNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp2K09TabP8p2kp-DOemhgmhi_0zFqZxQtDfLBvBSvBH62K9Bk5GM9Il_c46g_aem_b7xQUDUx_h86GiO9d3a50w": {
-   "checked": "2026-12-11",
-   "v": 2,
-   "error": "HTTP 403"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
    "checked": "2026-12-06",
@@ -1712,14 +1651,6 @@
    "support": [
     "Laura Evans"
    ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/chains-on-velvet/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "23:00",
-   "doors": "23:00",
-   "age": "18+",
-   "description": "Free entry (18+) for those attending Wednesday 13 + The Birthday Massacre gig (entry before midnight)"
   },
   "https://www.ueaticketbookings.co.uk/event/china-crisis/": {
    "checked": "2026-12-05",
@@ -2579,18 +2510,6 @@
    "age": "14+",
    "description": "Since launching in 2017, Ultimate Coldplay have been widely recognised as being the world’s most accurate Coldplay tribute."
   },
-  "https://www.ueaticketbookings.co.uk/event/wednesday-13-the-birthday-massacre/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "17:30",
-   "doors": "17:30",
-   "end": "22:00",
-   "age": "13+",
-   "description": "The Birthday Massacre are a six-piece from Toronto who have spent 25 years building one of the most distinctive sounds in dark alternative music — synth-driven and guitar-heavy, melodic and dissonant, equal parts nostalgia and dread.",
-   "support": [
-    "Killus"
-   ]
-  },
   "https://www.ueaticketbookings.co.uk/event/when-waterfront-was-young/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -2612,15 +2531,6 @@
     "Millie Manders",
     "The Shut Up"
    ]
-  },
-  "https://www.ueaticketbookings.co.uk/event/zz-toppd-the-uks-no-1-tribute-to-zz-top/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "22:30",
-   "age": "14+",
-   "description": "This two hour plus show features all the greatest hits and more from the bands 50+ year career. Complete with beards, costume changes and the famous furry, spinning guitars, this is a show you don’t want to miss."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/annotations-of-an-autopsy/": {
    "checked": "2026-12-07",
