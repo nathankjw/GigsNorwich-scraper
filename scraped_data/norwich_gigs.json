@@ -1,27 +1,11 @@
 [
   {
     "venue": "Dead Wax",
-    "event_name": "big time open mic",
-    "date": "2026-01-11",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/big-time-open-mic-2",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791230297455-WZAKGICPYQH12SK5Y0W7/BIGTIMEnov.jpg",
-    "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "Rondel (DJ)",
     "date": "2026-03-12",
     "url": "https://www.deadwaxnorwich.pub/whats-on/rondell-dj",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793644015641-KFXUE13PIU5YXL5N3XYL/rondel_DEC.jpg",
     "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
-    "event_name": "SØWT x With Teeth double-headliner + Hellga",
-    "date": "2026-04-11",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/swt-x-with-teeth-double-headliner-hellga",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793625591301-CYAUFYI2VE9BFVCKP7ZC/SOWT+TEETH+Socials.jpeg",
-    "price": ""
   },
   {
     "venue": "Dead Wax",
@@ -208,183 +192,12 @@
     "price": ""
   },
   {
-    "venue": "The Church",
-    "event_name": "Siobhan O'Reilly",
-    "date": "2026-12-11",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
-    "price": "Free"
-  },
-  {
-    "venue": "Space",
-    "event_name": "Rift Sessions",
-    "date": "2026-12-12",
-    "url": "https://www.fatsoma.com/e/jsgivomd/rift-23-all-techno-all-night-xmas-special",
-    "image": "",
-    "price": "£4-£5",
-    "time": "21:00",
-    "doors": "21:00",
-    "end": "03:00",
-    "age": "18+",
-    "description": "MERRY RIFTMAS It's the end of 2026 and what better way to celebrate the festive season than stomping the cold away at RIFT 23!"
-  },
-  {
-    "venue": "Gonzos",
-    "event_name": "System Olympia",
-    "date": "2026-12-12",
-    "url": "https://www.fatsoma.com/e/gnwpq6jj/system-olympia",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI4LzE1LzE3LzI0LzIyMC9SYWNrTXVsdGlwYXJ0MjAyNjEwMjgtNTktMTlpeDZtYS5wbmciXV0",
-    "price": "£3-£7",
-    "time": "23:00",
-    "end": "03:00",
-    "age": "18+",
-    "description": "We're excited to welcome one of our favourite producers and performing artists to the club for an evening of the good stuff - System Olympia joins us in the basement for an hot, sweaty evening in the cage!",
-    "support": [
-      "Anna B",
-      "pat2cool"
-    ]
-  },
-  {
-    "venue": "Next Door",
-    "event_name": "An evening with L U",
-    "date": "2026-12-12",
-    "url": "https://www.fatsoma.com/e/s8uoe7a6/an-evening-with-l-u",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzEzLzEwLzQ5LzMxLzg4L1JhY2tNdWx0aXBhcnQyMDI2MTExMy02MC0xbjNzcTFnLnBuZyJdXQ",
-    "price": "£20",
-    "time": "20:00",
-    "end": "01:00",
-    "age": "18+",
-    "description": "An evening of music with local selector L U will be spinning tunes from 8pm. L U takes to the stage, bringing her high spirits and feel good melodies, a space to share her sound and deep dive into the sounds of disco for the evening."
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Meltdown Presents Jingle Bell Rock",
-    "date": "2026-12-12",
-    "url": "https://www.ueaticketbookings.co.uk/event/meltdown-presents-jingle-bell-rock/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/JingleBellRock-02-500x500.png.webp",
-    "price": "£5–£7",
-    "time": "23:00",
-    "doors": "23:00",
-    "age": "18+",
-    "description": "HO HO HO! This December Jingle Bell Rock lands at the Waterfront for a festive night of bangers that will rock your thick, woollen socks off!"
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Sham 69 ‘50th Anniversary’",
-    "date": "2026-12-12",
-    "url": "https://www.ueaticketbookings.co.uk/event/sham-69-50th-anniversary/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/Sham-69-SQ-500x500.jpg.webp",
-    "price": "£35.84",
-    "time": "18:30",
-    "doors": "18:30",
-    "end": "22:00",
-    "age": "14+",
-    "description": "Sham 69 are an English punk rock band that formed in Hersham in Surrey in 1975. They changed their musical direction after seeing the Sex Pistols play live in early 1976.",
-    "support": [
-      "Knock Off",
-      "The Meffs"
-    ]
-  },
-  {
-    "venue": "LCR",
-    "event_name": "Belle & Sebastian",
-    "date": "2026-12-12",
-    "url": "https://www.ueaticketbookings.co.uk/event/belle-sebastian/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/06/Belle-Sebastian-2026-Full-Tour-1080x1080-1-500x500.jpg.webp",
-    "price": "£50.85",
-    "time": "18:30",
-    "doors": "18:30",
-    "end": "22:00",
-    "age": "14+",
-    "description": "Performing 'If You're Feeling Sinister' followed by a second set of favourites"
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Candy Cane Cabaret",
-    "date": "2026-12-12",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/candy-cane-cabaret/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzYvOC8xMC8zOC84MjkvUmFja011bHRpcGFydDIwMjYxMDA2LTU4LTFvcnV2bmYuanBnIl1d?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:30",
-    "end": "22:30",
-    "age": "18+",
-    "description": "Snapdragon Cabaret presents ’Candy Cane Cabaret’: a mint to be cabaret show filled with drag, comedy, and burlesque."
-  },
-  {
     "venue": "Dead Wax",
     "event_name": "Punk rock stars in their eyes 2026",
     "date": "2026-12-12",
     "url": "https://www.deadwaxnorwich.pub/whats-on/punk-rock-stars-in-their-eyes",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795025212480-OOE166WSB5ERJOG4TIIQ/punkrockstars_A3EDIT.jpg",
-    "price": "£5",
-    "time": "17:00",
-    "end": "23:00",
-    "description": "Punk rock stars in their eyes 2026 Saturday, December 12, 2026 5:00 PM 11:00 PM Google Calendar ICS"
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Rattlesnakes - Regional One - Chaos Principal",
-    "date": "2026-12-12",
-    "url": "https://www.norfolkgigguide.com/band-details/RATTLESNAKES+-+REGIONAL+ONE+-+CHAOS+PRINCIPAL",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Skatopia",
-    "date": "2026-12-12",
-    "url": "https://www.norfolkgigguide.com/band-details/Skatopia",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Hangar",
-    "event_name": "Bank Holiday 'Fiesta' w The Cuban Brothers - Sunday 30th August",
-    "date": "2026-12-12",
-    "url": "https://fixr.co/event/bank-holiday-fiesta-w-the-cuban-brothers-sunday-30-tickets-727244475",
-    "image": "https://fixr-cdn.fixr.co/images/event/2026-06/df5bb64196a04047a3c2d41cc1633046.jpeg",
-    "price": "£10",
-    "description": "Join us this Bank Holiday Sunday for the ultimate Fiesta with The Cuban Brothers! 🇨🇺🎉 After last years sold out show, The Cuban Brothers return this August for another Bank Holiday special."
-  },
-  {
-    "venue": "The Church",
-    "event_name": "Phoebe Blay",
-    "date": "2026-12-12",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Rendezvous",
-    "date": "2026-12-12",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "Dirty Havana",
-    "date": "2026-12-12",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Walnut Tree Shades",
-    "event_name": "Jo Manning",
-    "date": "2026-12-12",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Walnut Tree Shades",
-    "event_name": "After Thougt",
-    "date": "2026-12-12",
-    "url": "",
-    "image": "",
-    "price": ""
+    "price": "£5"
   },
   {
     "venue": "Voodoos",
@@ -2864,7 +2677,11 @@
     "price": "£8-£9.50",
     "time": "20:00",
     "doors": "19:30",
-    "description": "The Mink play angular, guitar-driven art-rock, peppered with dreamlike atmospherics and a love for the surreal."
+    "description": "The Mink play angular, guitar-driven art-rock, peppered with dreamlike atmospherics and a love for the surreal.",
+    "support": [
+      "Noon Garden",
+      "Flat Venus"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -3759,6 +3576,17 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "After 30 years Flook show no sign of letting up in their brilliance, their dynamism, or their inventive flair."
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Yawning Man + Earl of Hell & Pilot the Dune",
+    "date": "2027-04-14",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/yawning-man-earl-of-hell-pilot-the-dune/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMzAvMTAvNDUvMzIvMjMxL1JhY2tNdWx0aXBhcnQyMDI2MDkzMC02MS0xMGFxcTdhLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£20",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "YAWNING MANYawning Man are an American experimental rock band from Palm springs, California. The band originally formed in 1986, releasing their debut album in 2004."
   },
   {
     "venue": "Holloway",

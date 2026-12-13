@@ -2815,6 +2815,12 @@
   "why": "no exact match",
   "checked": "2026-12-04"
  },
+ "earl of hell and pilot the dune": {
+  "mbid": null,
+  "name": "Earl of Hell & Pilot the Dune",
+  "why": "no exact match",
+  "checked": "2026-12-13"
+ },
  "easily dunn": {
   "mbid": null,
   "name": "Easily Dunn",
@@ -3355,6 +3361,14 @@
    ]
   ],
   "checked": "2026-12-05"
+ },
+ "flat venus": {
+  "mbid": "dee6b5ec-aa68-436a-ab6f-e57e73471ce4",
+  "name": "Flat Venus",
+  "type": "Group",
+  "country": "GB",
+  "links": [],
+  "checked": "2026-12-13"
  },
  "fleetwood bac": {
   "mbid": "ae6a4e76-eafa-4999-81be-1c866b74fdc6",
@@ -6462,6 +6476,43 @@
   "name": "Nontaines D.C",
   "why": "no exact match",
   "checked": "2026-12-05"
+ },
+ "noon garden": {
+  "mbid": "16776ef9-f068-4665-8d80-7ad11c3902ba",
+  "name": "Noon Garden",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://www.noongarden.com/"
+   ],
+   [
+    "bandcamp",
+    "https://noon-garden.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3d9ub2Fp7guk9yviKzD8Kc"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/noongarden"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/noon.garden/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/noongarden"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/10881751"
+   ]
+  ],
+  "checked": "2026-12-13"
  },
  "norfolk blues society at the brickmakers": {
   "mbid": null,
@@ -9996,6 +10047,47 @@
   "name": "Wurds in Progress",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "yawning man": {
+  "mbid": "075ded80-c694-4157-9a97-4d42ca8b9e8e",
+  "name": "Yawning Man",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "website",
+    "http://www.yawningman.com/"
+   ],
+   [
+    "bandcamp",
+    "https://yawningman.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2d06W6CY8NotPTPdIAgVoe"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/129643972"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/yawningmanofficial/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/yawningmanofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/1169798"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q60827"
+   ]
+  ],
+  "checked": "2026-12-13"
  },
  "yaya": {
   "mbid": "47b1ae4f-4628-4229-bf8e-13dc7c2cbf63",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 21:32",
+ "updated": "2026-12-13 20:53",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -86,7 +86,7 @@
    "description": "An intimate evening of songs, stories and silliness in the company of Nik Kershaw."
   },
   "https://epic-tv.com/events/event/aswad": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-13",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -493,11 +493,6 @@
    "age": "All ages",
    "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
   },
-  "https://fixr.co/event/bank-holiday-fiesta-w-the-cuban-brothers-sunday-30-tickets-727244475": {
-   "checked": "2026-12-12",
-   "v": 2,
-   "description": "Join us this Bank Holiday Sunday for the ultimate Fiesta with The Cuban Brothers! 🇨🇺🎉 After last years sold out show, The Cuban Brothers return this August for another Bank Holiday special."
-  },
   "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/": {
    "checked": "2026-12-10",
    "v": 2,
@@ -756,11 +751,15 @@
    "description": "knitting is the guitar-driven indie rock band of Mischa Dempsey, Sarah Harris, and Andy Mulcair. Emerging from Montreal’s DIY scene, filtering lyrical introspection through a warping, slacker-rock lens."
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-the-mink/": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-13",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
-   "description": "The Mink play angular, guitar-driven art-rock, peppered with dreamlike atmospherics and a love for the surreal."
+   "description": "The Mink play angular, guitar-driven art-rock, peppered with dreamlike atmospherics and a love for the surreal.",
+   "support": [
+    "Noon Garden",
+    "Flat Venus"
+   ]
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-the-new-cut/": {
    "checked": "2026-12-05",
@@ -1039,13 +1038,6 @@
    "end": "23:00",
    "description": "Phaseshifter x Dead Wax present: Rhododendron + Kulk Tuesday, April 20, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/punk-rock-stars-in-their-eyes": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "17:00",
-   "end": "23:00",
-   "description": "Punk rock stars in their eyes 2026 Saturday, December 12, 2026 5:00 PM 11:00 PM Google Calendar ICS"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/qi0aahbv8pgv422767q94lbajjiwb1": {
    "checked": "2026-12-05",
    "v": 2,
@@ -1159,20 +1151,8 @@
     "The Mariner of Danu"
    ]
   },
-  "https://www.fatsoma.com/e/gnwpq6jj/system-olympia": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "We're excited to welcome one of our favourite producers and performing artists to the club for an evening of the good stuff - System Olympia joins us in the basement for an hot, sweaty evening in the cage!",
-   "support": [
-    "Anna B",
-    "pat2cool"
-   ]
-  },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1194,15 +1174,6 @@
    "end": "01:00",
    "age": "18+",
    "description": "An evening of music with local selectors Levi & Havez will be spinning tunes from 6pm. A good excuse to get out of the house in that timeless space between Christmas and NYE."
-  },
-  "https://www.fatsoma.com/e/jsgivomd/rift-23-all-techno-all-night-xmas-special": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "21:00",
-   "doors": "21:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "MERRY RIFTMAS It's the end of 2026 and what better way to celebrate the festive season than stomping the cold away at RIFT 23!"
   },
   "https://www.fatsoma.com/e/k4q9k0n5/nick-curly": {
    "checked": "2026-12-09",
@@ -1306,14 +1277,6 @@
    "age": "18+",
    "description": "Captain Wallop presents Wallopverse When Here, Party Good! Captain Wallop Arty Lily Ann Bring ID"
   },
-  "https://www.fatsoma.com/e/s8uoe7a6/an-evening-with-l-u": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "age": "18+",
-   "description": "An evening of music with local selector L U will be spinning tunes from 8pm. L U takes to the stage, bringing her high spirits and feel good melodies, a space to share her sound and deep dive into the sounds of disco for the evening."
-  },
   "https://www.fatsoma.com/e/sp4uc0ga/erol-alkan-all-night-long-to-the-rhythm": {
    "checked": "2026-12-04",
    "v": 2,
@@ -1393,16 +1356,8 @@
    "checked": "2026-12-05",
    "v": 2
   },
-  "https://www.norfolkgigguide.com/band-details/RATTLESNAKES+-+REGIONAL+ONE+-+CHAOS+PRINCIPAL": {
-   "checked": "2026-12-12",
-   "v": 2
-  },
   "https://www.norfolkgigguide.com/band-details/Ska+Souls": {
    "checked": "2026-12-05",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Skatopia": {
-   "checked": "2026-12-12",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
@@ -1453,7 +1408,7 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
@@ -1576,15 +1531,6 @@
    "end": "23:00",
    "age": "14+",
    "description": "For 25 years, Queens-based Bayside has represented a lifestyle, a counterculture, and a deeply-held commitment to integrity and earnestness."
-  },
-  "https://www.ueaticketbookings.co.uk/event/belle-sebastian/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "18:30",
-   "doors": "18:30",
-   "end": "22:00",
-   "age": "14+",
-   "description": "Performing 'If You're Feeling Sinister' followed by a second set of favourites"
   },
   "https://www.ueaticketbookings.co.uk/event/ben-poole/": {
    "checked": "2026-12-05",
@@ -2004,14 +1950,6 @@
    "age": "14+",
    "description": "Matt Embree is an American singer, songwriter, guitarist, and producer best known as the frontman of RX Bandits. He is also a member of The Sound of Animals Fighting, where he performs as “The Walrus,” and has toured with Dispatch since 2016."
   },
-  "https://www.ueaticketbookings.co.uk/event/meltdown-presents-jingle-bell-rock/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "23:00",
-   "doors": "23:00",
-   "age": "18+",
-   "description": "HO HO HO! This December Jingle Bell Rock lands at the Waterfront for a festive night of bangers that will rock your thick, woollen socks off!"
-  },
   "https://www.ueaticketbookings.co.uk/event/moments-of-pleasure-the-music-of-kate-bush/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -2181,19 +2119,6 @@
    "end": "23:00",
    "age": "14+",
    "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February."
-  },
-  "https://www.ueaticketbookings.co.uk/event/sham-69-50th-anniversary/": {
-   "checked": "2026-12-05",
-   "v": 2,
-   "time": "18:30",
-   "doors": "18:30",
-   "end": "22:00",
-   "age": "14+",
-   "description": "Sham 69 are an English punk rock band that formed in Hersham in Surrey in 1975. They changed their musical direction after seeing the Sex Pistols play live in early 1976.",
-   "support": [
-    "Knock Off",
-    "The Meffs"
-   ]
   },
   "https://www.ueaticketbookings.co.uk/event/simulation-muse-sucker-love/": {
    "checked": "2026-12-05",
@@ -2554,14 +2479,6 @@
    "end": "22:00",
    "description": "BLACK MATH Black Math are bringing their signature brand of Prog-Psych-Punk from the sunny shores of South Africa all the way to the wintery greyscape of the UK this January."
   },
-  "https://www.voodoodaddysshowroom.co.uk/event/candy-cane-cabaret/": {
-   "checked": "2026-12-07",
-   "v": 2,
-   "time": "19:30",
-   "end": "22:30",
-   "age": "18+",
-   "description": "Snapdragon Cabaret presents ’Candy Cane Cabaret’: a mint to be cabaret show filled with drag, comedy, and burlesque."
-  },
   "https://www.voodoodaddysshowroom.co.uk/event/castle/": {
    "checked": "2026-12-07",
    "v": 2,
@@ -2815,6 +2732,13 @@
     "punky",
     "Ideal Surreal debutants Gourds"
    ]
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/yawning-man-earl-of-hell-pilot-the-dune/": {
+   "checked": "2026-12-13",
+   "v": 2,
+   "time": "18:00",
+   "end": "21:00",
+   "description": "YAWNING MANYawning Man are an American experimental rock band from Palm springs, California. The band originally formed in 1986, releasing their debut album in 2004."
   }
  }
 }
