@@ -55,6 +55,14 @@ FONTS_DIR = HERE / "assets" / "fonts"
 # Nathan's hand-drawn icons: assets/hand-icons/<font awesome name>.svg (e.g. music.svg
 # replaces "fas fa-music" everywhere). Any icon without a drawing stays Font Awesome.
 HAND_ICONS_DIR = HERE / "assets" / "hand-icons"
+# Venue photos for the Venues page cards: assets/venues/<name>.jpg, published at
+# https://www.norwichgigs.com/assets/venues/<name>.jpg
+VENUE_PHOTOS_DIR = HERE / "assets" / "venues"
+# Stand-in pictures for gigs without a poster, one per venue:
+# assets/placeholders/<venue>.jpg (or .png/.webp), named after the venue as in
+# its venue page address: waterfront.jpg, church.jpg, next-door.jpg... These
+# replace the VENUE_LOGOS links in site_config.json.
+PLACEHOLDERS_DIR = HERE / "assets" / "placeholders"
 PAGE_CSS = ""  # style sheet put inside every page (set in main) - saves a request before first paint
 DIST = HERE / "dist"
 
@@ -979,6 +987,9 @@ VENUE_CARD_FOR = {
     "Dead Wax": "Dead Wax Social", "Reindeer": "The Reindeer", "The Reindeer": "The Reindeer",
     "Rumsey Wells": "Rumsey Wells", "Playhouse": "Norwich Playhouse", "Artichoke": "The Artichoke",
     "Walnut Tree Shades": "Walnut Tree Shades",
+    "Next Door": "Next Door", "The Church": "The Church Piano Bar",
+    "Klanghaus": "KlangHaus", "Maddermarket": "Maddermarket Theatre", "Ribs of Beef": "Ribs of Beef",
+    "Revolucion de Cuba": "Revolución de Cuba", "HMV": "HMV Norwich", "Hangar": "The Hangar",
 }
 # Not venues (festivals and one-off events filed under a "venue" name).
 NOT_A_VENUE = re.compile(r"festival|summer sessions", re.I)
@@ -1036,6 +1047,28 @@ def card_list(title: str, events: list, cfg: dict, slug_of) -> str:
     rows = "".join(linked_row(e, cfg, f"/gigs/{slug_of(e)}/") for e in events)
     return (f'<h2 class="v-h2">{esc(title)}</h2><div class="events-table-container view-detailed">'
             f'<table class="events-table"><tbody>{rows}</tbody></table></div>')
+
+
+def use_placeholders(cfg: dict, site_url: str, data_venues: set = frozenset()) -> None:
+    """Point VENUE_LOGOS at any pictures in assets/placeholders/. A file can be
+    named after the venue's short name ("waterfront") or full name
+    ("adrian-flux-waterfront"); "the" at the start is optional."""
+    if not PLACEHOLDERS_DIR.exists():
+        return
+    names = set(cfg.get("VENUE_NAMES", {})) | set(cfg.get("VENUE_LOGOS", {})) | {v for v in data_venues if v}
+    by_slug = {}
+    for short in names:
+        for n in (short, cfg.get("VENUE_NAMES", {}).get(short, "")):
+            if n:
+                by_slug.setdefault(venue_slug(n), short)
+    for f in sorted(PLACEHOLDERS_DIR.iterdir()):
+        if f.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp"):
+            continue
+        short = by_slug.get(venue_slug(re.sub(r"[-_]+", " ", f.stem)))
+        if short:
+            cfg.setdefault("VENUE_LOGOS", {})[short] = f"{site_url}/assets/placeholders/{f.name}"
+        else:
+            print(f"Placeholder {f.name}: no venue called that (see VENUE_NAMES in site_config.json)")
 
 
 def venue_slug(name: str) -> str:
@@ -1877,6 +1910,7 @@ def main() -> int:
                         if not k.startswith("_")}
 
     events = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
+    use_placeholders(cfg, site_url, {e.get("venue", "") for e in events})
     for e in events:
         tidy_event_text(e)       # "£12–£14" -> "£12-£14", "Band – Tour" -> "Band - Tour"
     events = [e for e in events if re.fullmatch(r"\d{4}-\d{2}-\d{2}", e.get("date", ""))]
@@ -1905,6 +1939,10 @@ def main() -> int:
         shutil.copytree(FONTS_DIR, DIST / "assets" / "fonts", dirs_exist_ok=True)
     if HAND_ICONS_DIR.exists():
         shutil.copytree(HAND_ICONS_DIR, DIST / "assets" / "hand-icons", dirs_exist_ok=True)
+    if VENUE_PHOTOS_DIR.exists():
+        shutil.copytree(VENUE_PHOTOS_DIR, DIST / "assets" / "venues", dirs_exist_ok=True)
+    if PLACEHOLDERS_DIR.exists():
+        shutil.copytree(PLACEHOLDERS_DIR, DIST / "assets" / "placeholders", dirs_exist_ok=True)
     # Site icons (browser tabs, Google results, phone home screens) go at the site root.
     for asset in (HERE / "assets").glob("norwichgigs-logo*"):
         shutil.copyfile(asset, DIST / "assets" / asset.name)
