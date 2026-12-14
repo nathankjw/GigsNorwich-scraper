@@ -1,0 +1,11 @@
+Venue photos for the cards on the Venues page.
+Landscape, about 1600px wide, .jpg. Use exactly these names:
+
+next-door.jpg
+the-church.jpg
+klanghaus.jpg
+maddermarket.jpg
+ribs-of-beef.jpg
+revolucion-de-cuba.jpg
+hmv.jpg
+hangar.jpg

@@ -1,0 +1,10 @@
+Stand-in pictures for gigs with no poster, one per venue.
+Square, about 600x600px, .jpg / .png / .webp. Name each after the venue:
+
+church          next-door       klanghaus       hmv
+waterfront      voodoos         holloway        lcr
+gonzos          dead-wax        last-pub        space
+maddermarket    hangar          revolucion-de-cuba
+
+e.g. church.jpg, waterfront.png. Capitals and "the-" at the start don't matter.
+A picture here replaces that venue's logo link in blogger/site_config.json.
