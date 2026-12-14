@@ -994,6 +994,7 @@ VENUE_CARD_FOR = {
 # Not venues (festivals and one-off events filed under a "venue" name).
 NOT_A_VENUE = re.compile(r"festival|summer sessions", re.I)
 YEAR_FOOTER = ""                          # footer link to the newest year page (set in main)
+VENUE_PHOTOS: dict[str, str] = {}         # Venues page card name -> its photo in assets/venues (set in main)
 VENUE_PAGE_URLS: dict[str, str] = {}     # gig data venue name -> /venues/<slug>/ (set in main)
 # The home page's card / search styles, saved once as /assets/cards.css (in main)
 # and shared by the gig, venue and archive pages.
@@ -1049,6 +1050,49 @@ def card_list(title: str, events: list, cfg: dict, slug_of) -> str:
             f'<table class="events-table"><tbody>{rows}</tbody></table></div>')
 
 
+def find_venue_photos(cfg: dict, site_url: str) -> dict[str, str]:
+    """Match the photos in assets/venues/ to the Venues page cards by name,
+    whatever the capitals or file type: "LCR.jpg", "the-church.png" and
+    "arts-centre.webp" find "The Nick Rayns LCR", "The Church Piano Bar" and
+    "Norwich Arts Centre". Returns card name -> full photo URL."""
+    if not VENUE_PHOTOS_DIR.exists():
+        return {}
+    card_for = {}
+    for card in venue_cards():
+        card_for.setdefault(venue_slug(card), card)
+    for short, card in VENUE_CARD_FOR.items():
+        for n in (short, cfg.get("VENUE_NAMES", {}).get(short, "")):
+            if n:
+                card_for.setdefault(venue_slug(n), card)
+    photos = {}
+    for f in sorted(VENUE_PHOTOS_DIR.iterdir()):
+        if f.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp", ".avif"):
+            continue
+        card = card_for.get(venue_slug(re.sub(r"[-_]+", " ", f.stem)))
+        if card:
+            photos[card] = f"{site_url}/assets/venues/{quote(f.name)}"
+        else:
+            print(f"Venue photo {f.name}: no card on the Venues page called that")
+    # Cards waiting for a photo in assets/venues/ use the venue's placeholder meanwhile.
+    for name, card in venue_cards().items():
+        if name not in photos and "/assets/venues/" in card["image"]:
+            logo = next((cfg.get("VENUE_LOGOS", {}).get(short) for short, c in VENUE_CARD_FOR.items()
+                         if c == name and cfg.get("VENUE_LOGOS", {}).get(short)), "")
+            if logo:
+                photos[name] = logo
+            print(f"Venue photo for {name}: not uploaded yet"
+                  + (" (showing its placeholder)" if logo else ""))
+    return photos
+
+
+def card_photo_html(url: str, alt: str) -> str:
+    """A venue card's photo: an 800px WebP copy (venue photos can be 1MB+),
+    falling back to the original if the resizer is down."""
+    small = f"https://wsrv.nl/?url={quote(url, safe='')}&w=800&output=webp&q=75"
+    return (f'<img src="{esc(small)}" alt="{esc(alt)}" class="venue-image" loading="lazy" decoding="async" '
+            f'onerror="this.onerror=null;this.src=\'{esc(url)}\'">')
+
+
 def use_placeholders(cfg: dict, site_url: str, data_venues: set = frozenset()) -> None:
     """Point VENUE_LOGOS at any pictures in assets/placeholders/. A file can be
     named after the venue's short name ("waterfront") or full name
@@ -1095,7 +1139,7 @@ def venue_cards() -> dict[str, dict]:
         links = re.findall(r'<a href="([^"]+)" class="venue-btn( secondary)?"', art)
         cards[name] = {
             "name": name,
-            "image": html.unescape(img.group(1)) if img else "",
+            "image": VENUE_PHOTOS.get(name) or (html.unescape(img.group(1)) if img else ""),
             "image_alt": html.unescape(img.group(2)) if img else name,
             "types": [html.unescape(t) for t in re.findall(r'class="venue-type[^"]*">(.*?)<', art)],
             "description": one(r'class="venue-description"[^>]*>(.*?)</p>'),
@@ -1268,7 +1312,13 @@ def link_venue_cards(page_html: str, venues: list) -> str:
     def fix(m):
         art = m.group(0)
         n = re.search(r'class="venue-name"[^>]*>(.*?)<', art)
-        url = url_of.get(html.unescape(n.group(1)).strip()) if n else None
+        name = html.unescape(n.group(1)).strip() if n else ""
+        if VENUE_PHOTOS.get(name):
+            alt = re.search(r'<img [^>]*alt="([^"]*)"', art)
+            art = re.sub(r'<img [^>]*class="venue-image"[^>]*>',
+                         lambda _: card_photo_html(VENUE_PHOTOS[name], html.unescape(alt.group(1)) if alt else name),
+                         art, count=1)
+        url = url_of.get(name)
         if not url:
             return art
         art = art.replace('<article class="venue-card"', f'<article class="venue-card has-page" data-href="{url}"', 1)
@@ -1911,6 +1961,8 @@ def main() -> int:
 
     events = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
     use_placeholders(cfg, site_url, {e.get("venue", "") for e in events})
+    global VENUE_PHOTOS
+    VENUE_PHOTOS = find_venue_photos(cfg, site_url)
     for e in events:
         tidy_event_text(e)       # "£12–£14" -> "£12-£14", "Band – Tour" -> "Band - Tour"
     events = [e for e in events if re.fullmatch(r"\d{4}-\d{2}-\d{2}", e.get("date", ""))]
