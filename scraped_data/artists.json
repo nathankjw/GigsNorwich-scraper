@@ -6065,6 +6065,39 @@
   "why": "no exact match",
   "checked": "2026-12-06"
  },
+ "moss valley": {
+  "mbid": "ed983d9c-e34c-458a-95f5-3282d8aafba0",
+  "name": "Moss Valley",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://mossvalley.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2h8Gp5w8VCsgXYIVD84BVs"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1763878136"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCVrkfGssqPr5ZnuiVEcvdhQ"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/mossvalleyband/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/mossvalleyband"
+   ]
+  ],
+  "checked": "2026-12-14"
+ },
  "motorheadache": {
   "mbid": "476ea393-c183-4604-8d70-54e39a57ca5e",
   "name": "MOTORHEADACHE",
