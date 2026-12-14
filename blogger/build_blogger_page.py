@@ -131,6 +131,8 @@ def poster_url(src: str, size: int, fit: str = "cover") -> str:
     resized one fails (see data-orig in the templates)."""
     if not src or not src.startswith("http"):
         return src
+    if "norwichgigs.com/assets/" in src and src.endswith(".webp"):
+        return src          # our own pictures, already made small by the site build
     return (f"https://wsrv.nl/?url={quote(src, safe='')}&w={size}&h={size}"
             f"&fit={fit}" + ("&a=attention" if fit == "cover" else "") + "&output=webp&q=70")
 

@@ -1050,6 +1050,53 @@ def card_list(title: str, events: list, cfg: dict, slug_of) -> str:
             f'<table class="events-table"><tbody>{rows}</tbody></table></div>')
 
 
+_WEB_IMAGES: dict = {}
+
+
+def web_image(f: Path, max_size: int) -> tuple[str, bytes | None]:
+    """A small WebP copy of an uploaded photo (phone and website photos can be
+    1MB+): (file name to publish it under, its bytes). Needs Pillow; without it,
+    or for a file Pillow can't read, it's (original name, None) and the original
+    is published as it is."""
+    key = (f, max_size)
+    if key not in _WEB_IMAGES:
+        try:
+            from io import BytesIO
+            from PIL import Image, ImageOps
+            im = ImageOps.exif_transpose(Image.open(f))
+            im = im.convert("RGBA" if ("A" in im.getbands() or "transparency" in im.info) else "RGB")
+            im.thumbnail((max_size, max_size))
+            buf = BytesIO()
+            im.save(buf, "WEBP", quality=78, method=4)
+            _WEB_IMAGES[key] = (f.stem + ".webp", buf.getvalue())
+        except Exception:
+            _WEB_IMAGES[key] = (f.name, None)
+    return _WEB_IMAGES[key]
+
+
+def publish_images(src: Path, dest: Path, max_size: int) -> None:
+    """Copy a folder of uploaded pictures into the site, as small WebP copies where possible."""
+    dest.mkdir(parents=True, exist_ok=True)
+    for f in sorted(src.iterdir()):
+        if f.suffix.lower() not in IMAGE_TYPES:
+            continue
+        name, data = web_image(f, max_size)
+        if data is None:
+            shutil.copyfile(f, dest / name)
+        else:
+            (dest / name).write_bytes(data)
+
+
+IMAGE_TYPES = (".jpg", ".jpeg", ".png", ".webp", ".avif")
+VENUE_PHOTO_SIZE = 1000      # longest side, px, of the published venue photos
+PLACEHOLDER_SIZE = 400
+
+
+def own_resized(url: str) -> bool:
+    """Is this one of our own pictures that the build has already made small?"""
+    return "/assets/venues/" in url or "/assets/placeholders/" in url and url.endswith(".webp")
+
+
 def find_venue_photos(cfg: dict, site_url: str) -> dict[str, str]:
     """Match the photos in assets/venues/ to the Venues page cards by name,
     whatever the capitals or file type: "LCR.jpg", "the-church.png" and
@@ -1066,11 +1113,11 @@ def find_venue_photos(cfg: dict, site_url: str) -> dict[str, str]:
                 card_for.setdefault(venue_slug(n), card)
     photos = {}
     for f in sorted(VENUE_PHOTOS_DIR.iterdir()):
-        if f.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp", ".avif"):
+        if f.suffix.lower() not in IMAGE_TYPES:
             continue
         card = card_for.get(venue_slug(re.sub(r"[-_]+", " ", f.stem)))
         if card:
-            photos[card] = f"{site_url}/assets/venues/{quote(f.name)}"
+            photos[card] = f"{site_url}/assets/venues/{quote(web_image(f, VENUE_PHOTO_SIZE)[0])}"
         else:
             print(f"Venue photo {f.name}: no card on the Venues page called that")
     # Cards waiting for a photo in assets/venues/ use the venue's placeholder meanwhile.
@@ -1086,8 +1133,10 @@ def find_venue_photos(cfg: dict, site_url: str) -> dict[str, str]:
 
 
 def card_photo_html(url: str, alt: str) -> str:
-    """A venue card's photo: an 800px WebP copy (venue photos can be 1MB+),
-    falling back to the original if the resizer is down."""
+    """A venue card's photo: our own small copy if the build made one, otherwise
+    an 800px WebP copy from wsrv.nl, falling back to the original."""
+    if url.endswith(".webp") and "/assets/" in url:
+        return f'<img src="{esc(url)}" alt="{esc(alt)}" class="venue-image" loading="lazy" decoding="async">'
     small = f"https://wsrv.nl/?url={quote(url, safe='')}&w=800&output=webp&q=75"
     return (f'<img src="{esc(small)}" alt="{esc(alt)}" class="venue-image" loading="lazy" decoding="async" '
             f'onerror="this.onerror=null;this.src=\'{esc(url)}\'">')
@@ -1106,11 +1155,12 @@ def use_placeholders(cfg: dict, site_url: str, data_venues: set = frozenset()) -
             if n:
                 by_slug.setdefault(venue_slug(n), short)
     for f in sorted(PLACEHOLDERS_DIR.iterdir()):
-        if f.suffix.lower() not in (".jpg", ".jpeg", ".png", ".webp"):
+        if f.suffix.lower() not in IMAGE_TYPES:
             continue
         short = by_slug.get(venue_slug(re.sub(r"[-_]+", " ", f.stem)))
         if short:
-            cfg.setdefault("VENUE_LOGOS", {})[short] = f"{site_url}/assets/placeholders/{f.name}"
+            cfg.setdefault("VENUE_LOGOS", {})[short] = \
+                f"{site_url}/assets/placeholders/{quote(web_image(f, PLACEHOLDER_SIZE)[0])}"
         else:
             print(f"Placeholder {f.name}: no venue called that (see VENUE_NAMES in site_config.json)")
 
@@ -1191,7 +1241,7 @@ def venue_page(v: dict, upcoming: list, past: list, cfg: dict, *, site_url: str,
     if past:
         lede_bits.append(f"{len(past):,} in our archive since {MONTHS[first.month - 1]} {first.year}")
     photo = card.get("image", "")
-    photo_html = (f'<img src="{esc(poster_url(photo, 900))}" data-orig="{esc(photo)}" alt="{esc(card.get("image_alt", name))}" '
+    photo_html = (f'<img src="{esc(photo if own_resized(photo) and photo.endswith(".webp") else poster_url(photo, 900))}" data-orig="{esc(photo)}" alt="{esc(card.get("image_alt", name))}" '
                   f'width="450" height="450" fetchpriority="high">') if photo else '<i class="fas fa-music"></i>'
     types = "".join(f'<span class="v-type{" alt" if i else ""}">{esc(t)}</span>' for i, t in enumerate(card.get("types", [])))
     feats = "".join(f'<span class="v-feature"><i class="fas {esc(icon)}"></i> {esc(t)}</span>'
@@ -1992,9 +2042,9 @@ def main() -> int:
     if HAND_ICONS_DIR.exists():
         shutil.copytree(HAND_ICONS_DIR, DIST / "assets" / "hand-icons", dirs_exist_ok=True)
     if VENUE_PHOTOS_DIR.exists():
-        shutil.copytree(VENUE_PHOTOS_DIR, DIST / "assets" / "venues", dirs_exist_ok=True)
+        publish_images(VENUE_PHOTOS_DIR, DIST / "assets" / "venues", VENUE_PHOTO_SIZE)
     if PLACEHOLDERS_DIR.exists():
-        shutil.copytree(PLACEHOLDERS_DIR, DIST / "assets" / "placeholders", dirs_exist_ok=True)
+        publish_images(PLACEHOLDERS_DIR, DIST / "assets" / "placeholders", PLACEHOLDER_SIZE)
     # Site icons (browser tabs, Google results, phone home screens) go at the site root.
     for asset in (HERE / "assets").glob("norwichgigs-logo*"):
         shutil.copyfile(asset, DIST / "assets" / asset.name)
