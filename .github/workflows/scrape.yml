@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install Python dependencies
-        run: pip install requests beautifulsoup4 selenium webdriver-manager lxml python-dateutil
+        run: pip install requests beautifulsoup4 selenium webdriver-manager lxml python-dateutil pillow
       - name: Run the scraper
         run: python3 scrape_headless.py
       - name: Copy the CSVs into the repo folder
