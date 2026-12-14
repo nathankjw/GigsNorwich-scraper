@@ -1,7 +1,7 @@
 {
  "about": "Every gig the Norwich Gigs scraper has seen. Gigs dated before 'updated' have happened. See archive_gigs.py.",
  "updated": "2026-12-14",
- "total_gigs": 4166,
+ "total_gigs": 4167,
  "past_gigs": 3728,
  "gigs": [
   {
@@ -62951,6 +62951,26 @@
     "2027-02-12-globex-corp-tim-reaper-dwarde-gonzos"
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "date": "2027-02-12",
+   "venue": "Holloway",
+   "event_name": "Tellemahookah + Moss Valley",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://thehollowaynorwich.com/events",
+   "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1797252721351-IMG_3858.webp?alt=media&token=e994e67f-2ae5-4c0d-a68c-045563349f83",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "updated": "2026-12-14",
+   "pages": [
+    "2027-02-12-tellemahookah-moss-valley-holloway"
+   ]
   },
   {
    "date": "2027-02-12",

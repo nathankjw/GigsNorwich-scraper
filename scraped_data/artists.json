@@ -9229,6 +9229,23 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "tellemahookah": {
+  "mbid": "e33d9043-607e-4237-ba64-129e428ad680",
+  "name": "Tellemahookah",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://tellemahookah.bandcamp.com/"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/tellemahookah/"
+   ]
+  ],
+  "checked": "2026-12-14"
+ },
  "test tube babies": {
   "mbid": null,
   "name": "The Test Tube Babies",
