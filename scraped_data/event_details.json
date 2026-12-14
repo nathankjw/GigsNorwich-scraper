@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 20:53",
+ "updated": "2026-12-14 12:09",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -42,8 +42,9 @@
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132801": {
-   "checked": "2026-12-04",
-   "v": 2
+   "checked": "2026-12-14",
+   "v": 2,
+   "error": "HTTP 404"
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=99801": {
    "checked": "2026-12-05",
@@ -170,7 +171,7 @@
    "description": "DUE TO HUGE DEMAND! The Emo Festival is coming BACK to Norwich! The greatest tribute night to the music that was never just a phase…"
   },
   "https://epic-tv.com/events/event/fleetwood-bac-50th-anniversary-of-rumours": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -279,7 +280,7 @@
    "description": "Plus Support Doors 8pm Curfew 12am Mungo's Hi-Fi We love soundsystem culture to the core – from its Jamaican roots to raves, clubs and festivals."
   },
   "https://epic-tv.com/events/event/newton-faulkner-20th-anniversary-tour": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -501,7 +502,7 @@
    "description": "A Hawk and a Hacksaw are an American experimental folk duo led by Jeremy Barnes (of Neutral Milk Hotel) and Heather Trost, blending Balkan and Eastern European folk traditions with adventurous, cinematic instrumentation."
   },
   "https://norwichartscentre.co.uk/event/acid-mothers-temple/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -923,6 +924,13 @@
    "doors": "19:30",
    "description": "Plaid, aka Ed Handley and Andy Turner, have been an institution since the late 80s. They’re monumental cornerstones for any self-respecting electronic music fan; mainly as Plaid, but also under aliases including The Black Dog and Balil – not to mention their work with Bjork."
   },
+  "https://norwichartscentre.co.uk/event/tone-presents-sofi-paez/": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:00",
+   "description": "Originally from San José, Costa Rica and now based in Berlin, Sofi Paez is a pianist, singer and composer whose intimate blend of modern classical and songwriting transforms quiet, unspoken emotions into powerful, universal stories."
+  },
   "https://norwichartscentre.co.uk/event/transmission-the-sound-of-joy-division/": {
    "checked": "2026-12-05",
    "v": 2,
@@ -1011,7 +1019,7 @@
    "description": "flashbang: a play by james lewis Thursday, February 25, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/imprint-by-hazy-magazine-a-celebration-of-physical-media-local-artists": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "19:00",
    "end": "23:00",
@@ -1051,13 +1059,6 @@
    "time": "21:00",
    "end": "01:00",
    "description": "dreamcast Thursday, December 17, 2026 9:00 PM Friday, December 18, 2026 1:00 AM Google Calendar ICS"
-  },
-  "https://www.deadwaxnorwich.pub/whats-on/zwa-poetry-spoken-word-with-courtney-conrad-shumba-maasai-ashley": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "14:00",
-   "end": "17:00",
-   "description": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley Sunday, December 13, 2026 2:00 PM 5:00 PM Google Calendar ICS"
   },
   "https://www.fatsoma.com/e/1l7hifxg/an-evening-with-kingy": {
    "checked": "2026-12-10",
@@ -1152,7 +1153,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1278,7 +1279,7 @@
    "description": "Captain Wallop presents Wallopverse When Here, Party Good! Captain Wallop Arty Lily Ann Bring ID"
   },
   "https://www.fatsoma.com/e/sp4uc0ga/erol-alkan-all-night-long-to-the-rhythm": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1327,7 +1328,7 @@
    "end": "23:00"
   },
   "https://www.norfolkgigguide.com/band-details/Counterfeit+Brits": {
-   "checked": "2026-12-05",
+   "checked": "2026-12-14",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Damage": {
@@ -1365,7 +1366,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Wiggy+Stardust+and+the+Ciders+from+Jars": {
@@ -1408,7 +1409,7 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
@@ -1420,12 +1421,32 @@
    "end": "02:00",
    "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
   },
+  "https://www.spacestudiosnorwich.com/event-details-registration/super-beerio-kart-16th-december": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "19:00",
+   "end": "22:00"
+  },
   "https://www.spacestudiosnorwich.com/event-details-registration/the-space-christmas-party-1": {
    "checked": "2026-12-10",
    "v": 2,
    "time": "21:00",
    "end": "03:00",
    "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
+  },
+  "https://www.tickettailor.com/events/klanghausneutrinos/2418453": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "17:00",
+   "end": "18:15",
+   "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  "https://www.tickettailor.com/events/klanghausneutrinos/2430106": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "19:30",
+   "end": "20:45",
+   "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
    "checked": "2026-12-06",
@@ -1471,7 +1492,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/antarctic-monkeys/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1906,7 +1927,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/livewire-the-ac-dc-show/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1969,7 +1990,7 @@
    "description": "These guys (and girl) are one of the hardest working tributes on the planet, touring the UK, Europe, Brazil and Canada including Lakeside Park for Neil Peart’s family and Massey Hall, Toronto for RUSHfest Canada."
   },
   "https://www.ueaticketbookings.co.uk/event/new-years-eve/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "21:30",
    "doors": "21:30",
@@ -2013,7 +2034,7 @@
    "description": "The world’s first and best Fontaines D.C. tribute Nontaines D.C. Return to the fine city for the most faithful recreation of a full headline set from the Irish Post-Punk heroes."
   },
   "https://www.ueaticketbookings.co.uk/event/norwich-craft-beer-festival-2027/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "12:30",
    "doors": "12:30",
@@ -2085,7 +2106,7 @@
    "description": "PleasureInc. are back with Party of the Year 3. Live music, DJs and a fat sack full of Xmas delights."
   },
   "https://www.ueaticketbookings.co.uk/event/pretty-boy-floyd/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2110,6 +2131,24 @@
    "end": "22:00",
    "age": "14+",
    "description": "R.E.M. formed in 1980, in Athens, Georgia and by the mid-nineties earned the tagline ‘the biggest band on the planet’ from the music press."
+  },
+  "https://www.ueaticketbookings.co.uk/event/rare-americans/": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Rare Americans is a Canadian-Slovak pop rock band from Vancouver, British Columbia, most noted as Juno Award nominees for Breakthrough Group of the Year at the Juno Awards of 2023."
+  },
+  "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-the-darkness/": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "13:00",
+   "doors": "13:00",
+   "end": "23:00",
+   "age": "All ages",
+   "description": "+ The Cult + Skindred + Eagles of Death Metal + Reef + The Subways + Elvana + more!"
   },
   "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/": {
    "checked": "2026-12-05",
@@ -2457,13 +2496,6 @@
     "The Shut Up"
    ]
   },
-  "https://www.voodoodaddysshowroom.co.uk/event/annotations-of-an-autopsy/": {
-   "checked": "2026-12-07",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "description": "Returning from a lengthy hiatus, Annotations Of An Autopsy is bringing back their brand of disgusting death metal starting with a home town show."
-  },
   "https://www.voodoodaddysshowroom.co.uk/event/big-truck/": {
    "checked": "2026-12-07",
    "v": 2,
@@ -2521,6 +2553,13 @@
    "end": "22:00",
    "description": "Dog Unit and their unique sound — instrumental music that leans just as heavily on the tune-first, purist pop qualities of Burt Bacharach or The Strokes as much as it does the groove and ambiance of their post-rock forebears like Tortoise or Stereolab — has been championed from…"
   },
+  "https://www.voodoodaddysshowroom.co.uk/event/false-heads/": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "18:00",
+   "end": "21:00",
+   "description": "East London rock band False Heads today release “Back to One”, the first single from their third album Oldest Part of Hell, out 2 April 2027."
+  },
   "https://www.voodoodaddysshowroom.co.uk/event/girl-group/": {
    "checked": "2026-12-07",
    "v": 2,
@@ -2564,7 +2603,7 @@
    "description": "Karma Sheen return with their highly anticipated second studio album, produced in collaboration with UK Asian underground pioneer Diamond Duggal, marking a bold new chapter for the London-based quintet as they build on growing momentum across the UK and European live circuit."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2623,10 +2662,10 @@
    "description": "PILOT THE DUNE Formed in 2020 and hailing from the city of Norwich comes the explosive stoner rock quartet PILOT THE DUNE."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
-   "time": "19:00",
-   "end": "22:00",
+   "time": "18:00",
+   "end": "21:00",
    "description": "Born in Fremantle and raised on loud guitars, high-energy shows and close mateship, Ra Ra Viper have built a reputation as an electrifying live act in Australia’s music scene."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/rowena-wise/": {
@@ -2658,7 +2697,7 @@
    "description": "The Boom Cabaret lands in Norwich this December with a sensational Drag & Burlesque show guaranteed to blow your mind! This international boutique production stars elite cabaret talent from across the UK and Europe."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-deltas-the-go-katz-big-black-cadillac/": {
-   "checked": "2026-12-04",
+   "checked": "2026-12-14",
    "v": 2,
    "time": "17:30",
    "end": "21:00",
@@ -2691,6 +2730,13 @@
    "time": "19:00",
    "end": "22:00",
    "description": "Following her acclaimed self-titled debut album, championed by the likes of Uncut, Clash, Shindig, Record Collector, BBC Radio 6 and Radio X, Toria Wooff (Tor-ee-a Woo-f) enters a darker and more assured chapter with her second album, Aleister."
+  },
+  "https://www.voodoodaddysshowroom.co.uk/event/torus/": {
+   "checked": "2026-12-14",
+   "v": 2,
+   "time": "18:30",
+   "end": "22:00",
+   "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/tripl3-b-the-troubl3makers-xmas-party-dj-dubious-dj-tritt-ethobeat/": {
    "checked": "2026-12-07",

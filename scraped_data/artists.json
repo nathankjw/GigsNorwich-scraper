@@ -2409,6 +2409,12 @@
   ],
   "checked": "2026-12-02"
  },
+ "daystar": {
+  "mbid": null,
+  "name": "DayStar",
+  "why": "no exact match",
+  "checked": "2026-12-14"
+ },
  "dead raze": {
   "mbid": "cddc65da-a2e7-4b4a-9c3d-115e779fa7d5",
   "name": "Dead Raze",
@@ -3256,6 +3262,55 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "false heads": {
+  "mbid": "cdaa96d0-bb73-42f4-a789-cbb11f2562ef",
+  "name": "False Heads",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.falseheads.com/"
+   ],
+   [
+    "bandcamp",
+    "https://falseheadsldn.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2tZaXwpCHEhoVEBQuRI4vu"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1062317103"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/falseheads"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/falseheads"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/falseheads/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/FalseHeads"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/4800689"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q48814836"
+   ]
+  ],
+  "checked": "2026-12-14"
  },
  "family stereo": {
   "mbid": "2e941954-f60a-4726-a4d8-4f5b899adc25",
@@ -6407,6 +6462,12 @@
   "why": "7 artists with this name",
   "checked": "2026-12-01"
  },
+ "nightsun": {
+  "mbid": null,
+  "name": "NightSun",
+  "why": "no exact match",
+  "checked": "2026-12-14"
+ },
  "nik kershaw": {
   "mbid": "6286e04b-7bc1-4f22-bca5-fdd34d1b0d93",
   "name": "Nik Kershaw",
@@ -7646,6 +7707,47 @@
   ],
   "checked": "2026-12-03"
  },
+ "rare americans": {
+  "mbid": "78fcc713-214b-4f04-a84e-af800e2d34ba",
+  "name": "Rare Americans",
+  "type": "Group",
+  "country": "CA",
+  "links": [
+   [
+    "website",
+    "http://rareamericans.com/"
+   ],
+   [
+    "bandcamp",
+    "https://rareamericans.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0e5Rda7VQAY786739xp0Jt"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/ca/artist/1401691888"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/rareamericans/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/rareamericans"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/7662077"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q106452159"
+   ]
+  ],
+  "checked": "2026-12-14"
+ },
  "rasmus": {
   "mbid": "012e3432-71d3-4317-9ce5-b60cb6cdc38f",
   "name": "The Rasmus",
@@ -8614,6 +8716,51 @@
   ],
   "checked": "2026-12-06"
  },
+ "sofi paez": {
+  "mbid": "d20bfa57-978f-4dde-a23c-10eb0ab6dc72",
+  "name": "Sofi Paez",
+  "type": "Person",
+  "country": "CR",
+  "links": [
+   [
+    "website",
+    "https://www.sofipaez.com/"
+   ],
+   [
+    "bandcamp",
+    "https://sofipaez.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0SlZh8ALPTGiyIBA9AoAiF"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1588906332"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCLeotuhelUgXW7EQ_4mOaPg"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/sofipaezmusic"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/sofipaezmusic/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/sofipaezmusic"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/14729728"
+   ]
+  ],
+  "checked": "2026-12-14"
+ },
  "sofy": {
   "mbid": null,
   "name": "Sofy",
@@ -8877,6 +9024,12 @@
   "name": "Sunborn",
   "why": "4 artists with this name",
   "checked": "2026-12-03"
+ },
+ "super beerio kart": {
+  "mbid": null,
+  "name": "Super Beerio Kart",
+  "why": "no exact match",
+  "checked": "2026-12-14"
  },
  "support": {
   "mbid": null,
@@ -9246,6 +9399,12 @@
   "country": "GB",
   "links": [],
   "checked": "2026-12-04"
+ },
+ "torus": {
+  "mbid": null,
+  "name": "Torus",
+  "why": "4 artists with this name",
+  "checked": "2026-12-14"
  },
  "tracheotomy": {
   "mbid": "76be0537-f892-47c3-8d12-278c2f1df352",

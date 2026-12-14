@@ -200,26 +200,12 @@
     "price": "£5"
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Annotations Of An Autopsy",
-    "date": "2026-12-13",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/annotations-of-an-autopsy/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTIvMTkvNDAvMzUvMzQwL1JhY2tNdWx0aXBhcnQyMDI2MDkxMi02NC00em9zYzYuanBnIl1d?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Returning from a lengthy hiatus, Annotations Of An Autopsy is bringing back their brand of disgusting death metal starting with a home town show."
-  },
-  {
     "venue": "Dead Wax",
     "event_name": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley",
     "date": "2026-12-13",
     "url": "https://www.deadwaxnorwich.pub/whats-on/zwa-poetry-spoken-word-with-courtney-conrad-shumba-maasai-ashley",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796061463782-FYHD8DDXYSE90EJ430Z5/Screenshot+2026-11-30+at+17.55.24.png",
-    "price": "",
-    "time": "14:00",
-    "end": "17:00",
-    "description": "ZWA | poetry & spoken word with Courtney Conrad, Shumba Maasai & Ashley Sunday, December 13, 2026 2:00 PM 5:00 PM Google Calendar ICS"
+    "price": ""
   },
   {
     "venue": "The Church",
@@ -228,30 +214,6 @@
     "url": "https://www.thechurchpianobar.co.uk/calendar",
     "image": "",
     "price": "Free"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Chubby Jams",
-    "date": "2026-12-13",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "Mister Pink",
-    "date": "2026-12-13",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Ribs of Beef",
-    "event_name": "The Funky Stuff Band",
-    "date": "2026-12-13",
-    "url": "",
-    "image": "",
-    "price": ""
   },
   {
     "venue": "Epic",
@@ -293,6 +255,16 @@
     "time": "19:00",
     "end": "23:00",
     "description": "Bring your weird. Anything goes – music, poetry, stand-up comedy, dance, drag, burlesque, mime, keepie-uppies, circus, magic, sketch shows, performance art, kung fu, theatre or anything else you can think of FREE ENTRY Starts at 7pm, signups from 6.30."
+  },
+  {
+    "venue": "Space",
+    "event_name": "Super Beerio Kart",
+    "date": "2026-12-16",
+    "url": "https://www.spacestudiosnorwich.com/event-details-registration/super-beerio-kart-16th-december",
+    "image": "",
+    "price": "",
+    "time": "19:00",
+    "end": "22:00"
   },
   {
     "venue": "Next Door",
@@ -596,6 +568,17 @@
     "price": ""
   },
   {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2026-12-18",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
     "venue": "Last Pub",
     "event_name": "Step On: Indie Anthems",
     "date": "2026-12-18",
@@ -776,6 +759,17 @@
     "price": ""
   },
   {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2026-12-19",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
     "venue": "Last Pub",
     "event_name": "Fifi G",
     "date": "2026-12-19",
@@ -855,6 +849,28 @@
     "price": ""
   },
   {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2026-12-20",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
+    "venue": "Klanghaus",
+    "event_name": "NightSun",
+    "date": "2026-12-20",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
+    "image": "",
+    "price": "£5.59-£26",
+    "time": "19:30",
+    "end": "20:45",
+    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
+  },
+  {
     "venue": "Reindeer",
     "event_name": "Rumdogs",
     "date": "2026-12-20",
@@ -924,6 +940,17 @@
     "price": ""
   },
   {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2026-12-21",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
     "venue": "Last Pub",
     "event_name": "Jazz Jam",
     "date": "2026-12-21",
@@ -953,6 +980,17 @@
     "time": "19:30",
     "end": "23:00",
     "description": "Ben Wegg + Lydia Cass Tuesday, December 22, 2026 7:30 PM 11:00 PM Google Calendar ICS"
+  },
+  {
+    "venue": "Klanghaus",
+    "event_name": "NightSun",
+    "date": "2026-12-22",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
+    "image": "",
+    "price": "£5.59-£26",
+    "time": "19:30",
+    "end": "20:45",
+    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {
     "venue": "Space",
@@ -1056,6 +1094,28 @@
     "end": "00:00",
     "age": "18+",
     "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
+  },
+  {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2026-12-29",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
+    "venue": "Klanghaus",
+    "event_name": "NightSun",
+    "date": "2026-12-30",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
+    "image": "",
+    "price": "£5.59-£26",
+    "time": "19:30",
+    "end": "20:45",
+    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {
     "venue": "Last Pub",
@@ -1164,6 +1224,17 @@
     "price": ""
   },
   {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2026-12-31",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
     "venue": "Last Pub",
     "event_name": "NYE - Three More Tunes, AMSORRY2 + More",
     "date": "2026-12-31",
@@ -1180,12 +1251,56 @@
     "price": ""
   },
   {
+    "venue": "Klanghaus",
+    "event_name": "NightSun",
+    "date": "2027-01-01",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
+    "image": "",
+    "price": "£5.59-£26",
+    "time": "19:30",
+    "end": "20:45",
+    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
+  },
+  {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2027-01-02",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
     "venue": "Brickmakers",
     "event_name": "Norfolk Blues Society at the Brickmakers",
     "date": "2027-01-03",
     "url": "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Klanghaus",
+    "event_name": "DayStar",
+    "date": "2027-01-03",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
+    "image": "",
+    "price": "£5.59-£19.44",
+    "time": "17:00",
+    "end": "18:15",
+    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
+  },
+  {
+    "venue": "Klanghaus",
+    "event_name": "NightSun",
+    "date": "2027-01-03",
+    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
+    "image": "",
+    "price": "£5.59-£26",
+    "time": "19:30",
+    "end": "20:45",
+    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {
     "venue": "Arts Centre",
@@ -1804,7 +1919,7 @@
     "event_name": "Split Dogs",
     "date": "2027-02-04",
     "url": "https://www.ueaticketbookings.co.uk/event/split-dogs/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/SPLOT-DOGS-SQ-500x500.png.webp",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/SPLIT-DOGS-2-SUPPORT-SQ.png.webp",
     "price": "£18.15",
     "time": "19:30",
     "doors": "19:30",
@@ -1902,6 +2017,17 @@
     "support": [
       "Laura Evans"
     ]
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Torus",
+    "date": "2027-02-06",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/torus/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzEzLzIwLzQ4LzM4LzQzMC9SYWNrTXVsdGlwYXJ0MjAyNjEyMTMtNjEtdmt6ejJpLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£10",
+    "time": "18:30",
+    "end": "22:00",
+    "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
   },
   {
     "venue": "Waterfront",
@@ -3905,6 +4031,17 @@
     "description": "Plus Support Doors 7:30pm “I don’t respect legacy acts that keep playing the same set of songs over and over again,” says Anton Newcombe."
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "Tone presents Sofi Paez",
+    "date": "2027-04-27",
+    "url": "https://norwichartscentre.co.uk/event/tone-presents-sofi-paez/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-14.06.17-6b1ab1f68258c-800x450-c-default.png",
+    "price": "£15-£17.50",
+    "time": "19:30",
+    "doors": "19:00",
+    "description": "Originally from San José, Costa Rica and now based in Berlin, Sofi Paez is a pianist, singer and composer whose intimate blend of modern classical and songwriting transforms quiet, unspoken emotions into powerful, universal stories."
+  },
+  {
     "venue": "Epic",
     "event_name": "Lucy Spraggan",
     "date": "2027-04-28",
@@ -4048,6 +4185,30 @@
     "description": "Accessible area is at full capacity, no more space or chairs available."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "False Heads",
+    "date": "2027-05-05",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/false-heads/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzE0LzEwLzEzLzM5LzU2Mi9SYWNrTXVsdGlwYXJ0MjAyNjEyMTQtNjItNGlvaG4wLmpwZWciXV0?ar=16:9&fit=crop",
+    "price": "£12.50",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "East London rock band False Heads today release “Back to One”, the first single from their third album Oldest Part of Hell, out 2 April 2027."
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Rare Americans",
+    "date": "2027-05-06",
+    "url": "https://www.ueaticketbookings.co.uk/event/rare-americans/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Rare-Americans-2027-Norwich-1x1-1-500x500.jpg.webp",
+    "price": "",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Rare Americans is a Canadian-Slovak pop rock band from Vancouver, British Columbia, most noted as Juno Award nominees for Breakthrough Group of the Year at the Juno Awards of 2023."
+  },
+  {
     "venue": "Epic",
     "event_name": "An Acoustic Evening with Ward Thomas",
     "date": "2027-05-07",
@@ -4120,8 +4281,8 @@
     "url": "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI2LzE0LzU4LzQvMjM5L1JhY2tNdWx0aXBhcnQyMDI2MTEyNi02MC1yampmMncuanBnIl1d?ar=16:9&fit=crop",
     "price": "£10",
-    "time": "19:00",
-    "end": "22:00",
+    "time": "18:00",
+    "end": "21:00",
     "description": "Born in Fremantle and raised on loud guitars, high-energy shows and close mateship, Ra Ra Viper have built a reputation as an electrifying live act in Australia’s music scene."
   },
   {
@@ -4654,6 +4815,19 @@
     "time": "17:30",
     "end": "21:00",
     "description": "The Deltas London rockabilly blues legends since 1980. Famed for there wild live show. There legendary 1981 album , boogie disease got the ball rolling with other albums since."
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Rock N Roll Circus – The Darkness",
+    "date": "2027-08-22",
+    "url": "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-the-darkness/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/RNRC27_Norwich_Sun_22_JAugust_1080x1080-500x500.png.webp",
+    "price": "£33–£112.75",
+    "time": "13:00",
+    "doors": "13:00",
+    "end": "23:00",
+    "age": "All ages",
+    "description": "+ The Cult + Skindred + Eagles of Death Metal + Reef + The Subways + Elvana + more!"
   },
   {
     "venue": "Epic",
