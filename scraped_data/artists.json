@@ -6196,6 +6196,12 @@
   "why": "no exact match",
   "checked": "2026-12-09"
  },
+ "muntjax": {
+  "mbid": null,
+  "name": "Muntjax",
+  "why": "no exact match",
+  "checked": "2026-12-15"
+ },
  "murmurations": {
   "mbid": "19559681-83d2-4ca3-8355-3aec40e51375",
   "name": "Murmurations",
@@ -9480,6 +9486,47 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "trampolene": {
+  "mbid": "586162f7-6985-4f91-8469-f3a94ccea8fe",
+  "name": "Trampolene",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.trampolene.co.uk/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/28KtnfdwBHptsGPPWjeovU"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/723805219"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/user/TrampoleneOfficial"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/trampoleneofficial"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/trampolene_official/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/trampoleneofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/3584906"
+   ]
+  ],
+  "checked": "2026-12-15"
  },
  "triple b and dub": {
   "mbid": null,

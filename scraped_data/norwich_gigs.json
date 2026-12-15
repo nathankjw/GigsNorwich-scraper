@@ -216,36 +216,6 @@
     "price": "Free"
   },
   {
-    "venue": "Epic",
-    "event_name": "The Unthanks In Winter",
-    "date": "2026-12-14",
-    "url": "https://epic-tv.com/events/event/the-unthanks-in-winter",
-    "image": "",
-    "price": "£39.20",
-    "time": "19:30",
-    "doors": "19:30",
-    "description": "The Unthanks In Winter This is a ‘Norwich Arts Centre presents’ event at EPIC Studios, 112-114 Magdalen St, Norwich NR3 1JD Doors: 19:30 Start time: 20:00 Described as ‘the gold standard’ of all winter records alongside Frost and Fire by The Watersons in a five star review from…"
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "The Unthanks In Winter at EPIC Studios",
-    "date": "2026-12-14",
-    "url": "https://norwichartscentre.co.uk/event/the-unthanks-in-winter-at-epic-studios/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/06/The-Unthanks-In-Winter-Photo-2-_-COLOUR-_-RGB-16x9-6a2fd7592b2e4-scaled-800x450-c-default.jpg",
-    "price": "£35-£39.50",
-    "time": "20:00",
-    "doors": "19:00",
-    "description": "This is a ‘Norwich Arts Centre presents’ event at EPIC Studios, 112-114 Magdalen St, Norwich NR3 1JD"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Jazz Jam",
-    "date": "2026-12-14",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Voodoos",
     "event_name": "Voodoo Daddy’s Open Mic",
     "date": "2026-12-15",
@@ -352,6 +322,7 @@
     "image": "",
     "price": "",
     "time": "19:30",
+    "doors": "19:30",
     "age": "All ages",
     "description": "The Ultimate Festive Live Band Sing-Along MASSAOKE CHRISTMAS returns to Epic Studios and it’s guaranteed to be Christmassiest thing you'll do this year."
   },
@@ -474,7 +445,7 @@
     "image": "",
     "price": "",
     "time": "19:15",
-    "doors": "20:00",
+    "doors": "19:15",
     "age": "14+",
     "description": "'Too Much Too Young' tells the story of one of the most influential musical movements in British pop culture that became a timeless and iconic symbol."
   },
@@ -487,7 +458,8 @@
     "price": "£16-£18.50",
     "time": "20:00",
     "doors": "19:30",
-    "description": "After 10 years, The Anna Mudeka Band are coming back together for one very special, one-off performance — celebrating the life and legacy of acclaimed music producer John Vigar."
+    "end": "22:35",
+    "description": "The Anna Mudeka Band 8 – 9pm Interval The Anna Mudeka Band 9.20 – 10.35pm"
   },
   {
     "venue": "Waterfront",
@@ -839,6 +811,16 @@
     "time": "15:00",
     "end": "16:00",
     "description": "Festive Cat Life Drawing workshop Sunday, December 20, 2026 3:00 PM 4:00 PM Google Calendar ICS"
+  },
+  {
+    "venue": "Dead Wax",
+    "event_name": "Anna B (dj set)",
+    "date": "2026-12-20",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/anna-b-dj-set-1",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1797265518669-OBO4DG1O3177RJCXJJFK/ANNAB_20THDEC.jpg",
+    "price": "",
+    "time": "17:00",
+    "end": "22:00"
   },
   {
     "venue": "The Church",
@@ -1309,7 +1291,7 @@
     "url": "https://norwichartscentre.co.uk/event/we-are-closed-friday-3-april/",
     "image": "https://norwichartscentre.co.uk/wp-content/uploads/2022/06/We-are-closed-2022-62a8665c70827-800x450-c-default.jpg",
     "price": "",
-    "time": "15:10",
+    "time": "00:23",
     "end": "01:00",
     "description": "Other than opening 7.30pm – 1am for Channel One Sound System on Thursday 31 December, Norwich Arts Centre will be closed between 23 December and 4 January for the Christmas/New Year break."
   },
@@ -1680,7 +1662,10 @@
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
-    "description": "Skinny Living’s story is one of struggle, troubling situations and relentless hard graft. It’s also one of synchronicity, chance meetings, and the unflinching belief that their glorious indie soul music will reach the audience it deserves."
+    "description": "Skinny Living’s story is one of struggle, troubling situations and relentless hard graft. It’s also one of synchronicity, chance meetings, and the unflinching belief that their glorious indie soul music will reach the audience it deserves.",
+    "support": [
+      "Grace Calver"
+    ]
   },
   {
     "venue": "Voodoos",
@@ -1925,10 +1910,7 @@
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
-    "description": "In 2025 Split Dogs played 90 shows across the UK and Europe, to audiences of over 30,000 people. This included sold-out UK headline dates, a sold-out European headline run, and 22 festival appearances.",
-    "support": [
-      "Bruise Control"
-    ]
+    "description": "In 2025 Split Dogs played 90 shows across the UK and Europe, to audiences of over 30,000 people. This included sold-out UK headline dates, a sold-out European headline run, and 22 festival appearances."
   },
   {
     "venue": "Waterfront",
@@ -2055,7 +2037,8 @@
     "age": "14+",
     "description": "Jonah Matranga, the enigmatic singer and creative force of nature from Far, onelinedrawing, New End Original, Gratitude, Camorra, I Is Another, and more (who has also been featured on tracks by Deftones, Thursday, Fort Minor and more), is coming to the UK with a full band for…",
     "support": [
-      "Atlas : Empire"
+      "Atlas : Empire",
+      "Muntjax"
     ]
   },
   {
@@ -3087,7 +3070,7 @@
     "age": "14+",
     "description": "In the autumn of 2006, Scottish indie-rockers The Fratellis burst onto the scene with their blistering debut album, ‘Costello Music’.",
     "support": [
-      "The Gulps"
+      "Trampolene"
     ]
   },
   {
