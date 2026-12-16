@@ -1,7 +1,7 @@
 {
  "about": "Every gig the Norwich Gigs scraper has seen. Gigs dated before 'updated' have happened. See archive_gigs.py.",
  "updated": "2026-12-16",
- "total_gigs": 4173,
+ "total_gigs": 4182,
  "past_gigs": 3732,
  "gigs": [
   {
@@ -60184,13 +60184,13 @@
    "age": "14+",
    "description": "Faintest Idea invite you for their annual festive ska punk knees up in the Fine City on December 19th, joined by Grail Guard and Babs Romance!",
    "url": "https://www.ueaticketbookings.co.uk/event/faintest-idea/",
-   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Lauras-WF-LCR-IG-Template-49-500x500.png.webp",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/Faintest-Idea-SQ.png.webp",
    "first_seen": "2026-10-08",
    "last_seen": "2026-12-16",
    "pages": [
     "2026-12-19-faintest-idea-waterfront"
    ],
-   "updated": "2026-11-26"
+   "updated": "2026-12-16"
   },
   {
    "date": "2026-12-19",
@@ -61641,6 +61641,26 @@
    "updated": "2026-12-11"
   },
   {
+   "date": "2027-01-20",
+   "venue": "Arts Centre",
+   "event_name": "Tone presents Freya Goldmark",
+   "support": "",
+   "time": "19:30",
+   "doors": "19:00",
+   "end": "",
+   "price": "£15",
+   "age": "",
+   "description": "Freya Goldmark is a British violinist celebrated for her dynamic career as a soloist, chamber musician, and artistic director.",
+   "url": "https://norwichartscentre.co.uk/event/tone-presents-freya-goldmark/",
+   "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Freya-21-6b05aced95810-800x450-c-default.jpg",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-01-20-tone-presents-freya-goldmark-arts-centre"
+   ]
+  },
+  {
    "date": "2027-01-21",
    "venue": "Arts Centre",
    "event_name": "Billy Lubach",
@@ -62311,6 +62331,28 @@
     "2027-01-29-martial-arts-goodbye-the-portland-voodoos"
    ],
    "updated": "2026-12-09"
+  },
+  {
+   "date": "2027-01-29",
+   "venue": "Waterfront",
+   "event_name": "Serum’s Birthday Bash",
+   "support": [
+    "XXXXX XXX"
+   ],
+   "time": "22:00",
+   "doors": "22:00",
+   "end": "",
+   "price": "£20.35",
+   "age": "18+",
+   "description": "We’re celebrating the birthday of a DNB legend who has carved a massive imprint in the scene over the last 2 decades… Serum.",
+   "url": "https://www.ueaticketbookings.co.uk/event/serums-birthday-bash/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Birthday-bash-flyer-SQUARE-500x500.png.webp",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-01-29-serums-birthday-bash-waterfront"
+   ]
   },
   {
    "date": "2027-01-30",
@@ -63720,13 +63762,13 @@
    "age": "14+",
    "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February.",
    "url": "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/",
-   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/DP-WF-LCR-8.jpg.webp",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/Scarlet-Rebels-SQ.png.webp",
    "first_seen": "2026-09-03",
    "last_seen": "2026-12-16",
    "pages": [
     "2027-02-22-scarlet-rebels-waterfront"
    ],
-   "updated": "2026-11-26"
+   "updated": "2026-12-16"
   },
   {
    "date": "2027-02-22",
@@ -64857,6 +64899,28 @@
   },
   {
    "date": "2027-03-17",
+   "venue": "LCR",
+   "event_name": "Ocean Colour Scene",
+   "support": [
+    "Dirty Circus"
+   ],
+   "time": "",
+   "doors": "19:30",
+   "end": "23:00",
+   "price": "",
+   "age": "14+",
+   "description": "Ocean Colour Scene will be celebrating the 30th anniversary of Moseley Shoals with a return to Norwich on 17th March.",
+   "url": "https://www.ueaticketbookings.co.uk/event/ocean-colour-scene/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Ocean-Colour-Scene-SQ-500x500.jpg.webp",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-03-17-ocean-colour-scene-lcr"
+   ]
+  },
+  {
+   "date": "2027-03-17",
    "venue": "Waterfront",
    "event_name": "Sofy",
    "support": [
@@ -65282,6 +65346,28 @@
    "updated": "2026-11-29"
   },
   {
+   "date": "2027-03-30",
+   "venue": "Waterfront",
+   "event_name": "Snot",
+   "support": [
+    "Silly Goose"
+   ],
+   "time": "",
+   "doors": "19:30",
+   "end": "23:00",
+   "price": "",
+   "age": "14+",
+   "description": "Snot was formed in Santa Barbara sometime in 1995 by singer Lynn Strait (who had formerly played bass in local punk act Lethal Dose) and guitarist Mike Doling (formerly of Kronix).",
+   "url": "https://www.ueaticketbookings.co.uk/event/snot/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Snot-Norwich-Square-500x500.jpg.webp",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-03-30-snot-waterfront"
+   ]
+  },
+  {
    "date": "2027-03-31",
    "venue": "Arts Centre",
    "event_name": "Acid Mothers Temple",
@@ -65362,6 +65448,26 @@
     "2027-04-01-letz-zep-greatest-hits-show-epic"
    ],
    "updated": "2026-11-26"
+  },
+  {
+   "date": "2027-04-01",
+   "venue": "Waterfront",
+   "event_name": "High Parasite + Nailed To Obscurity",
+   "support": "",
+   "time": "",
+   "doors": "19:30",
+   "end": "23:00",
+   "price": "",
+   "age": "14+",
+   "description": "This is not a side project. It’s a new touring and recording band, and with ‘Forever We Burn’, our debut studio album, we’re showing our love for all things gothic and grand, along with a collective belief that dark music doesn’t have to be confined to the shadows.",
+   "url": "https://www.ueaticketbookings.co.uk/event/high-parasite-nailed-to-obscurity/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/HP-x-NTO-tour-SQ.png.webp",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-04-01-high-parasite-nailed-to-obscurity-waterfront"
+   ]
   },
   {
    "date": "2027-04-01",
@@ -65468,6 +65574,26 @@
    "updated": "2026-11-30"
   },
   {
+   "date": "2027-04-02",
+   "venue": "Waterfront",
+   "event_name": "Our Man In The Field",
+   "support": "",
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "22:30",
+   "price": "",
+   "age": "14+",
+   "description": "Somewhere between the rolling hills of England and the fading glow of the American dream, a signal has started broadcasting.",
+   "url": "https://www.ueaticketbookings.co.uk/event/our-man-in-the-field/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/OurManInTheField-02.png",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-04-02-our-man-in-the-field-waterfront"
+   ]
+  },
+  {
    "date": "2027-04-03",
    "venue": "Waterfront",
    "event_name": "The Ultimate Nirvana Tribute",
@@ -65526,6 +65652,26 @@
     "2027-04-07-daoiri-farrell-arts-centre"
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "date": "2027-04-07",
+   "venue": "Holloway",
+   "event_name": "Mohammad Syfkhan + support",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "",
+   "age": "",
+   "description": "",
+   "url": "https://thehollowaynorwich.com/events",
+   "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1797424266011-IMG_3884.jpeg?alt=media&token=335e4361-4533-4af2-9324-b244e286ed8b",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-04-07-mohammad-syfkhan-support-holloway"
+   ]
   },
   {
    "date": "2027-04-08",
@@ -65649,6 +65795,26 @@
     "2027-04-10-dan-byrne-waterfront"
    ],
    "updated": "2026-11-30"
+  },
+  {
+   "date": "2027-04-11",
+   "venue": "Arts Centre",
+   "event_name": "Round Midnight presents Orchestra Poly-Rythmo of Cotonou",
+   "support": "",
+   "time": "19:30",
+   "doors": "19:00",
+   "end": "",
+   "price": "£21-£24",
+   "age": "",
+   "description": "Afrobeat, Afro-funk, highlife, soukous, jazz and traditional West African rhythms.",
+   "url": "https://norwichartscentre.co.uk/event/round-midnight-presents-orchestra-poly-rythmo-of-cotonou/",
+   "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-16.07.32-6b2165cb9dac1-800x450-c-default.png",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-04-11-round-midnight-presents-orchestra-poly-rythmo-of-cotonou-arts-centre"
+   ]
   },
   {
    "date": "2027-04-12",
@@ -66625,14 +66791,14 @@
    "time": "19:30",
    "doors": "19:30",
    "end": "23:00",
-   "price": "",
+   "price": "£24.98-£62.16",
    "age": "14+",
    "description": "Rare Americans is a Canadian-Slovak pop rock band from Vancouver, British Columbia, most noted as Juno Award nominees for Breakthrough Group of the Year at the Juno Awards of 2023.",
    "url": "https://www.ueaticketbookings.co.uk/event/rare-americans/",
    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Rare-Americans-2027-Norwich-1x1-1-500x500.jpg.webp",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "updated": "2026-12-14",
+   "updated": "2026-12-16",
    "pages": [
     "2027-05-06-rare-americans-waterfront"
    ]
@@ -67200,7 +67366,7 @@
   {
    "date": "2027-05-29",
    "venue": "Voodoos",
-   "event_name": "The Rattlebacks",
+   "event_name": "The Rattlebacks + Triggered Velocity",
    "support": "",
    "time": "17:30",
    "doors": "",
@@ -67213,9 +67379,10 @@
    "first_seen": "2026-11-01",
    "last_seen": "2026-12-16",
    "pages": [
-    "2027-05-29-the-rattlebacks-voodoos"
+    "2027-05-29-the-rattlebacks-voodoos",
+    "2027-05-29-the-rattlebacks-triggered-velocity-voodoos"
    ],
-   "updated": "2026-11-27"
+   "updated": "2026-12-16"
   },
   {
    "date": "2027-05-29",
@@ -67555,6 +67722,26 @@
     "2027-06-27-tom-glover-did-you-watch-that-reel-i-sent-you-maddermarket"
    ],
    "updated": "2026-11-26"
+  },
+  {
+   "date": "2027-07-03",
+   "venue": "Waterfront",
+   "event_name": "Special Kinda Madness",
+   "support": "",
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "22:00",
+   "price": "£22.20",
+   "age": "14+",
+   "description": "Special Kinda Madness perform a truly authentic set from each band, combining the phenomenally energetic stage presence of The Specials with the wonderful iconic tunes of the Madness ‘Nutty Boys’.",
+   "url": "https://www.ueaticketbookings.co.uk/event/special-kinda-madness/",
+   "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Special-Kinda-Madness.png.webp",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "updated": "2026-12-16",
+   "pages": [
+    "2027-07-03-special-kinda-madness-waterfront"
+   ]
   },
   {
    "date": "2027-07-04",

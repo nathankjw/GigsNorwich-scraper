@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 01:55",
+ "updated": "2026-12-16 16:43",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -819,6 +819,13 @@
    "doors": "19:30",
    "description": "Scottish saxophonist and composer Matt Carmichael has established himself as one of the most distinctive voices in contemporary jazz, drawing on both jazz and folk influences to create music of startling beauty and nuance."
   },
+  "https://norwichartscentre.co.uk/event/round-midnight-presents-orchestra-poly-rythmo-of-cotonou/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:00",
+   "description": "Afrobeat, Afro-funk, highlife, soukous, jazz and traditional West African rhythms."
+  },
   "https://norwichartscentre.co.uk/event/seth-lakeman/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -903,6 +910,13 @@
    "time": "20:00",
    "doors": "19:30",
    "description": "TRB’s Top 5 début “2-4-6-8 Motorway” became one of the era’s landmark singles and was followed by their “Rising Free” EP featuring Robinson’s LGBT anthem “Sing If You’re Glad To Be Gay”."
+  },
+  "https://norwichartscentre.co.uk/event/tone-presents-freya-goldmark/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:00",
+   "description": "Freya Goldmark is a British violinist celebrated for her dynamic career as a soloist, chamber musician, and artistic director."
   },
   "https://norwichartscentre.co.uk/event/tone-presents-halina-rice/": {
    "checked": "2026-12-15",
@@ -1874,6 +1888,14 @@
    "age": "14+",
    "description": "Attention Humans! This is HENGE. We are not from this world. We bring you music from distant planets. We offer this gift for the edification of humankind… so that eventually your species may put an end to war and set up new homes in space."
   },
+  "https://www.ueaticketbookings.co.uk/event/high-parasite-nailed-to-obscurity/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "This is not a side project. It’s a new touring and recording band, and with ‘Forever We Burn’, our debut studio album, we’re showing our love for all things gothic and grand, along with a collective belief that dark music doesn’t have to be confined to the shadows."
+  },
   "https://www.ueaticketbookings.co.uk/event/indiepalooza-festival/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -2101,6 +2123,17 @@
    "age": "14+",
    "description": "Obie Trice, real name, no gimmicks! That’s right legendary Detroit rapper Obie Trice is heading to Norwich for an intimate show at The Waterfront Studio in February."
   },
+  "https://www.ueaticketbookings.co.uk/event/ocean-colour-scene/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Ocean Colour Scene will be celebrating the 30th anniversary of Moseley Shoals with a return to Norwich on 17th March.",
+   "support": [
+    "Dirty Circus"
+   ]
+  },
   "https://www.ueaticketbookings.co.uk/event/opus-kink/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -2109,6 +2142,15 @@
    "end": "22:30",
    "age": "14+",
    "description": "With their ever-mutating brand of jazz-and-country-laced punk, Opus Kink have always cut a singular figure in a saturated landscape."
+  },
+  "https://www.ueaticketbookings.co.uk/event/our-man-in-the-field/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "22:30",
+   "age": "14+",
+   "description": "Somewhere between the rolling hills of England and the fading glow of the American dream, a signal has started broadcasting."
   },
   "https://www.ueaticketbookings.co.uk/event/palaye-royale/": {
    "checked": "2026-12-08",
@@ -2173,15 +2215,6 @@
    "age": "14+",
    "description": "Rare Americans is a Canadian-Slovak pop rock band from Vancouver, British Columbia, most noted as Juno Award nominees for Breakthrough Group of the Year at the Juno Awards of 2023."
   },
-  "https://www.ueaticketbookings.co.uk/event/rock-n-roll-circus-the-darkness/": {
-   "checked": "2026-12-14",
-   "v": 2,
-   "time": "13:00",
-   "doors": "13:00",
-   "end": "23:00",
-   "age": "All ages",
-   "description": "+ The Cult + Skindred + Eagles of Death Metal + Reef + The Subways + Elvana + more!"
-  },
   "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -2190,6 +2223,17 @@
    "end": "23:00",
    "age": "14+",
    "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February."
+  },
+  "https://www.ueaticketbookings.co.uk/event/serums-birthday-bash/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "22:00",
+   "doors": "22:00",
+   "age": "18+",
+   "description": "We’re celebrating the birthday of a DNB legend who has carved a massive imprint in the scene over the last 2 decades… Serum.",
+   "support": [
+    "XXXXX XXX"
+   ]
   },
   "https://www.ueaticketbookings.co.uk/event/simulation-muse-sucker-love/": {
    "checked": "2026-12-15",
@@ -2242,6 +2286,17 @@
    "age": "14+",
    "description": "Slomosa is a Norwegian rock band from Bergen, Norway, established in 2016. Their sound is inspired by stoner rock and the desert rock scene."
   },
+  "https://www.ueaticketbookings.co.uk/event/snot/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Snot was formed in Santa Barbara sometime in 1995 by singer Lynn Strait (who had formerly played bass in local punk act Lethal Dose) and guitarist Mike Doling (formerly of Kronix).",
+   "support": [
+    "Silly Goose"
+   ]
+  },
   "https://www.ueaticketbookings.co.uk/event/sofy/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -2273,6 +2328,15 @@
    "end": "23:00",
    "age": "14+",
    "description": "Space are a band from Liverpool, England, who formed in 1992 initially as a trio of Tommy Scott (vocals, bass, guitar), Jamie Murphy (vocals, guitar) and Jamie Island (drums), who was later replaced by Andy Parle in 1993."
+  },
+  "https://www.ueaticketbookings.co.uk/event/special-kinda-madness/": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "22:00",
+   "age": "14+",
+   "description": "Special Kinda Madness perform a truly authentic set from each band, combining the phenomenally energetic stage presence of The Specials with the wonderful iconic tunes of the Madness ‘Nutty Boys’."
   },
   "https://www.ueaticketbookings.co.uk/event/split-dogs/": {
    "checked": "2026-12-15",

@@ -2601,6 +2601,23 @@
   "why": "no exact match",
   "checked": "2026-12-04"
  },
+ "dirty circus": {
+  "mbid": "0255eabc-a380-47e8-9955-f4ede710b24e",
+  "name": "Dirty Circus",
+  "type": "Group",
+  "country": "CA",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/603783"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q5280983"
+   ]
+  ],
+  "checked": "2026-12-16"
+ },
  "dirty havana": {
   "mbid": null,
   "name": "Dirty Havana",
@@ -3635,6 +3652,27 @@
   ],
   "checked": "2026-12-04"
  },
+ "freya goldmark": {
+  "mbid": "a2216713-110f-4301-b918-a6d36021b8c0",
+  "name": "Freya Goldmark",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://freyagoldmark.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3JlsLQ4654rWTZKRqoWhr1"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/14132080"
+   ]
+  ],
+  "checked": "2026-12-16"
+ },
  "friends": {
   "mbid": null,
   "name": "friends",
@@ -4103,6 +4141,43 @@
    ]
   ],
   "checked": "2026-12-01"
+ },
+ "high parasite": {
+  "mbid": "0ed113e1-bc78-4822-bf24-51e0b3d94d0d",
+  "name": "High Parasite",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "https://highparasite.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1iWCRNRrzEvlI7CFO2PSqM"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1747272288"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@HighParasiteOfficial"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/highparasiteofficial/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/highparasiteofficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/15037649"
+   ]
+  ],
+  "checked": "2026-12-16"
  },
  "high points": {
   "mbid": "94f0f6a3-f43f-431c-815d-09d366d09aaf",
@@ -6080,6 +6155,27 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "mohammad syfkhan": {
+  "mbid": "2a4f64c1-91db-4297-a2fd-d9f4bb7b1d23",
+  "name": "Mohammad Syfkhan",
+  "type": "Person",
+  "country": "IE",
+  "links": [
+   [
+    "bandcamp",
+    "https://mohammadsyfkhan.bandcamp.com/"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/mohammad_syfkhan/"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/14215942"
+   ]
+  ],
+  "checked": "2026-12-16"
+ },
  "molly willis": {
   "mbid": null,
   "name": "Molly Willis",
@@ -6302,6 +6398,47 @@
   "name": "Nadeem Din-Gabisi",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "nailed to obscurity": {
+  "mbid": "78d838ce-2d41-4fdf-a73e-ad69afc04f0e",
+  "name": "Nailed to Obscurity",
+  "type": "Group",
+  "country": "DE",
+  "links": [
+   [
+    "website",
+    "http://www.nailedtoobscurity.com/"
+   ],
+   [
+    "bandcamp",
+    "https://nailedtoobscurity.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3VKWvDnlwWaBI2uzMTjuSJ"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCam3rfkMeB2EQrIhpwzdUHg"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/official_nailedtoobscurity/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/nailedtoobscurity"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/3565632"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q15836226"
+   ]
+  ],
+  "checked": "2026-12-16"
  },
  "negative frame": {
   "mbid": "347337a0-09f0-41d6-983d-4a827ae397a9",
@@ -6811,6 +6948,43 @@
   ],
   "checked": "2026-12-11"
  },
+ "ocean colour scene": {
+  "mbid": "601d793d-7e96-4bb6-b4a6-712d5c926259",
+  "name": "Ocean Colour Scene",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://oceancolourscene.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5vIOGcdmx1eIkq3ZtuS12U"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/38843"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/user/OceanColourSceneBand"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/OceanColourSceneOfficial"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/103275"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q1332158"
+   ]
+  ],
+  "checked": "2026-12-16"
+ },
  "offbeat collective": {
   "mbid": null,
   "name": "Offbeat Collective",
@@ -6920,6 +7094,12 @@
   ],
   "checked": "2026-12-04"
  },
+ "orchestra poly rythmo of cotonou": {
+  "mbid": null,
+  "name": "Orchestra Poly-Rythmo of Cotonou",
+  "why": "no exact match",
+  "checked": "2026-12-16"
+ },
  "origin": {
   "mbid": null,
   "name": "Origin",
@@ -6946,6 +7126,35 @@
    ]
   ],
   "checked": "2026-12-01"
+ },
+ "our man in the field": {
+  "mbid": "15f51d9c-093d-4b49-9c8f-5e8f37f7dc30",
+  "name": "Our Man in the Field",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.omitf.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/20iCBa8pr4rfazbp0cHQO4"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/920653856"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/alexanderellis-1"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/4750681"
+   ]
+  ],
+  "checked": "2026-12-16"
  },
  "overgrown": {
   "mbid": null,
@@ -8560,6 +8769,35 @@
   ],
   "checked": "2026-12-01"
  },
+ "silly goose": {
+  "mbid": "da677401-713b-4b4a-969f-a0a6655fe2d3",
+  "name": "Silly Goose",
+  "type": "Group",
+  "country": "US",
+  "links": [
+   [
+    "bandcamp",
+    "https://sillygooseatl.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0GicbfMtwhn3Ch0PdwkADQ"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1584399710"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UC7fD9ReBq5OB55L1Dr3O-vw"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/sillygooseatl/"
+   ]
+  ],
+  "checked": "2026-12-16"
+ },
  "simulation muse": {
   "mbid": "eda31467-c7e9-4a9f-9ffd-3caef135c895",
   "name": "Simulation MUSE",
@@ -8805,6 +9043,12 @@
    ]
   ],
   "checked": "2026-12-06"
+ },
+ "snot": {
+  "mbid": null,
+  "name": "Snot",
+  "why": "5 artists with this name",
+  "checked": "2026-12-16"
  },
  "sofi paez": {
   "mbid": "d20bfa57-978f-4dde-a23c-10eb0ab6dc72",
@@ -9604,6 +9848,12 @@
   ],
   "checked": "2026-12-15"
  },
+ "triggered velocity": {
+  "mbid": null,
+  "name": "Triggered Velocity",
+  "why": "no exact match",
+  "checked": "2026-12-16"
+ },
  "triple b and dub": {
   "mbid": null,
   "name": "Triple B & Dub",
@@ -10379,6 +10629,12 @@
   "name": "Wurds in Progress",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "xxxxx xxx": {
+  "mbid": null,
+  "name": "XXXXX XXX",
+  "why": "no exact match",
+  "checked": "2026-12-16"
  },
  "yawning man": {
   "mbid": "075ded80-c694-4157-9a97-4d42ca8b9e8e",
