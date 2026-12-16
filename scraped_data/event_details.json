@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 00:24",
+ "updated": "2026-12-16 01:55",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-07",
@@ -124,8 +124,14 @@
    "age": "18+",
    "description": "Join us in May as we bring most iconic clubbing brand that has influenced dance culture"
   },
+  "https://epic-tv.com/events/event/crime-night": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "age": "16+",
+   "description": "Norwich is a city full of history, and some of its stories never made it into the history books. CrimeNight Norwich brings one of them to the stage: a remarkable real case connected to the city and the surrounding area."
+  },
   "https://epic-tv.com/events/event/dave-pearce-90s-dance-anthems": {
-   "checked": "2026-12-06",
+   "checked": "2026-12-16",
    "v": 2,
    "time": "20:00",
    "end": "00:00",
@@ -288,7 +294,7 @@
    "description": "NEWTON FAULKNER'S 20 YEAR ANNIVERSARY TOUR OF 'HAND BUILT BY ROBOTS'"
   },
   "https://epic-tv.com/events/event/nsf-2027-dino-duel": {
-   "checked": "2026-12-06",
+   "checked": "2026-12-16",
    "v": 2,
    "time": "10:30",
    "description": "That’s right, it’s back! One of Norwich Science Festival’s most popular family shows from 2026 makes its return to the city – and it’s not one to miss!"
@@ -441,6 +447,13 @@
    "age": "All ages",
    "description": "It’s time to head on down to the North Pole for a Christmas show like no other!"
   },
+  "https://epic-tv.com/events/event/the-stickmen-project": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "19:30",
+   "age": "18+",
+   "description": "Straight off the back of an incredibly successful run of original, The Stickmen Project turns their focus to their new live show: Project IBZ."
+  },
   "https://epic-tv.com/events/event/the-tumbling-paddies": {
    "checked": "2026-12-15",
    "v": 2,
@@ -486,6 +499,14 @@
    "doors": "14:30",
    "age": "All ages",
    "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
+  },
+  "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "18:00",
+   "end": "01:30",
+   "age": "18+",
+   "description": "NO R&B PLEASE… JUST KIDDING."
   },
   "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/": {
    "checked": "2026-12-10",
@@ -1109,6 +1130,17 @@
    "age": "18+",
    "description": "Two heavyweights in their own right, 9Trane recently relocated to Oz but he is back in the basement for one night only. Only Child is a legend in these parts and we're buzzing to have him back in the club to kick off the festive celebrations!"
   },
+  "https://www.fatsoma.com/e/752uv7cd/girls-don-t-sync": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "23:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "The queens of UKG return to the club, since their last set in Two Room they have literally been around the world playing the biggest clubs and stages!",
+   "support": [
+    "H3R"
+   ]
+  },
   "https://www.fatsoma.com/e/7ziamv52/an-evening-with-conor-o-brien": {
    "checked": "2026-12-10",
    "v": 2,
@@ -1145,8 +1177,19 @@
     "The Mariner of Danu"
    ]
   },
+  "https://www.fatsoma.com/e/eyh5x147/arielle-free-1-w-connie": {
+   "checked": "2026-12-16",
+   "v": 2,
+   "time": "23:00",
+   "end": "00:00",
+   "age": "18+",
+   "description": "Arielle Free invites local DJ Connie along for the evening! Expect big vibes and tons of energy! Arielle Free is a Scottish DJ, radio presenter and electronic music artist known for her high-energy DJ sets, house music and passion for new dance music.",
+   "support": [
+    "1"
+   ]
+  },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1245,7 +1288,7 @@
    "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
   },
   "https://www.fatsoma.com/e/rk2hj4cp/julian-anthony": {
-   "checked": "2026-12-06",
+   "checked": "2026-12-16",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1321,7 +1364,7 @@
    "end": "23:00"
   },
   "https://www.norfolkgigguide.com/band-details/Counterfeit+Brits": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Damage": {
@@ -1359,7 +1402,7 @@
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-16",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Wiggy+Stardust+and+the+Ciders+from+Jars": {
@@ -1402,7 +1445,7 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
@@ -1442,13 +1485,8 @@
    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
-   "checked": "2026-12-06",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "22:30",
-   "age": "14+",
-   "description": "96 Bitter Beings is an American progressive rock and metal band from Los Angeles, formed in 2016 by vocalist and guitarist Deron Miller…original founder and frontman of West Chester skater rock band CKY Deron Miller, the prolific guitarist, vocalist, and songwriter behind…"
+   "checked": "2026-12-16",
+   "v": 2
   },
   "https://www.ueaticketbookings.co.uk/event/999/": {
    "checked": "2026-12-15",
@@ -2752,13 +2790,6 @@
    "time": "18:00",
    "end": "21:00",
    "description": "Launching her highly-anticipated second album, which was fan-funded in just 6 days, Vic Allen takes \"The Bright Side\" on the road this April."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/voodoo-daddys-open-mic-14/": {
-   "checked": "2026-12-11",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "description": "Bring your weird. Anything goes – music, poetry, stand-up comedy, dance, drag, burlesque, mime, keepie-uppies, circus, magic, sketch shows, performance art, kung fu, theatre or anything else you can think of FREE ENTRY Starts at 7pm, signups from 6.30."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/wonk-unit-project-mork-gourds/": {
    "checked": "2026-12-07",

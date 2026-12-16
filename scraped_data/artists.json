@@ -1,4 +1,10 @@
 {
+ "1 w connie": {
+  "mbid": null,
+  "name": "1 w Connie",
+  "why": "no exact match",
+  "checked": "2026-12-16"
+ },
  "2nd location": {
   "mbid": "0d6985a5-3683-474b-a8f6-357cb54fbced",
   "name": "2nd Location",
@@ -572,6 +578,31 @@
    ]
   ],
   "checked": "2026-12-06"
+ },
+ "arielle free": {
+  "mbid": "6770403a-158e-42a3-9599-cafae42b5469",
+  "name": "Arielle Free",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3hHvAP73aCKQMbcn2SQZ9d"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/ariellefree"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/ariellefree/"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/10621108"
+   ]
+  ],
+  "checked": "2026-12-16"
  },
  "art exhibition": {
   "mbid": null,
@@ -2212,6 +2243,12 @@
   "why": "no exact match",
   "checked": "2026-12-06"
  },
+ "crime night": {
+  "mbid": null,
+  "name": "Crime Night",
+  "why": "no exact match",
+  "checked": "2026-12-16"
+ },
  "crystal tides": {
   "mbid": "60861c14-2c94-44a3-9e12-57ea2121aaa5",
   "name": "Crystal Tides",
@@ -3712,6 +3749,12 @@
   "why": "not a band or musician (Other)",
   "checked": "2026-12-03"
  },
+ "girls dont sync": {
+  "mbid": null,
+  "name": "Girls Don’t Sync",
+  "why": "no exact match",
+  "checked": "2026-12-16"
+ },
  "glass house museum velocette": {
   "mbid": null,
   "name": "The Glass House Museum, Velocette",
@@ -3874,6 +3917,14 @@
   "name": "H2LOW",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "h3r": {
+  "mbid": "b833cf59-47fb-4816-a4d6-7556b70eab4d",
+  "name": "H3R!",
+  "type": "",
+  "country": "",
+  "links": [],
+  "checked": "2026-12-16"
  },
  "ha zb": {
   "mbid": null,
@@ -8979,6 +9030,31 @@
   "name": "Step On",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "stickmen project": {
+  "mbid": "82a1d4ca-4816-4f38-ad2a-115a238bd0ef",
+  "name": "The Stickmen Project",
+  "type": "Group",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/13wroZC00C9ix8fUR0JvaY"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1469146715"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UCHUD_RCdceJ2fc4GLZWfjiA"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/10315975"
+   ]
+  ],
+  "checked": "2026-12-16"
  },
  "stones throw": {
   "mbid": "cbfa7521-67d7-481e-81c7-a8ba880e53d4",
