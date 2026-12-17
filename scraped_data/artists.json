@@ -1687,6 +1687,12 @@
   "why": "no exact match",
   "checked": "2026-12-07"
  },
+ "britten sinfonia": {
+  "mbid": null,
+  "name": "Britten Sinfonia",
+  "why": "not a band or musician (Orchestra)",
+  "checked": "2026-12-17"
+ },
  "bruce foxton": {
   "mbid": "18f3b19a-eeee-4c02-a856-0a4639a693dd",
   "name": "Bruce Foxton",
@@ -2451,6 +2457,12 @@
   "name": "DayStar",
   "why": "no exact match",
   "checked": "2026-12-14"
+ },
+ "de nada": {
+  "mbid": null,
+  "name": "De Nada",
+  "why": "5 artists with this name",
+  "checked": "2026-12-17"
  },
  "dead raze": {
   "mbid": "cddc65da-a2e7-4b4a-9c3d-115e779fa7d5",
@@ -3781,6 +3793,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "george james": {
+  "mbid": null,
+  "name": "George James",
+  "why": "5 artists with this name",
+  "checked": "2026-12-17"
+ },
  "girl group": {
   "mbid": null,
   "name": "Girl Group",
@@ -4961,6 +4979,35 @@
   ],
   "checked": "2026-12-04"
  },
+ "kevin saunderson": {
+  "mbid": "bf259ecd-fe89-4738-82fc-ecdd67de1fcc",
+  "name": "Kevin Saunderson",
+  "type": "Person",
+  "country": "US",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0jS6VTFGujWxinY5TSQwOG"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/79544039"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/kevinsaunderson.fanpage"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/3386"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q923090"
+   ]
+  ],
+  "checked": "2026-12-17"
+ },
  "kezia gill": {
   "mbid": "505171ad-a3d1-4948-8a4c-188de72d393f",
   "name": "Kezia Gill",
@@ -6043,6 +6090,12 @@
   "name": "Maxine Meixner",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "maya law and lfay": {
+  "mbid": null,
+  "name": "Maya Law & LFay",
+  "why": "no exact match",
+  "checked": "2026-12-17"
  },
  "meffs": {
   "mbid": "b10161d0-ced0-439f-a12b-579a8a7401be",
@@ -9390,6 +9443,12 @@
   "why": "no exact match",
   "checked": "2026-12-14"
  },
+ "super science game show": {
+  "mbid": null,
+  "name": "The Super Science Game Show",
+  "why": "no exact match",
+  "checked": "2026-12-17"
+ },
  "support": {
   "mbid": null,
   "name": "Support",
@@ -9641,6 +9700,31 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "tino": {
+  "mbid": "d864f200-766f-4e29-babe-4780a1b1cdb3",
+  "name": "Tino",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "bandcamp",
+    "https://hiphoptino.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2ckf22lohTHo1t33yIM88e"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1335777866"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/40715"
+   ]
+  ],
+  "checked": "2026-12-17"
  },
  "tiny little robots": {
   "mbid": null,
@@ -10012,6 +10096,12 @@
    ]
   ],
   "checked": "2026-12-04"
+ },
+ "turner": {
+  "mbid": null,
+  "name": "Turner",
+  "why": "that artist has split up or died",
+  "checked": "2026-12-17"
  },
  "turner and connie": {
   "mbid": null,
