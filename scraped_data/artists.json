@@ -2117,6 +2117,39 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "coco maria": {
+  "mbid": "6c11ea46-3451-4989-83bc-af5a0db4a4a3",
+  "name": "Coco Maria",
+  "type": "Person",
+  "country": "NL",
+  "links": [
+   [
+    "website",
+    "https://cocomaria.net/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5aC4E0zUYjfN871T66NHge"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/nl/artist/1444658654"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/cocomariamusic"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/cocomaria___/"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/6941789"
+   ]
+  ],
+  "checked": "2026-12-18"
+ },
  "cody pennington": {
   "mbid": "66474cb7-8580-4823-add9-23d2049299c4",
   "name": "Cody Pennington",
@@ -3876,6 +3909,12 @@
   "why": "no exact match",
   "checked": "2026-12-09"
  },
+ "gorillaz experience": {
+  "mbid": null,
+  "name": "The Gorillaz Experience",
+  "why": "no exact match",
+  "checked": "2026-12-18"
+ },
  "grace calver": {
   "mbid": "1bf71f3d-e1ad-4ff1-8a52-ed8ae3d9c7ac",
   "name": "Grace Calver",
@@ -5208,6 +5247,27 @@
   ],
   "checked": "2026-12-05"
  },
+ "l p rhythm": {
+  "mbid": "68acd2d3-40da-4009-b477-63757640e29f",
+  "name": "L.P. Rhythm",
+  "type": "Person",
+  "country": "",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/3K5qBiy5EHwb270817Cy6e"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/us/artist/1686013813"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/14824252"
+   ]
+  ],
+  "checked": "2026-12-18"
+ },
  "l u": {
   "mbid": null,
   "name": "L U",
@@ -6492,6 +6552,12 @@
    ]
   ],
   "checked": "2026-12-16"
+ },
+ "narcolepsy": {
+  "mbid": null,
+  "name": "Narcolepsy",
+  "why": "2 artists with this name",
+  "checked": "2026-12-18"
  },
  "negative frame": {
   "mbid": "347337a0-09f0-41d6-983d-4a827ae397a9",
@@ -8616,6 +8682,12 @@
    ]
   ],
   "checked": "2026-12-05"
+ },
+ "screen industry mixer": {
+  "mbid": null,
+  "name": "Screen Industry Mixer",
+  "why": "no exact match",
+  "checked": "2026-12-18"
  },
  "seamus fogarty": {
   "mbid": "9aff1965-741d-40fa-8c68-004388439336",

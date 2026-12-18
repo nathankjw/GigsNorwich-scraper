@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 12:20",
+ "updated": "2026-12-18 11:59",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -184,7 +184,7 @@
    "description": "Fleetwood Bac, the UK's Nr 1 Fleetwood Mac Tribute, return to Epic Studios to perform the iconic Album 'RUMOURS' on it's 50th Anniversary plus All The Hits!"
   },
   "https://epic-tv.com/events/event/g2-definitive-genesis": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-18",
    "v": 2,
    "time": "18:15",
    "age": "14+",
@@ -268,14 +268,6 @@
    "age": "All ages",
    "description": "Join us for a Thriller of an evening, as we celebrate the legendary music of the KING OF POP."
   },
-  "https://epic-tv.com/events/event/massaoke-christmas": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "age": "All ages",
-   "description": "The Ultimate Festive Live Band Sing-Along MASSAOKE CHRISTMAS returns to Epic Studios and it’s guaranteed to be Christmassiest thing you'll do this year."
-  },
   "https://epic-tv.com/events/event/mungos-hi-fi-gardna": {
    "checked": "2026-12-09",
    "v": 2,
@@ -357,6 +349,12 @@
    "age": "16+",
    "description": "+ Special Guests Doors 6:30pm Start 7:30pm As heard on BBC Radio 4! As a society we love stuff, it’s a statement about who we are and who we want to be."
   },
+  "https://epic-tv.com/events/event/screen-industry-mixer": {
+   "checked": "2026-12-18",
+   "v": 2,
+   "time": "18:00",
+   "description": "Norfolk Screen, Epic EV Studios and CineCertified present a Screen Industry Mixer, hosted at The Green Room @ Epic Studios in Norwich on Thursday 10th September, from 6pm to 8pm."
+  },
   "https://epic-tv.com/events/event/shy-fx": {
    "checked": "2026-12-15",
    "v": 2,
@@ -424,6 +422,13 @@
    "doors": "19:00",
    "age": "14+",
    "description": "Doors 7pm The Eminem Experience in Norwich - an explosive live tribute to one of hip-hop’s most iconic artists!"
+  },
+  "https://epic-tv.com/events/event/the-gorillaz-experience": {
+   "checked": "2026-12-18",
+   "v": 2,
+   "time": "19:00",
+   "age": "14+",
+   "description": "An immersive live tribute experience to one of the most innovative bands of all time."
   },
   "https://epic-tv.com/events/event/the-makings-of-a-murderer-fatal-mistake": {
    "checked": "2026-12-15",
@@ -507,7 +512,7 @@
    "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -562,6 +567,13 @@
    "end": "01:00",
    "age": "18+",
    "description": "The legendary Channel One Sound System bring their heavyweight bass and roots back to Norwich on New Year’s Eve!"
+  },
+  "https://norwichartscentre.co.uk/event/coco-maria/": {
+   "checked": "2026-12-18",
+   "v": 2,
+   "time": "20:30",
+   "doors": "20:00",
+   "description": "Music has been a constant in Coco María’s life since she was very little."
   },
   "https://norwichartscentre.co.uk/event/corella/": {
    "checked": "2026-12-15",
@@ -918,13 +930,6 @@
    "doors": "19:30",
    "description": "Gotobeat is thrilled to present an immersive evening of electronic music and visual art with the acclaimed AV artist Halina Rice."
   },
-  "https://norwichartscentre.co.uk/event/tone-presents-jordan-smart/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:30",
-   "description": "Above the Street is the striking debut solo album from Jordan Smart, widely known for his work with Mammal Hands (ACT Records), Vega Trails (Gondwana Records) and Sunda Arc, yet here revealing a markedly different and deeply personal side of his artistry."
-  },
   "https://norwichartscentre.co.uk/event/tone-presents-mercy-girl/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1074,13 +1079,6 @@
    "end": "01:00",
    "description": "a KLUBHAUS CHRISTMAS Friday, December 18, 2026 9:00 PM Saturday, December 19, 2026 1:00 AM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/wwetybmsb5te2ccpkzf7fy2fjr8dxe": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "21:00",
-   "end": "01:00",
-   "description": "dreamcast Thursday, December 17, 2026 9:00 PM Friday, December 18, 2026 1:00 AM Google Calendar ICS"
-  },
   "https://www.fatsoma.com/e/1l7hifxg/an-evening-with-kingy": {
    "checked": "2026-12-10",
    "v": 2,
@@ -1218,8 +1216,19 @@
     "1"
    ]
   },
+  "https://www.fatsoma.com/e/eys62mi4/l-p-rhythm": {
+   "checked": "2026-12-18",
+   "v": 2,
+   "time": "23:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "A big one to start the year L.P. Rhythm makes his Two Room debut!! Embracing his love of '90s house music, L.P. Rhythm has a distinct sound that pays homage to the golden era.",
+   "support": [
+    "Lily Ann"
+   ]
+  },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1268,14 +1277,6 @@
    "end": "01:00",
    "age": "18+",
    "description": "Come and see in the new year with us at Next Door. For the first time we will be clearing out some of the seats, creating the perfect dance floor, illuminated by the beautiful disco ball."
-  },
-  "https://www.fatsoma.com/e/oh3ednx0/a-charlie-brown-christmas-inspired-jazz-with-house-band": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "age": "18+",
-   "description": "The Band… Jake Taylor, Jon Mapp, Alina Bistricka, Simon Taylor, Chris Lee (+ guests) It’s a Charlie Brown Christmas special!"
   },
   "https://www.fatsoma.com/e/osd0qjtz/blue-blue-blues-christmas-with-lunavaria": {
    "checked": "2026-12-10",
@@ -1386,7 +1387,7 @@
    "end": "23:00"
   },
   "https://www.norfolkgigguide.com/band-details/Counterfeit+Brits": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-18",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Damage": {
@@ -1447,12 +1448,6 @@
    "time": "19:00",
    "description": "Direct from the Royal Albert Hall, A Country Night in Nashville brings the buzz of a downtown honky-tonk to life, capturing the spirit of country music at its finest."
   },
-  "https://www.norwich.gov.uk/thehalls/evening-dickens-christmas-carol": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:00",
-   "description": "In October 1859, Charles Dickens gave a reading of his festive classic “A Christmas Carol” at St Andrew’s Hall, to great acclaim."
-  },
   "https://www.norwich.gov.uk/thehalls/fleetwood-mac-songbook-ultimate-tribute-fleetwood-mac": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1473,7 +1468,7 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "v": 2,
    "error": "HTTP 404",
    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
@@ -2143,13 +2138,13 @@
    "description": "Somewhere between the rolling hills of England and the fading glow of the American dream, a signal has started broadcasting."
   },
   "https://www.ueaticketbookings.co.uk/event/palaye-royale/": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-18",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
    "end": "21:00",
    "age": "14+",
-   "description": "Rough Trade is very excited to present an outstore performance from Palaye Royale at The Adrian Flux Waterfront, Norwich."
+   "description": "ACCESSIBILTY AREA IS FULL. Apologies for any disappointment caused. Please direct any queries to boxoffice@uea.ac.uk"
   },
   "https://www.ueaticketbookings.co.uk/event/peter-hook-the-light/": {
    "checked": "2026-12-15",
@@ -2405,7 +2400,7 @@
    "description": "“To call The Doors Alive merely a tribute act would be a huge disservice to what is the closest thing possible to experiencing a Doors concert without the aid of a flux capacitor and 1.21 gigawatts."
   },
   "https://www.ueaticketbookings.co.uk/event/the-fell/": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-18",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2605,7 +2600,7 @@
    "description": "CASTLE is an American heavy/doom metal band formed in 2009 in San Francisco, California."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/chimer/": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-18",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2682,7 +2677,7 @@
    "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/karma-sheen/": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-18",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2774,13 +2769,6 @@
    "time": "18:00",
    "end": "21:00",
    "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/the-boom-cabaret/": {
-   "checked": "2026-12-17",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "description": "The Boom Cabaret lands in Norwich this December with a sensational Drag & Burlesque show guaranteed to blow your mind! This international boutique production stars elite cabaret talent from across the UK and Europe."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-deltas-the-go-katz-big-black-cadillac/": {
    "checked": "2026-12-14",
