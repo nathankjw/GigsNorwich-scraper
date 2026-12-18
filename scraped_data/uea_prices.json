@@ -25,11 +25,6 @@
   "price": "£36.40"
  },
  {
-  "name": "Belle & Sebastian",
-  "date": "2026-12-12",
-  "price": "£50.85"
- },
- {
   "name": "Ben Poole",
   "date": "2027-02-21",
   "price": "£17.60"
@@ -225,11 +220,6 @@
   "price": "£22.20"
  },
  {
-  "name": "Sham 69 ‘50th Anniversary’",
-  "date": "2026-12-12",
-  "price": "£35.84"
- },
- {
   "name": "Simulation Muse + Sucker Love",
   "date": "2027-01-30",
   "price": "£17.60"
@@ -290,11 +280,6 @@
   "price": "£19.80"
  },
  {
-  "name": "The Pogue Traders",
-  "date": "2026-12-11",
-  "price": "£22.20"
- },
- {
   "name": "The Rasmus",
   "date": "2027-02-26",
   "price": "£30.53"
@@ -313,11 +298,6 @@
   "name": "The Specials Ltd",
   "date": "2027-03-20",
   "price": "£27.75"
- },
- {
-  "name": "The Unthanks In Winter",
-  "date": "2026-12-14",
-  "price": "£39.20"
  },
  {
   "name": "The View",
@@ -340,16 +320,6 @@
   "price": "£22.20"
  },
  {
-  "name": "Wednesday 13 + The Birthday Massacre",
-  "date": "2026-12-11",
-  "price": "£27.75"
- },
- {
-  "name": "ZZ TOPPD ‘The UK’s No.1 Tribute To ZZ Top’",
-  "date": "2026-12-11",
-  "price": "£16.50"
- },
- {
   "name": "Faintest Idea",
   "date": "2026-12-19",
   "price": "£22.20"
@@ -358,11 +328,6 @@
   "name": "Keo",
   "date": "2027-02-26",
   "price": "£30.53"
- },
- {
-  "name": "Sumo Cyco",
-  "date": "2026-12-10",
-  "price": "£19.80"
  },
  {
   "name": "The Cheap Thrills",
@@ -415,11 +380,6 @@
   "price": "£13.20"
  },
  {
-  "name": "Meltdown Presents Jingle Bell Rock",
-  "date": "2026-12-12",
-  "price": "£5–£7"
- },
- {
   "name": "999",
   "date": "2027-04-23",
   "price": "£24.42"
@@ -433,11 +393,6 @@
   "name": "Big Wett",
   "date": "2027-02-12",
   "price": "£15.40"
- },
- {
-  "name": "Chains on Velvet",
-  "date": "2026-12-11",
-  "price": "£4.40–£5.50"
  },
  {
   "name": "CHVRCHES",
@@ -680,11 +635,6 @@
   "price": "£23.87"
  },
  {
-  "name": "Mama Oh No (Christmas Show)",
-  "date": "2026-12-11",
-  "price": "£13.20"
- },
- {
   "name": "New Year's Eve",
   "date": "2026-12-31",
   "price": "£11–£13.20"
@@ -723,5 +673,65 @@
   "name": "Tom A. Smith",
   "date": "2027-05-05",
   "price": "£15.95"
+ },
+ {
+  "name": "Ducking Punches",
+  "date": "2027-04-16",
+  "price": "£16.50"
+ },
+ {
+  "name": "High Parasite + Nailed To Obscurity",
+  "date": "2027-04-01",
+  "price": "£27.75"
+ },
+ {
+  "name": "Obie Trice",
+  "date": "2027-02-09",
+  "price": "£27.75"
+ },
+ {
+  "name": "Ocean Colour Scene",
+  "date": "2027-03-17",
+  "price": "£50.85"
+ },
+ {
+  "name": "Our Man In The Field",
+  "date": "2027-04-02",
+  "price": "£19.80"
+ },
+ {
+  "name": "Rare Americans",
+  "date": "2027-05-06",
+  "price": "£24.98–£62.16"
+ },
+ {
+  "name": "Serum's Birthday Bash",
+  "date": "2027-01-29",
+  "price": "£20.35"
+ },
+ {
+  "name": "Snot",
+  "date": "2027-03-30",
+  "price": "£29.97"
+ },
+ {
+  "name": "Space",
+  "date": "2027-05-08",
+  "price": "£27.20"
+ },
+ {
+  "name": "Special Kinda Madness",
+  "date": "2027-07-03",
+  "price": "£22.20"
+ },
+ {
+  "name": "Troy Redfern",
+  "date": "2027-09-18",
+  "price": "£16.50"
+ },
+ {
+  "name": "UEA Box Office Christmas Shutdown",
+  "date": "2026-12-19",
+  "price": "£17.60–£20.35"
  }
 ]
