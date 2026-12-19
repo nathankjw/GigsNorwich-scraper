@@ -5,6 +5,27 @@
   "why": "no exact match",
   "checked": "2026-12-16"
  },
+ "1000 rabbits": {
+  "mbid": "925c910a-122b-4c6a-8128-84862fd04f8c",
+  "name": "1000 Rabbits",
+  "type": "Group",
+  "country": "",
+  "links": [
+   [
+    "bandcamp",
+    "https://1000rabbitsband.bandcamp.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/6KouMFgMa5zEeyXaeg6fvA"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/1000rabbitsband/"
+   ]
+  ],
+  "checked": "2026-12-19"
+ },
  "2nd location": {
   "mbid": "0d6985a5-3683-474b-a8f6-357cb54fbced",
   "name": "2nd Location",
@@ -225,6 +246,12 @@
   ],
   "checked": "2026-12-04"
  },
+ "addictive mix": {
+  "mbid": null,
+  "name": "Addictive Mix",
+  "why": "no exact match",
+  "checked": "2026-12-19"
+ },
  "admt": {
   "mbid": "bdc02a78-7bb1-45c4-81b5-70115abc4508",
   "name": "ADMT",
@@ -290,6 +317,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "after thought band": {
+  "mbid": null,
+  "name": "After Thought Band",
+  "why": "no exact match",
+  "checked": "2026-12-19"
  },
  "after thougt": {
   "mbid": null,
@@ -2497,6 +2530,12 @@
   "why": "5 artists with this name",
   "checked": "2026-12-17"
  },
+ "dead horse": {
+  "mbid": null,
+  "name": "Dead Horse",
+  "why": "that artist has split up or died",
+  "checked": "2026-12-19"
+ },
  "dead raze": {
   "mbid": "cddc65da-a2e7-4b4a-9c3d-115e779fa7d5",
   "name": "Dead Raze",
@@ -2810,6 +2849,12 @@
    ]
   ],
   "checked": "2026-12-04"
+ },
+ "dogmatic": {
+  "mbid": null,
+  "name": "Dogmatic",
+  "why": "2 artists with this name",
+  "checked": "2026-12-19"
  },
  "doors alive": {
   "mbid": "95996d9f-a57e-47d7-b688-98e4b6217f8e",
@@ -3503,6 +3548,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "fine city strummers ukulele jam": {
+  "mbid": null,
+  "name": "Fine City Strummers Ukulele Jam",
+  "why": "no exact match",
+  "checked": "2026-12-19"
+ },
  "first time flyers": {
   "mbid": "4e4b08aa-0756-4ae5-91aa-40a853a8af8e",
   "name": "First Time Flyers",
@@ -3825,6 +3876,12 @@
   "name": "Gecko",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "generation 29": {
+  "mbid": null,
+  "name": "Generation 29",
+  "why": "no exact match",
+  "checked": "2026-12-19"
  },
  "george james": {
   "mbid": null,
@@ -5862,6 +5919,19 @@
   ],
   "checked": "2026-12-04"
  },
+ "maiden anglia": {
+  "mbid": "a7ea3341-7825-45d9-b77d-19e9f4ab07d7",
+  "name": "Maiden Anglia",
+  "type": "",
+  "country": "",
+  "links": [
+   [
+    "facebook",
+    "https://www.facebook.com/maidenanglia"
+   ]
+  ],
+  "checked": "2026-12-19"
+ },
  "maisie adam": {
   "mbid": "84d044c8-19df-4659-96fb-13974a306603",
   "name": "Maisie Adam",
@@ -6306,6 +6376,12 @@
   "name": "More",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "morning glory": {
+  "mbid": null,
+  "name": "Morning Glory?",
+  "why": "5 artists with this name",
+  "checked": "2026-12-19"
  },
  "morningstar": {
   "mbid": null,
@@ -6853,6 +6929,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "no half steppin": {
+  "mbid": null,
+  "name": "No Half Steppin",
+  "why": "no exact match",
+  "checked": "2026-12-19"
+ },
  "noasis": {
   "mbid": "e0501a0f-7f11-4189-a492-2dc9cd1a38a8",
   "name": "Noasis",
@@ -6977,6 +7059,12 @@
    ]
   ],
   "checked": "2026-12-04"
+ },
+ "nr ska": {
+  "mbid": null,
+  "name": "Nr Ska",
+  "why": "no exact match",
+  "checked": "2026-12-19"
  },
  "nsf": {
   "mbid": null,
@@ -7218,6 +7306,43 @@
   "name": "Orchestra Poly-Rythmo of Cotonou",
   "why": "no exact match",
   "checked": "2026-12-16"
+ },
+ "orchestre poly rythmo de cotonou": {
+  "mbid": "6e2e4f60-1a79-41fc-892e-47d61edf4569",
+  "name": "T.P. Orchestre Poly‐Rythmo",
+  "type": "Group",
+  "country": "BJ",
+  "links": [
+   [
+    "website",
+    "http://www.polyrythmo.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0eJnyYv95cVqWkoujUq7kb"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/332229148"
+   ],
+   [
+    "youtube",
+    "https://music.youtube.com/channel/UClRpd5qsFoP8fhVWdemJgng"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/OrchestrePolyRythmo"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/357255"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q2028674"
+   ]
+  ],
+  "checked": "2026-12-19"
  },
  "origin": {
   "mbid": null,
@@ -7758,6 +7883,12 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "porkys hot rockin": {
+  "mbid": null,
+  "name": "Porkys Hot Rockin",
+  "why": "no exact match",
+  "checked": "2026-12-19"
+ },
  "portland": {
   "mbid": null,
   "name": "The Portland",
@@ -7769,6 +7900,12 @@
   "name": "Pouch",
   "why": "that artist has split up or died",
   "checked": "2026-12-08"
+ },
+ "power promotions present hot one two": {
+  "mbid": null,
+  "name": "Power Promotions Present... Hot one Two",
+  "why": "no exact match",
+  "checked": "2026-12-19"
  },
  "power promotions present the brickmaker": {
   "mbid": null,
@@ -8323,6 +8460,14 @@
   ],
   "checked": "2026-12-03"
  },
+ "raw edge": {
+  "mbid": "2f5ecb3d-ae90-4ab9-992d-8de9d66aac53",
+  "name": "Raw Edge",
+  "type": "",
+  "country": "",
+  "links": [],
+  "checked": "2026-12-19"
+ },
  "red snapper": {
   "mbid": "89abed31-3a93-407e-a4a3-a94e193488cd",
   "name": "Red Snapper",
@@ -8451,6 +8596,12 @@
   ],
   "checked": "2026-12-03"
  },
+ "rock garden": {
+  "mbid": null,
+  "name": "Rock Garden",
+  "why": "no exact match",
+  "checked": "2026-12-19"
+ },
  "rock n roll circus": {
   "mbid": "7d911f79-4a0b-4fd0-9532-8b47cef34e48",
   "name": "Rock 'n' Roll Circus",
@@ -8475,6 +8626,12 @@
    ]
   ],
   "checked": "2026-12-06"
+ },
+ "ron sayer trio": {
+  "mbid": null,
+  "name": "Ron Sayer Trio",
+  "why": "no exact match",
+  "checked": "2026-12-19"
  },
  "rosadocs": {
   "mbid": "3c96b3c7-ba29-4452-afaa-3ae23519b51f",
@@ -8985,6 +9142,12 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "skaface uk": {
+  "mbid": null,
+  "name": "Skaface UK",
+  "why": "no exact match",
+  "checked": "2026-12-19"
+ },
  "skatopia": {
   "mbid": null,
   "name": "Skatopia",
@@ -9231,6 +9394,12 @@
   "name": "Sophie McCartney",
   "why": "no exact match",
   "checked": "2026-12-03"
+ },
+ "soul bags": {
+  "mbid": null,
+  "name": "Soul Bags",
+  "why": "no exact match",
+  "checked": "2026-12-19"
  },
  "south arcade": {
   "mbid": "de701d16-34d0-4ffb-a64e-2f07dea8e7a3",
@@ -10309,6 +10478,12 @@
   "name": "Uridium",
   "why": "2 artists with this name",
   "checked": "2026-12-02"
+ },
+ "v8 rockets": {
+  "mbid": null,
+  "name": "The V8 Rockets",
+  "why": "no exact match",
+  "checked": "2026-12-19"
  },
  "vic allen": {
   "mbid": "4a149d1a-8d2e-48f5-803b-27e040a7e642",

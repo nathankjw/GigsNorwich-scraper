@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 11:59",
+ "updated": "2026-12-19 11:29",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -269,7 +269,7 @@
    "description": "Join us for a Thriller of an evening, as we celebrate the legendary music of the KING OF POP."
   },
   "https://epic-tv.com/events/event/mungos-hi-fi-gardna": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "20:00",
    "doors": "20:00",
@@ -488,14 +488,6 @@
    "age": "All ages",
    "description": "The singer who fronted Kasabian through their biggest triumphs from 1997 to 2020 is hitting the road."
   },
-  "https://epic-tv.com/events/event/too-much-too-young-a-night-of-2-tone-ska-and-beyond": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:15",
-   "doors": "19:15",
-   "age": "14+",
-   "description": "'Too Much Too Young' tells the story of one of the most influential musical movements in British pop culture that became a timeless and iconic symbol."
-  },
   "https://epic-tv.com/events/event/uk-pink-floyd-experience": {
    "checked": "2026-12-15",
    "v": 2,
@@ -504,7 +496,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://epic-tv.com/events/event/waw-carols-carnage": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "14:30",
    "doors": "14:30",
@@ -512,7 +504,7 @@
    "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -824,8 +816,8 @@
    "doors": "19:30",
    "description": "Scottish saxophonist and composer Matt Carmichael has established himself as one of the most distinctive voices in contemporary jazz, drawing on both jazz and folk influences to create music of startling beauty and nuance."
   },
-  "https://norwichartscentre.co.uk/event/round-midnight-presents-orchestra-poly-rythmo-of-cotonou/": {
-   "checked": "2026-12-16",
+  "https://norwichartscentre.co.uk/event/round-midnight-presents-orchestre-poly-rythmo-de-cotonou/": {
+   "checked": "2026-12-19",
    "v": 2,
    "time": "19:30",
    "doors": "19:00",
@@ -859,14 +851,6 @@
    "time": "20:00",
    "doors": "19:30",
    "description": "Tara Clerkin Trio are Pat Benjamin, Sunny Joe Paradisos and Tara Clerkin, three musicians involved in a number of cult Bristol bands over the years before confidently settling down in triangle formation."
-  },
-  "https://norwichartscentre.co.uk/event/the-anna-mudeka-band/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:30",
-   "end": "22:35",
-   "description": "The Anna Mudeka Band 8 – 9pm Interval The Anna Mudeka Band 9.20 – 10.35pm"
   },
   "https://norwichartscentre.co.uk/event/the-bones-of-jr-jones/": {
    "checked": "2026-12-15",
@@ -1072,13 +1056,6 @@
    "end": "23:00",
    "description": "Phaseshifter x Dead Wax present: Rhododendron + Kulk Tuesday, April 20, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/qi0aahbv8pgv422767q94lbajjiwb1": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "21:00",
-   "end": "01:00",
-   "description": "a KLUBHAUS CHRISTMAS Friday, December 18, 2026 9:00 PM Saturday, December 19, 2026 1:00 AM Google Calendar ICS"
-  },
   "https://www.fatsoma.com/e/1l7hifxg/an-evening-with-kingy": {
    "checked": "2026-12-10",
    "v": 2,
@@ -1105,14 +1082,6 @@
    "end": "00:00",
    "age": "18+",
    "description": "An evening of music with local selector Tristan will be spinning tunes from 8pm."
-  },
-  "https://www.fatsoma.com/e/3y8joozg/resident-rave": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "It's that time of year, any excuse to get the family together under the disco ball for a big ol celebration. We have invited the Pêche boys down and they extended the invite to their pals HB & Harrison Knight, who both make their debut at the club!"
   },
   "https://www.fatsoma.com/e/49i06zhu/fabio-grooverider-up-close-personal-easter-sunday-day-rave": {
    "checked": "2026-12-15",
@@ -1185,14 +1154,6 @@
    "age": "18+",
    "description": "T'was the last dance before christmas and all through the building, nothing was silent, not even a room, all four floors were moving and shaking full of Decks balloons, 6 of our finest residents ready, all USB's plugged and loaded!"
   },
-  "https://www.fatsoma.com/e/bxqjfscx/an-evening-with-anna-b": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "age": "18+",
-   "description": "An evening of music with local selector Anna B will be spinning tunes from 8pm."
-  },
   "https://www.fatsoma.com/e/cujnqdye/globex-corp-tim-reaper-dwarde": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1228,7 +1189,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1252,7 +1213,7 @@
    "description": "An evening of music with local selectors Levi & Havez will be spinning tunes from 6pm. A good excuse to get out of the house in that timeless space between Christmas and NYE."
   },
   "https://www.fatsoma.com/e/k4q9k0n5/nick-curly": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1321,14 +1282,6 @@
     "PHREQ"
    ]
   },
-  "https://www.fatsoma.com/e/rkz4nhmb/the-2026-send-off": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "ORIGIN — THE 2026 SEND-OFF One final dance before the year is done. Origin returns for the final time in 2026, bringing one last night of drum & bass to close out the year properly."
-  },
   "https://www.fatsoma.com/e/rna2glkb/captain-wallop-presents-wallopverse": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1346,7 +1299,7 @@
    "description": "A party that we have to do each and every year - Erol Alkan all night long. If you haven't been to one of our To The Rhythm parties with Erol Alkan, then bag your ticket now, if you have been - we will see you on the dance floor!"
   },
   "https://www.fatsoma.com/e/ti0ufcsc/pete-tong": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1368,12 +1321,22 @@
    "checked": "2026-12-15",
    "v": 2
   },
+  "https://www.norfolkgigguide.com/band-details/Addictive+Mix": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "15:00",
+   "end": "18:00"
+  },
+  "https://www.norfolkgigguide.com/band-details/After+Thought+Band": {
+   "checked": "2026-12-19",
+   "v": 2
+  },
   "https://www.norfolkgigguide.com/band-details/Beautiful+Dangerous": {
    "checked": "2026-12-15",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Black+Dog++Music": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Bootleg+Boss": {
@@ -1396,6 +1359,28 @@
    "time": "20:30",
    "end": "23:00"
   },
+  "https://www.norfolkgigguide.com/band-details/Dead+Horse": {
+   "checked": "2026-12-19",
+   "v": 2
+  },
+  "https://www.norfolkgigguide.com/band-details/Dogmatic": {
+   "checked": "2026-12-19",
+   "v": 2
+  },
+  "https://www.norfolkgigguide.com/band-details/Fine+City+Strummers+Ukulele+Jam": {
+   "checked": "2026-12-19",
+   "v": 2
+  },
+  "https://www.norfolkgigguide.com/band-details/Generation+29": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "21:00",
+   "end": "23:50"
+  },
+  "https://www.norfolkgigguide.com/band-details/Maiden+Anglia": {
+   "checked": "2026-12-19",
+   "v": 2
+  },
   "https://www.norfolkgigguide.com/band-details/Mosh+Spice": {
    "checked": "2026-12-15",
    "v": 2
@@ -1403,6 +1388,12 @@
   "https://www.norfolkgigguide.com/band-details/Motorheadache": {
    "checked": "2026-12-15",
    "v": 2
+  },
+  "https://www.norfolkgigguide.com/band-details/NR+SKA": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "21:00",
+   "end": "23:50"
   },
   "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers": {
    "checked": "2026-12-15",
@@ -1412,41 +1403,89 @@
    "checked": "2026-12-15",
    "v": 2
   },
-  "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...++%40the+Brickmaker": {
-   "checked": "2026-12-15",
+  "https://www.norfolkgigguide.com/band-details/Porkys+Hot+Rockin": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "21:00",
+   "end": "23:00"
+  },
+  "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...+Hot+one+Two": {
+   "checked": "2026-12-19",
+   "v": 2
+  },
+  "https://www.norfolkgigguide.com/band-details/Raw+Edge": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "21:00",
+   "end": "23:50"
+  },
+  "https://www.norfolkgigguide.com/band-details/Rock+Garden": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "21:00",
+   "end": "23:50"
+  },
+  "https://www.norfolkgigguide.com/band-details/Ron+Sayer+Trio": {
+   "checked": "2026-12-19",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/Ska+Souls": {
    "checked": "2026-12-15",
    "v": 2
   },
+  "https://www.norfolkgigguide.com/band-details/Skaface+UK": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "15:00",
+   "end": "18:00"
+  },
+  "https://www.norfolkgigguide.com/band-details/Soul+Bags": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "15:00",
+   "end": "18:00"
+  },
   "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
    "checked": "2026-12-15",
+   "v": 2
+  },
+  "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band+Showcase": {
+   "checked": "2026-12-19",
    "v": 2
   },
   "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
    "checked": "2026-12-16",
    "v": 2
   },
+  "https://www.norfolkgigguide.com/band-details/The+V8+Rockets": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "15:00",
+   "end": "18:00"
+  },
   "https://www.norfolkgigguide.com/band-details/Wiggy+Stardust+and+the+Ciders+from+Jars": {
    "checked": "2026-12-15",
    "v": 2
   },
-  "https://www.norfolkgigguide.com/band-details/Xmas+Rox+Off": {
-   "checked": "2026-12-17",
+  "https://www.norfolkgigguide.com/band-details/Xmas+Punk+Sing+a+long": {
+   "checked": "2026-12-19",
    "v": 2
+  },
+  "https://www.norfolkgigguide.com/band-details/Xmas+Rox+Off": {
+   "checked": "2026-12-19",
+   "v": 2
+  },
+  "https://www.norfolkgigguide.com/tribute-band-details/%28Not+The+Story%29+...Morning+Glory%3F": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "21:00",
+   "end": "23:00"
   },
   "https://www.norwich.gov.uk/thehalls/britten-sinfonia-night-and-day-mozarts-sinfonia-concertante-and-haydns-symphony-no-8-le": {
    "checked": "2026-12-17",
    "v": 2,
    "time": "19:00",
    "description": "Feel the energy and joy of Britten Sinfonia's players as they perform in their signature unconducted form."
-  },
-  "https://www.norwich.gov.uk/thehalls/country-night-nashville": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:00",
-   "description": "Direct from the Royal Albert Hall, A Country Night in Nashville brings the buzz of a downtown honky-tonk to life, capturing the spirit of country music at its finest."
   },
   "https://www.norwich.gov.uk/thehalls/fleetwood-mac-songbook-ultimate-tribute-fleetwood-mac": {
    "checked": "2026-12-15",
@@ -1466,12 +1505,6 @@
    "v": 2,
    "time": "19:30",
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
-  },
-  "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe": {
-   "checked": "2026-12-18",
-   "v": 2,
-   "error": "HTTP 404",
-   "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
   },
   "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space": {
    "checked": "2026-12-10",
@@ -2307,8 +2340,9 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/space/": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2,
+   "time": "19:30",
    "doors": "19:30",
    "end": "23:00",
    "age": "14+",
@@ -2331,28 +2365,6 @@
    "end": "23:00",
    "age": "14+",
    "description": "In 2025 Split Dogs played 90 shows across the UK and Europe, to audiences of over 30,000 people. This included sold-out UK headline dates, a sold-out European headline run, and 22 festival appearances."
-  },
-  "https://www.ueaticketbookings.co.uk/event/the-900/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "22:30",
-   "age": "14+",
-   "description": "The 900 are the UK’s first and only Tony Hawk’s Pro Skater cover band. Formed by their mutual understanding that no other soundtrack could ever top THPS, The 900 gives you a reason for your back to hurt in the morning."
-  },
-  "https://www.ueaticketbookings.co.uk/event/the-9075-the-worlds-first-tribute-to-the-1975/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "23:00",
-   "age": "14+",
-   "description": "NORWICH! Due to popular demand The 9075 – The World’s First Tribute To The 1975 is heading back to the fine city for an extra special ‘Fan Voted Setlist’ show on Friday 18 th December with very special guests TBA.",
-   "support": [
-    "AFTERDRIVE",
-    "The Portland"
-   ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-blockheads/": {
    "checked": "2026-12-15",
@@ -2577,6 +2589,13 @@
     "The Shut Up"
    ]
   },
+  "https://www.voodoodaddysshowroom.co.uk/event/1000-rabbits/": {
+   "checked": "2026-12-19",
+   "v": 2,
+   "time": "19:00",
+   "end": "22:00",
+   "description": "1000 Rabbits. grooving, confessional art rock. Grounded by playful bass synthesiser, expressive vocal lines weave through a colourful tapestry of violin, guitar and drums, creating something immediate and immersive: rhythm-forward, emotionally raw, and built for bodies in motion."
+  },
   "https://www.voodoodaddysshowroom.co.uk/event/big-truck/": {
    "checked": "2026-12-17",
    "v": 2,
@@ -2621,7 +2640,7 @@
    "description": "Irish, Brighton-based Dessie Magee mixes folk-rock with blues and soul, pairing raw storytelling with a driving energy."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
@@ -2735,13 +2754,6 @@
    "end": "21:00",
    "description": "“Irresistible punk noise… Simply unavoidable in terms of early star power in the making and real potential” Still Listening Too damn right!"
   },
-  "https://www.voodoodaddysshowroom.co.uk/event/pilot-the-dune-master-charger-erronaut/": {
-   "checked": "2026-12-17",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:30",
-   "description": "PILOT THE DUNE Formed in 2020 and hailing from the city of Norwich comes the explosive stoner rock quartet PILOT THE DUNE."
-  },
   "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/": {
    "checked": "2026-12-14",
    "v": 2,
@@ -2764,7 +2776,7 @@
    "description": "Consisting of Anna Sutherland and Caspar Holloway, Sandhouse carve out a sound that folds together grunge guitars, bleary trip-hop production, warped psychedelia and nocturnal alt-pop."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-19",
    "v": 2,
    "time": "18:00",
    "end": "21:00",

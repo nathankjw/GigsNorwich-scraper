@@ -33,14 +33,6 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "hemiptera + supports",
-    "date": "2026-07-11",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/hemiptera-supports",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1791230717089-F7N8UURU4O0CWFSRMY0Q/hemiptera.webp",
-    "price": ""
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "THe wameki + police cops + more tba",
     "date": "2026-08-11",
     "url": "https://www.deadwaxnorwich.pub/whats-on/the-wameki-police-cops-more-tba",
@@ -200,89 +192,12 @@
     "price": "Free"
   },
   {
-    "venue": "Space",
-    "event_name": "Origin - The 2026 Send OFf",
-    "date": "2026-12-18",
-    "url": "https://www.fatsoma.com/e/rkz4nhmb/the-2026-send-off",
-    "image": "",
-    "price": "£3.50-£7",
-    "time": "23:00",
-    "end": "03:00",
-    "age": "18+",
-    "description": "ORIGIN — THE 2026 SEND-OFF One final dance before the year is done. Origin returns for the final time in 2026, bringing one last night of drum & bass to close out the year properly."
-  },
-  {
-    "venue": "Gonzos",
-    "event_name": "Resident Rave",
-    "date": "2026-12-18",
-    "url": "https://www.fatsoma.com/e/3y8joozg/resident-rave",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI5LzE3LzIzLzU3Lzg4Mi9SYWNrTXVsdGlwYXJ0MjAyNjEwMjktNTUtMWZiMjg5di5wbmciXV0",
-    "price": "£3-£7",
-    "time": "23:00",
-    "end": "03:00",
-    "age": "18+",
-    "description": "It's that time of year, any excuse to get the family together under the disco ball for a big ol celebration. We have invited the Pêche boys down and they extended the invite to their pals HB & Harrison Knight, who both make their debut at the club!"
-  },
-  {
-    "venue": "Next Door",
-    "event_name": "An evening with Anna B",
-    "date": "2026-12-18",
-    "url": "https://www.fatsoma.com/e/bxqjfscx/an-evening-with-anna-b",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE3LzEyLzQ5LzM0LzQyOS9SYWNrTXVsdGlwYXJ0MjAyNjExMTctNjMtZmlraTRlLnBuZyJdXQ",
-    "price": "£20",
-    "time": "20:00",
-    "end": "01:00",
-    "age": "18+",
-    "description": "An evening of music with local selector Anna B will be spinning tunes from 8pm."
-  },
-  {
-    "venue": "Holloway",
-    "event_name": "Lunavaria + Esoterica + Tee Martin (FREE SHOW)",
-    "date": "2026-12-18",
-    "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1795605807147-073D30CF-1F99-427B-9F50-0A20B05DF2F2.jpeg?alt=media&token=89357ce5-52b2-4203-a31a-dcf43444fa84",
-    "price": "Free"
-  },
-  {
-    "venue": "Epic",
-    "event_name": "Too Much Too Young - A Night of 2 Tone, Ska and Beyond",
-    "date": "2026-12-18",
-    "url": "https://epic-tv.com/events/event/too-much-too-young-a-night-of-2-tone-ska-and-beyond",
-    "image": "",
-    "price": "",
-    "time": "19:15",
-    "doors": "19:15",
-    "age": "14+",
-    "description": "'Too Much Too Young' tells the story of one of the most influential musical movements in British pop culture that became a timeless and iconic symbol."
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "The Anna Mudeka Band",
-    "date": "2026-12-18",
-    "url": "https://norwichartscentre.co.uk/event/the-anna-mudeka-band/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/08/Screenshot-2026-08-21-at-10.13.54-6a8816daa7aeb-800x450-c-default.png",
-    "price": "£16-£18.50",
-    "time": "20:00",
-    "doors": "19:30",
-    "end": "22:35",
-    "description": "The Anna Mudeka Band 8 – 9pm Interval The Anna Mudeka Band 9.20 – 10.35pm"
-  },
-  {
     "venue": "Waterfront",
     "event_name": "The 9075 – The World’s First Tribute To The 1975",
     "date": "2026-12-18",
     "url": "https://www.ueaticketbookings.co.uk/event/the-9075-the-worlds-first-tribute-to-the-1975/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/imresizer-resize-The9075-Square-Norwich-Supports-500x500.jpg.webp",
-    "price": "£19.80",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "23:00",
-    "age": "14+",
-    "description": "NORWICH! Due to popular demand The 9075 – The World’s First Tribute To The 1975 is heading back to the fine city for an extra special ‘Fan Voted Setlist’ show on Friday 18 th December with very special guests TBA.",
-    "support": [
-      "AFTERDRIVE",
-      "The Portland"
-    ]
+    "price": "£19.80"
   },
   {
     "venue": "Waterfront",
@@ -290,23 +205,7 @@
     "date": "2026-12-18",
     "url": "https://www.ueaticketbookings.co.uk/event/the-900/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/08/The-900_Square-500x500.png.webp",
-    "price": "£17.60",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "14+",
-    "description": "The 900 are the UK’s first and only Tony Hawk’s Pro Skater cover band. Formed by their mutual understanding that no other soundtrack could ever top THPS, The 900 gives you a reason for your back to hurt in the morning."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Pilot the dune + Master charger, Erronaut",
-    "date": "2026-12-18",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/pilot-the-dune-master-charger-erronaut/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzYvMTQvMTAvNTkvNDgvMjkvUmFja011bHRpcGFydDIwMjYwNjE0LTU5LTE4ams0b2QuanBnIl1d?ar=16:9&fit=crop",
-    "price": "£10",
-    "time": "19:00",
-    "end": "22:30",
-    "description": "PILOT THE DUNE Formed in 2020 and hailing from the city of Norwich comes the explosive stoner rock quartet PILOT THE DUNE."
+    "price": ""
   },
   {
     "venue": "Dead Wax",
@@ -314,17 +213,6 @@
     "date": "2026-12-18",
     "url": "https://www.deadwaxnorwich.pub/whats-on/qi0aahbv8pgv422767q94lbajjiwb1",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795026814992-Z6HO5NSRCXECUX0LVUJ8/Screenshot+2026-11-18+at+18.31.14.png",
-    "price": "",
-    "time": "21:00",
-    "end": "01:00",
-    "description": "a KLUBHAUS CHRISTMAS Friday, December 18, 2026 9:00 PM Saturday, December 19, 2026 1:00 AM Google Calendar ICS"
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Counterfeit Brits",
-    "date": "2026-12-18",
-    "url": "https://www.norfolkgigguide.com/band-details/Counterfeit+Brits",
-    "image": "",
     "price": ""
   },
   {
@@ -333,9 +221,7 @@
     "date": "2026-12-18",
     "url": "https://www.norwich.gov.uk/thehalls/country-night-nashville",
     "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-05/Nashville.png?h=5fb92bf9&itok=LUvCb6bK",
-    "price": "",
-    "time": "19:00",
-    "description": "Direct from the Royal Albert Hall, A Country Night in Nashville brings the buzz of a downtown honky-tonk to life, capturing the spirit of country music at its finest."
+    "price": ""
   },
   {
     "venue": "The Church",
@@ -344,34 +230,6 @@
     "url": "https://www.thechurchpianobar.co.uk/calendar",
     "image": "",
     "price": ""
-  },
-  {
-    "venue": "Klanghaus",
-    "event_name": "DayStar",
-    "date": "2026-12-18",
-    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
-    "image": "",
-    "price": "£5.59-£19.44",
-    "time": "17:00",
-    "end": "18:15",
-    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Step On: Indie Anthems",
-    "date": "2026-12-18",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Revolucion de Cuba",
-    "event_name": "Tuto Tribe!",
-    "date": "2026-12-18",
-    "url": "https://www.revoluciondecuba.com/events/norwich/12931/tuto-tribe",
-    "image": "https://www.revoluciondecuba.com/wp-content/themes/decuba/app/img/svg/location-pin.svg",
-    "price": "",
-    "description": "We’re turning up the heat with a special live edition featuring the electric Tuto Tribe. From 7PM, the band brings high-energy Latin rhythms, feel-good soul, and the perfect party atmosphere to kick off your weekend at Revolución de Cuba."
   },
   {
     "venue": "Space",
@@ -542,7 +400,7 @@
     "date": "2026-12-19",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£19.44",
+    "price": "£5.59-£26",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -558,6 +416,14 @@
   {
     "venue": "Reindeer",
     "event_name": "Welcome to Messijoes",
+    "date": "2026-12-19",
+    "url": "",
+    "image": "",
+    "price": ""
+  },
+  {
+    "venue": "Rumsey Wells",
+    "event_name": "No Half Steppin (Free Entry)",
     "date": "2026-12-19",
     "url": "",
     "image": "",
@@ -629,6 +495,14 @@
     "end": "22:00"
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Xmas Punk Sing a long",
+    "date": "2026-12-20",
+    "url": "https://www.norfolkgigguide.com/band-details/Xmas+Punk+Sing+a+long",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "The Church",
     "event_name": "Reuben Ard",
     "date": "2026-12-20",
@@ -642,7 +516,7 @@
     "date": "2026-12-20",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£19.44",
+    "price": "£5.59-£26",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -733,7 +607,7 @@
     "date": "2026-12-21",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£19.44",
+    "price": "£5.59-£26",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -889,7 +763,7 @@
     "date": "2026-12-29",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£19.44",
+    "price": "£5.59-£26",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -1021,7 +895,7 @@
     "date": "2026-12-31",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£19.44",
+    "price": "£5.59-£26",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -1054,12 +928,22 @@
     "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Nr Ska",
+    "date": "2027-01-02",
+    "url": "https://www.norfolkgigguide.com/band-details/NR+SKA",
+    "image": "",
+    "price": "",
+    "time": "21:00",
+    "end": "23:50"
+  },
+  {
     "venue": "Klanghaus",
     "event_name": "DayStar",
     "date": "2027-01-02",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£19.44",
+    "price": "£5.59-£26",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -1078,7 +962,7 @@
     "date": "2027-01-03",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£19.44",
+    "price": "£5.59-£26",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -1128,6 +1012,16 @@
     "description": "BLACK MATH Black Math are bringing their signature brand of Prog-Psych-Punk from the sunny shores of South Africa all the way to the wintery greyscape of the UK this January."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Raw Edge",
+    "date": "2027-01-08",
+    "url": "https://www.norfolkgigguide.com/band-details/Raw+Edge",
+    "image": "",
+    "price": "",
+    "time": "21:00",
+    "end": "23:50"
+  },
+  {
     "venue": "Holloway",
     "event_name": "Bad Breeding, Blind Eye & Haavat (Anarcho-Punk/Hardcore/Crust)",
     "date": "2027-01-09",
@@ -1172,6 +1066,14 @@
     "end": "22:30",
     "age": "14+",
     "description": "Matt Embree is an American singer, songwriter, guitarist, and producer best known as the frontman of RX Bandits. He is also a member of The Sound of Animals Fighting, where he performs as “The Walrus,” and has toured with Dispatch since 2016."
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Maiden Anglia",
+    "date": "2027-01-10",
+    "url": "https://www.norfolkgigguide.com/band-details/Maiden+Anglia",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Arts Centre",
@@ -1252,6 +1154,14 @@
     "description": "OFF BEAT PROMOTIONS presents an evening of gothic rock & post-punk featuring three of the UKs top contempory acts... GROOVING IN GREEN - is a Brighton-based gothic rock band known for blending darkwave atmospheres with post-punk energy and modern alternative influences."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "After Thought Band",
+    "date": "2027-01-16",
+    "url": "https://www.norfolkgigguide.com/band-details/After+Thought+Band",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Palaye Royale",
     "date": "2027-01-17",
@@ -1263,6 +1173,14 @@
     "end": "21:00",
     "age": "14+",
     "description": "ACCESSIBILTY AREA IS FULL. Apologies for any disappointment caused. Please direct any queries to boxoffice@uea.ac.uk"
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Ron Sayer Trio",
+    "date": "2027-01-17",
+    "url": "https://www.norfolkgigguide.com/band-details/Ron+Sayer+Trio",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Arts Centre",
@@ -1368,6 +1286,16 @@
     ]
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Rock Garden",
+    "date": "2027-01-22",
+    "url": "https://www.norfolkgigguide.com/band-details/Rock+Garden",
+    "image": "",
+    "price": "",
+    "time": "21:00",
+    "end": "23:50"
+  },
+  {
     "venue": "Holloway",
     "event_name": "Offbeat presents BREAK THEM + HeelTurn + LivingSpite",
     "date": "2027-01-23",
@@ -1384,6 +1312,16 @@
     "price": ""
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "(Not The Story) ...Morning Glory?",
+    "date": "2027-01-23",
+    "url": "https://www.norfolkgigguide.com/tribute-band-details/%28Not+The+Story%29+...Morning+Glory%3F",
+    "image": "",
+    "price": "",
+    "time": "21:00",
+    "end": "23:00"
+  },
+  {
     "venue": "Epic",
     "event_name": "Little Lifts Fitness Festival w/ Tribe Collective",
     "date": "2027-01-24",
@@ -1393,6 +1331,24 @@
     "time": "09:30",
     "end": "14:45",
     "description": "Join us and the amazing Amy Bobbins from Tribe Collective for the return of the Little Lifts Fitness Festival!"
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Porkys Hot Rockin",
+    "date": "2027-01-24",
+    "url": "https://www.norfolkgigguide.com/band-details/Porkys+Hot+Rockin",
+    "image": "",
+    "price": "",
+    "time": "21:00",
+    "end": "23:00"
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Fine City Strummers Ukulele Jam",
+    "date": "2027-01-24",
+    "url": "https://www.norfolkgigguide.com/band-details/Fine+City+Strummers+Ukulele+Jam",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Holloway",
@@ -1555,6 +1511,17 @@
     "description": "The second album by South London seven-piece Fat Dog is titled Cancel Me (I’m Tired) . After releasing their debut album WOOF. in 2024 and becoming one of the UK’s most exciting breakthrough bands in the process, they have a good reason to be tired."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "1000 Rabbits",
+    "date": "2027-01-28",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/1000-rabbits/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzE4LzE0LzUwLzIvMzUwL1JhY2tNdWx0aXBhcnQyMDI2MTIxOC02Mi0xc2FkM2E4LmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£8",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "1000 Rabbits. grooving, confessional art rock. Grounded by playful bass synthesiser, expressive vocal lines weave through a colourful tapestry of violin, guitar and drums, creating something immediate and immersive: rhythm-forward, emotionally raw, and built for bodies in motion."
+  },
+  {
     "venue": "Brickmakers",
     "event_name": "Open  mic  night with Peter Turrell",
     "date": "2027-01-28",
@@ -1699,6 +1666,24 @@
     "description": "Following many sold out dates across the country NOASIS return to NORWICH on Saturday 31st January for one giant party and a celebration of one of the greatest bands this country has ever produced."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Dead Horse",
+    "date": "2027-01-30",
+    "url": "https://www.norfolkgigguide.com/band-details/Dead+Horse",
+    "image": "",
+    "price": ""
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Skaface UK",
+    "date": "2027-01-31",
+    "url": "https://www.norfolkgigguide.com/band-details/Skaface+UK",
+    "image": "",
+    "price": "",
+    "time": "15:00",
+    "end": "18:00"
+  },
+  {
     "venue": "Ribs of Beef",
     "event_name": "Hillbilly Goats Gruff",
     "date": "2027-01-31",
@@ -1835,6 +1820,14 @@
     "description": "Formed in 2024 by members Daisy Miles, Davey Purdie, Craig Harkness and Kylie MacNaughton, the Glasgow based electronic outfit explore themes of love, despair and the uncertainty of the human experience."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Dogmatic",
+    "date": "2027-02-05",
+    "url": "https://www.norfolkgigguide.com/band-details/Dogmatic",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Gonzos",
     "event_name": "Erol Alkan - All Night Long - To The Rhythm",
     "date": "2027-02-06",
@@ -1893,6 +1886,14 @@
     "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Counterfeit Brits",
+    "date": "2027-02-06",
+    "url": "https://www.norfolkgigguide.com/band-details/Counterfeit+Brits",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Admt",
     "date": "2027-02-07",
@@ -1921,6 +1922,16 @@
       "Atlas : Empire",
       "Muntjax"
     ]
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Addictive Mix",
+    "date": "2027-02-07",
+    "url": "https://www.norfolkgigguide.com/band-details/Addictive+Mix",
+    "image": "",
+    "price": "",
+    "time": "15:00",
+    "end": "18:00"
   },
   {
     "venue": "Waterfront",
@@ -2044,14 +2055,6 @@
       "Caesar Harpoon",
       "The Mariner of Danu"
     ]
-  },
-  {
-    "venue": "Holloway",
-    "event_name": "Tellemahookah + Moss Valley",
-    "date": "2027-02-12",
-    "url": "https://thehollowaynorwich.com/events",
-    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1797252721351-IMG_3858.webp?alt=media&token=e994e67f-2ae5-4c0d-a68c-045563349f83",
-    "price": ""
   },
   {
     "venue": "Maddermarket",
@@ -2195,6 +2198,16 @@
     "description": "Big Truck is the sound of Laurie Vincent stepping into a different light. Known for the raw intensity of SOFT PLAY, here he trades abrasion for atmosphere - crafting songs that move between indie-pop melody, cinematic sweep, and offbeat charm."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "The V8 Rockets",
+    "date": "2027-02-14",
+    "url": "https://www.norfolkgigguide.com/band-details/The+V8+Rockets",
+    "image": "",
+    "price": "",
+    "time": "15:00",
+    "end": "18:00"
+  },
+  {
     "venue": "Epic",
     "event_name": "NSF 2027: Dino Duel",
     "date": "2027-02-16",
@@ -2313,6 +2326,14 @@
     "description": "Jamie Lenman appeared on the UK underground scene in the early 2000s as the singer, songwriter and guitarist for cult heroes Reuben, who toured relentlessly for eight years and delivered three critically acclaimed albums which are still shifting units today."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "The Blue Lion Band Showcase",
+    "date": "2027-02-18",
+    "url": "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band+Showcase",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Gonzos",
     "event_name": "Girls Don’t Sync",
     "date": "2027-02-19",
@@ -2381,10 +2402,18 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "Power Promotions Present...  @the Brickmaker",
+    "event_name": "Power Promotions Present... Hot one Two",
     "date": "2027-02-19",
-    "url": "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...++%40the+Brickmaker",
+    "url": "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...+Hot+one+Two",
     "image": "",
+    "price": ""
+  },
+  {
+    "venue": "Holloway",
+    "event_name": "Tellemahookah + Moss Valley",
+    "date": "2027-02-20",
+    "url": "https://thehollowaynorwich.com/events",
+    "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1797252721351-IMG_3858.webp?alt=media&token=e994e67f-2ae5-4c0d-a68c-045563349f83",
     "price": ""
   },
   {
@@ -2455,6 +2484,16 @@
     "time": "19:00",
     "end": "22:00",
     "description": "MAQUINA. are a Lisbon-based trio and one of the most active Portuguese bands on the European circuit. The current lineup features Halison Peres (drums and vocals), João Cavalheiro (guitar) and José Rego (bass)."
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Soul Bags",
+    "date": "2027-02-21",
+    "url": "https://www.norfolkgigguide.com/band-details/Soul+Bags",
+    "image": "",
+    "price": "",
+    "time": "15:00",
+    "end": "18:00"
   },
   {
     "venue": "Waterfront",
@@ -2659,6 +2698,16 @@
     ]
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Generation 29",
+    "date": "2027-02-26",
+    "url": "https://www.norfolkgigguide.com/band-details/Generation+29",
+    "image": "",
+    "price": "",
+    "time": "21:00",
+    "end": "23:50"
+  },
+  {
     "venue": "Gonzos",
     "event_name": "Reeshy - All Night Long Tour",
     "date": "2027-02-27",
@@ -2743,6 +2792,14 @@
     "time": "17:00",
     "end": "21:00",
     "description": "Lassie are Emily Winng (UK) and Camille Dávila (USA), together they bring dark Lynchian psychedelic-folk laced with tribal-punk, filtered through lilting melodies and hard-hitting harmonies."
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Fine City Strummers Ukulele Jam",
+    "date": "2027-02-28",
+    "url": "https://www.norfolkgigguide.com/band-details/Fine+City+Strummers+Ukulele+Jam",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Waterfront",
@@ -2942,7 +2999,7 @@
     "event_name": "happydaze",
     "date": "2027-03-11",
     "url": "https://www.ueaticketbookings.co.uk/event/happydaze/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/imresizer-resize-Happydaze_Square_-Norwich-500x500.jpg.webp",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/10/imresizer-resize-happydaze_Supports-02-500x500.jpg.webp",
     "price": "£13.20",
     "time": "19:30",
     "doors": "19:30",
@@ -3653,9 +3710,9 @@
   },
   {
     "venue": "Arts Centre",
-    "event_name": "Round Midnight presents Orchestra Poly-Rythmo of Cotonou",
+    "event_name": "Round Midnight presents Orchestre Poly-Rythmo de Cotonou",
     "date": "2027-04-11",
-    "url": "https://norwichartscentre.co.uk/event/round-midnight-presents-orchestra-poly-rythmo-of-cotonou/",
+    "url": "https://norwichartscentre.co.uk/event/round-midnight-presents-orchestre-poly-rythmo-de-cotonou/",
     "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-16.07.32-6b2165cb9dac1-800x450-c-default.png",
     "price": "£21-£24",
     "time": "19:30",
@@ -4224,7 +4281,7 @@
     "date": "2027-05-06",
     "url": "https://www.ueaticketbookings.co.uk/event/rare-americans/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Rare-Americans-2027-Norwich-1x1-1-500x500.jpg.webp",
-    "price": "£24.98-£62.16",
+    "price": "£24.98–£62.16",
     "time": "19:30",
     "doors": "19:30",
     "end": "23:00",
@@ -4281,6 +4338,7 @@
     "url": "https://www.ueaticketbookings.co.uk/event/space/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Space_-02-500x500.png.webp",
     "price": "£27.20",
+    "time": "19:30",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
