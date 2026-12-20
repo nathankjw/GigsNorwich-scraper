@@ -22,7 +22,7 @@ from collections import Counter
 from difflib import SequenceMatcher
 from datetime import datetime
 from pathlib import Path
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, parse_qs, parse_qsl, urlencode, urlunparse
 
 # ── Optional scraping imports (checked at runtime) ───────────────────────────
 try:
@@ -102,7 +102,7 @@ DEFAULT_VENUE_LINKS: dict[str, str] = {
     "Holloway":     "https://thehollowaynorwich.com/events",
     "Yalm":         "https://www.yalm.co.uk/events",
     "Arts Centre":  "https://norwichartscentre.co.uk/event/category/music/",
-    "Brickmakers":  "https://brickmakersnorwich.co.uk/",
+    "Brickmakers":  "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "Space":        "https://www.spacestudiosnorwich.com/",
     "Last Pub":     "https://www.instagram.com/lastpubstanding/?hl=en",
     "HMV":          "https://www.instagram.com/hmv_norwich/?hl=en",
@@ -279,6 +279,20 @@ _FILTER_PHONE = re.compile(r"01603[\s\-]?\d")
 def _normalise_for_match(name: str) -> str:
     """Lowercase, strip punctuation, and collapse whitespace for fuzzy matching."""
     return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
+
+
+# Sites never linked to or used, whichever scraper or hand-added row a link came from.
+BANNED_HOSTS = ("norfolkgigguide.com",)
+
+
+def drop_banned_links(events: list[dict]) -> list[dict]:
+    """Replace any link or picture from a banned site with the venue's own page."""
+    for e in events:
+        if any(h in (e.get("url") or "") for h in BANNED_HOSTS):
+            e["url"] = DEFAULT_VENUE_LINKS.get(shorten_venue(e.get("venue", ""), DEFAULT_ALIASES), "") or ""
+        if any(h in (e.get("image") or "") for h in BANNED_HOSTS):
+            e["image"] = None
+    return events
 
 
 def dedupe_events(events: list[dict], threshold: float = 0.6) -> list[dict]:
@@ -1980,250 +1994,141 @@ def scrape_dead_wax(session, log) -> list[dict]:
     return events
 
 
-def scrape_brickmakers_gig_guide(session, log) -> list[dict]:
+# Ticket sites the Brickmakers links to; any other link in a gig's text is ignored.
+_BRICK_TICKET_HOSTS = ("wegottickets.com", "ents24.com", "eventbrite.", "skiddle.com", "seetickets",
+                       "ticketsource.", "tickettailor.com", "fatsoma.com", "ticketweb.", "gigantic.com")
+_BRICK_DATE = re.compile(
+    r"^(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3,9})\b\s*:?\s*(.*)$",
+    re.IGNORECASE)
+_BRICK_MONTH_HEAD = re.compile(r"\b([a-z]{3,9})\s+(20\d\d)\b", re.IGNORECASE)
+_BRICK_NOT_TITLE = re.compile(
+    r"^(free\s+ent\w*|tickets?\b.*|doors?\b.*|entry\b.*|£\s*\d.*|\d{1,2}([.:]\d{2})?\s*(am|pm)\b.*|"
+    r"please\b.*|\d{5}[\s-]?\d+.*|\d+\+.*|midnight curfew.*|h)$", re.IGNORECASE)
+
+
+def _unwrap_link(href: str) -> str:
+    """Facebook wraps links (l.facebook.com/l.php?u=...) and adds fbclid: undo both."""
+    p = urlparse(href)
+    if p.netloc.endswith("facebook.com") and p.path.startswith("/l.php"):
+        href = parse_qs(p.query).get("u", [href])[0]
+        p = urlparse(href)
+    q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if k not in ("fbclid", "aff")]
+    return urlunparse(p._replace(query=urlencode(q)))
+
+
+def parse_brickmakers_gigs(html: str, today, page_url: str) -> list[dict]:
     """
-    Norfolk Gig Guide — scrape all pages and return only Brickmakers gigs.
-
-    Page structure:
-        div.gig_bg
-          div.large-4 col 0 → act name   (h3 > a)
-          div.large-4 col 1 → date       (h3 text, e.g. "Wednesday 20 May 2026")
-          div.large-4 col 2 → venue      (h3 > a)
-
-    This listing site is text-only — no per-gig artwork anywhere in
-    gig_bg — so "image" is always left as None here. dedupe_events() will
-    backfill it from scrape_brickmakers_website() if that source has a
-    poster for the same date/act. The same goes for "price": the listing
-    has no prices, so it's left as None and borrowed from the website
-    scrape by dedupe_events() where available.
-
-    Stops paginating when a page returns no gig_bg divs.
+    The Brickmakers' gigs page (WordPress): month headings ("DECEMBER 2026:")
+    followed by one media-and-text block per gig. In the text half, the first
+    line is the date ("Thursday 10th December:"), then the act (on the same
+    line after the colon, or the next line), then the time, a description,
+    a price ("FREE ENTRY") and sometimes a "TICKETS HERE" link.
     """
-    VENUE      = "The Brickmakers - Norwich"
-    BASE_URL   = "https://www.norfolkgigguide.com/"
-    VENUE_SLUG = "The+Brickmakers+-+Norwich"
-
-    log(f"\n{'─'*48}", "dim")
-    log(f"  Scraping Norfolk Gig Guide → {VENUE}", "plain")
-    log(f"{'─'*48}", "dim")
-
+    soup = BeautifulSoup(html, "lxml")
+    head_year: dict[int, int] = {}          # month number -> year from the nearest heading above
     events = []
-    page   = 1
-
-    while True:
-        url = f"{BASE_URL}?pg={page}&searchList=&searchFor="
-        log(f"  Fetching page {page}…", "dim")
-
-        try:
-            resp = session.get(url, timeout=15)
-            resp.raise_for_status()
-        except Exception as e:
-            log(f"  ✗  Page {page} failed: {e}", "err")
+    months = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun",
+                                          "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+    for el in soup.find_all(["h1", "h2", "h3", "h4", "div"]):
+        if el.name != "div":
+            m = _BRICK_MONTH_HEAD.search(el.get_text(" ", strip=True))
+            if m and m.group(1)[:3].lower() in months:
+                head_year[months[m.group(1)[:3].lower()]] = int(m.group(2))
+            continue
+        if "wp-block-media-text__content" not in (el.get("class") or []):
+            continue
+        lines = []
+        for p in el.find_all(["p", "h2", "h3", "h4"]):
+            for br in p.find_all("br"):
+                br.replace_with("\n")
+            lines += [re.sub(r"\s+", " ", ln).strip(" :") for ln in p.get_text().split("\n")]
+        lines = [ln for ln in lines if ln]
+        date_str, title = None, ""
+        for i, ln in enumerate(lines):
+            m = _BRICK_DATE.match(ln)
+            if not m:
+                continue
+            month = months.get(m.group(2)[:3].lower())
+            if not month:
+                continue
+            day = int(m.group(1))
+            from datetime import date as _date
+            years = ([head_year[month]] if month in head_year else []) + [today.year, today.year + 1]
+            for y in years:
+                try:
+                    d = _date(y, month, day)
+                except ValueError:
+                    continue
+                if month in head_year or (d - today).days >= -60:
+                    date_str = d.isoformat()
+                    break
+            rest = m.group(3).strip(" :")
+            candidates = ([rest] if rest else []) + lines[i + 1:]
+            title = next((c for c in candidates if not _BRICK_NOT_TITLE.match(c)), "")
             break
-
-        soup = BeautifulSoup(resp.text, "lxml")
-        gigs = soup.select("div.gig_bg")
-
-        if not gigs:
-            log(f"  No gigs on page {page} — done paginating", "dim")
-            break
-
-        found_on_page = 0
-        for gig in gigs:
-            cols = gig.select("div.large-4.columns")
-            if len(cols) < 3:
-                continue
-
-            # Venue — third column
-            venue_tag = cols[2].select_one("h3 a")
-            if not venue_tag:
-                continue
-            venue_name = venue_tag.get_text(strip=True)
-            if "brickmakers" not in venue_name.lower():
-                continue
-
-            # Act name — first column
-            act_tag  = cols[0].select_one("h3 a")
-            act_name = act_tag.get_text(strip=True) if act_tag else cols[0].get_text(strip=True)
-
-            # Date — second column h3 text ("Wednesday 20 May 2026")
-            date_tag = cols[1].select_one("h3")
-            date_str = _parse_date(date_tag.get_text(strip=True)) if date_tag else None
-
-            if not date_str:
-                log(f"  ⚠  No date for: {act_name}", "warn")
-                continue
-
-            # Detail URL — link on the act name
-            act_href = act_tag["href"] if act_tag and act_tag.get("href") else ""
-            event_url = BASE_URL.rstrip("/") + act_href if act_href.startswith("/") else act_href or BASE_URL
-
-            events.append({
-                "venue":      VENUE,
-                "event_name": act_name,
-                "date":       date_str,
-                "url":        event_url,
-                "image":      None,
-                "price":      None,
-            })
-            log(f"  ✓  {date_str}  {act_name}", "ok")
-            found_on_page += 1
-
-        log(f"  → {found_on_page} Brickmakers gig(s) on page {page}", "dim")
-        page += 1
-
-        # Safety cap — gig guide unlikely to exceed 20 pages of upcoming events
-        if page > 20:
-            log("  ⚠  Reached page limit (20) — stopping", "warn")
-            break
-
-        time.sleep(0.5)   # be polite between requests
-
-    log(f"  → {len(events)} Brickmakers gig(s) total", "dim")
+        if not date_str or not title:
+            continue
+        ticket = ""
+        for a in el.find_all("a", href=True):
+            href = _unwrap_link(a["href"])
+            if any(h in urlparse(href).netloc for h in _BRICK_TICKET_HOSTS):
+                ticket = href
+                break
+        image = None
+        wrapper = el.find_parent(class_=re.compile(r"wp-block-media-text\b"))
+        img = wrapper.find("img") if wrapper else None
+        if img is not None:
+            image = img.get("data-orig-file") or (img.get("src") or "").split("?")[0] or None
+        title = re.sub(r"\s*@\s*the brickmakers\s*$", "", title, flags=re.I).strip(" -–")
+        events.append({"date": date_str, "event_name": title, "url": ticket or page_url,
+                       "image": image, "price": _extract_price(el.get_text(" ", strip=True))})
     return events
 
 
-def scrape_brickmakers_website(driver, log) -> list[dict]:
+def scrape_brickmakers_website(session, log) -> list[dict]:
     """
-    The Brickmakers — direct scrape from their own website (Selenium).
-    URL: https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/
-
-    Each gig lives in a div.wp-block-media-text__content block, which is
-    the *text* half of a WordPress "media + text" block — the image half
-    is a sibling div.wp-block-media-text__media containing the poster
-    <img>, not inside .content itself. So the poster is fetched from the
-    text block's parent (the outer wp-block-media-text wrapper), not from
-    inside content.
-
-    The first <p> inside .content holds the event info in <strong> tags:
-
-        Variation A (separate strongs):
-            <strong>Wed 3rd June:</strong>
-            <strong>ACT NAME</strong>
-            <strong>8pm</strong>
-
-        Variation B (date:title in one strong):
-            <strong>Sat 13th June:Brickmakers Battle Of The Bands</strong>
-            <strong>8pm</strong>
-
-    Junk titles (FREE ENTRY, TICKETS HERE, phone numbers, etc.) are skipped.
-
-    Price: taken from the whole text block (e.g. "Entry £5", "FREE ENTRY").
+    The Brickmakers — straight from their own gigs page (brickmakersnorwich.co.uk,
+    a WordPress.com site). Reads the page itself, or the same page through the
+    WordPress.com data feed if the page can't be read. See parse_brickmakers_gigs.
+    (The Norfolk Gig Guide is never used as a source.)
     """
+    from datetime import date as _date
     VENUE = "The Brickmakers - Norwich"
     URL   = "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/"
-
-    # Strings that are not act names
-    _JUNK = re.compile(
-        r"^(free\s+entry|tickets?\s+(here|available|on\s+sale)|doors?\s+\d|"
-        r"\d{5}[\s\-]?\d+|cask\s+master|£\d|\d+\s*(am|pm)$|^uk$|"
-        r"entry\s+£|no\s+entry|\+\s+support)",
-        re.IGNORECASE,
-    )
+    FEED  = ("https://public-api.wordpress.com/wp/v2/sites/brickmakersnorwich.co.uk/pages"
+             "?slug=brickmakers-gigs&_fields=content")
 
     log(f"\n{'─'*48}", "dim")
     log(f"  Scraping Brickmakers (website)", "plain")
     log(f"{'─'*48}", "dim")
 
-    events = []
-    try:
-        driver.get(URL)
+    found = []
+    for source in ("page", "feed"):
         try:
-            WebDriverWait(driver, 15).until(
-                EC.presence_of_element_located(
-                    (By.CSS_SELECTOR, "div.wp-block-media-text__content")
-                )
-            )
-        except Exception:
-            pass
-        time.sleep(3)
+            if source == "page":
+                resp = session.get(URL, timeout=25)
+                resp.raise_for_status()
+                html = resp.text
+            else:
+                resp = session.get(FEED, timeout=25)
+                resp.raise_for_status()
+                html = (resp.json() or [{}])[0].get("content", {}).get("rendered", "")
+            found = parse_brickmakers_gigs(html, _date.today(), URL)
+            log(f"  Read the {source}: {len(found)} gig(s)", "dim")
+            if found:
+                break
+        except Exception as e:
+            log(f"  ⚠  Brickmakers {source} failed: {e}", "warn")
 
-        soup   = BeautifulSoup(driver.page_source, "lxml")
-        blocks = soup.find_all("div", class_="wp-block-media-text__content")
-        log(f"  Found {len(blocks)} content block(s)", "dim")
-
-        for block in blocks:
-            try:
-                first_p = block.find("p")
-                if not first_p:
-                    continue
-                strongs = [s.get_text(strip=True)
-                           for s in first_p.find_all("strong")
-                           if s.get_text(strip=True)]
-                if not strongs:
-                    continue
-
-                date_str = None
-                title    = None
-
-                for i, s in enumerate(strongs):
-                    # Variation B: "Date:Title" fused in one strong
-                    if ":" in s:
-                        parts          = s.split(":", 1)
-                        date_candidate = parts[0].strip()
-                        title_candidate = parts[1].strip() if len(parts) > 1 else ""
-                        parsed = _parse_date(date_candidate)
-                        if parsed:
-                            date_str = parsed
-                            if title_candidate and not _JUNK.match(title_candidate):
-                                title = title_candidate
-                            else:
-                                # Title must come from a later strong
-                                for s2 in strongs[i + 1:]:
-                                    if re.fullmatch(
-                                            r"\d{1,2}[\.:]*\d{0,2}\s*(am|pm)?",
-                                            s2, re.IGNORECASE):
-                                        continue
-                                    if not _JUNK.match(s2):
-                                        title = s2
-                                        break
-                            break
-                    else:
-                        # Variation A: pure date string (may end with colon)
-                        parsed = _parse_date(s.rstrip(":"))
-                        if parsed:
-                            date_str = parsed
-                            for s2 in strongs[i + 1:]:
-                                if re.fullmatch(
-                                        r"\d{1,2}[\.:]*\d{0,2}\s*(am|pm)?",
-                                        s2, re.IGNORECASE):
-                                    continue
-                                if not _JUNK.match(s2):
-                                    title = s2
-                                    break
-                            break
-
-                if not date_str or not title:
-                    if date_str:  # date found but no usable title — silently skip
-                        pass
-                    else:
-                        log(f"  ⚠  Could not parse block: {strongs[:3]}", "warn")
-                    continue
-
-                # Poster — sibling .wp-block-media-text__media div, under
-                # the shared wp-block-media-text parent wrapper.
-                image_url = None
-                wrapper = block.find_parent(class_=re.compile(r"wp-block-media-text\b"))
-                if wrapper:
-                    media_div = wrapper.find(class_="wp-block-media-text__media")
-                    if media_div:
-                        image_url = _resolve_image_url(_best_image_src(media_div.find("img")), URL)
-
-                price = _extract_price(block.get_text(" ", strip=True))
-
-                events.append({"venue": VENUE, "event_name": title,
-                               "date": date_str, "url": URL,
-                               "image": image_url, "price": price})
-                log(f"  ✓  {date_str}  {title}", "ok")
-
-            except Exception as e:
-                log(f"  ⚠  Block error: {e}", "warn")
-
-    except Exception as e:
-        log(f"  ✗  Brickmakers website failed: {e}", "err")
-
+    events = []
+    for e in found:
+        events.append({"venue": VENUE, **e})
+        log(f"  ✓  {e['date']}  {e['event_name']}", "ok")
+    if not events:
+        log(f"  ✗  No Brickmakers gigs found", "err")
     log(f"  → {len(events)} Brickmakers website event(s)", "dim")
     return events
+
 
 # Music-related keywords used to filter Madder Market and The Halls
 _MUSIC_KEYWORDS = re.compile(
@@ -3173,13 +3078,12 @@ def run_all_scrapers(log, on_complete, stop_flag: threading.Event):
 
         # Selenium scrapers (JS-rendered sites)
         for fn in [scrape_gonzos, scrape_next_door, scrape_holloway, scrape_epic_studios,
-                   scrape_brickmakers_website, scrape_madder_market]:
+                   scrape_madder_market]:
             if _check():
                 break
             events += fn(driver, log)
 
         # Session-based (static HTML) scrapers
-        # NOTE: scrape_brickmakers_gig_guide pulls from norfolkgigguide.com — active ✓
         if session:
             for fn in [
                 scrape_norwich_arts_centre,
@@ -3187,7 +3091,7 @@ def run_all_scrapers(log, on_complete, stop_flag: threading.Event):
                 scrape_lcr,
                 scrape_voodoos,
                 scrape_dead_wax,
-                scrape_brickmakers_gig_guide,
+                scrape_brickmakers_website,
                 scrape_the_halls,
                 scrape_hangar_fixr,
                 scrape_revolucion_de_cuba,
@@ -3256,6 +3160,7 @@ def run_all_scrapers(log, on_complete, stop_flag: threading.Event):
     # has one — see its docstring.)
     before_dedupe = len(events)
     events = dedupe_events(events)
+    events = drop_banned_links(events)
     removed_dupes = before_dedupe - len(events)
     if removed_dupes:
         log(f"  ⚑  Removed {removed_dupes} duplicate event(s)", "warn")

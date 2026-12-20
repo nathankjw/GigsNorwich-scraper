@@ -70,6 +70,51 @@ h1, h2, h3 { font-family: var(--heading); }
     transition: color 0.17s ease;
 }
 .menu-bar a:hover { color: var(--green-hover); }
+.menu-bar ul { align-items: center; }
+.menu-bar li { position: relative; }
+/* The page you're on: a yellow sticker, like a tab. */
+.menu-bar a.on, .menu-more-btn.on {
+    background: var(--yellow);
+    border: 2px solid #000;
+    border-radius: 20px;
+    box-shadow: 0 2px 0 #000;
+    line-height: 36px;
+    margin: 0 4px;
+    padding: 0 14px;
+}
+.menu-bar a.on:hover, .menu-more-btn.on:hover { color: #000 !important; }
+.menu-more-btn {
+    font: 700 13px 'Plus Jakarta Sans', sans-serif;
+    text-transform: uppercase;
+    background: none;
+    border: 0;
+    padding: 0 15px;
+    line-height: 76px;
+    cursor: pointer;
+    color: #000;
+}
+.menu-more-btn:hover { color: var(--green-hover); }
+.menu-more-list {
+    position: absolute;
+    top: calc(100% - 8px);
+    right: 0;
+    z-index: 50;
+    min-width: 210px;
+    padding: 6px 0;
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 16px;
+    box-shadow: 0 3px 0 #000;
+}
+.menu-more-list[hidden] { display: none; }
+.menu-bar .menu-more-list a {
+    line-height: 40px;
+    padding: 0 18px;
+    text-transform: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+.menu-bar .menu-more-list a.on { margin: 4px 8px; line-height: 32px; }
 /* The menu, breadcrumbs, footer and phone bottom bar use the home page's font on every page. */
 .menu-bar a, .crumbs, .site-footer, nav.bottom-nav, nav.bottom-nav a {
     font-family: 'Plus Jakarta Sans', sans-serif;

@@ -359,6 +359,9 @@ class Archive:
 
     def save(self) -> None:
         self.gigs = [g for g in self.gigs if real_date(g.get("date"))]
+        for g in self.gigs:                       # never keep links to these sites
+            if any(h in (g.get("url") or "") for h in BANNED_HOSTS):
+                g["url"] = ""
         self.tidy()
         self.merge_renames()
         self.mark_removed_early()
@@ -374,6 +377,9 @@ class Archive:
             "scrape_days": dict(sorted(self.scrape_days.items())),
         }
         self.path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+BANNED_HOSTS = ("norfolkgigguide.com",)
 
 
 def real_date(d) -> bool:

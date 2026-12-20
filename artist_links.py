@@ -97,6 +97,7 @@ def act_variants(act: str) -> list[str]:
     "Norwich Jazz Festival: Red Snapper"         -> ["Red Snapper"]
     "Tiny Little Robots (EP Launch)"             -> ["Tiny Little Robots"]
     Returns [] for things that aren't acts ("NYE House Party", "Emo Fest")."""
+    act = re.sub(r"\s+", " ", act).strip()                         # "Open  mic  night"
     if NOT_A_GIG.search(act):
         return []
     s = re.sub(r"\s*[\(\[][^)\]]*[\)\]]\s*", " ", act).strip()      # (EP Launch), [SOLD OUT]

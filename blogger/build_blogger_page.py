@@ -142,9 +142,39 @@ def blogger_img(src: str, width: int) -> str:
     return re.sub(r"/s\d{3,4}(-rw)?/", f"/s{width}-rw/", src or "")
 
 
+# Sites the site never links to (their links are swapped for the venue's own page).
+BANNED_HOSTS = ("norfolkgigguide.com",)
+
+
+def own_link(ev: dict) -> str:
+    """The gig's own link from the scraper, unless it's from a banned site."""
+    url = (ev.get("url") or "").strip()
+    return "" if not url.startswith("http") or any(h in url for h in BANNED_HOSTS) else url
+
+
+def tracked(url: str, campaign: str = "gig_listing") -> str:
+    """Add tracking tags to a link out, so venues and ticket sites can see in
+    their own reports which visits (and ticket sales) came from Norwich Gigs."""
+    if not url.startswith("http") or "norwichgigs.com" in url:
+        return url
+    from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+    p = urlsplit(url)
+    q = parse_qsl(p.query, keep_blank_values=True)
+    if any(k.startswith("utm_") for k, _ in q):
+        return url
+    q += [("utm_source", "norwichgigs"), ("utm_medium", "referral"), ("utm_campaign", campaign)]
+    return urlunsplit(p._replace(query=urlencode(q)))
+
+
 def ticket_url(ev: dict, cfg: dict) -> str:
+    """Where "Get tickets" goes: the gig's own page when the scraper found one,
+    otherwise the venue's listings page (or a link worked out from the gig's name)."""
     venue = ev.get("venue", "")
-    url = cfg["VENUE_LINKS"].get(venue) or ev.get("url") or "#"
+    own = own_link(ev)
+    listing = {u.rstrip("/") for u in GENERIC_URLS} | {u.rstrip("/") for u in cfg["VENUE_LINKS"].values()}
+    if own and own.rstrip("/") not in listing:
+        return own
+    url = cfg["VENUE_LINKS"].get(venue) or own or "#"
     if url.rstrip("/") + "/" not in {u.rstrip("/") + "/" for u in GENERIC_URLS}:
         return url
     slug = event_slug(ev.get("event_name", ""), venue)
@@ -200,7 +230,7 @@ def row_html(ev: dict, cfg: dict, gig_page: str = "") -> str:
         f'<td class="venue-cell">{esc(venue)}</td>'
         f'<td class="event-cell">{esc(name)}{sc}</td>'
         f'{price_cell}'
-        f'<td class="actions-cell"><div class="row-actions"><a href="{esc(ticket_url(ev, cfg))}" '
+        f'<td class="actions-cell"><div class="row-actions"><a href="{esc(tracked(ticket_url(ev, cfg)))}" '
         f'class="ticket-btn" aria-label="Get Tickets" title="Get tickets"><i class="fas fa-ticket-alt">'
         f'</i></a><button type="button" class="calendar-btn" aria-label="Add to calendar" '
         f'title="Add to calendar"><i class="fas fa-calendar-plus"></i></button></div></td></tr>'

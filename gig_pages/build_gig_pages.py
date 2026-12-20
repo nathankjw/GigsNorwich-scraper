@@ -37,7 +37,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "blogger"))
 from build_blogger_page import (  # noqa: E402  (shared with the home page build)
     MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, divider_html, gig_key, no_long_dash,
-    offer, ordinal, poster_url, row_html, ticket_url, tidy_event_text,
+    offer, ordinal, own_link, poster_url, row_html, ticket_url, tidy_event_text, tracked,
 )
 
 sys.path.insert(0, str(ROOT))
@@ -81,9 +81,11 @@ LOGO_IMG = ('<img src="/assets/norwichgigs-logo-240.webp" '
             'srcset="/assets/norwichgigs-logo-240.webp 240w, /assets/norwichgigs-logo-360.webp 360w, '
             '/assets/norwichgigs-logo-480.webp 480w" sizes="(max-width: 980px) 155px, 262px" '
             'alt="Norwich Gigs - live music in Norwich" width="480" height="220">')
-MENU = [("Home", ""), ("Tonight", "tonight/"), ("Venues", "p/music-venues-in-our-city.html"), ("About Us", "p/aboutus.html"),
-        ("Archive", "archive/"),
-        ("Advertisements", "p/advertise.html"), ("List Your Event", "p/list-your-gig.html")]
+MENU = [("Home", ""), ("Tonight", "tonight/"), ("Venues", "p/music-venues-in-our-city.html"),
+        ("Archive", "archive/")]
+# Under "More" at the end of the menu bar.
+MENU_MORE = [("List your event", "p/list-your-gig.html"), ("Advertise with us", "p/advertise.html"),
+             ("About us", "p/aboutus.html")]
 # Mobile bottom bar: (icon, label, path, which pages light it up).
 BOTTOM_NAV = [
     ("fa-music", "Gigs", "", ("/", "/gigs/")),
@@ -122,16 +124,48 @@ def site_link(home_url: str, path: str) -> str:
 YEAR_PROMO: tuple[int, str] | None = None     # (year, "/2026-in-gigs/")
 
 
-def header_html(home_url: str) -> str:
+def header_html(home_url: str, page_path: str = "") -> str:
+    """Logo, then the menu bar: the main pages, with the page you're on
+    highlighted, and the rest under "More"."""
     items = list(MENU)
     if YEAR_PROMO:
         at = next((i + 1 for i, (t, _) in enumerate(items) if t == "Archive"), len(items))
         items.insert(at, (f"{YEAR_PROMO[0]} in gigs", YEAR_PROMO[1].strip("/") + "/"))
-    menu = "".join(f'<li><a href="{esc(site_link(home_url, p))}">{esc(t)}</a></li>' for t, p in items)
+
+    def on(path: str) -> bool:
+        here = "/" + path
+        if path == "":
+            return page_path in ("/", "/gigs/") or page_path.startswith("/gigs/")
+        if path == "p/music-venues-in-our-city.html":
+            return page_path == here or page_path.startswith("/venues/")
+        if path == "tonight/":
+            return page_path in (here, "/this-weekend/")
+        return page_path == here or (here.endswith("/") and page_path.startswith(here))
+
+    def link(t, p, cls=""):
+        cur = on(p) if page_path else False
+        c = " ".join(x for x in (cls, "on" if cur else "") if x)
+        return (f'<a href="{esc(site_link(home_url, p))}"{f" class={chr(34)}{c}{chr(34)}" if c else ""}'
+                f'{" aria-current=page" if cur else ""}>{esc(t)}</a>')
+    menu = "".join(f"<li>{link(t, p)}</li>" for t, p in items)
+    more_on = bool(page_path) and any(on(p) for _, p in MENU_MORE)
+    more = "".join(link(t, p) for t, p in MENU_MORE)
     return f"""<header class="site-header">
   <a class="logo" href="{esc(home_url)}">{LOGO_IMG}</a>
 </header>
-<nav class="menu-bar" aria-label="Main menu"><ul>{menu}</ul></nav>"""
+<nav class="menu-bar" aria-label="Main menu"><ul>{menu}<li class="menu-more">
+<button type="button" class="menu-more-btn{' on' if more_on else ''}" aria-expanded="false" aria-controls="menuMore">More <span aria-hidden="true">&#9662;</span></button>
+<div class="menu-more-list" id="menuMore" hidden>{more}</div></li></ul></nav>
+<script>
+(function () {{
+  var b = document.querySelector('.menu-more-btn'), l = document.getElementById('menuMore');
+  if (!b || !l) return;
+  function set(o) {{ l.hidden = !o; b.setAttribute('aria-expanded', String(o)); }}
+  b.addEventListener('click', function (e) {{ e.stopPropagation(); set(l.hidden); }});
+  document.addEventListener('click', function (e) {{ if (!l.hidden && !l.contains(e.target)) set(false); }});
+  document.addEventListener('keydown', function (e) {{ if (e.key === 'Escape') set(false); }});
+}})();
+</script>"""
 
 
 def instagram_widget(post: dict | None) -> str:
@@ -507,7 +541,7 @@ def page_shell(*, title: str, description: str, canonical: str, body: str,
 {GA if analytics else ""}
 </head>
 <body>
-{header_html(home_url)}
+{header_html(home_url, "/" + canonical.split("/", 3)[3] if canonical.count("/") >= 3 else "/")}
 <div class="layout">
 <main class="main-col">
 {breadcrumbs(trail, canonical) if trail else (crumbs_html(home_url, index_href) if crumbs else "")}
@@ -609,7 +643,7 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
 
     buttons = []
     if tickets and tickets != "#" and not is_past:
-        buttons.append(f'<a class="btn btn-tickets" href="{esc(tickets)}" rel="noopener" '
+        buttons.append(f'<a class="btn btn-tickets" href="{esc(tracked(tickets))}" rel="noopener" '
                        f'data-ga="ticket_click"><i class="fas fa-ticket-alt"></i> Get tickets</a>')
     if not is_past:
         buttons.append('<a class="btn btn-calendar" href="gig.ics" download rel="nofollow" '
@@ -629,7 +663,7 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
 
     about = ""
     if ev.get("description"):
-        src_link = ev.get("url") or tickets
+        src_link = own_link(ev) or tickets
         more = (f' <a class="read-more" href="{esc(src_link)}" rel="noopener">Read more on the '
                 f'{esc(venue)} website</a>') if src_link and src_link != "#" else ""
         about = (f'<h2 class="v-h2">About this gig</h2><div class="v-about">'
@@ -1248,7 +1282,7 @@ def venue_page(v: dict, upcoming: list, past: list, cfg: dict, *, site_url: str,
                     for icon, t in card.get("features", []))
     buttons = []
     if card.get("website"):
-        buttons.append(f'<a class="btn btn-tickets" href="{esc(card["website"])}" rel="noopener" target="_blank">'
+        buttons.append(f'<a class="btn btn-tickets" href="{esc(tracked(card["website"], "venue_page"))}" rel="noopener" target="_blank">'
                        f'<i class="fas fa-globe"></i> Venue website</a>')
     if past:
         buttons.append(f'<a class="btn btn-listen" href="/archive/?venue={quote(archive_name)}">'
@@ -1818,6 +1852,7 @@ See <a href="{other[0]}">{other[1].lower()}</a> or <a href="{esc(home_url)}">all
                       trail=[("Home", home_url), ("Tonight" if kind == "tonight" else "This weekend", None)])
 
 
+
 def home_page(cfg: dict, events: list, today: date, *, site_url: str, home_url: str) -> str | None:
     """The home page: search, calendar and gig cards from blogger/page_template.html
     (the same template the Blogger page used), inside the site's header and
@@ -2151,7 +2186,8 @@ def main() -> int:
         if u:
             venue_mod[u] = max(venue_mod.get(u, ""), gig_mod[slug_of(e)])
     urls = ([(f"{site_url}/", t), (f"{site_url}/gigs/", t)] + ([(f"{site_url}/archive/", t)] if arch_rows else [])
-            + [(f"{site_url}/tonight/", t), (f"{site_url}/this-weekend/", t)] + year_urls
+            + [(f"{site_url}/tonight/", t), (f"{site_url}/this-weekend/", t)]
+            + year_urls
             + [(f"{site_url}{v['url']}", venue_mod.get(v["url"])) for v in venues]
             + [(f"{site_url}{a}", None) for a, _ in extra_pages]
             + [(f"{site_url}/gigs/{slug_of(e)}/", gig_mod[slug_of(e)]) for e in upcoming])
