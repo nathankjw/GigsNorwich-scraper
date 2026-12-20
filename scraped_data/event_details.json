@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 11:29",
+ "updated": "2026-12-20 11:36",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -38,7 +38,7 @@
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132801": {
@@ -152,7 +152,7 @@
    "description": "Deirdre O’Kane grabs the zeitgeist once again with a brand new show in a world that feels decidedly off kilter."
   },
   "https://epic-tv.com/events/event/dj-yoda-50-years-of-star-wars-av-set": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -238,7 +238,7 @@
    "description": "Join us and the amazing Amy Bobbins from Tribe Collective for the return of the Little Lifts Fitness Festival!"
   },
   "https://epic-tv.com/events/event/lucy-spraggan": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -504,7 +504,7 @@
    "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -512,7 +512,7 @@
    "description": "NO R&B PLEASE… JUST KIDDING."
   },
   "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "20:00",
    "doors": "19:00",
@@ -794,14 +794,6 @@
     "The Danphes"
    ]
   },
-  "https://norwichartscentre.co.uk/event/rework-christmas-presents-bag-of-cans/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:00",
-   "end": "19:50",
-   "description": "ReWork Christmas presents Bag of Cans + Jo Millett + Lottie Gray + Norwich Contemporary Choir"
-  },
   "https://norwichartscentre.co.uk/event/round-midnight-presents-caoilfhionn-rose/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -970,8 +962,54 @@
    "doors": "19:30",
    "description": "Gather round for Winter Gathering, a celebration of the best in local and indie folk music."
   },
+  "https://wegottickets.com/event/691870": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "19:30",
+   "description": "Spice girls metal tribute - A tribute to the SPICE GIRLS done in the correct style 😂"
+  },
+  "https://wegottickets.com/f/15110": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "17:20",
+   "age": "14+",
+   "description": "URIDIUM, ATARKA, GOAT MONSOON, PSYCHOMOTOR - PRYMA!!URIDIUMATARKAGOAT MONSOONSUPPORT14+ With an adultMidnight curfew"
+  },
+  "https://wegottickets.com/f/19842": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "20:00",
+   "doors": "19:30",
+   "description": "Plus support TBA - Doors 7.30pmSupport 8pmMain Band 9pmWheelchair accessible Free carer tickets available"
+  },
+  "https://wegottickets.com/f/25977": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "13:20",
+   "age": "14+",
+   "description": "LN , REGIONAL ONE, MOLLY KARLOFF, GREYFOX CONSPIRACY, POOLE VIGILANTES, NO SETTING SUN, NO FAVOURS, WREX !! - ROXOFF Festival LN 🤘 REGIONAL ONEMOLLY KARLOFF GREYFOX CONSPIRACY POOLE VIGILANTES NO SETTING SUNNO FAVOURS WREXThe Brickmakers Norwich14+ venue12pm curfew"
+  },
+  "https://wegottickets.com/f/26827": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "19:15",
+   "age": "14+",
+   "description": "PHOENIX LAKE , plus support from BLACK RIVER RENEGADE - THE HOT ONE TWO and PHOENIX LAKE Co Headline tourBLACK RIVER RENEGADE14+11pm curfew"
+  },
+  "https://wegottickets.com/f/29394": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "20:15",
+   "description": "- The Macc Lads are an English punk rock band from Macclesfield, Cheshire.[1] Self-proclaimed the \"rudest, crudest, lewdest, drunkest band in Christendom\",[2] the Macc Lads have typically used irreverent, foul-mouthed and politically incorrect lyrics; common themes have been…"
+  },
+  "https://wegottickets.com/f/29517": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "20:00",
+   "description": "ABBA Metal Tribute - ABBAGEDDON – ABBA METAL TRIBUTEFriday 17th September 2027The Brickmakers, NorwichABBA… but heavier."
+  },
   "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "19:00",
    "end": "23:00",
@@ -1001,7 +1039,7 @@
    "description": "DEAD WAX 90s nye house party Thursday, December 31, 2026 7:00 PM Friday, January 1, 2027 2:00 AM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/dead-wax-office-xmas-party": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "20:00",
    "end": "23:59",
@@ -1042,13 +1080,6 @@
    "end": "22:30",
    "description": "Rhyme against the machine Monday, December 21, 2026 7:30 PM 10:30 PM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/nivmsenb9umrx1cevv9qjdxe10ccc9": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "description": "star children invites: love break Saturday, December 19, 2026 8:00 PM Sunday, December 20, 2026 1:00 AM Google Calendar ICS"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/phaseshifter-x-dead-wax-presents-rhododendron-kulk": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1056,13 +1087,55 @@
    "end": "23:00",
    "description": "Phaseshifter x Dead Wax present: Rhododendron + Kulk Tuesday, April 20, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
-  "https://www.fatsoma.com/e/1l7hifxg/an-evening-with-kingy": {
-   "checked": "2026-12-10",
+  "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/a-saucerful-of-floyd/7542767?utm_source=ents24_res&utm_medium=share": {
+   "checked": "2026-12-20",
    "v": 2,
-   "time": "18:00",
+   "time": "20:30",
+   "end": "00:00",
+   "description": "ASOF features music from The Piper at the Gates of Dawn to the Division Bell, taking you on a journey through the music of Pink Floyd."
+  },
+  "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/adtr-uk-the-first-and-only-a-day-to-remember-tribute-in-the-uk-plus-mantra-a-bring-me-the-horizon-tribute/7542257?utm_source=ents24_res&utm_medium=share": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "19:30",
+   "end": "00:00",
+   "description": "ADTR UK - The First and only A Day To Remember Tribute in the UK plus Mantra - A Bring me the Horizon Tribute"
+  },
+  "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/chemistry-rush-tribute/7542768?utm_source=ents24_res&utm_medium=share": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "20:30",
+   "end": "00:00",
+   "description": "Official tickets and information for Chemistry-Rush Tribute at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
+  },
+  "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/children-of-the-damned/7542770?utm_source=ents24_res&utm_medium=share": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "20:30",
+   "end": "00:00",
+   "description": "Children of the Damned are a powerhouse Iron Maiden tribute band formed by lifelong fans who live and breathe the music of the metal legends."
+  },
+  "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/hammer-to-fall/7542258?utm_source=ents24_res&utm_medium=share": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "20:30",
+   "end": "00:00",
+   "description": "Official tickets and information for Hammer To Fall at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
+  },
+  "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/wiggy-stardust-and-the-ciders-from-jars/7524112?utm_source=ents24_res&utm_medium=share": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "21:30",
    "end": "01:00",
+   "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
+  },
+  "https://www.eventbrite.com/e/3rd-annual-punk-rock-xmas-sing-along-tickets-2004898090158": {
+   "checked": "2026-12-20",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
    "age": "18+",
-   "description": "An evening of music with local selector Kingy will be spinning tunes from 6pm. One of the best evenings of the year, so it is only right that we have Kingy in the booth to match the festive cheer."
+   "description": "Get ready to belt out your favourite punk rock anthems and spread some rebellious holiday cheer!"
   },
   "https://www.fatsoma.com/e/2xvybntd/kevin-saunderson-e-dancer-bank-holiday-day-party": {
    "checked": "2026-12-17",
@@ -1076,12 +1149,12 @@
    ]
   },
   "https://www.fatsoma.com/e/3oqrr8dg/an-evening-with-tristan": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "19:00",
    "end": "00:00",
    "age": "18+",
-   "description": "An evening of music with local selector Tristan will be spinning tunes from 8pm."
+   "description": "An evening of music with local selector Tristan will be spinning tunes from 8pm. An eclectic, narrative-led approach to music, moving fluidly between underground club sounds, leftfield electronics, alternative indie, off-kilter pop, jazz, R&B and unexpected dance-floor moments."
   },
   "https://www.fatsoma.com/e/49i06zhu/fabio-grooverider-up-close-personal-easter-sunday-day-rave": {
    "checked": "2026-12-15",
@@ -1107,14 +1180,6 @@
     "L U"
    ]
   },
-  "https://www.fatsoma.com/e/4rtxgsl0/9trane-only-child": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "23:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "Two heavyweights in their own right, 9Trane recently relocated to Oz but he is back in the basement for one night only. Only Child is a legend in these parts and we're buzzing to have him back in the club to kick off the festive celebrations!"
-  },
   "https://www.fatsoma.com/e/5eo5famb/tino": {
    "checked": "2026-12-17",
    "v": 2,
@@ -1139,7 +1204,7 @@
    ]
   },
   "https://www.fatsoma.com/e/7ziamv52/an-evening-with-conor-o-brien": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "19:00",
    "end": "00:00",
@@ -1189,7 +1254,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1197,15 +1262,15 @@
    "description": "A long awaited welcome for Reeshy!!"
   },
   "https://www.fatsoma.com/e/ifl76i38/an-evening-with-samu": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
-   "time": "19:00",
-   "end": "00:00",
+   "time": "17:00",
+   "end": "23:00",
    "age": "18+",
    "description": "An evening of music with local selector Samu will be spinning tunes from 8pm.Samu is a Norwich selector and percussionist with a deep crate of global groove."
   },
   "https://www.fatsoma.com/e/ihejowhv/an-evening-with-levi-havez": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "20:00",
    "end": "01:00",
@@ -1224,7 +1289,7 @@
    ]
   },
   "https://www.fatsoma.com/e/mr3ticlm/an-evening-with-lily-ann": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "20:00",
    "end": "01:00",
@@ -1232,20 +1297,12 @@
    "description": "An evening of music with local selector Lily Ann will be spinning tunes from 6pm. Grab a seat as Lily Ann joins us at Next Door, a well respected tastemaker with an exceptional ear for a good tune."
   },
   "https://www.fatsoma.com/e/od95l7z6/a-new-years-eve-with-l-u-ross-collins": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "20:00",
    "end": "01:00",
    "age": "18+",
    "description": "Come and see in the new year with us at Next Door. For the first time we will be clearing out some of the seats, creating the perfect dance floor, illuminated by the beautiful disco ball."
-  },
-  "https://www.fatsoma.com/e/osd0qjtz/blue-blue-blues-christmas-with-lunavaria": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "age": "18+",
-   "description": "Lunavaria host a special Christmas jam night. Message @lunavaria.music on Instagram to play and grab a free ticket if you just want to enjoy the festivities!"
   },
   "https://www.fatsoma.com/e/oyq3ii63/nye-special-tea-room-lounge-voodoo-daddy-s": {
    "checked": "2026-12-15",
@@ -1317,170 +1374,6 @@
     "Lily Ann"
    ]
   },
-  "https://www.norfolkgigguide.com/band-details/ADTR+-+A+Day+to+Remember+UK": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Addictive+Mix": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "15:00",
-   "end": "18:00"
-  },
-  "https://www.norfolkgigguide.com/band-details/After+Thought+Band": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Beautiful+Dangerous": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Black+Dog++Music": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Bootleg+Boss": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Chemistry+-+A+Tribute+to+Rush": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "20:30",
-   "end": "23:00"
-  },
-  "https://www.norfolkgigguide.com/band-details/Counterfeit+Brits": {
-   "checked": "2026-12-18",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Damage": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "20:30",
-   "end": "23:00"
-  },
-  "https://www.norfolkgigguide.com/band-details/Dead+Horse": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Dogmatic": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Fine+City+Strummers+Ukulele+Jam": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Generation+29": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "21:00",
-   "end": "23:50"
-  },
-  "https://www.norfolkgigguide.com/band-details/Maiden+Anglia": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Mosh+Spice": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Motorheadache": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/NR+SKA": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "21:00",
-   "end": "23:50"
-  },
-  "https://www.norfolkgigguide.com/band-details/Norfolk+Blues+Society+at+the+Brickmakers": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Open++mic++night+with+Peter+Turrell": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Porkys+Hot+Rockin": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "21:00",
-   "end": "23:00"
-  },
-  "https://www.norfolkgigguide.com/band-details/Power+Promotions+Present...+Hot+one+Two": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Raw+Edge": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "21:00",
-   "end": "23:50"
-  },
-  "https://www.norfolkgigguide.com/band-details/Rock+Garden": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "21:00",
-   "end": "23:50"
-  },
-  "https://www.norfolkgigguide.com/band-details/Ron+Sayer+Trio": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Ska+Souls": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Skaface+UK": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "15:00",
-   "end": "18:00"
-  },
-  "https://www.norfolkgigguide.com/band-details/Soul+Bags": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "15:00",
-   "end": "18:00"
-  },
-  "https://www.norfolkgigguide.com/band-details/TBA%2C+URIDIUM%2C+BLOODSHOT%2C+ATARKA%2C+GOAT+MONSOON%2C+PSY": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/The+Blue+Lion+Band+Showcase": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/The+Psychedelic+Circus": {
-   "checked": "2026-12-16",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/The+V8+Rockets": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "15:00",
-   "end": "18:00"
-  },
-  "https://www.norfolkgigguide.com/band-details/Wiggy+Stardust+and+the+Ciders+from+Jars": {
-   "checked": "2026-12-15",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Xmas+Punk+Sing+a+long": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/band-details/Xmas+Rox+Off": {
-   "checked": "2026-12-19",
-   "v": 2
-  },
-  "https://www.norfolkgigguide.com/tribute-band-details/%28Not+The+Story%29+...Morning+Glory%3F": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "21:00",
-   "end": "23:00"
-  },
   "https://www.norwich.gov.uk/thehalls/britten-sinfonia-night-and-day-mozarts-sinfonia-concertante-and-haydns-symphony-no-8-le": {
    "checked": "2026-12-17",
    "v": 2,
@@ -1507,18 +1400,11 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "20:00",
    "end": "02:00",
    "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
-  },
-  "https://www.spacestudiosnorwich.com/event-details-registration/the-space-christmas-party-1": {
-   "checked": "2026-12-10",
-   "v": 2,
-   "time": "21:00",
-   "end": "03:00",
-   "description": "We've got some of Norwich best DJs taking over the venue this Christmas, alongside pizza from the amazing Lupa on the rooftop!"
   },
   "https://www.tickettailor.com/events/klanghausneutrinos/2418453": {
    "checked": "2026-12-14",
@@ -1739,15 +1625,6 @@
    "age": "14+",
    "description": "After packing out The Waterfront two years running, we welcome back Dave’s band playing all the greats that made the film The Commitments such a huge success to this day."
   },
-  "https://www.ueaticketbookings.co.uk/event/day-fever/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "15:00",
-   "doors": "15:00",
-   "end": "20:00",
-   "age": "18+",
-   "description": "The countries biggest day time disco returns to The LCR UEA for a big Christmas knees up."
-  },
   "https://www.ueaticketbookings.co.uk/event/dick-dom-dnb-rave/": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1781,7 +1658,7 @@
    "description": "LOVE Download Festival?… but could do without the wellies. Downloaded could be the gig for you! ‘ Downloaded ’ is a high-energy tribute band celebrating Download Festival, with a setlist packed full of crowd favourite songs from the festival’s biggest acts."
   },
   "https://www.ueaticketbookings.co.uk/event/ducking-punches/": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "19:30",
    "doors": "19:00",
@@ -1809,19 +1686,6 @@
    "end": "22:30",
    "age": "14+",
    "description": "XTC’s legendary drummer, Terry Chambers, is back on the road with his band EXTC (named and approved by XTC frontman, Andy Partridge)."
-  },
-  "https://www.ueaticketbookings.co.uk/event/faintest-idea/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "18:30",
-   "doors": "18:30",
-   "end": "22:00",
-   "age": "14+",
-   "description": "Faintest Idea invite you for their annual festive ska punk knees up in the Fine City on December 19th, joined by Grail Guard and Babs Romance!",
-   "support": [
-    "Grail Guard",
-    "Babs Romance"
-   ]
   },
   "https://www.ueaticketbookings.co.uk/event/family-stereo/": {
    "checked": "2026-12-15",
@@ -1861,17 +1725,6 @@
    "end": "22:00",
    "age": "14+",
    "description": "Foxymop are the UK’s most authentic tribute to Rock & Roll Hall of Famers Pearl Jam."
-  },
-  "https://www.ueaticketbookings.co.uk/event/g-a-g-christmas/": {
-   "checked": "2026-12-11",
-   "v": 2,
-   "time": "23:00",
-   "doors": "23:00",
-   "age": "18+",
-   "description": "Charli XCX / Pink Pantheress / Zara Larsson / Lorde / Caroline Polachek / Robyn / Dua Lipa / Chappell Roan / Romy / Sabrina Carpenter / Slayyter / Troye Sivan / Kim Petras / The Dare / Shygirl / Ashnikko / Grimes / Doja Cat / ADELA / Addison Rae / FKA Twigs / Princess Nokia /…",
-   "support": [
-    "amsorry2"
-   ]
   },
   "https://www.ueaticketbookings.co.uk/event/gabrielle/": {
    "checked": "2026-12-15",
@@ -2187,15 +2040,6 @@
    "end": "22:00",
    "age": "14+",
    "description": "PETER HOOK & THE LIGHT have announced a UK and Ireland tour for November and December 2027 which will see the band play both Joy Division studio albums, Unknown Pleasures and Closer, in their entirety."
-  },
-  "https://www.ueaticketbookings.co.uk/event/pleasureinc/": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:00",
-   "doors": "19:00",
-   "end": "23:00",
-   "age": "14+",
-   "description": "PleasureInc. are back with Party of the Year 3. Live music, DJs and a fat sack full of Xmas delights."
   },
   "https://www.ueaticketbookings.co.uk/event/pretty-boy-floyd/": {
    "checked": "2026-12-14",
@@ -2527,7 +2371,7 @@
    "description": "The Wedding Present have had eighteen UK Top 40 hit singles… not bad for a band that has, from its inception, stubbornly refused to play the record industry’s game."
   },
   "https://www.ueaticketbookings.co.uk/event/tom-a-smith/": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2536,7 +2380,7 @@
    "description": "Sunderland’s Tom A. Smith announces his long-awaited debut album The Golden Gates, arriving April 2nd, 2027, via Fiction Records."
   },
   "https://www.ueaticketbookings.co.uk/event/troy-redfern/": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2689,7 +2533,7 @@
    "description": "London lo-fi rockers heavy wild return with blistering new EP ‘paradise forever’ - their first release via new label home Submarine Cat."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/ines-rae/": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-20",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2823,13 +2667,6 @@
    "time": "18:30",
    "end": "22:00",
    "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/tripl3-b-the-troubl3makers-xmas-party-dj-dubious-dj-tritt-ethobeat/": {
-   "checked": "2026-12-17",
-   "v": 2,
-   "time": "19:00",
-   "end": "22:00",
-   "description": "This is gonna be anything but a silent night!Following their SOLD OUT launch at Voodoos in January and a summer playing UK festivals including Latitude and Boomtown, Tripl3 B and The Trouble3makers are back on home turf with a big, baubles out Christmas party…bringing more…"
   },
   "https://www.voodoodaddysshowroom.co.uk/event/tummyache/": {
    "checked": "2026-12-17",

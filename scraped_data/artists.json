@@ -26,6 +26,12 @@
   ],
   "checked": "2026-12-19"
  },
+ "2027": {
+  "mbid": null,
+  "name": "2027",
+  "why": "no exact match",
+  "checked": "2026-12-20"
+ },
  "2nd location": {
   "mbid": "0d6985a5-3683-474b-a8f6-357cb54fbced",
   "name": "2nd Location",
@@ -6332,6 +6338,12 @@
   "why": "no exact match",
   "checked": "2026-12-04"
  },
+ "mission remission and clown smash everything present": {
+  "mbid": null,
+  "name": "Mission Remission and Clown smash Everything present",
+  "why": "no exact match",
+  "checked": "2026-12-20"
+ },
  "mister pink": {
   "mbid": null,
   "name": "Mister Pink",
@@ -7488,6 +7500,12 @@
   ],
   "checked": "2026-12-08"
  },
+ "palm": {
+  "mbid": null,
+  "name": "Palm",
+  "why": "that artist has split up or died",
+  "checked": "2026-12-20"
+ },
  "pastel": {
   "mbid": null,
   "name": "Pastel",
@@ -8016,6 +8034,31 @@
   "name": "Propaganda",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "pryma": {
+  "mbid": "4a20b579-ade9-4aa4-b654-9c80dfa7cfc7",
+  "name": "Pryma",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/5W3CpTEfxHnas9n4k1lvit"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1548136561"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/channel/UCh5ApQok1xDmXtUAmHLN_3Q"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/Prymabanduk"
+   ]
+  ],
+  "checked": "2026-12-20"
  },
  "psy": {
   "mbid": "f99b7d67-4e63-4678-aa66-4c6ac0f7d24a",
