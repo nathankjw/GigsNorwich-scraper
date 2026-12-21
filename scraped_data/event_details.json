@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 11:36",
+ "updated": "2026-12-21 14:07",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -85,6 +85,16 @@
    "age": "All ages",
    "description": "An intimate evening of songs, stories and silliness in the company of Nik Kershaw."
   },
+  "https://epic-tv.com/events/event/artful-dodger": {
+   "checked": "2026-12-21",
+   "v": 2,
+   "time": "19:30",
+   "age": "16+",
+   "description": "+ Support from Peche Artful Dodger is established as the most commercially successful UK Garage act to have emerged fromthe scene to date.",
+   "support": [
+    "Peche"
+   ]
+  },
   "https://epic-tv.com/events/event/aswad": {
    "checked": "2026-12-13",
    "v": 2,
@@ -102,7 +112,7 @@
    "description": "Doors 7:30pm Bay City Rollers are one of the most iconic pop bands of the 70s and became a global sensation with hits like Bye Bye Baby, Saturday Night and Shang-A-Lang."
   },
   "https://epic-tv.com/events/event/brian-jonestown-massacre": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-21",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -209,7 +219,7 @@
    "description": "Gok Wan comes to Norwich with his highly anticipated Isolation Nation party!"
   },
   "https://epic-tv.com/events/event/i-want-it-all-the-ultimate-queen-experience": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-21",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -495,16 +505,8 @@
    "age": "All ages",
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
-  "https://epic-tv.com/events/event/waw-carols-carnage": {
-   "checked": "2026-12-19",
-   "v": 2,
-   "time": "14:30",
-   "doors": "14:30",
-   "age": "All ages",
-   "description": "Specific set times are only made available on the day of the event, please check the venue’s social media channels (@epicnorwich) for the most up to date information."
-  },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -914,11 +916,8 @@
    "description": "Formed in 2024 by members Daisy Miles, Davey Purdie, Craig Harkness and Kylie MacNaughton, the Glasgow based electronic outfit explore themes of love, despair and the uncertainty of the human experience."
   },
   "https://norwichartscentre.co.uk/event/tone-presents-plaid/": {
-   "checked": "2026-12-11",
-   "v": 2,
-   "time": "20:00",
-   "doors": "19:30",
-   "description": "Plaid, aka Ed Handley and Andy Turner, have been an institution since the late 80s. They’re monumental cornerstones for any self-respecting electronic music fan; mainly as Plaid, but also under aliases including The Black Dog and Balil – not to mention their work with Bjork."
+   "checked": "2026-12-21",
+   "v": 2
   },
   "https://norwichartscentre.co.uk/event/tone-presents-sofi-paez/": {
    "checked": "2026-12-14",
@@ -1018,12 +1017,6 @@
     "ed by"
    ]
   },
-  "https://www.deadwaxnorwich.pub/whats-on/anna-b-dj-set-1": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "17:00",
-   "end": "22:00"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/ben-wegg-lydia-cass": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1044,13 +1037,6 @@
    "time": "20:00",
    "end": "23:59",
    "description": "dead wax office xmas party Wednesday, December 23, 2026 8:00 PM 11:59 PM Google Calendar ICS"
-  },
-  "https://www.deadwaxnorwich.pub/whats-on/festive-cat-life-drawing-class": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "15:00",
-   "end": "16:00",
-   "description": "Festive Cat Life Drawing workshop Sunday, December 20, 2026 3:00 PM 4:00 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis": {
    "checked": "2026-12-15",
@@ -1129,14 +1115,6 @@
    "end": "01:00",
    "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
   },
-  "https://www.eventbrite.com/e/3rd-annual-punk-rock-xmas-sing-along-tickets-2004898090158": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "age": "18+",
-   "description": "Get ready to belt out your favourite punk rock anthems and spread some rebellious holiday cheer!"
-  },
   "https://www.fatsoma.com/e/2xvybntd/kevin-saunderson-e-dancer-bank-holiday-day-party": {
    "checked": "2026-12-17",
    "v": 2,
@@ -1211,14 +1189,6 @@
    "age": "18+",
    "description": "An evening of music with local selector Conor O'Brien will be spinning tunes from 8pm. A regular at Next Door, Conor packs a record box full of the good stuff, keeping us warm throughout the cold festive season, a seasoned expert when it comes to balearic."
   },
-  "https://www.fatsoma.com/e/9kl2h394/t-was-the-last-dance-before-christmas-day-party": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "16:00",
-   "end": "22:00",
-   "age": "18+",
-   "description": "T'was the last dance before christmas and all through the building, nothing was silent, not even a room, all four floors were moving and shaking full of Decks balloons, 6 of our finest residents ready, all USB's plugged and loaded!"
-  },
   "https://www.fatsoma.com/e/cujnqdye/globex-corp-tim-reaper-dwarde": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1254,20 +1224,12 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
    "age": "18+",
    "description": "A long awaited welcome for Reeshy!!"
-  },
-  "https://www.fatsoma.com/e/ifl76i38/an-evening-with-samu": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "17:00",
-   "end": "23:00",
-   "age": "18+",
-   "description": "An evening of music with local selector Samu will be spinning tunes from 8pm.Samu is a Norwich selector and percussionist with a deep crate of global groove."
   },
   "https://www.fatsoma.com/e/ihejowhv/an-evening-with-levi-havez": {
    "checked": "2026-12-20",
@@ -1321,7 +1283,7 @@
    "description": "A big team of selectors, for the biggest ‘house’ party of the year. We’ve made sure we have a heavy-weight team behind the decks for you: ASH C, no introduction needed, multi genre badman."
   },
   "https://www.fatsoma.com/e/rhftd38a/an-evening-with-ross-collins": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-21",
    "v": 2,
    "time": "19:00",
    "end": "00:00",
@@ -1986,13 +1948,8 @@
    "description": "Expect ultra-tight musicianship and unstoppable energy as Nubiyan Twist bring their electrifying blend of jazz, afrobeat, soul, hip-hop and dance music to the stage with a brand new line-up and live show for 2027."
   },
   "https://www.ueaticketbookings.co.uk/event/obie-trice/": {
-   "checked": "2026-12-11",
-   "v": 2,
-   "time": "19:30",
-   "doors": "19:30",
-   "end": "23:00",
-   "age": "14+",
-   "description": "Obie Trice, real name, no gimmicks! That’s right legendary Detroit rapper Obie Trice is heading to Norwich for an intimate show at The Waterfront Studio in February."
+   "checked": "2026-12-21",
+   "v": 2
   },
   "https://www.ueaticketbookings.co.uk/event/ocean-colour-scene/": {
    "checked": "2026-12-16",
@@ -2477,7 +2434,7 @@
    "description": "Lassie are Emily Winng (UK) and Camille Dávila (USA), together they bring dark Lynchian psychedelic-folk laced with tribal-punk, filtered through lilting melodies and hard-hitting harmonies."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-21",
    "v": 2,
    "time": "19:30",
    "end": "22:00",
