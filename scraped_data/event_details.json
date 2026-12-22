@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 13:27",
+ "updated": "2026-12-22 22:49",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -1200,6 +1200,14 @@
    "support": [
     "Lily Ann"
    ]
+  },
+  "https://www.fatsoma.com/e/herlo81j/an-evening-with-connie-lily-ann": {
+   "checked": "2026-12-22",
+   "v": 2,
+   "time": "19:00",
+   "end": "23:00",
+   "age": "18+",
+   "description": "An evening of music with local selectors Connie & Lily Ann who will be spinning tunes from 7pm. Join us for an evening of feel good cheer for our last evening at Next Door before the big day!"
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
    "checked": "2026-12-22",

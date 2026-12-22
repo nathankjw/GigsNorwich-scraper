@@ -1,7 +1,7 @@
 {
  "about": "Every gig the Norwich Gigs scraper has seen. Gigs dated before 'updated' have happened. See archive_gigs.py.",
  "updated": "2026-12-22",
- "total_gigs": 4235,
+ "total_gigs": 4236,
  "past_gigs": 3810,
  "gigs": [
   {
@@ -60781,6 +60781,26 @@
     "2026-12-23-dead-wax-office-xmas-party-dead-wax"
    ],
    "updated": "2026-11-30"
+  },
+  {
+   "date": "2026-12-23",
+   "venue": "Next Door",
+   "event_name": "An evening with Connie & Lily Ann",
+   "support": "",
+   "time": "19:00",
+   "doors": "",
+   "end": "23:00",
+   "price": "£20",
+   "age": "18+",
+   "description": "An evening of music with local selectors Connie & Lily Ann who will be spinning tunes from 7pm. Join us for an evening of feel good cheer for our last evening at Next Door before the big day!",
+   "url": "https://www.fatsoma.com/e/herlo81j/an-evening-with-connie-lily-ann",
+   "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzIyLzE2LzI0LzQvODAwL1JhY2tNdWx0aXBhcnQyMDI2MTIyMi01Ny10bWN0YmwucG5nIl1d",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "updated": "2026-12-22",
+   "pages": [
+    "2026-12-23-an-evening-with-connie-lily-ann-next-door"
+   ]
   },
   {
    "date": "2026-12-23",

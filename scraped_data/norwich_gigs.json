@@ -234,6 +234,18 @@
     "price": "Free"
   },
   {
+    "venue": "Next Door",
+    "event_name": "An evening with Connie & Lily Ann",
+    "date": "2026-12-23",
+    "url": "https://www.fatsoma.com/e/herlo81j/an-evening-with-connie-lily-ann",
+    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzIyLzE2LzI0LzQvODAwL1JhY2tNdWx0aXBhcnQyMDI2MTIyMi01Ny10bWN0YmwucG5nIl1d",
+    "price": "£20",
+    "time": "19:00",
+    "end": "23:00",
+    "age": "18+",
+    "description": "An evening of music with local selectors Connie & Lily Ann who will be spinning tunes from 7pm. Join us for an evening of feel good cheer for our last evening at Next Door before the big day!"
+  },
+  {
     "venue": "Dead Wax",
     "event_name": "dead wax office xmas party",
     "date": "2026-12-23",
