@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 14:07",
+ "updated": "2026-12-22 13:27",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -455,13 +455,6 @@
    "age": "14+",
    "description": "Following from an extremely successful 2025 and a very busy 2026, 6x Platinum and 8x Gold-certified, record-breaking Finnish rock outfit The Rasmus are thrilled to announce an extensive headline European and UK tour in 2027, with Skarlett Riot as special guest on all the UK…"
   },
-  "https://epic-tv.com/events/event/the-santa-show": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "15:30",
-   "age": "All ages",
-   "description": "It’s time to head on down to the North Pole for a Christmas show like no other!"
-  },
   "https://epic-tv.com/events/event/the-stickmen-project": {
    "checked": "2026-12-16",
    "v": 2,
@@ -506,7 +499,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -1059,13 +1052,6 @@
    "end": "23:00",
    "description": "imprint by hazy magazine: a celebration of physical media & local artists Friday, January 15, 2027 7:00 PM 11:00 PM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/m7gwtclwcndfadx4d25ymbzesgbllb": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:30",
-   "end": "22:30",
-   "description": "Rhyme against the machine Monday, December 21, 2026 7:30 PM 10:30 PM Google Calendar ICS"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/phaseshifter-x-dead-wax-presents-rhododendron-kulk": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1181,14 +1167,6 @@
     "H3R"
    ]
   },
-  "https://www.fatsoma.com/e/7ziamv52/an-evening-with-conor-o-brien": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "19:00",
-   "end": "00:00",
-   "age": "18+",
-   "description": "An evening of music with local selector Conor O'Brien will be spinning tunes from 8pm. A regular at Next Door, Conor packs a record box full of the good stuff, keeping us warm throughout the cold festive season, a seasoned expert when it comes to balearic."
-  },
   "https://www.fatsoma.com/e/cujnqdye/globex-corp-tim-reaper-dwarde": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1224,7 +1202,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -2596,13 +2574,6 @@
    "time": "18:30",
    "end": "22:00",
    "description": "The Faith Estate embark on their biggest tour yet, making the jump to other countries for the first time."
-  },
-  "https://www.voodoodaddysshowroom.co.uk/event/the-high-points-christmas-show/": {
-   "checked": "2026-12-17",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "description": "Join The High Points on 21st December for a festive night of live music at Voodoo Daddy’s We’ll be bringing our usual mix of tunes, a few Christmas favourites and some festive twists along the way."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-rattlebacks/": {
    "checked": "2026-12-17",
