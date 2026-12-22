@@ -42,10 +42,12 @@ from build_blogger_page import (  # noqa: E402  (shared with the home page build
 
 sys.path.insert(0, str(ROOT))
 import artist_links  # noqa: E402  (artist names -> MusicBrainz links)
+import wikidata_info  # noqa: E402  (descriptions, genres, Wikipedia and extra links from Wikidata)
 import instagram_latest  # noqa: E402  (newest @gigsnorwich post, for the home page)
 
 EVENTS_JSON = ROOT / "scraped_data" / "norwich_gigs.json"
 ARTISTS: dict = {}       # artist_links.py's saved lookups (set in main)
+WIKIDATA: dict = {}      # wikidata_info.py's saved lookups (set in main)
 ARTIST_FIXES: dict = {}  # hand fixes from scraped_data/sources/artist_overrides.json
 SITE_PAGES = ROOT / "site_pages"      # the site's other pages (About Us, Venues...), edit these
 CONFIG = ROOT / "blogger" / "site_config.json"
@@ -359,10 +361,30 @@ def gig_acts(ev: dict) -> list[str]:
 
 
 def artist_info(act: str) -> dict | None:
-    """What MusicBrainz knows about an act (links etc.), or None if it isn't matched."""
+    """What MusicBrainz knows about an act (links etc.), with Wikidata's layer on
+    top (description, genres, Wikipedia, links MusicBrainz lacks), or None if
+    the act isn't matched."""
     key = artist_links.lookup_name(act, ARTIST_FIXES)
     entry = ARTISTS.get(key) if key else None
-    return entry if entry and entry.get("mbid") else None
+    if not entry or not entry.get("mbid"):
+        return None
+    qid = next((wikidata_info.qid_from(u) for k, u in entry.get("links", []) if k == "wikidata"), None)
+    wd = WIKIDATA.get(qid) if qid else None
+    if not wd or wd.get("gone"):
+        return entry
+    links = [list(x) for x in entry.get("links", [])]
+    have = {k for k, _ in links}
+    links += [[k, u] for k, u in wd.get("links", []) if k not in have]
+    if wd.get("wikipedia") and "wikipedia" not in have:
+        links.append(["wikipedia", wd["wikipedia"]])
+    order = {k: i for i, (k, _, _) in enumerate(artist_links.LINK_KINDS + WIKI_KIND)}
+    links.sort(key=lambda x: order.get(x[0], 99))
+    return {**entry, "links": links, "desc": wd.get("desc", ""),
+            "genres": wikidata_info.genres_of(wd, WIKIDATA)}
+
+
+# Wikipedia is shown as a button too (it's otherwise kept just for Google).
+WIKI_KIND = [("wikipedia", "Wikipedia", "")]   # no free icon for it: a serif "W" instead
 
 
 def artist_links_html(acts: list[str], skip_spotify_for: str = "") -> str:
@@ -374,19 +396,24 @@ def artist_links_html(acts: list[str], skip_spotify_for: str = "") -> str:
             continue
         chips = []
         for kind, url in info.get("links", []):
-            if kind in artist_links.DATA_ONLY or (kind == "spotify" and act == skip_spotify_for):
+            if (kind in artist_links.DATA_ONLY and kind != "wikipedia") or (kind == "spotify" and act == skip_spotify_for):
                 continue
-            label, icon = next((l, i) for k, l, i in artist_links.LINK_KINDS if k == kind)
+            label, icon = next((l, i) for k, l, i in artist_links.LINK_KINDS + WIKI_KIND if k == kind)
+            mark = (f'<i class="{icon}" aria-hidden="true"></i>' if icon
+                    else '<span class="al-w" aria-hidden="true">W</span>')
             chips.append(f'<a class="al-chip al-{kind}" href="{esc(url)}" rel="noopener" '
-                         f'data-ga="artist_link"><i class="{icon}" aria-hidden="true"></i>{label}</a>')
-        if chips:
+                         f'data-ga="artist_link">{mark}{label}</a>')
+        about = " · ".join(x for x in (info.get("desc", "")[:1].upper() + info.get("desc", "")[1:],
+                                       ", ".join(info.get("genres", []))) if x)
+        if chips or about:
             rows.append(f'<div class="al-act"><p class="al-name">{esc(act)}</p>'
-                        f'<div class="al-row">{"".join(chips)}</div></div>')
+                        + (f'<p class="al-about">{esc(about)}</p>' if about else "")
+                        + (f'<div class="al-row">{"".join(chips)}</div>' if chips else "") + '</div>')
     if not rows:
         return ""
     return (f'<div class="artist-links"><h2 class="sr-only">Find the artists online</h2>{"".join(rows)}'
-            '<p class="al-credit">Artist links from <a href="https://musicbrainz.org/" rel="noopener">'
-            'MusicBrainz</a>. Wrong band? <a href="mailto:norwichgigs@gmail.com?subject=Wrong%20artist%20links">'
+            '<p class="al-credit">Artist info from <a href="https://musicbrainz.org/" rel="noopener">'
+            'MusicBrainz</a> and <a href="https://www.wikidata.org/" rel="noopener">Wikidata</a>. Wrong band? <a href="mailto:norwichgigs@gmail.com?subject=Wrong%20artist%20links">'
             'Tell us</a></p></div>')
 
 
@@ -400,6 +427,10 @@ def performer_ld(act: str) -> dict:
     site = next((u for k, u in info.get("links", []) if k == "website"), "")
     if site:
         item["url"] = site
+    if info.get("desc"):
+        item["description"] = info["desc"]
+    if info.get("genres") and item["@type"] == "MusicGroup":
+        item["genre"] = info["genres"]
     return item
 
 
@@ -2032,7 +2063,7 @@ def main() -> int:
     home_url = "/"   # the whole site is now served from here
     past_days = int(gp.get("past_days", 30))
 
-    global ARTISTS, ARTIST_FIXES, YEAR_FOOTER, YEAR_PROMO
+    global ARTISTS, ARTIST_FIXES, WIKIDATA, YEAR_FOOTER, YEAR_PROMO
     if year_page_years(today) and ARCHIVE_JSON.exists():
         newest = year_page_years(today)[-1]
         YEAR_FOOTER = f' · <a href="{year_page_path(newest)}">{newest} in gigs</a>'
@@ -2040,6 +2071,8 @@ def main() -> int:
             YEAR_PROMO = (newest, year_page_path(newest))
     if artist_links.ARTISTS_JSON.exists():
         ARTISTS = json.loads(artist_links.ARTISTS_JSON.read_text(encoding="utf-8"))
+    if wikidata_info.WIKIDATA_JSON.exists():
+        WIKIDATA = json.loads(wikidata_info.WIKIDATA_JSON.read_text(encoding="utf-8"))
     if artist_links.OVERRIDES_JSON.exists():
         ARTIST_FIXES = {k: v for k, v in json.loads(artist_links.OVERRIDES_JSON.read_text(encoding="utf-8")).items()
                         if not k.startswith("_")}

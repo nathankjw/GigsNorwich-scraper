@@ -299,7 +299,9 @@ h1, h2, h3 { font-family: var(--heading); }
 .al-act + .al-act { margin-top: 12px; }
 .al-name { margin: 0 0 6px; font-family: var(--heading); font-size: 12px; font-weight: 700;
            text-transform: uppercase; letter-spacing: 0.04em; }
+.al-about { margin: -2px 0 8px; font-size: 13px; line-height: 1.4; color: var(--grey); }
 .al-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.al-w { font: 700 15px/1 Georgia, "Times New Roman", serif; }
 .al-chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px;
            border: 2px solid #000; border-radius: 999px; background: #fff; color: #000;
            font-family: var(--ui); font-size: 13px; font-weight: 700; text-decoration: none; }
