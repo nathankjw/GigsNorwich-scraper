@@ -63,6 +63,13 @@ jobs:
         continue-on-error: true
         timeout-minutes: 8
         run: python3 artist_links.py --max-minutes 6
+      # Wikidata's layer on top of those: a one-line description, genres, the
+      # Wikipedia article and any links MusicBrainz lacks (no photos). Only for
+      # artists MusicBrainz already matched. Takes seconds; allowed to fail.
+      - name: Add artist info from Wikidata
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python3 wikidata_info.py
       - name: Pull latest changes before saving
         run: |
           STASHED=$(git stash --include-untracked)
