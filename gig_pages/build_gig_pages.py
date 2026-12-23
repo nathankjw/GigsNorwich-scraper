@@ -36,7 +36,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "blogger"))
 from build_blogger_page import (  # noqa: E402  (shared with the home page build)
-    MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, divider_html, gig_key, no_long_dash,
+    LISTEN_ICONS, MONTHS, assign_gig_slugs, blogger_img, build_home, clean_name, divider_html, gig_key, no_long_dash,
     offer, ordinal, own_link, poster_url, row_html, ticket_url, tidy_event_text, tracked,
 )
 
@@ -319,11 +319,19 @@ def local_dt(d: date, hhmm: str, after: str | None = None) -> datetime:
 
 # ── Bits of a gig ─────────────────────────────────────────────────────────────
 
-def spotify_url(name: str) -> str:
-    """Same rule as the home page: first act, without 'X presents'."""
-    cleaned = re.sub(r"^.+?\s+presents\s+", "", name, flags=re.I)
-    first = re.split(r"\+|\bwith\b", cleaned, flags=re.I)[0].strip() or name
-    return f"https://open.spotify.com/search/{quote(first)}"
+LISTEN_ORDER = ("spotify", "bandcamp", "soundcloud", "applemusic", "youtube")
+
+
+def listen_link(ev: dict) -> tuple | None:
+    """(service, url, act) for the headliner's music on the best service we have
+    a real page for (Spotify first), or None. Never a search: no link is better
+    than a search that finds nothing or the wrong band."""
+    acts = gig_acts(ev)
+    if not acts:
+        return None
+    links = dict((k, u) for k, u in reversed((artist_info(acts[0]) or {}).get("links", [])))
+    kind = next((k for k in LISTEN_ORDER if links.get(k)), None)
+    return (kind, links[kind], acts[0]) if kind else None
 
 
 def title_acts(name: str) -> list[str]:
@@ -681,16 +689,15 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
                        'data-ga="calendar_click"><i class="fas fa-calendar-plus"></i> Add to calendar</a>')
     acts = gig_acts(ev)
     headliner = acts[0] if acts else ""
-    head_spotify = next((u for k, u in (artist_info(headliner) or {}).get("links", []) if k == "spotify"), "")
+    listen = None if no_spotify else listen_link(ev)
     if sc_url:
-        buttons.append(f'<a class="btn btn-listen sc" href="{esc(sc_url)}" rel="noopener">'
+        buttons.append(f'<a class="btn btn-listen sc" href="{esc(sc_url)}" rel="noopener" data-ga="listen_click">'
                        f'<i class="fab fa-soundcloud"></i> SoundCloud</a>')
-    elif head_spotify:
-        buttons.append(f'<a class="btn btn-listen" href="{esc(head_spotify)}" rel="noopener" data-ga="listen_click">'
-                       f'<i class="fab fa-spotify"></i> Listen</a>')
-    elif not no_spotify:
-        buttons.append(f'<a class="btn btn-listen" href="{esc(spotify_url(name))}" rel="noopener">'
-                       f'<i class="fab fa-spotify"></i> Listen</a>')
+    elif listen:
+        kind, url, _ = listen
+        label, icon = LISTEN_ICONS[kind]
+        buttons.append(f'<a class="btn btn-listen {kind}" href="{esc(url)}" rel="noopener" data-ga="listen_click">'
+                       f'<i class="{icon}"></i> {"Listen" if kind == "spotify" else label}</a>')
 
     about = ""
     if ev.get("description"):
@@ -729,7 +736,7 @@ def gig_page(ev: dict, cfg: dict, *, slug: str, site_url: str, home_url: str, to
     <p class="gig-venue"><i class="fas fa-map-marker-alt"></i> {venue_link}, Norwich</p>
     <div class="facts">{facts_html}</div>
     <div class="buttons">{''.join(buttons)}</div>
-    {artist_links_html(acts, skip_spotify_for=headliner if head_spotify and not sc_url else "")}
+    {artist_links_html(acts, skip_spotify_for=headliner if listen and listen[0] == "spotify" and not sc_url else "")}
   </div>
 </div>
 {lower}
@@ -1086,7 +1093,7 @@ document.querySelectorAll('.v-lists img.event-poster').forEach(function (img) {
 def linked_row(ev: dict, cfg: dict, url: str) -> str:
     """A home-page card whose date is also a plain link to the gig page, so
     search engines can follow it (the whole card is clickable via script)."""
-    row = row_html(ev, cfg, gig_page=url)
+    row = row_html(ev, cfg, gig_page=url, listen=listen_link(ev))
     return re.sub(r'<td class="date-cell">(.*?)</td>',
                   lambda m: f'<td class="date-cell"><a class="card-link" href="{esc(url)}">{m.group(1)}</a></td>',
                   row, count=1, flags=re.S)
@@ -1888,7 +1895,7 @@ def home_page(cfg: dict, events: list, today: date, *, site_url: str, home_url: 
     """The home page: search, calendar and gig cards from blogger/page_template.html
     (the same template the Blogger page used), inside the site's header and
     sidebar. Cards open the gig's own page here."""
-    built = build_home(today, cfg, events, gig_base="")
+    built = build_home(today, cfg, events, gig_base="", listen_for=listen_link)
     if not built:
         return None
     body, meta = built

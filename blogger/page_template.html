@@ -705,6 +705,10 @@ body, input, button, select, textarea,
     text-decoration: none;
 }
 
+.bandcamp-link, .bandcamp-link:visited, .bandcamp-link:hover { color: #1DA0C3 !important; text-decoration: none; }
+.applemusic-link, .applemusic-link:visited, .applemusic-link:hover { color: #FA243C !important; text-decoration: none; }
+.youtube-link, .youtube-link:visited, .youtube-link:hover { color: #FF0000 !important; text-decoration: none; }
+
 .soundcloud-link,
 .soundcloud-link:visited,
 .soundcloud-link:link,
@@ -1345,9 +1349,6 @@ const venueCounter = document.getElementById('venueCounter');
 const visibleCounter = document.getElementById('visibleCounter');
 const noResults = document.getElementById('noResults');
 
-function generateSpotifySearchUrl(artistName) {
-    return `https://open.spotify.com/search/${encodeURIComponent(artistName)}`;
-}
 
 function getRowDate(row) {
     const iso = row.dataset.isoDate;
@@ -1399,14 +1400,14 @@ function getEventData(row) {
     const ticketLink = row.querySelector('.ticket-btn');
     const artistCell = row.querySelector('.event-cell');
     const artistName = artistCell.textContent.replace(/\s+/g, ' ').trim();
-    const spotifyLink = artistCell.querySelector('.spotify-link');
+    const listenLink = artistCell.querySelector('.listen-link');
     return {
         date: row.querySelector('.date-cell').textContent.trim(),
         isoDate: row.dataset.isoDate || null,
         venue: row.querySelector('.venue-cell').textContent.trim(),
         artist: artistName,
         ticketUrl: ticketLink ? ticketLink.href : null,
-                spotifyUrl: spotifyLink ? spotifyLink.href : generateSpotifySearchUrl(artistName),
+        listenUrl: listenLink ? listenLink.href : null,
         price: row.querySelector('.price-cell.price-unknown') ? '' : (row.querySelector('.price-cell')?.textContent.trim() || '')
     };
 
@@ -1454,7 +1455,7 @@ function buildICS(events) {
         description += 'Please check with the venue regarding times for the events. ';
         description += 'This is a calendar hold to remind you of the date of the event! ';
         description += 'For more info on the gig, head back to Norwichgigs.com';
-        if (event.spotifyUrl) description += `\n\nListen on Spotify: ${event.spotifyUrl}`;
+        if (event.listenUrl) description += `\n\nListen: ${event.listenUrl}`;
               if (event.price) description += `\n\nPrice: ${event.price}`;
         if (event.ticketUrl) description += `\n\nTickets: ${event.ticketUrl}`;
 
@@ -1497,58 +1498,8 @@ function flashCalendarButton(btn) {
     setTimeout(() => { icon.className = 'fas fa-calendar-plus'; }, 1600);
 }
 
-function addSpotifyLinksToTable() {
-    rows.forEach(row => {
-        const artistCell = row.querySelector('.event-cell');
-        const artistName = artistCell.textContent.trim();
-        if (artistCell.querySelector('.spotify-link') || row.dataset.noSpotify) return;
-
-        const soundcloudMatch = artistName.match(/\(SC:(https?:\/\/[^\)]+)\)\s*$/i);
-        if (soundcloudMatch) {
-            const url = soundcloudMatch[1];
-            const cleanName = artistName.replace(/\(SC:https?:\/\/[^\)]+\)\s*$/i, '').trim();
-            const icon = document.createElement('a');
-            icon.href = url; icon.className = 'soundcloud-link'; icon.target = '_blank';
-            icon.title = 'Listen on SoundCloud'; icon.innerHTML = '<i class="fab fa-soundcloud"></i>';
-            artistCell.textContent = cleanName;
-            artistCell.appendChild(document.createTextNode(' '));
-            artistCell.appendChild(icon);
-            return;
-        }
-
-        if (/\(X\)\s*$/i.test(artistName)) {
-            artistCell.textContent = artistName.replace(/\(X\)\s*$/i, '').trim();
-            return;
-        }
-
-        const button = row.querySelector('.ticket-btn');
-        if (button && button.getAttribute('aria-label') === 'Get Info') return;
-
-        let cleanedName = artistName.replace(/^.+?\s+presents\s+/i, '');
-        const firstArtist = cleanedName.split(/\+|\bwith\b/i)[0].trim();
-        const spotifyUrl = generateSpotifySearchUrl(firstArtist);
-
-        const spotifyIcon = document.createElement('a');
-        spotifyIcon.href = spotifyUrl; spotifyIcon.className = 'spotify-link'; spotifyIcon.target = '_blank';
-        spotifyIcon.title = `Search for ${firstArtist} on Spotify`;
-        spotifyIcon.innerHTML = '<i class="fab fa-spotify"></i>';
-
-        const presentsMatch = artistName.match(/^(.+?\s+presents\s+)/i);
-        const presentsPrefix = presentsMatch ? presentsMatch[1] : '';
-
-        if (/\+|\bwith\b/i.test(cleanedName)) {
-            const parts = cleanedName.split(/(\+|\bwith\b)/i);
-            artistCell.textContent = presentsPrefix + parts[0].trim();
-            artistCell.appendChild(document.createTextNode(' '));
-            artistCell.appendChild(spotifyIcon);
-            artistCell.appendChild(document.createTextNode(' ' + parts.slice(1).join('').trim()));
-        } else {
-            artistCell.textContent = presentsPrefix + cleanedName;
-            artistCell.appendChild(document.createTextNode(' '));
-            artistCell.appendChild(spotifyIcon);
-        }
-    });
-}
+// Listen icons (Spotify, Bandcamp, SoundCloud...) are added by the site build,
+// only for acts with a real page there. Nothing is guessed here any more.
 
 function filterPastEvents() {
     const today = new Date();
@@ -1895,6 +1846,20 @@ refreshQuickFilters();
 // GA4: log each ticket-button click with gig details before the browser
 // follows the link. transport_type: 'beacon' makes sure the hit is sent
 // even though the page navigates away immediately after.
+// GA4: clicks on an act's listen icon, with which service it was.
+document.getElementById('eventsTableBody').addEventListener('click', function(e) {
+    const link = e.target.closest('.listen-link');
+    if (!link || typeof gtag === 'undefined') return;
+    const row = link.closest('tr');
+    gtag('event', 'listen_click', {
+        event_label: row?.querySelector('.event-cell')?.textContent.replace(/\s+/g, ' ').trim() || '',
+        venue: row?.querySelector('.venue-cell')?.textContent.trim() || '',
+        gig_date: row?.dataset.isoDate || '',
+        service: link.dataset.service || '',
+        transport_type: 'beacon'
+    });
+});
+
 document.getElementById('eventsTableBody').addEventListener('click', function(e) {
     const link = e.target.closest('.ticket-btn');
     if (!link) return;
@@ -1910,10 +1875,6 @@ document.getElementById('eventsTableBody').addEventListener('click', function(e)
         transport_type: 'beacon'
     });
 });
-
-setTimeout(() => {
-    addSpotifyLinksToTable();
-}, 100);
 
 const now = new Date();
 const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);

@@ -201,7 +201,31 @@ def clean_name(raw: str):
     return name, None, False
 
 
-def row_html(ev: dict, cfg: dict, gig_page: str = "") -> str:
+# Services for the "listen" icon next to an act's name, best first, with the
+# icon colour used on the home page.
+LISTEN_ICONS = {"spotify": ("Spotify", "fab fa-spotify"), "bandcamp": ("Bandcamp", "fab fa-bandcamp"),
+                "soundcloud": ("SoundCloud", "fab fa-soundcloud"), "applemusic": ("Apple Music", "fab fa-apple"),
+                "youtube": ("YouTube", "fab fa-youtube")}
+
+
+def listen_icon(kind: str, url: str, act: str) -> str:
+    label, icon = LISTEN_ICONS[kind]
+    return (f'<a href="{esc(url)}" class="listen-link {kind}-link" target="_blank" rel="noopener" '
+            f'data-service="{kind}" title="Listen to {esc(act)} on {label}" '
+            f'aria-label="Listen to {esc(act)} on {label}"><i class="{icon}" aria-hidden="true"></i></a>')
+
+
+def with_icon(name: str, icon: str) -> str:
+    """The event name with the icon after the headliner ("A + B" -> "A [icon] + B")."""
+    m = re.search(r"\s*(?:\+|\bwith\b)", name, re.I)
+    if not m:
+        return f"{esc(name)} {icon}"
+    return f"{esc(name[:m.start()])} {icon}{esc(name[m.start():])}"
+
+
+def row_html(ev: dict, cfg: dict, gig_page: str = "", listen: tuple | None = None) -> str:
+    """listen = (service, url, act) for a real page of the headliner's music
+    (from MusicBrainz/Wikidata); no icon is shown without one."""
     y, m, d = (int(x) for x in ev["date"].split("-"))
     venue = ev.get("venue", "")
     name, sc_url, no_spotify = clean_name(ev.get("event_name", ""))
@@ -218,8 +242,12 @@ def row_html(ev: dict, cfg: dict, gig_page: str = "") -> str:
                   f'loading="lazy" width="96" height="96"></td>')
     else:
         poster = '<td class="poster-cell"><i class="fas fa-music"></i></td>'
-    sc = (f' <a href="{esc(sc_url)}" class="soundcloud-link" target="_blank" title="Listen on '
-          f'SoundCloud"><i class="fab fa-soundcloud"></i></a>') if sc_url else ""
+    sc = (f' <a href="{esc(sc_url)}" class="soundcloud-link listen-link" target="_blank" data-service="soundcloud" '
+          f'title="Listen on SoundCloud"><i class="fab fa-soundcloud"></i></a>') if sc_url else ""
+    if sc_url or no_spotify or not listen:
+        name_html = f"{esc(name)}{sc}"
+    else:
+        name_html = with_icon(name, listen_icon(*listen))
     flag = ' data-no-spotify="1"' if no_spotify else ""
     if gig_page:
         flag += f' data-gig-page="{esc(gig_page)}"'
@@ -228,7 +256,7 @@ def row_html(ev: dict, cfg: dict, gig_page: str = "") -> str:
         f'{poster}'
         f'<td class="date-cell">{ordinal(d)} {MONTHS_SHORT[m - 1]}</td>'
         f'<td class="venue-cell">{esc(venue)}</td>'
-        f'<td class="event-cell">{esc(name)}{sc}</td>'
+        f'<td class="event-cell">{name_html}</td>'
         f'{price_cell}'
         f'<td class="actions-cell"><div class="row-actions"><a href="{esc(tracked(ticket_url(ev, cfg)))}" '
         f'class="ticket-btn" aria-label="Get Tickets" title="Get tickets"><i class="fas fa-ticket-alt">'
@@ -344,10 +372,11 @@ def load_events() -> list[dict]:
     return events
 
 
-def build_home(today: date, cfg: dict, events: list[dict], gig_base: str | None = None):
+def build_home(today: date, cfg: dict, events: list[dict], gig_base: str | None = None, listen_for=None):
     """The home page body (search, calendar, gig cards) from page_template.html.
     gig_base: where gig pages live ("" = this site, "https://..." = elsewhere,
-    None = cards link straight to tickets). Returns (html, meta), or None if
+    None = cards link straight to tickets). listen_for(ev) -> (service, url, act)
+    or None gives each card its listen icon. Returns (html, meta), or None if
     there are no events."""
     upcoming = [e for e in events if e["date"] >= today.isoformat()]
     shown = upcoming or events  # same fallback as the page script: all past -> show all
@@ -362,7 +391,7 @@ def build_home(today: date, cfg: dict, events: list[dict], gig_base: str | None 
             rows.append(divider_html(y, m, today, cfg))
             last = (y, m)
         gig_page = f"{gig_base}/gigs/{slugs[gig_key(ev)]}/" if gig_base is not None else ""
-        rows.append(row_html(ev, cfg, gig_page))
+        rows.append(row_html(ev, cfg, gig_page, listen=listen_for(ev) if listen_for else None))
 
     # Structured data: next 60 days only (keeps the page small), and skip
     # postponed/cancelled gigs, whose listed date would be wrong.

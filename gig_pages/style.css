@@ -291,7 +291,10 @@ h1, h2, h3 { font-family: var(--heading); }
 .btn-calendar { background: var(--black); color: var(--yellow); flex: 1 1 0; }
 .btn-listen { background: #fff; color: #000; flex: 1 1 0; }
 .btn-listen i { color: #1DB954; }
-.btn-listen.sc i { color: #FF7700; }
+.btn-listen.sc i, .btn-listen.soundcloud i { color: #FF7700; }
+.btn-listen.bandcamp i { color: #1DA0C3; }
+.btn-listen.applemusic i { color: #FA243C; }
+.btn-listen.youtube i { color: #FF0000; }
 .btn:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
 
 /* Artist links (from MusicBrainz) under the gig's buttons. */
