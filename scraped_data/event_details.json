@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 22:49",
+ "updated": "2026-12-23 13:03",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -96,7 +96,7 @@
    ]
   },
   "https://epic-tv.com/events/event/aswad": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-23",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -499,7 +499,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -768,7 +768,7 @@
    "description": "knitting is the guitar-driven indie rock band of Mischa Dempsey, Sarah Harris, and Andy Mulcair. Emerging from Montreal’s DIY scene, filtering lyrical introspection through a warping, slacker-rock lens."
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-the-mink/": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-23",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -1010,13 +1010,6 @@
     "ed by"
    ]
   },
-  "https://www.deadwaxnorwich.pub/whats-on/ben-wegg-lydia-cass": {
-   "checked": "2026-12-15",
-   "v": 2,
-   "time": "19:30",
-   "end": "23:00",
-   "description": "Ben Wegg + Lydia Cass Tuesday, December 22, 2026 7:30 PM 11:00 PM Google Calendar ICS"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/dead-wax-90s-nye-house-party": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1112,14 +1105,6 @@
     "De Nada"
    ]
   },
-  "https://www.fatsoma.com/e/3oqrr8dg/an-evening-with-tristan": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "19:00",
-   "end": "00:00",
-   "age": "18+",
-   "description": "An evening of music with local selector Tristan will be spinning tunes from 8pm. An eclectic, narrative-led approach to music, moving fluidly between underground club sounds, leftfield electronics, alternative indie, off-kilter pop, jazz, R&B and unexpected dance-floor moments."
-  },
   "https://www.fatsoma.com/e/49i06zhu/fabio-grooverider-up-close-personal-easter-sunday-day-rave": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1210,7 +1195,7 @@
    "description": "An evening of music with local selectors Connie & Lily Ann who will be spinning tunes from 7pm. Join us for an evening of feel good cheer for our last evening at Next Door before the big day!"
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -2632,7 +2617,7 @@
    ]
   },
   "https://www.voodoodaddysshowroom.co.uk/event/yawning-man-earl-of-hell-pilot-the-dune/": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-23",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
