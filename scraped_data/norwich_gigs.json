@@ -192,42 +192,11 @@
     "price": ""
   },
   {
-    "venue": "Space",
-    "event_name": "Sliced Bread",
-    "date": "2026-12-23",
-    "url": "https://www.spacestudiosnorwich.com",
-    "image": "",
-    "price": "Free"
-  },
-  {
-    "venue": "Next Door",
-    "event_name": "An evening with Connie & Lily Ann",
-    "date": "2026-12-23",
-    "url": "https://www.fatsoma.com/e/herlo81j/an-evening-with-connie-lily-ann",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzIyLzE2LzI0LzQvODAwL1JhY2tNdWx0aXBhcnQyMDI2MTIyMi01Ny10bWN0YmwucG5nIl1d",
-    "price": "£20",
-    "time": "19:00",
-    "end": "23:00",
-    "age": "18+",
-    "description": "An evening of music with local selectors Connie & Lily Ann who will be spinning tunes from 7pm. Join us for an evening of feel good cheer for our last evening at Next Door before the big day!"
-  },
-  {
     "venue": "Dead Wax",
     "event_name": "dead wax office xmas party",
     "date": "2026-12-23",
     "url": "https://www.deadwaxnorwich.pub/whats-on/dead-wax-office-xmas-party",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1796061826729-KT2R5YER72MLM7HQB8Z7/office+party+dead+wax.jpeg",
-    "price": "Free",
-    "time": "20:00",
-    "end": "23:59",
-    "description": "dead wax office xmas party Wednesday, December 23, 2026 8:00 PM 11:59 PM Google Calendar ICS"
-  },
-  {
-    "venue": "The Church",
-    "event_name": "Christmas Open Mic Extravaganza!",
-    "date": "2026-12-23",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
     "price": "Free"
   },
   {
@@ -327,8 +296,8 @@
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
     "image": "",
     "price": "£5.59-£26",
-    "time": "19:30",
-    "end": "20:45",
+    "time": "17:00",
+    "end": "18:15",
     "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {
@@ -478,8 +447,8 @@
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
     "image": "",
     "price": "£5.59-£26",
-    "time": "19:30",
-    "end": "20:45",
+    "time": "17:00",
+    "end": "18:15",
     "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {
@@ -527,8 +496,8 @@
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
     "image": "",
     "price": "£5.59-£26",
-    "time": "19:30",
-    "end": "20:45",
+    "time": "17:00",
+    "end": "18:15",
     "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {

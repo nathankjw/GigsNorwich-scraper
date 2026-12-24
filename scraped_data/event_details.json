@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 22:29",
+ "updated": "2026-12-24 13:12",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -186,7 +186,7 @@
    "description": "DUE TO HUGE DEMAND! The Emo Festival is coming BACK to Norwich! The greatest tribute night to the music that was never just a phase…"
   },
   "https://epic-tv.com/events/event/fleetwood-bac-50th-anniversary-of-rumours": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -288,7 +288,7 @@
    "description": "Plus Support Doors 8pm Curfew 12am Mungo's Hi-Fi We love soundsystem culture to the core – from its Jamaican roots to raves, clubs and festivals."
   },
   "https://epic-tv.com/events/event/newton-faulkner-20th-anniversary-tour": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -499,7 +499,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -514,7 +514,7 @@
    "description": "A Hawk and a Hacksaw are an American experimental folk duo led by Jeremy Barnes (of Neutral Milk Hotel) and Heather Trost, blending Balkan and Eastern European folk traditions with adventurous, cinematic instrumentation."
   },
   "https://norwichartscentre.co.uk/event/acid-mothers-temple/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -913,7 +913,7 @@
    "v": 2
   },
   "https://norwichartscentre.co.uk/event/tone-presents-sofi-paez/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:30",
    "doors": "19:00",
@@ -1017,13 +1017,6 @@
    "end": "02:00",
    "description": "DEAD WAX 90s nye house party Thursday, December 31, 2026 7:00 PM Friday, January 1, 2027 2:00 AM Google Calendar ICS"
   },
-  "https://www.deadwaxnorwich.pub/whats-on/dead-wax-office-xmas-party": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "20:00",
-   "end": "23:59",
-   "description": "dead wax office xmas party Wednesday, December 23, 2026 8:00 PM 11:59 PM Google Calendar ICS"
-  },
   "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis": {
    "checked": "2026-12-15",
    "v": 2,
@@ -1039,7 +1032,7 @@
    "description": "flashbang: a play by james lewis Thursday, February 25, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/imprint-by-hazy-magazine-a-celebration-of-physical-media-local-artists": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:00",
    "end": "23:00",
@@ -1186,16 +1179,8 @@
     "Lily Ann"
    ]
   },
-  "https://www.fatsoma.com/e/herlo81j/an-evening-with-connie-lily-ann": {
-   "checked": "2026-12-22",
-   "v": 2,
-   "time": "19:00",
-   "end": "23:00",
-   "age": "18+",
-   "description": "An evening of music with local selectors Connie & Lily Ann who will be spinning tunes from 7pm. Join us for an evening of feel good cheer for our last evening at Next Door before the big day!"
-  },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1281,7 +1266,7 @@
    "description": "Captain Wallop presents Wallopverse When Here, Party Good! Captain Wallop Arty Lily Ann Bring ID"
   },
   "https://www.fatsoma.com/e/sp4uc0ga/erol-alkan-all-night-long-to-the-rhythm": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1340,17 +1325,17 @@
    "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
   },
   "https://www.tickettailor.com/events/klanghausneutrinos/2418453": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "17:00",
    "end": "18:15",
    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
   },
   "https://www.tickettailor.com/events/klanghausneutrinos/2430106": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
-   "time": "19:30",
-   "end": "20:45",
+   "time": "17:00",
+   "end": "18:15",
    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
@@ -1392,7 +1377,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/antarctic-monkeys/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1785,7 +1770,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/livewire-the-ac-dc-show/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1848,7 +1833,7 @@
    "description": "These guys (and girl) are one of the hardest working tributes on the planet, touring the UK, Europe, Brazil and Canada including Lakeside Park for Neil Peart’s family and Massey Hall, Toronto for RUSHfest Canada."
   },
   "https://www.ueaticketbookings.co.uk/event/new-years-eve/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "21:30",
    "doors": "21:30",
@@ -1892,7 +1877,7 @@
    "description": "The world’s first and best Fontaines D.C. tribute Nontaines D.C. Return to the fine city for the most faithful recreation of a full headline set from the Irish Post-Punk heroes."
   },
   "https://www.ueaticketbookings.co.uk/event/norwich-craft-beer-festival-2027/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "12:30",
    "doors": "12:30",
@@ -1970,7 +1955,7 @@
    "description": "PETER HOOK & THE LIGHT have announced a UK and Ireland tour for November and December 2027 which will see the band play both Joy Division studio albums, Unknown Pleasures and Closer, in their entirety."
   },
   "https://www.ueaticketbookings.co.uk/event/pretty-boy-floyd/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1997,7 +1982,7 @@
    "description": "R.E.M. formed in 1980, in Athens, Georgia and by the mid-nineties earned the tagline ‘the biggest band on the planet’ from the music press."
   },
   "https://www.ueaticketbookings.co.uk/event/rare-americans/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2426,7 +2411,7 @@
    "description": "Dog Unit and their unique sound — instrumental music that leans just as heavily on the tune-first, purist pop qualities of Burt Bacharach or The Strokes as much as it does the groove and ambiance of their post-rock forebears like Tortoise or Stereolab — has been championed from…"
   },
   "https://www.voodoodaddysshowroom.co.uk/event/false-heads/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2475,7 +2460,7 @@
    "description": "Karma Sheen return with their highly anticipated second studio album, produced in collaboration with UK Asian underground pioneer Diamond Duggal, marking a bold new chapter for the London-based quintet as they build on growing momentum across the UK and European live circuit."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2527,7 +2512,7 @@
    "description": "“Irresistible punk noise… Simply unavoidable in terms of early star power in the making and real potential” Still Listening Too damn right!"
   },
   "https://www.voodoodaddysshowroom.co.uk/event/ra-ra-viper/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2555,7 +2540,7 @@
    "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-deltas-the-go-katz-big-black-cadillac/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "17:30",
    "end": "21:00",
@@ -2583,7 +2568,7 @@
    "description": "Following her acclaimed self-titled debut album, championed by the likes of Uncut, Clash, Shindig, Record Collector, BBC Radio 6 and Radio X, Toria Wooff (Tor-ee-a Woo-f) enters a darker and more assured chapter with her second album, Aleister."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/torus/": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-24",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
