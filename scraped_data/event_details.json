@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-24 13:12",
+ "updated": "2026-12-25 13:03",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=120201": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=120401": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=120601": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=122401": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=124201": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=125801": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=131801": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401": {
@@ -42,43 +42,43 @@
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132801": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=99801": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2
   },
   "https://epic-tv.com/events/event/4am-kru-from-the-ground-up-tour-27": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
    "description": "SJM Concerts & Wild Combination Present 4am Kru Plus Support"
   },
   "https://epic-tv.com/events/event/a-night-of-sade-in-norwich": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "14+",
    "description": "A spellbinding live-band celebration of one of music’s most distinctive and timeless artists!"
   },
   "https://epic-tv.com/events/event/absolute-bowie": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "age": "14+",
    "description": "Now in their 14th year of touring, the UKs 'Best Tribute Band' and 'Best Bowie' act, would like to come and meet you and they might just blow your mind"
   },
   "https://epic-tv.com/events/event/an-acoustic-evening-with-ward-thomas": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "doors": "19:00",
    "age": "14+",
    "description": "Country-pop duo Ward Thomas have announced a series of intimate and stripped-back live shows for Spring 2027."
   },
   "https://epic-tv.com/events/event/an-evening-with-nik-kershaw-musings-and-lyrics": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -104,7 +104,7 @@
    "description": "Plus Support Doors 7:30pm After eighteen albums and five decades on the music scene, Aswad remains one of Britain’s best loved reggae bands."
   },
   "https://epic-tv.com/events/event/bay-city-rollers": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -120,7 +120,7 @@
    "description": "Plus Support Doors 7:30pm “I don’t respect legacy acts that keep playing the same set of songs over and over again,” says Anton Newcombe."
   },
   "https://epic-tv.com/events/event/buzzcocks-50th-anniversary": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -128,7 +128,7 @@
    "description": "Plus Support Doors 7:30pm Formed in Manchester in 1976, Buzzcocks’ influence on punk and independent music cannot be overstated."
   },
   "https://epic-tv.com/events/event/cream-classics-norwich": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "14:00",
    "age": "18+",
@@ -149,13 +149,13 @@
    "description": "Dave Pearce is back for another night of 90s dance and trance anthems!"
   },
   "https://epic-tv.com/events/event/david-cross-fake-joy-world-tour": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "description": "David Cross is an acclaimed comedian, actor, writer, and producer"
   },
   "https://epic-tv.com/events/event/deirdre-okane-all-the-rage": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "16+",
@@ -171,7 +171,7 @@
    "description": "DJ Yoda is a world-class turntablist, music producer, and trailblazing video artist."
   },
   "https://epic-tv.com/events/event/elvana-elvis-fronted-nirvana": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -179,7 +179,7 @@
    "description": "Plus Special Guests Doors 7pm ELVANA - THE WORLD'S FINEST ELVIS FRONTED TRIBUTE TO NIRVANA! From somewhere deep in the bowels of Disgraceland, the King of Rock & Roll steps out of the afterlife, plugs in, and takes the mic for the band that changed the ’90s forever."
   },
   "https://epic-tv.com/events/event/emo-fest": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:00",
    "age": "14+",
@@ -201,7 +201,7 @@
    "description": "G2 pay tribute to a vintage period in Genesis’ history with songs from the four-man “Seconds Out” era, and earlier Gabriel years."
   },
   "https://epic-tv.com/events/event/girl-group-ivw-2027": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "All ages",
@@ -211,7 +211,7 @@
    ]
   },
   "https://epic-tv.com/events/event/gok-wan-isolation-nation": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "16:00",
    "end": "21:00",
@@ -227,21 +227,21 @@
    "description": "Get ready to experience the music, magic and sheer energy of one of rock’s greatest bands with I Want It All – The Ultimate Queen Experience."
   },
   "https://epic-tv.com/events/event/letz-zep-greatest-hits-show": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "age": "14+",
    "description": "Letz Zep are internationally recognised as the Number One tribute to Led Zeppelin, and Baby they ain't foolin'"
   },
   "https://epic-tv.com/events/event/lindisfarne": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "18+",
    "description": "Epic Studios is delighted to welcome to Norwich the legendary 70’s folk-rock pioneers LINDISFARNE, with a classic five-piece line-up of long-time members."
   },
   "https://epic-tv.com/events/event/little-lifts-fitness-festival-w-tribe-collective": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "09:30",
    "end": "14:45",
@@ -256,14 +256,14 @@
    "description": "For over a decade, Lucy Spraggan's career has been built on one thing: the people who turn up. Now she's calling them to action."
   },
   "https://epic-tv.com/events/event/maisie-adam-whatsherface": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "age": "15+",
    "description": "Straight off the back of Taskmaster, A League Of Their Own, and Last One Laughing, Maisie Adam is back with her brand new show, Whatsherface."
   },
   "https://epic-tv.com/events/event/malevolence-united-kingdom-of-chaos-27": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -271,7 +271,7 @@
    "description": "Plus Special Guests Doors 7pm MALEVOLENCE have never waited for permission. From the underground to festival main stages, they’ve built their reputation on sheer force of will, crushing live shows, and an unshakable foundation of heavy riffs and harder work."
   },
   "https://epic-tv.com/events/event/man-in-the-mirror-a-tribute-to-michael-jackson-2027": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:45",
    "doors": "18:45",
@@ -302,14 +302,14 @@
    "description": "That’s right, it’s back! One of Norwich Science Festival’s most popular family shows from 2026 makes its return to the city – and it’s not one to miss!"
   },
   "https://epic-tv.com/events/event/oas-is": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "age": "All ages",
    "description": "The ONLY tribute to tour with the official video show. Oas-is – Definitely (Not) Maybe the UK’s Best & Most Authentic Oasis Tribute Band!"
   },
   "https://epic-tv.com/events/event/prince-tribute-endorphinmachine-feat-jolan-greatest-hits-show": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -317,42 +317,42 @@
    "description": "\"Prince Tribute Endorphinmachine have been smashing out tight funky Prince jams since 2005"
   },
   "https://epic-tv.com/events/event/queenz-battle-of-the-divas": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
    "description": "Doors 7:30pm WHITNEY. BEYONCÉ. GAGA. BRITNEY. TINA. CHER. THE SPICE GIRLS. CÉLINE… AND SO MANY MORE."
   },
   "https://epic-tv.com/events/event/rachel-parris-the-rachel-parris-songbook-date-venue-change": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "16+",
    "description": "The BAFTA-nominated comedian is back on the road, bringing some of her favourite songs from the last fifteen years of her comedy career, alongside brand new standup."
   },
   "https://epic-tv.com/events/event/rhythm-of-the-90s": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "18+",
    "description": "Rhythm of the 90s are the UK's no 1. LIVE 90s dance anthems band, delivering an electrifying fusion of nostalgia, energy, and world-class musicianship."
   },
   "https://epic-tv.com/events/event/rob-lamberti-presents-perfectly-george": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "All ages",
    "description": "Featuring the incredible voice of Rob Lamberti, this show has wowed audiences around the country and Europe and lifted them to their feet, in a dynamic show that tactfully and appropriately celebrates the career of one of the most gifted performers of a generation."
   },
   "https://epic-tv.com/events/event/robben-ford": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "14+",
    "description": "Legendary guitarist Robben Ford returns to the UK in January & February 2027!"
   },
   "https://epic-tv.com/events/event/scott-bennett-stuff": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -366,7 +366,7 @@
    "description": "Norfolk Screen, Epic EV Studios and CineCertified present a Screen Industry Mixer, hosted at The Green Room @ Epic Studios in Norwich on Thursday 10th September, from 6pm to 8pm."
   },
   "https://epic-tv.com/events/event/shy-fx": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "20:00",
@@ -379,7 +379,7 @@
    ]
   },
   "https://epic-tv.com/events/event/sleemo-ivw-2027": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -387,7 +387,7 @@
    "description": "EPIC STUDIOS PRESENTS: AS PART OF INDEPENDENT VENUE WEEK 2027 SLEEMO + $EBBUKU + BIRDWITCH"
   },
   "https://epic-tv.com/events/event/sophie-mccartney-back-in-the-day-rave": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "12:00",
    "doors": "12:00",
@@ -395,7 +395,7 @@
    "description": "What’s better than a rave? A DAY RAVE! Norwich, it’s time to gather the girls, grab your glowsticks, and get ready to be home with your bra off by 6pm - because comedian Sophie McCartney is bringing her comedy day rave to Epic Studios."
   },
   "https://epic-tv.com/events/event/sophie-mccartney-queenage-dirtbag": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -403,7 +403,7 @@
    "description": "Plus Special Guests Doors 6:30pm VENUE PRESALE FOR EPIC STUDIOS LOYALTY CLUB MEMBERS AT 10AM ON THURSDAY 29TH OCTOBER 2026."
   },
   "https://epic-tv.com/events/event/swiftogeddon-the-reputation-special": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "20:00",
@@ -412,21 +412,21 @@
    "description": "Swiftogeddon - The Reputation Special Doors: 8pm Runtime: 8pm-1am BABY LET THE GAMES BEGIN The club night that worships at the altar of Taylor Swift proudly presents a series of Reputation-themed specials celebrating 10 years since the release of the iconic record."
   },
   "https://epic-tv.com/events/event/tangerine-dream-level-tour-2027": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "14+",
    "description": "Tangerine Dream are an electronic music group founded in 1967 by Edgar Froese in Berlin."
   },
   "https://epic-tv.com/events/event/the-beat-ft-ranking-jr": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "All ages",
    "description": "The band crossed over fluidly between soul, reggae, pop and punk, and from these disparate pieces they created an infectious dance rhythm"
   },
   "https://epic-tv.com/events/event/the-eminem-experience-may-2027": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -441,7 +441,7 @@
    "description": "An immersive live tribute experience to one of the most innovative bands of all time."
   },
   "https://epic-tv.com/events/event/the-makings-of-a-murderer-fatal-mistake": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -449,7 +449,7 @@
    "description": "Doors 7pm Show start 7:30pm THE MAKINGS OF A MURDERER: FATAL MISTAKE with Donal MacIntyre They planned the murder. They covered their tracks."
   },
   "https://epic-tv.com/events/event/the-rasmus-support": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "age": "14+",
@@ -469,14 +469,14 @@
    "description": "A BRAND NEW FAMILY THEATRE SHOW WHERE SCIENCE TAKES CENTRE STAGE!"
   },
   "https://epic-tv.com/events/event/the-tumbling-paddies": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "All ages",
    "description": "One of Ireland’s most popular music acts, The Tumbling Paddies are now coming to England"
   },
   "https://epic-tv.com/events/event/thomas-green": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -484,7 +484,7 @@
    "description": "One of Australia's best exports, Thomas Green storms back onto the stage to electrify audiences with a brand new hour, following his sell-out debut tour."
   },
   "https://epic-tv.com/events/event/tom-meighan-the-original-voice-of-kasabian": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -492,14 +492,14 @@
    "description": "The singer who fronted Kasabian through their biggest triumphs from 1997 to 2020 is hitting the road."
   },
   "https://epic-tv.com/events/event/uk-pink-floyd-experience": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "age": "All ages",
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -521,7 +521,7 @@
    "description": "Formed in 1995 by Makoto Kawabata at the same time as the Acid Mothers Temple Soul Collective. The group released its debut album in 1997 on PSF Records (Japan), and it was selected as one of the year’s best albums in the The Wire magazine (UK)."
   },
   "https://norwichartscentre.co.uk/event/ben-tom-waters/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -531,7 +531,7 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/billy-lubach/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -541,14 +541,14 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/bootleg-blondie/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "BOOTLEG BLONDIE is the world’s No.1 official Debbie Harry & Blondie tribute band established in 2001, the only tribute to have performed with two founder members of Blondie, legendary drummer Clem Burke who sadly is no longer with us, and singer songwriter, bass player and…"
   },
   "https://norwichartscentre.co.uk/event/channel-one-sound-system/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "end": "01:00",
@@ -563,7 +563,7 @@
    "description": "Music has been a constant in Coco María’s life since she was very little."
   },
   "https://norwichartscentre.co.uk/event/corella/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -573,73 +573,74 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/daoiri-farrell/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "He’s ‘the real deal’, said Mark Radcliffe, presenter of the BBC’s ‘Folk Show’ when Dublin’s Daoirí Farrell first appeared on the show back in 2016."
   },
   "https://norwichartscentre.co.uk/event/eliza-carthy-the-restitution/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Eliza Carthy returns with Frenemies, a new album created with her long-standing band, The Restitution."
   },
   "https://norwichartscentre.co.uk/event/first-time-flyers/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "First Time Flyers are four seasoned artists — Jake Morrell, Poppy Fardell, Tim Prottey-Jones, and Vicki Manser — whose individual journeys span the Grand Ole Opry, the Ryman Auditorium, and London’s West End."
   },
   "https://norwichartscentre.co.uk/event/flook/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "After 30 years Flook show no sign of letting up in their brilliance, their dynamism, or their inventive flair."
   },
   "https://norwichartscentre.co.uk/event/form-presents-gans/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "GANS are a Birmingham-based duo blending post-punk, indie dance, synth-pop and techno, with driving rhythms, jagged riffs and an unpredictable, high-energy live sound."
   },
   "https://norwichartscentre.co.uk/event/hayden-thorpe-performs-the-songs-of-wild-beasts/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Hayden Thorpe performs the Wild Beasts songbook for the first time in almost 9 years. Playing entirely solo, the shows will be an exploration of the much-loved collection in their purest form – voice and instrument, as they were written."
   },
   "https://norwichartscentre.co.uk/event/ibibio-sound-machine/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Ibibio Sound Machine are one of the most compelling and forward-thinking bands emerging from the UK scene – a genre-defying afro-futurist collective blending West African rhythms, electronic textures, disco, post-punk and global club energy into a sound that’s as powerful on…"
   },
   "https://norwichartscentre.co.uk/event/jazz-sabbath/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Jazz Sabbath is a jazz trio from Great Britain that plays new jazz arrangements of Black Sabbath songs. Although the band presents itself as a jazz trio founded in 1968 and the original authors of the tracks later made famous by Black Sabbath."
   },
   "https://norwichartscentre.co.uk/event/joan-as-police-woman/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Joan Wasser, known professionally as Joan As Police Woman, is a critically acclaimed New York-based artist. As a singer, songwriter, and multi-instrumentalist she defies easy categorization, crafting her own sound that blends various genres."
   },
   "https://norwichartscentre.co.uk/event/john-otway-wild-willy-barrett/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
+   "end": "21:05",
    "description": "On the road again celebrating 50 the years since their hit single Really Free entered the charts, this magnetic bond still holds."
   },
   "https://norwichartscentre.co.uk/event/kacy-clayton-with-the-secret-beach/": {
@@ -647,21 +648,21 @@
    "v": 2
   },
   "https://norwichartscentre.co.uk/event/kezia-gill-solo-acoustic/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Kezia Gill is an award-winning British singer-songwriter with a distinctive blend of country, Americana, Irish folk and blues influences."
   },
   "https://norwichartscentre.co.uk/event/konkolo-orchestra/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Konkolo Orchestra is a Zürich/Switzerland based project initiated by multi-instrumentalist, producer and composer Alexis Malefakis."
   },
   "https://norwichartscentre.co.uk/event/laetitia-sadier-stereolab/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -671,28 +672,28 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/liqueur-a-tribute-to-the-cure/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Born from a half‑serious beer‑fuelled joke in 2006, Liqueur quickly evolved from “food‑themed Cure parodies” into a full‑blooded tribute determined to capture the real sound, look and atmosphere of The Cure."
   },
   "https://norwichartscentre.co.uk/event/norwich-jazz-festival-emma-rawicz/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Emma Rawicz has already made a name for herself as a fearless improviser, never afraid to dive into uncharted territory with each new project."
   },
   "https://norwichartscentre.co.uk/event/norwich-jazz-festival-fergus-mccreadie/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "With a unique blend of Jazz and Scottish folk inspired by his country’s sublime landscapes, pianist Fergus McCreadie’s music captures the hearts and minds of audiences worldwide, with an appeal that extends far beyond the constraints of genre."
   },
   "https://norwichartscentre.co.uk/event/norwich-jazz-festival-knats/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -702,24 +703,25 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/norwich-jazz-festival-red-snapper/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:00",
    "description": "Following the success of their album ‘Barb and Feather’ on Lo Recordings and a full UK Tour in 2025, Red Snapper will return to the live circuit with a brand new album in May 2027."
   },
   "https://norwichartscentre.co.uk/event/personal-trainer/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Personal Trainer are an exciting Dutch indie-rock collective from Amsterdam, led by singer, songwriter and guitarist Willem Smit."
   },
   "https://norwichartscentre.co.uk/event/phoebe-troup-album-launch/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
+   "end": "21:20",
    "description": "Join Phoebe Troup, her five-piece band and special guests to celebrate the release of Glued into the room.",
    "support": [
     "Trout",
@@ -727,7 +729,7 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/pigeon/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -737,31 +739,35 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-black-doldrums/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Black Doldrums are a London-based alternative band combining dark psychedelia, shoegaze, gothic rock and post-punk. Released in October 2026, Compulsion is the latest single from the London post-punk trio."
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-do-nothing/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
+   "end": "22:15",
    "description": "Do Nothing are a Nottingham band known for angular guitar lines, wiry rhythms, offbeat lyrics and the charismatic, deadpan delivery of frontman Chris Bailey.",
    "support": [
     "Voka Gentle"
    ]
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-heartworms/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
-   "description": "Heartworms is the musical project of South London artist Jojo Orme. One of the most distinctive emerging acts in the British alternative scene."
+   "description": "Heartworms is the musical project of South London artist Jojo Orme. One of the most distinctive emerging acts in the British alternative scene.",
+   "support": [
+    "8"
+   ]
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-knitting/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -779,10 +785,11 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/pony-up-presents-the-new-cut/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
+   "end": "21:20",
    "description": "A four-piece post-punk band, The New Cut combine the energy of classic groups like The Fall, Wire, and The Monochrome Set with modern themes and contexts.",
    "support": [
     "Morton Betts",
@@ -790,14 +797,14 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/round-midnight-presents-caoilfhionn-rose/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Caoilfhionn Rose (pronounced Keelin) is a Manchester-based singer-songwriter, pianist and producer signed to Gondwana Records."
   },
   "https://norwichartscentre.co.uk/event/round-midnight-presents-matt-carmichael/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -811,14 +818,14 @@
    "description": "Afrobeat, Afro-funk, highlife, soukous, jazz and traditional West African rhythms."
   },
   "https://norwichartscentre.co.uk/event/seth-lakeman/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Westcountry multi-instrumentalist Seth Lakeman was catapulted into the music mainstream when he was nominated for the Mercury Music Prize in 2005 for his album ‘Kitty Jay’."
   },
   "https://norwichartscentre.co.uk/event/synth-east-electronic-cabaret/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "11:00",
    "doors": "11:00",
@@ -826,21 +833,24 @@
    "description": "Sunday – Electronic Cabaret 11am-4pm Introducing our new Electronic Cabaret performance day, filled with a diverse range of electronic artists to delight the senses and excite your soul."
   },
   "https://norwichartscentre.co.uk/event/synth-east-factory-floor-immersion/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "After a day of synth bleeps and bloops, the venue transforms for the Saturday night gig, featuring former DFA-signed minimalist electronic legends Factory Floor."
   },
   "https://norwichartscentre.co.uk/event/tara-clerkin-trio/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
-   "description": "Tara Clerkin Trio are Pat Benjamin, Sunny Joe Paradisos and Tara Clerkin, three musicians involved in a number of cult Bristol bands over the years before confidently settling down in triangle formation."
+   "description": "Tara Clerkin Trio are Pat Benjamin, Sunny Joe Paradisos and Tara Clerkin, three musicians involved in a number of cult Bristol bands over the years before confidently settling down in triangle formation.",
+   "support": [
+    "Eva May"
+   ]
   },
   "https://norwichartscentre.co.uk/event/the-bones-of-jr-jones/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -850,28 +860,28 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/the-cain-pit/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Straight outta Norwich, Norfolk (UK), The Cain Pit are the loudest, weirdest thing to crawl out of the English countryside since someone tried to put mustard in tea."
   },
   "https://norwichartscentre.co.uk/event/the-curlews-call-an-evening-with-david-gray-and-mary-colwell/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Join musician David Gray and writer and conservationist Mary Colwell MBE at Norwich Arts Centre for an evening of live music and conversation celebrating World Curlew Day and raising funds for Curlew Action."
   },
   "https://norwichartscentre.co.uk/event/the-howlers/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "“The Howlers take you on a hellish ride both emotional and catchy” – ROLLING STONE"
   },
   "https://norwichartscentre.co.uk/event/the-pink-stones/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -881,7 +891,7 @@
    ]
   },
   "https://norwichartscentre.co.uk/event/tom-robinson-band/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -895,14 +905,14 @@
    "description": "Freya Goldmark is a British violinist celebrated for her dynamic career as a soloist, chamber musician, and artistic director."
   },
   "https://norwichartscentre.co.uk/event/tone-presents-halina-rice/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Gotobeat is thrilled to present an immersive evening of electronic music and visual art with the acclaimed AV artist Halina Rice."
   },
   "https://norwichartscentre.co.uk/event/tone-presents-mercy-girl/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -920,35 +930,35 @@
    "description": "Originally from San José, Costa Rica and now based in Berlin, Sofi Paez is a pianist, singer and composer whose intimate blend of modern classical and songwriting transforms quiet, unspoken emotions into powerful, universal stories."
   },
   "https://norwichartscentre.co.uk/event/transmission-the-sound-of-joy-division/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Devoted to recreating the atmosphere of a live Joy Division gig, Transmission emulate the sound of one of the most inventive, evocative and influential groups of their era."
   },
   "https://norwichartscentre.co.uk/event/warrington-runcorn-new-town-development-plan/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Beautiful Burnouts presents Warrington Runcorn New Town Development Plan"
   },
   "https://norwichartscentre.co.uk/event/we-are-closed-friday-3-april/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
-   "time": "00:23",
+   "time": "13:02",
    "end": "01:00",
    "description": "Other than opening 7.30pm – 1am for Channel One Sound System on Thursday 31 December, Norwich Arts Centre will be closed between 23 December and 4 January for the Christmas/New Year break."
   },
   "https://norwichartscentre.co.uk/event/willie-j-healey/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Is Willie J Healey your favourite artists’ favourite artist? You better believe it."
   },
   "https://norwichartscentre.co.uk/event/winter-gathering-loris-ensemble-bore-joysey-lydia-cass-maple-ward/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
@@ -1011,21 +1021,21 @@
    ]
   },
   "https://www.deadwaxnorwich.pub/whats-on/dead-wax-90s-nye-house-party": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "end": "02:00",
    "description": "DEAD WAX 90s nye house party Thursday, December 31, 2026 7:00 PM Friday, January 1, 2027 2:00 AM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "end": "23:00",
    "description": "Flashbang: A play by james lewis Wednesday, February 24, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis-1": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "end": "23:00",
@@ -1039,7 +1049,7 @@
    "description": "imprint by hazy magazine: a celebration of physical media & local artists Friday, January 15, 2027 7:00 PM 11:00 PM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/phaseshifter-x-dead-wax-presents-rhododendron-kulk": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "end": "23:00",
@@ -1099,7 +1109,7 @@
    ]
   },
   "https://www.fatsoma.com/e/49i06zhu/fabio-grooverider-up-close-personal-easter-sunday-day-rave": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "15:00",
    "end": "21:00",
@@ -1112,7 +1122,7 @@
    ]
   },
   "https://www.fatsoma.com/e/4d4n7x0f/eats-everything": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1146,7 +1156,7 @@
    ]
   },
   "https://www.fatsoma.com/e/cujnqdye/globex-corp-tim-reaper-dwarde": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1180,7 +1190,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1223,7 +1233,7 @@
    "description": "Come and see in the new year with us at Next Door. For the first time we will be clearing out some of the seats, creating the perfect dance floor, illuminated by the beautiful disco ball."
   },
   "https://www.fatsoma.com/e/oyq3ii63/nye-special-tea-room-lounge-voodoo-daddy-s": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "21:00",
    "end": "04:00",
@@ -1231,7 +1241,7 @@
    "description": "It's NYE across the building, we have three rooms with three very different vibes, come and dance in Tea Room under the disco ball and special balloon installation from Deck, party in The Lounge with Joshua Roberts & Friends to feel good house bangers, and keep it dark and dingy…"
   },
   "https://www.fatsoma.com/e/qou6tsr5/nye-house-party-two-room-basement": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "21:00",
    "end": "03:00",
@@ -1258,7 +1268,7 @@
    ]
   },
   "https://www.fatsoma.com/e/rna2glkb/captain-wallop-presents-wallopverse": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1282,7 +1292,7 @@
    "description": "We loved it so much we had to go again, Pete Tong in the cage for round 2! Support - Only Child Bring ID"
   },
   "https://www.fatsoma.com/e/z9wd2hpt/voigtmann": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1299,20 +1309,20 @@
    "description": "Feel the energy and joy of Britten Sinfonia's players as they perform in their signature unconducted form."
   },
   "https://www.norwich.gov.uk/thehalls/fleetwood-mac-songbook-ultimate-tribute-fleetwood-mac": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "description": "“Witnessing The FM Songbook live in action, is like capturing a little sprinkling of stardust”. Kelly Scanlon, Far Out Magazine"
   },
   "https://www.norwich.gov.uk/thehalls/let-music-play-celebration-barry-white": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "end": "22:30",
    "description": "The only UK touring show dedicated to the maestro and legend, Barry White."
   },
   "https://www.norwich.gov.uk/thehalls/music-luther-vandross-candlelight-concert": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
@@ -1343,7 +1353,7 @@
    "v": 2
   },
   "https://www.ueaticketbookings.co.uk/event/999/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1355,7 +1365,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/admt/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1364,7 +1374,7 @@
    "description": "If you are looking for proof of the redemptive and transportive power of song, look no further than ADMT."
   },
   "https://www.ueaticketbookings.co.uk/event/alestorm/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1386,7 +1396,7 @@
    "description": "Formed in March 2006 from a jamming session, the Antarctic Monkeys became a phenomenon in their own right, travelling the UK and Europe with numerous tours."
   },
   "https://www.ueaticketbookings.co.uk/event/as-everything-unfolds/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1399,7 +1409,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/basement/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1412,7 +1422,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/basht/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1429,7 +1439,7 @@
    "v": 2
   },
   "https://www.ueaticketbookings.co.uk/event/ben-poole/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1438,7 +1448,7 @@
    "description": "Ben Poole is an internationally applauded, award-winning blues, rock and soul guitarist, singer and songwriter hailing from the United Kingdom."
   },
   "https://www.ueaticketbookings.co.uk/event/beux-gris-gris-the-apocalypse/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1447,7 +1457,7 @@
    "description": "Beaux Gris Gris & The Apocalypse (pronounced bo \\ gree-gree) are a California-based roots rock (blending Blues Rock Americana, Country, and Soul) band created and led by Louisiana-born-and-raised musician Greta Valenti (Well Hung Heart) and UK British Blues Hall of Fame…"
   },
   "https://www.ueaticketbookings.co.uk/event/big-wett/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1456,7 +1466,7 @@
    "description": "BIG WETT is the name on everyone’s lips. The enigmatic electro-pop sensation is taking the Australian dance music scene by storm with her 90s inspired dance beats, explicit lyrics, and her thumping live show."
   },
   "https://www.ueaticketbookings.co.uk/event/black-flag/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1465,7 +1475,7 @@
    "description": "Formed in Southern California in 1976, BLACK FLAG emerged as one of the most uncompromising and influential bands in American Hardcore."
   },
   "https://www.ueaticketbookings.co.uk/event/black-stone-cherry/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1474,7 +1484,7 @@
    "description": "ACCESSIBILITY AREA IS FULL. We have also reached capacity on companion tickets and are unable to distribute any more. We apologise for any inconvenience caused."
   },
   "https://www.ueaticketbookings.co.uk/event/bruce-foxton/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1483,7 +1493,7 @@
    "description": "The Jam released their debut single ‘In The City’ in 1977 on Polydor Records. Over the next five years The Jam became one of the most important groups that the UK has ever produced with #1 singles such as ‘Start!’, ‘Going Underground’, ‘Town Called Malice’ and ‘Beat Surrender’."
   },
   "https://www.ueaticketbookings.co.uk/event/bywater-call/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1495,7 +1505,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/china-crisis/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1504,7 +1514,7 @@
    "description": "Formed in 1979 by Gary Daly and Eddie Lundon in Liverpool, China Crisis achieved significant success in the 1980s."
   },
   "https://www.ueaticketbookings.co.uk/event/chvrches/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1513,7 +1523,7 @@
    "description": "Accessible area is at full capacity, no more space or chairs available."
   },
   "https://www.ueaticketbookings.co.uk/event/cody-pennington-country-show/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1526,7 +1536,7 @@
    "v": 2
   },
   "https://www.ueaticketbookings.co.uk/event/dan-croll/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1535,7 +1545,7 @@
    "description": "With over 100 million streams to date, British singer, songwriter, and multi\u0002instrumentalist (piano, trumpet, guitar, bass, drums, and organ among them) Dan Croll gained early recognition."
   },
   "https://www.ueaticketbookings.co.uk/event/dave-finnegans-the-commitments/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1544,7 +1554,7 @@
    "description": "After packing out The Waterfront two years running, we welcome back Dave’s band playing all the greats that made the film The Commitments such a huge success to this day."
   },
   "https://www.ueaticketbookings.co.uk/event/dick-dom-dnb-rave/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "22:30",
    "doors": "22:30",
@@ -1555,7 +1565,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/dinosaur-pile-up/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1567,7 +1577,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/downloaded/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1588,7 +1598,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/esprit-dair/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1597,7 +1607,7 @@
    "description": "ACCESSIBLITY AREA IS FULL. Please contact venue with any further queries at boxoffice@uea.ac.uk"
   },
   "https://www.ueaticketbookings.co.uk/event/extc/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1606,7 +1616,7 @@
    "description": "XTC’s legendary drummer, Terry Chambers, is back on the road with his band EXTC (named and approved by XTC frontman, Andy Partridge)."
   },
   "https://www.ueaticketbookings.co.uk/event/family-stereo/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1615,7 +1625,7 @@
    "description": "Family Stereo is the indie-folk project of London based singer-songwriter Blake Watt, established in 2018."
   },
   "https://www.ueaticketbookings.co.uk/event/fat-dog/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1624,7 +1634,7 @@
    "description": "The second album by South London seven-piece Fat Dog is titled Cancel Me (I’m Tired) . After releasing their debut album WOOF. in 2024 and becoming one of the UK’s most exciting breakthrough bands in the process, they have a good reason to be tired."
   },
   "https://www.ueaticketbookings.co.uk/event/florence-black/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1636,7 +1646,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/foxymop-a-tribute-to-pearl-jam/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1645,7 +1655,7 @@
    "description": "Foxymop are the UK’s most authentic tribute to Rock & Roll Hall of Famers Pearl Jam."
   },
   "https://www.ueaticketbookings.co.uk/event/gabrielle/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1657,7 +1667,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/happydaze/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1665,11 +1675,12 @@
    "age": "14+",
    "description": "Get ready to dive headfirst into the infectious energy of Scotland’s own happydaze as they prepare to drop their new material and the ‘A Brand New Day’ headline run.",
    "support": [
-    "KIDPUNK"
+    "KIDPUNK",
+    "Crying in Colour"
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/henge/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1686,7 +1697,7 @@
    "description": "This is not a side project. It’s a new touring and recording band, and with ‘Forever We Burn’, our debut studio album, we’re showing our love for all things gothic and grand, along with a collective belief that dark music doesn’t have to be confined to the shadows."
   },
   "https://www.ueaticketbookings.co.uk/event/indiepalooza-festival/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "17:00",
    "doors": "17:00",
@@ -1695,7 +1706,7 @@
    "description": "Kopycat Killers v Scam Fender v Subarctic Monkeys v Oasis96 v Kasabiaint v Kaiser Cheats"
   },
   "https://www.ueaticketbookings.co.uk/event/ingested/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:00",
    "doors": "18:00",
@@ -1709,7 +1720,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/jamie-lenman/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1718,7 +1729,7 @@
    "description": "Jamie Lenman appeared on the UK underground scene in the early 2000s as the singer, songwriter and guitarist for cult heroes Reuben, who toured relentlessly for eight years and delivered three critically acclaimed albums which are still shifting units today."
   },
   "https://www.ueaticketbookings.co.uk/event/jonah-matranga-onelinedrawing/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1731,7 +1742,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/jonny-morgan-the-moral-support/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1740,7 +1751,7 @@
    "description": "Despite being fairly new kids on the block, Jonny Morgan & The Moral Support have been years in the making. What began with Morgan’s solo singer-songwriter career has evolved into a full-throttle roots-rock band that oozes vintage vibes, Stones-esque swagger and authenticity."
   },
   "https://www.ueaticketbookings.co.uk/event/just-radiohead/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1749,7 +1760,7 @@
    "description": "‘30th Anniversary of OK Computer’ - The UK’s Premiere Radiohead Tribute Band"
   },
   "https://www.ueaticketbookings.co.uk/event/keo/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1758,7 +1769,7 @@
    "description": "Led by brothers Finn (vocals, guitar) and Conor Keogh (bass) and completed by drummer Oli Spackman and guitarist Jimmy Lanwern – Keo’s origins trace back to Plymouth, Portugal, Ireland and the US – with the Keogh brothers spending their youth touring much of the UK, Ireland and…"
   },
   "https://www.ueaticketbookings.co.uk/event/laurence-jones/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1779,7 +1790,7 @@
    "description": "AC/DC, arguably the greatest rock band of all time, are brought to life by Live/Wire with the true passion you would expect from professional musicians who share your love of this legendary live act."
   },
   "https://www.ueaticketbookings.co.uk/event/mad-caddies/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1788,7 +1799,7 @@
    "description": "Born on the California Central Coast and raised on punk rock, sun, and beach nights, the Mad Caddies have been mixing ska, punk, reggae, and pure sunshine for over twenty years – without ever feeling like a nostalgia act."
   },
   "https://www.ueaticketbookings.co.uk/event/mallory-knox/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1797,7 +1808,7 @@
    "description": "Mikey Chapman is back at the heart of Mallory Knox."
   },
   "https://www.ueaticketbookings.co.uk/event/martin-stephenson-the-daintees/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1806,7 +1817,7 @@
    "description": "Martin Stephenson & The Daintees hail from the North East of England. Their debut single ‘ Roll On Summertime ‘ was released in 1982 on Kitchenware Records (home of Prefab Sprout, The Kane Gang, Hurrah!)."
   },
   "https://www.ueaticketbookings.co.uk/event/matt-embree-vinnie-caruana/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1815,7 +1826,7 @@
    "description": "Matt Embree is an American singer, songwriter, guitarist, and producer best known as the frontman of RX Bandits. He is also a member of The Sound of Animals Fighting, where he performs as “The Walrus,” and has toured with Dispatch since 2016."
   },
   "https://www.ueaticketbookings.co.uk/event/moments-of-pleasure-the-music-of-kate-bush/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1824,7 +1835,7 @@
    "description": "Moments of Pleasure: The Ultimate Tribute to Kate Bush. Featuring the astounding vocal performance of Katy Smith, Moments of Pleasure are widely hailed as one of the UK’s top 10 tribute acts."
   },
   "https://www.ueaticketbookings.co.uk/event/moving-pictures-a-tribute-to-rush/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1841,7 +1852,7 @@
    "description": "🎉🎉We’re seeing the New Year in with a BANG as the Waterfront opens it’s doors to the Fine City on New Year’s Eve!🎉🎉"
   },
   "https://www.ueaticketbookings.co.uk/event/nic-cage-against-the-machine/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1850,7 +1861,7 @@
    "description": "“I’m not familiar with that musical institution.” – actual Nicolas Cage ~ The Guardian"
   },
   "https://www.ueaticketbookings.co.uk/event/nirvana-tribute/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1859,7 +1870,7 @@
    "description": "NIRVANA TRIBUTE are the world renowned, #1 international touring tribute to NIRVANA & Kurt Cobain."
   },
   "https://www.ueaticketbookings.co.uk/event/noasis/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1868,7 +1879,7 @@
    "description": "Following many sold out dates across the country NOASIS return to NORWICH on Saturday 31st January for one giant party and a celebration of one of the greatest bands this country has ever produced."
   },
   "https://www.ueaticketbookings.co.uk/event/nontaines-d-c/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1886,7 +1897,7 @@
    "description": "Norwich Craft Beer Festival returns in May 2027 for its third edition at The Waterfront, Norwich!"
   },
   "https://www.ueaticketbookings.co.uk/event/nouvelle-vague/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1895,7 +1906,7 @@
    "description": "Nouvelle Vague, the renowned bossa nova project founded by Marc Collin and the late Olivier Libaux in 2003, are returning to the UK in style in Spring 2027 to celebrate the release of their seventh album, A Date with Depeche Mode."
   },
   "https://www.ueaticketbookings.co.uk/event/nubiyan-twist/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -1919,7 +1930,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/opus-kink/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -1946,7 +1957,7 @@
    "description": "ACCESSIBILTY AREA IS FULL. Apologies for any disappointment caused. Please direct any queries to boxoffice@uea.ac.uk"
   },
   "https://www.ueaticketbookings.co.uk/event/peter-hook-the-light/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1964,7 +1975,7 @@
    "description": "Not too long ago, when rock was about having a good time, letting your hair down and creating chaos and anarchy, four guys got together in Hollywood and formed a band."
   },
   "https://www.ueaticketbookings.co.uk/event/professor-green/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1973,7 +1984,7 @@
    "description": "Multi-platinum rapper Professor Green brings his Live and At Your Service tour to Norwich on Saturday 5th June 2027."
   },
   "https://www.ueaticketbookings.co.uk/event/r-e-m-by-stipe-the-definitive-tribute/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -1991,13 +2002,16 @@
    "description": "Rare Americans is a Canadian-Slovak pop rock band from Vancouver, British Columbia, most noted as Juno Award nominees for Breakthrough Group of the Year at the Juno Awards of 2023."
   },
   "https://www.ueaticketbookings.co.uk/event/scarlet-rebels/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
    "end": "23:00",
    "age": "14+",
-   "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February."
+   "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February.",
+   "support": [
+    "Sisters Doll"
+   ]
   },
   "https://www.ueaticketbookings.co.uk/event/serums-birthday-bash/": {
    "checked": "2026-12-16",
@@ -2011,7 +2025,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/simulation-muse-sucker-love/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2020,7 +2034,7 @@
    "description": "Simulation Muse and Sucker Love are among the top tribute acts you’ll catch in the UK today."
   },
   "https://www.ueaticketbookings.co.uk/event/skinny-living/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2032,7 +2046,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/sleep-broken/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2041,7 +2055,7 @@
    "description": "Emerging in early 2025, Sleep Broken have rapidly taken the world of tribute bands by storm, captivating audiences across the UK with an immersive and authentic experience."
   },
   "https://www.ueaticketbookings.co.uk/event/sleeper/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2053,7 +2067,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/slomosa/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2073,7 +2087,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/sofy/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2085,7 +2099,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/south-arcade/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2115,7 +2129,7 @@
    "description": "Special Kinda Madness perform a truly authentic set from each band, combining the phenomenally energetic stage presence of The Specials with the wonderful iconic tunes of the Madness ‘Nutty Boys’."
   },
   "https://www.ueaticketbookings.co.uk/event/split-dogs/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2124,7 +2138,7 @@
    "description": "In 2025 Split Dogs played 90 shows across the UK and Europe, to audiences of over 30,000 people. This included sold-out UK headline dates, a sold-out European headline run, and 22 festival appearances."
   },
   "https://www.ueaticketbookings.co.uk/event/the-blockheads/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2133,7 +2147,7 @@
    "description": "“Starting out as the band behind Ian Dury, the Blockheads are a legendary outfit that has grown in stature from the early days of the Stiff tour in 1977, right up to the present day."
   },
   "https://www.ueaticketbookings.co.uk/event/the-blow-monkeys/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2142,7 +2156,7 @@
    "description": "The Blow Monkeys are unique with a career spanning over 40 years. Always making new music, always stretching their own musical boundaries."
   },
   "https://www.ueaticketbookings.co.uk/event/the-cheap-thrills/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2151,7 +2165,7 @@
    "description": "The Cheap Thrills are an English indie rock band from Liverpool, England."
   },
   "https://www.ueaticketbookings.co.uk/event/the-devout/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2160,7 +2174,7 @@
    "description": "The UK’s best loved Depeche Mode Tribute Act, THE DEVOUT have brought the Depeche Mode experience to another level visually, aurally and musically."
   },
   "https://www.ueaticketbookings.co.uk/event/the-doors-alive/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2178,7 +2192,7 @@
    "description": "The Fell is a modern rock powerhouse supergroup fronted by dynamic vocalist Toby Rand (Juke Cartel, Rockstar: Supernova), featuring legendary bassist Billy Sheehan (Mr."
   },
   "https://www.ueaticketbookings.co.uk/event/the-fratellis/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2190,7 +2204,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-kairos/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2199,7 +2213,7 @@
    "description": "Back in 2017, tucked away in the North West of the country, 4 lads from the different regions of Liverpool decided what they were going to do to fill their time."
   },
   "https://www.ueaticketbookings.co.uk/event/the-karma-effect/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2211,7 +2225,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-lightning-seeds/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2220,7 +2234,7 @@
    "description": "ACCESSIBILITY AREA IS AT CAPACITY. Apologies for any disappointment caused."
   },
   "https://www.ueaticketbookings.co.uk/event/the-lilacs/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2232,7 +2246,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-ruts/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2241,7 +2255,7 @@
    "description": "In 1977, The Ruts emerged from London with a sound unlike anybody else around them – the raw urgency of punk colliding with reggae, dub and rock, driven by formidable musicianship and a fierce sense of purpose."
   },
   "https://www.ueaticketbookings.co.uk/event/the-smyths/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2253,7 +2267,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-specials-ltd/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2262,7 +2276,7 @@
    "description": "Celebrating The Specials’ classic first single ‘GANGSTERS’ with a live set from The Specials Ltd., the world’s most authentic and original tribute to 2-Tone Records Legends, The Specials."
   },
   "https://www.ueaticketbookings.co.uk/event/the-view/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2275,7 +2289,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/the-wedding-present/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2302,7 +2316,7 @@
    "description": "Troy Redfern brings his explosive blues rock set to The Waterfront Studio Norwich in 2027!"
   },
   "https://www.ueaticketbookings.co.uk/event/uk-subs/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2316,7 +2330,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/ultimate-coldplay/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -2325,7 +2339,7 @@
    "description": "Since launching in 2017, Ultimate Coldplay have been widely recognised as being the world’s most accurate Coldplay tribute."
   },
   "https://www.ueaticketbookings.co.uk/event/when-waterfront-was-young/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "15:00",
    "doors": "15:00",
@@ -2334,7 +2348,7 @@
    "description": "FEATURING FULL LIVE SETS FROM: PARAMORE GB + DOOKIE - GREEN DAY TRIBUTE + GWEN WITHOUT A DOUBT - NO DOUBT/GWEN STEFANI TRIBUTE + BRING ME THE HORIZON UK + ME YOU AT SIX + BOWLING FOR WHO + A DAY TO REMEMBER UK+ SIMPLE PLAN UK + WHEEZED - WEEZER TRIBUTE"
   },
   "https://www.ueaticketbookings.co.uk/event/zebrahead/": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-25",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",

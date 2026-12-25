@@ -2351,6 +2351,39 @@
   "why": "no exact match",
   "checked": "2026-12-16"
  },
+ "crying in colour": {
+  "mbid": "ebf2f7e1-640b-4e3c-af1b-4d0b1079f8c2",
+  "name": "Crying in Colour",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/1gKbrFmybPXTOjGBXetQAn"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/gb/artist/1820651145"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@cryingincolour"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/crying-in-colour"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/cryingincolour/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@cryingincolour"
+   ]
+  ],
+  "checked": "2026-12-25"
+ },
  "crystal tides": {
   "mbid": "60861c14-2c94-44a3-9e12-57ea2121aaa5",
   "name": "Crystal Tides",
@@ -3363,6 +3396,19 @@
   "name": "Ethobeat",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "eva may": {
+  "mbid": "bfefa0c2-06bf-43b0-b885-2bf66fbb29a9",
+  "name": "Eva May",
+  "type": "Person",
+  "country": "GB",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/15077360"
+   ]
+  ],
+  "checked": "2026-12-25"
  },
  "extc": {
   "mbid": "94e8588e-02f0-41ed-87a9-ecd89ebf6a70",
@@ -9220,6 +9266,47 @@
    ]
   ],
   "checked": "2026-12-01"
+ },
+ "sisters doll": {
+  "mbid": "d3ddd416-d05b-45ce-8407-addb4c2bbdee",
+  "name": "Sisters Doll",
+  "type": "Group",
+  "country": "AU",
+  "links": [
+   [
+    "website",
+    "https://www.sistersdollband.com/"
+   ],
+   [
+    "spotify",
+    "https://open.spotify.com/artist/2Mj5VGHhcPOYlHb16DVbND"
+   ],
+   [
+    "applemusic",
+    "https://music.apple.com/au/artist/566962107"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/sistersdoll"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/sisters-doll"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/sisters_doll/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/sistersdoll"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/5976764"
+   ]
+  ],
+  "checked": "2026-12-25"
  },
  "six card singles crib competition": {
   "mbid": null,

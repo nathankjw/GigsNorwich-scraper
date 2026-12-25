@@ -49,14 +49,6 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "Dreamcast",
-    "date": "2026-11-19",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/dreamcast-5",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1793643670685-5TZCGALW5ELC8BAAHMBW/dreamcast_FIRSTBIRTHDAYcollage.jpg",
-    "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "Bone machine: a proper indie disco",
     "date": "2026-11-20",
     "url": "https://www.deadwaxnorwich.pub/whats-on/bone-machine-a-proper-indie-disco",
@@ -290,6 +282,14 @@
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
   },
   {
+    "venue": "The Church",
+    "event_name": "That awkward 'in between' Open Mic",
+    "date": "2026-12-30",
+    "url": "https://www.thechurchpianobar.co.uk/calendar",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Klanghaus",
     "event_name": "NightSun",
     "date": "2026-12-30",
@@ -314,7 +314,7 @@
     "date": "2026-12-31",
     "url": "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space",
     "image": "",
-    "price": "£7.69-£10.25",
+    "price": "£7.69-£13.33",
     "time": "20:00",
     "end": "02:00",
     "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
@@ -507,7 +507,7 @@
     "url": "https://norwichartscentre.co.uk/event/we-are-closed-friday-3-april/",
     "image": "https://norwichartscentre.co.uk/wp-content/uploads/2022/06/We-are-closed-2022-62a8665c70827-800x450-c-default.jpg",
     "price": "",
-    "time": "00:23",
+    "time": "13:02",
     "end": "01:00",
     "description": "Other than opening 7.30pm – 1am for Channel One Sound System on Thursday 31 December, Norwich Arts Centre will be closed between 23 December and 4 January for the Christmas/New Year break."
   },
@@ -520,6 +520,7 @@
     "price": "£20-£23",
     "time": "20:00",
     "doors": "19:30",
+    "end": "21:05",
     "description": "On the road again celebrating 50 the years since their hit single Really Free entered the charts, this magnetic bond still holds."
   },
   {
@@ -558,6 +559,7 @@
     "price": "£10-£12",
     "time": "20:00",
     "doors": "19:30",
+    "end": "21:20",
     "description": "Join Phoebe Troup, her five-piece band and special guests to celebrate the release of Glued into the room.",
     "support": [
       "Trout",
@@ -947,6 +949,7 @@
     "price": "£10-£11",
     "time": "20:00",
     "doors": "19:30",
+    "end": "21:20",
     "description": "A four-piece post-punk band, The New Cut combine the energy of classic groups like The Fall, Wire, and The Monochrome Set with modern themes and contexts.",
     "support": [
       "Morton Betts",
@@ -998,7 +1001,10 @@
     "price": "£17-£19.50",
     "time": "20:00",
     "doors": "19:30",
-    "description": "Heartworms is the musical project of South London artist Jojo Orme. One of the most distinctive emerging acts in the British alternative scene."
+    "description": "Heartworms is the musical project of South London artist Jojo Orme. One of the most distinctive emerging acts in the British alternative scene.",
+    "support": [
+      "8"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -1118,6 +1124,7 @@
     "price": "£16-£18.50",
     "time": "20:00",
     "doors": "19:30",
+    "end": "22:15",
     "description": "Do Nothing are a Nottingham band known for angular guitar lines, wiry rhythms, offbeat lyrics and the charismatic, deadpan delivery of frontman Chris Bailey.",
     "support": [
       "Voka Gentle"
@@ -1999,7 +2006,10 @@
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
-    "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February."
+    "description": "Welsh rock band Scarlet Rebels have announced their first headline tour in three years, with the 2027 UK run kicking off on 11 February.",
+    "support": [
+      "Sisters Doll"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -2340,7 +2350,10 @@
     "price": "£17-£18",
     "time": "20:00",
     "doors": "19:30",
-    "description": "Tara Clerkin Trio are Pat Benjamin, Sunny Joe Paradisos and Tara Clerkin, three musicians involved in a number of cult Bristol bands over the years before confidently settling down in triangle formation."
+    "description": "Tara Clerkin Trio are Pat Benjamin, Sunny Joe Paradisos and Tara Clerkin, three musicians involved in a number of cult Bristol bands over the years before confidently settling down in triangle formation.",
+    "support": [
+      "Eva May"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -2458,7 +2471,8 @@
     "age": "14+",
     "description": "Get ready to dive headfirst into the infectious energy of Scotland’s own happydaze as they prepare to drop their new material and the ‘A Brand New Day’ headline run.",
     "support": [
-      "KIDPUNK"
+      "KIDPUNK",
+      "Crying in Colour"
     ]
   },
   {
