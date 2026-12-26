@@ -271,6 +271,14 @@
     "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
   },
   {
+    "venue": "The Church",
+    "event_name": "Next up",
+    "date": "2026-12-29",
+    "url": "https://www.thechurchpianobar.co.uk/calendar",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Klanghaus",
     "event_name": "DayStar",
     "date": "2026-12-29",
@@ -412,6 +420,14 @@
     "end": "01:30",
     "age": "18+",
     "description": "NO R&B PLEASE… JUST KIDDING."
+  },
+  {
+    "venue": "The Church",
+    "event_name": "Holiday shut-down",
+    "date": "2026-12-31",
+    "url": "https://www.thechurchpianobar.co.uk/calendar",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Klanghaus",
@@ -2680,6 +2696,7 @@
     "url": "https://www.ueaticketbookings.co.uk/event/ocean-colour-scene/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Ocean-Colour-Scene-SQ-500x500.jpg.webp",
     "price": "£50.85",
+    "time": "19:30",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
@@ -2907,6 +2924,7 @@
     "url": "https://www.ueaticketbookings.co.uk/event/snot/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Snot-Norwich-Square-500x500.jpg.webp",
     "price": "£29.97",
+    "time": "19:30",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
@@ -2976,6 +2994,7 @@
     "url": "https://www.ueaticketbookings.co.uk/event/high-parasite-nailed-to-obscurity/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/HP-x-NTO-tour-SQ.png.webp",
     "price": "£27.75",
+    "time": "19:30",
     "doors": "19:30",
     "end": "23:00",
     "age": "14+",
@@ -4409,7 +4428,12 @@
     "date": "2027-09-17",
     "url": "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/96BB_Digital_SQUARE-500x500.png.webp",
-    "price": "£22.20"
+    "price": "£22.20",
+    "time": "19:00",
+    "doors": "19:00",
+    "end": "22:30",
+    "age": "14+",
+    "description": "96 Bitter Beings is an American progressive rock and metal band from Los Angeles, formed in 2016 by vocalist and guitarist Deron Miller…original founder and frontman of West Chester skater rock band CKY Deron Miller, the prolific guitarist, vocalist, and songwriter behind…"
   },
   {
     "venue": "Brickmakers",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 13:03",
+ "updated": "2026-12-26 12:23",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-17",
@@ -135,13 +135,13 @@
    "description": "Join us in May as we bring most iconic clubbing brand that has influenced dance culture"
   },
   "https://epic-tv.com/events/event/crime-night": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "age": "16+",
    "description": "Norwich is a city full of history, and some of its stories never made it into the history books. CrimeNight Norwich brings one of them to the stage: a remarkable real case connected to the city and the surrounding area."
   },
   "https://epic-tv.com/events/event/dave-pearce-90s-dance-anthems": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "20:00",
    "end": "00:00",
@@ -296,7 +296,7 @@
    "description": "NEWTON FAULKNER'S 20 YEAR ANNIVERSARY TOUR OF 'HAND BUILT BY ROBOTS'"
   },
   "https://epic-tv.com/events/event/nsf-2027-dino-duel": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "10:30",
    "description": "That’s right, it’s back! One of Norwich Science Festival’s most popular family shows from 2026 makes its return to the city – and it’s not one to miss!"
@@ -456,7 +456,7 @@
    "description": "Following from an extremely successful 2025 and a very busy 2026, 6x Platinum and 8x Gold-certified, record-breaking Finnish rock outfit The Rasmus are thrilled to announce an extensive headline European and UK tour in 2027, with Skarlett Riot as special guest on all the UK…"
   },
   "https://epic-tv.com/events/event/the-stickmen-project": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "19:30",
    "age": "18+",
@@ -499,7 +499,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -898,7 +898,7 @@
    "description": "TRB’s Top 5 début “2-4-6-8 Motorway” became one of the era’s landmark singles and was followed by their “Rising Free” EP featuring Robinson’s LGBT anthem “Sing If You’re Glad To Be Gay”."
   },
   "https://norwichartscentre.co.uk/event/tone-presents-freya-goldmark/": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "19:30",
    "doors": "19:00",
@@ -1145,7 +1145,7 @@
    ]
   },
   "https://www.fatsoma.com/e/752uv7cd/girls-don-t-sync": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1168,7 +1168,7 @@
    ]
   },
   "https://www.fatsoma.com/e/eyh5x147/arielle-free-1-w-connie": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "23:00",
    "end": "00:00",
@@ -1190,7 +1190,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1257,7 +1257,7 @@
    "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
   },
   "https://www.fatsoma.com/e/rk2hj4cp/julian-anthony": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1349,8 +1349,13 @@
    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   "https://www.ueaticketbookings.co.uk/event/96-bitter-beings-feat-deron-miller-cky/": {
-   "checked": "2026-12-16",
-   "v": 2
+   "checked": "2026-12-26",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "22:30",
+   "age": "14+",
+   "description": "96 Bitter Beings is an American progressive rock and metal band from Los Angeles, formed in 2016 by vocalist and guitarist Deron Miller…original founder and frontman of West Chester skater rock band CKY Deron Miller, the prolific guitarist, vocalist, and songwriter behind…"
   },
   "https://www.ueaticketbookings.co.uk/event/999/": {
    "checked": "2026-12-25",
@@ -1689,8 +1694,9 @@
    "description": "Attention Humans! This is HENGE. We are not from this world. We bring you music from distant planets. We offer this gift for the edification of humankind… so that eventually your species may put an end to war and set up new homes in space."
   },
   "https://www.ueaticketbookings.co.uk/event/high-parasite-nailed-to-obscurity/": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
+   "time": "19:30",
    "doors": "19:30",
    "end": "23:00",
    "age": "14+",
@@ -1919,8 +1925,9 @@
    "v": 2
   },
   "https://www.ueaticketbookings.co.uk/event/ocean-colour-scene/": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
+   "time": "19:30",
    "doors": "19:30",
    "end": "23:00",
    "age": "14+",
@@ -1939,7 +1946,7 @@
    "description": "With their ever-mutating brand of jazz-and-country-laced punk, Opus Kink have always cut a singular figure in a saturated landscape."
   },
   "https://www.ueaticketbookings.co.uk/event/our-man-in-the-field/": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -2014,7 +2021,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/serums-birthday-bash/": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "22:00",
    "doors": "22:00",
@@ -2076,8 +2083,9 @@
    "description": "Slomosa is a Norwegian rock band from Bergen, Norway, established in 2016. Their sound is inspired by stoner rock and the desert rock scene."
   },
   "https://www.ueaticketbookings.co.uk/event/snot/": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
+   "time": "19:30",
    "doors": "19:30",
    "end": "23:00",
    "age": "14+",
@@ -2120,7 +2128,7 @@
    "description": "Space are a band from Liverpool, England, who formed in 1992 initially as a trio of Tommy Scott (vocals, bass, guitar), Jamie Murphy (vocals, guitar) and Jamie Island (drums), who was later replaced by Andy Parle in 1993."
   },
   "https://www.ueaticketbookings.co.uk/event/special-kinda-madness/": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-26",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
