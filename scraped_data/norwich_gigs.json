@@ -978,7 +978,12 @@
     "date": "2027-01-26",
     "url": "https://www.ueaticketbookings.co.uk/event/battle-of-the-bands/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DP-WF-LCR-.png.webp",
-    "price": "£5–£9"
+    "price": "£5–£9",
+    "time": "19:00",
+    "doors": "19:00",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Sinkhole + Estate + Provisional Licence + Lunavaria + Big Fat Crocodile + Esoterica + Milly Anna + Yer Blooze"
   },
   {
     "venue": "Voodoos",
@@ -1047,7 +1052,10 @@
     "price": "",
     "time": "19:00",
     "end": "22:30",
-    "description": "Consider the girl group. A divine feminine moment in pop culture: whether the riot grrrls of the ’90s, a sleek, honey-voiced R&B trio, or a glam and campy, dancing quintet."
+    "description": "Consider the girl group. A divine feminine moment in pop culture: whether the riot grrrls of the ’90s, a sleek, honey-voiced R&B trio, or a glam and campy, dancing quintet.",
+    "support": [
+      "Scarlet Gorey"
+    ]
   },
   {
     "venue": "Voodoos",
@@ -1728,7 +1736,10 @@
     "time": "19:00",
     "end": "22:00",
     "age": "All ages",
-    "description": "Big Truck is the sound of Laurie Vincent stepping into a different light. Known for the raw intensity of SOFT PLAY, here he trades abrasion for atmosphere - crafting songs that move between indie-pop melody, cinematic sweep, and offbeat charm."
+    "description": "Big Truck is the sound of Laurie Vincent stepping into a different light. Known for the raw intensity of SOFT PLAY, here he trades abrasion for atmosphere - crafting songs that move between indie-pop melody, cinematic sweep, and offbeat charm.",
+    "support": [
+      "Ashaine White"
+    ]
   },
   {
     "venue": "Brickmakers",
@@ -3121,7 +3132,10 @@
     "date": "2027-04-08",
     "url": "https://norwichartscentre.co.uk/event/kacy-clayton-with-the-secret-beach/",
     "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Kacy-Clayton-and-Secret-Beach-6b1021cb39fd4-800x450-c-default.jpg",
-    "price": "£17-£19.50"
+    "price": "£17-£19.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "A familial bond and their rolling ranchland home are at the heart of Kacy & Clayton’s music—a timeless amalgamation of British folk rock, classic American country, cross-cultural traditional songs and slightly faded psychedelia."
   },
   {
     "venue": "Waterfront",
@@ -3172,12 +3186,31 @@
     "description": "Plus support TBA - Doors 7.30pmSupport 8pmMain Band 9pmWheelchair accessible Free carer tickets available"
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "The Neutrinos",
+    "date": "2027-04-10",
+    "url": "https://norwichartscentre.co.uk/event/the-neutrinos/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Neutrinos-Asturias-5-6b2140cb38526-800x450-c-default.jpg",
+    "price": "£19-£21.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Maverick art-rock pioneers The Neutrinos return to their spiritual home at Norwich Arts Centre with their first full on rock ’n’ roll show since the heady nights of last summer."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Dan Byrne",
     "date": "2027-04-10",
     "url": "https://www.ueaticketbookings.co.uk/event/dan-byrne/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/DANBRYNE_SQUARE-500x500.png.webp",
-    "price": "£19.80"
+    "price": "£19.80",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Dan Byrne swept in off the Mersey and announced himself as a solo artist in 2023 with his debut EP, ‘Beginnings’. His powerhouse, soul-inflected vocal and deftly-executed, yet hugely accessible song-craft has quickly marked him out as an artist on the rise.",
+    "support": [
+      "Bobbie Dazzle",
+      "James Bruner"
+    ]
   },
   {
     "venue": "Arts Centre",
@@ -4315,7 +4348,12 @@
     "date": "2027-07-04",
     "url": "https://www.ueaticketbookings.co.uk/event/bayside/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/Bayside-SQ.png.webp",
-    "price": "£25.53"
+    "price": "£25.53",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "For 25 years, Queens-based Bayside has represented a lifestyle, a counterculture, and a deeply-held commitment to integrity and earnestness."
   },
   {
     "venue": "Maddermarket",

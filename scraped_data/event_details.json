@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26 12:23",
+ "updated": "2026-12-27 12:39",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=118201": {
@@ -463,7 +463,7 @@
    "description": "Straight off the back of an incredibly successful run of original, The Stickmen Project turns their focus to their new live show: Project IBZ."
   },
   "https://epic-tv.com/events/event/the-super-science-game-show": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "10:30",
    "description": "A BRAND NEW FAMILY THEATRE SHOW WHERE SCIENCE TAKES CENTRE STAGE!"
@@ -499,7 +499,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -644,8 +644,11 @@
    "description": "On the road again celebrating 50 the years since their hit single Really Free entered the charts, this magnetic bond still holds."
   },
   "https://norwichartscentre.co.uk/event/kacy-clayton-with-the-secret-beach/": {
-   "checked": "2026-12-17",
-   "v": 2
+   "checked": "2026-12-27",
+   "v": 2,
+   "time": "20:00",
+   "doors": "19:30",
+   "description": "A familial bond and their rolling ranchland home are at the heart of Kacy & Clayton’s music—a timeless amalgamation of British folk rock, classic American country, cross-cultural traditional songs and slightly faded psychedelia."
   },
   "https://norwichartscentre.co.uk/event/kezia-gill-solo-acoustic/": {
    "checked": "2026-12-25",
@@ -880,6 +883,13 @@
    "doors": "19:30",
    "description": "“The Howlers take you on a hellish ride both emotional and catchy” – ROLLING STONE"
   },
+  "https://norwichartscentre.co.uk/event/the-neutrinos/": {
+   "checked": "2026-12-27",
+   "v": 2,
+   "time": "20:00",
+   "doors": "19:30",
+   "description": "Maverick art-rock pioneers The Neutrinos return to their spiritual home at Norwich Arts Centre with their first full on rock ’n’ roll show since the heady nights of last summer."
+  },
   "https://norwichartscentre.co.uk/event/the-pink-stones/": {
    "checked": "2026-12-25",
    "v": 2,
@@ -1098,7 +1108,7 @@
    "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
   },
   "https://www.fatsoma.com/e/2xvybntd/kevin-saunderson-e-dancer-bank-holiday-day-party": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "15:00",
    "end": "21:00",
@@ -1133,7 +1143,7 @@
    ]
   },
   "https://www.fatsoma.com/e/5eo5famb/tino": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1190,7 +1200,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1303,7 +1313,7 @@
    ]
   },
   "https://www.norwich.gov.uk/thehalls/britten-sinfonia-night-and-day-mozarts-sinfonia-concertante-and-haydns-symphony-no-8-le": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "description": "Feel the energy and joy of Britten Sinfonia's players as they perform in their signature unconducted form."
@@ -1436,12 +1446,22 @@
    "description": "Basht. is a five-piece rock band from Dublin, Ireland. The band comprises frontman Jack Leavey (vocals), Sam Duffy (guitar), Rossa Healy (guitar), Louis Christle (bass), and Luke O’Neill (drums)."
   },
   "https://www.ueaticketbookings.co.uk/event/battle-of-the-bands/": {
-   "checked": "2026-12-17",
-   "v": 2
+   "checked": "2026-12-27",
+   "v": 2,
+   "time": "19:00",
+   "doors": "19:00",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Sinkhole + Estate + Provisional Licence + Lunavaria + Big Fat Crocodile + Esoterica + Milly Anna + Yer Blooze"
   },
   "https://www.ueaticketbookings.co.uk/event/bayside/": {
-   "checked": "2026-12-17",
-   "v": 2
+   "checked": "2026-12-27",
+   "v": 2,
+   "time": "19:30",
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "For 25 years, Queens-based Bayside has represented a lifestyle, a counterculture, and a deeply-held commitment to integrity and earnestness."
   },
   "https://www.ueaticketbookings.co.uk/event/ben-poole/": {
    "checked": "2026-12-25",
@@ -1537,8 +1557,16 @@
    "description": "Get your boots ready! Nashville’s own Cody Pennington is bringing his country show to a venue near you!"
   },
   "https://www.ueaticketbookings.co.uk/event/dan-byrne/": {
-   "checked": "2026-12-17",
-   "v": 2
+   "checked": "2026-12-27",
+   "v": 2,
+   "doors": "19:30",
+   "end": "23:00",
+   "age": "14+",
+   "description": "Dan Byrne swept in off the Mersey and announced himself as a solo artist in 2023 with his debut EP, ‘Beginnings’. His powerhouse, soul-inflected vocal and deftly-executed, yet hugely accessible song-craft has quickly marked him out as an artist on the rise.",
+   "support": [
+    "Bobbie Dazzle",
+    "James Bruner"
+   ]
   },
   "https://www.ueaticketbookings.co.uk/event/dan-croll/": {
    "checked": "2026-12-25",
@@ -2376,22 +2404,25 @@
    "description": "1000 Rabbits. grooving, confessional art rock. Grounded by playful bass synthesiser, expressive vocal lines weave through a colourful tapestry of violin, guitar and drums, creating something immediate and immersive: rhythm-forward, emotionally raw, and built for bodies in motion."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/big-truck/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
    "age": "All ages",
-   "description": "Big Truck is the sound of Laurie Vincent stepping into a different light. Known for the raw intensity of SOFT PLAY, here he trades abrasion for atmosphere - crafting songs that move between indie-pop melody, cinematic sweep, and offbeat charm."
+   "description": "Big Truck is the sound of Laurie Vincent stepping into a different light. Known for the raw intensity of SOFT PLAY, here he trades abrasion for atmosphere - crafting songs that move between indie-pop melody, cinematic sweep, and offbeat charm.",
+   "support": [
+    "Ashaine White"
+   ]
   },
   "https://www.voodoodaddysshowroom.co.uk/event/black-math-shelf-life/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
    "description": "BLACK MATH Black Math are bringing their signature brand of Prog-Psych-Punk from the sunny shores of South Africa all the way to the wintery greyscape of the UK this January."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/castle/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2405,7 +2436,7 @@
    "description": "Emerging from a coastal gloom, CHIMER are Hastings answer to the collapse of the modern world."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/citizen-smith-lassie/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "17:00",
    "end": "21:00",
@@ -2426,7 +2457,7 @@
    "description": "Dog At The Opera is a genre-bending shoegaze four-piece from Norwich, UK, consisting of Maisie Radley (Bass, Vocals), George Baker (Guitar, Vocals), Rowan George (Lead Guitar) and Connor Bryant (Drums)."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dog-unit/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2440,28 +2471,31 @@
    "description": "East London rock band False Heads today release “Back to One”, the first single from their third album Oldest Part of Hell, out 2 April 2027."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/girl-group/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:30",
-   "description": "Consider the girl group. A divine feminine moment in pop culture: whether the riot grrrls of the ’90s, a sleek, honey-voiced R&B trio, or a glam and campy, dancing quintet."
+   "description": "Consider the girl group. A divine feminine moment in pop culture: whether the riot grrrls of the ’90s, a sleek, honey-voiced R&B trio, or a glam and campy, dancing quintet.",
+   "support": [
+    "Scarlet Gorey"
+   ]
   },
   "https://www.voodoodaddysshowroom.co.uk/event/green-shuck-presents-monkeyfist-triple-b-dub-sweat-and-beers/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
    "description": "With members hailing from South-East London and Bristol, MonkeyFist are a collective of musical collaborators and friends steadfastly refusing to be pigeonholed by genre labels."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/grooving-in-green-the-glass-house-museum-velocette/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
    "description": "OFF BEAT PROMOTIONS presents an evening of gothic rock & post-punk featuring three of the UKs top contempory acts... GROOVING IN GREEN - is a Brighton-based gothic rock band known for blending darkwave atmospheres with post-punk energy and modern alternative influences."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/heavy-wild/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2489,14 +2523,14 @@
    "description": "Lazy Ghost started in the least surf-rock place imaginable: the snowy mountains of Whistler, Canada. What began as a bunch of mates playing sweaty shows in ski-town bars slowly turned into something much bigger."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/maquina/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
    "description": "MAQUINA. are a Lisbon-based trio and one of the most active Portuguese bands on the European circuit. The current lineup features Halison Peres (drums and vocals), João Cavalheiro (guitar) and José Rego (bass)."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/marla-kether/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2506,28 +2540,28 @@
    ]
   },
   "https://www.voodoodaddysshowroom.co.uk/event/martial-arts-goodbye/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
    "description": "Gigs can be a semi-religious experience, Martial Arts shows are transcendent affairs, with their dual frontmen Jim Marson and Matty Pearce often down on the floor with the crowd."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/pentire-2/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
    "description": "Herefordshire indie four-piece Pentire tell beautifully crafted stories of student life, asmall-town upbringing, and the innocence of youth."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/perrl-presents-chuck-ragan-plus-special-guests/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:30",
    "description": "People discover Chuck Ragan in different ways. Some people know Ragan from the pioneering punk act Hot Water Music he’s co-fronted for the past three decades."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/pica-pica-pica-pica-presents-bureau-de-change-supports-tba/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2541,14 +2575,14 @@
    "description": "Born in Fremantle and raised on loud guitars, high-energy shows and close mateship, Ra Ra Viper have built a reputation as an electrifying live act in Australia’s music scene."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/rowena-wise/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
    "description": "Rowena Wise is a Naarm/Melbourne-based singer-songwriter whose work balances beauty and mess with rare emotional precision, drawing from 60s folk storytelling while grounded in indie rock, garage pop and alt-folk."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/sandhouse/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2569,21 +2603,21 @@
    "description": "The Deltas London rockabilly blues legends since 1980. Famed for there wild live show. There legendary 1981 album , boogie disease got the ball rolling with other albums since."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-faith-estate-ziggarettes-the-speed-of-honey-her-oscillations/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
    "description": "The Faith Estate embark on their biggest tour yet, making the jump to other countries for the first time."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-rattlebacks/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "17:30",
    "end": "21:00",
    "description": "Formed in 2021 and hailing from Brighton, England, the unrelenting quintet are stuffed to the gills with passion, belief, and seemingly boundless ability."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/toria-wooff/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2597,21 +2631,21 @@
    "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/tummyache/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
    "description": "Tummyache is a fiercely independent, DIY-driven band rooted in community, care, and creative freedom. Together they approach music as a shared space rather than a product —prioritising connection, inclusivity, and honest expression over commercial goals."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/vic-allen/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
    "description": "Launching her highly-anticipated second album, which was fan-funded in just 6 days, Vic Allen takes \"The Bright Side\" on the road this April."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/wonk-unit-project-mork-gourds/": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-27",
    "v": 2,
    "time": "19:30",
    "end": "22:00",
