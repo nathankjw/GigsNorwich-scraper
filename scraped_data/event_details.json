@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 12:39",
+ "updated": "2026-12-28 15:31",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-27",
@@ -194,7 +194,7 @@
    "description": "Fleetwood Bac, the UK's Nr 1 Fleetwood Mac Tribute, return to Epic Studios to perform the iconic Album 'RUMOURS' on it's 50th Anniversary plus All The Hits!"
   },
   "https://epic-tv.com/events/event/g2-definitive-genesis": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "18:15",
    "age": "14+",
@@ -360,7 +360,7 @@
    "description": "+ Special Guests Doors 6:30pm Start 7:30pm As heard on BBC Radio 4! As a society we love stuff, it’s a statement about who we are and who we want to be."
   },
   "https://epic-tv.com/events/event/screen-industry-mixer": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "18:00",
    "description": "Norfolk Screen, Epic EV Studios and CineCertified present a Screen Industry Mixer, hosted at The Green Room @ Epic Studios in Norwich on Thursday 10th September, from 6pm to 8pm."
@@ -434,7 +434,7 @@
    "description": "Doors 7pm The Eminem Experience in Norwich - an explosive live tribute to one of hip-hop’s most iconic artists!"
   },
   "https://epic-tv.com/events/event/the-gorillaz-experience": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "19:00",
    "age": "14+",
@@ -499,7 +499,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "18:00",
    "end": "01:30",
@@ -556,7 +556,7 @@
    "description": "The legendary Channel One Sound System bring their heavyweight bass and roots back to Norwich on New Year’s Eve!"
   },
   "https://norwichartscentre.co.uk/event/coco-maria/": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "20:30",
    "doors": "20:00",
@@ -980,13 +980,6 @@
    "time": "19:30",
    "description": "Spice girls metal tribute - A tribute to the SPICE GIRLS done in the correct style 😂"
   },
-  "https://wegottickets.com/f/15110": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "17:20",
-   "age": "14+",
-   "description": "URIDIUM, ATARKA, GOAT MONSOON, PSYCHOMOTOR - PRYMA!!URIDIUMATARKAGOAT MONSOONSUPPORT14+ With an adultMidnight curfew"
-  },
   "https://wegottickets.com/f/19842": {
    "checked": "2026-12-20",
    "v": 2,
@@ -1189,7 +1182,7 @@
    ]
   },
   "https://www.fatsoma.com/e/eys62mi4/l-p-rhythm": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1200,7 +1193,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1225,14 +1218,6 @@
    "support": [
     "YAYA"
    ]
-  },
-  "https://www.fatsoma.com/e/mr3ticlm/an-evening-with-lily-ann": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "age": "18+",
-   "description": "An evening of music with local selector Lily Ann will be spinning tunes from 6pm. Grab a seat as Lily Ann joins us at Next Door, a well respected tastemaker with an exceptional ear for a good tune."
   },
   "https://www.fatsoma.com/e/od95l7z6/a-new-years-eve-with-l-u-ross-collins": {
    "checked": "2026-12-20",
@@ -1983,7 +1968,7 @@
    "description": "Somewhere between the rolling hills of England and the fading glow of the American dream, a signal has started broadcasting."
   },
   "https://www.ueaticketbookings.co.uk/event/palaye-royale/": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "19:00",
    "doors": "19:00",
@@ -2219,7 +2204,7 @@
    "description": "“To call The Doors Alive merely a tribute act would be a huge disservice to what is the closest thing possible to experiencing a Doors concert without the aid of a flux capacitor and 1.21 gigawatts."
   },
   "https://www.ueaticketbookings.co.uk/event/the-fell/": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2429,7 +2414,7 @@
    "description": "CASTLE is an American heavy/doom metal band formed in 2009 in San Francisco, California."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/chimer/": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "18:00",
    "end": "21:00",
@@ -2509,7 +2494,7 @@
    "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/karma-sheen/": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-28",
    "v": 2,
    "time": "18:00",
    "end": "21:00",

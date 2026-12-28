@@ -200,35 +200,12 @@
     "price": ""
   },
   {
-    "venue": "Space",
-    "event_name": "Testonic",
-    "date": "2026-12-27",
-    "url": "https://www.spacestudiosnorwich.com",
-    "image": "",
-    "price": "Free"
-  },
-  {
-    "venue": "Next Door",
-    "event_name": "An evening with Lily Ann",
-    "date": "2026-12-27",
-    "url": "https://www.fatsoma.com/e/mr3ticlm/an-evening-with-lily-ann",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE3LzEzLzIvNDUvOTQ0L1JhY2tNdWx0aXBhcnQyMDI2MTExNy02MC0xbzBiNWZkLnBuZyJdXQ",
-    "price": "£20",
-    "time": "20:00",
-    "end": "01:00",
-    "age": "18+",
-    "description": "An evening of music with local selector Lily Ann will be spinning tunes from 6pm. Grab a seat as Lily Ann joins us at Next Door, a well respected tastemaker with an exceptional ear for a good tune."
-  },
-  {
     "venue": "Brickmakers",
     "event_name": "Searchlight Promotions Presents – PRYMA + Supports",
     "date": "2026-12-27",
     "url": "https://wegottickets.com/f/15110",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/11/888089802_1141230761752094_2219913947143823089_n.jpg",
-    "price": "£18.20",
-    "time": "17:20",
-    "age": "14+",
-    "description": "URIDIUM, ATARKA, GOAT MONSOON, PSYCHOMOTOR - PRYMA!!URIDIUMATARKAGOAT MONSOONSUPPORT14+ With an adultMidnight curfew"
+    "price": ""
   },
   {
     "venue": "Next Door",
