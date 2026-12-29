@@ -6779,6 +6779,23 @@
   ],
   "checked": "2026-12-03"
  },
+ "neutrinos": {
+  "mbid": "dc340afc-de39-4646-bf7e-ab4d8b68af69",
+  "name": "The Neutrinos",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.neutrinos.co.uk/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/TheNeutrinosCollective"
+   ]
+  ],
+  "checked": "2026-12-29"
+ },
  "neversaid": {
   "mbid": null,
   "name": "neversaid",

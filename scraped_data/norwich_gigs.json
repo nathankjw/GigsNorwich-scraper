@@ -208,32 +208,12 @@
     "price": ""
   },
   {
-    "venue": "Next Door",
-    "event_name": "An evening with Levi & Havez",
-    "date": "2026-12-28",
-    "url": "https://www.fatsoma.com/e/ihejowhv/an-evening-with-levi-havez",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzE3LzEzLzUvNTAvMjQ2L1JhY2tNdWx0aXBhcnQyMDI2MTExNy02My1wbjhobnYucG5nIl1d",
-    "price": "£20",
-    "time": "20:00",
-    "end": "01:00",
-    "age": "18+",
-    "description": "An evening of music with local selectors Levi & Havez will be spinning tunes from 6pm. A good excuse to get out of the house in that timeless space between Christmas and NYE."
-  },
-  {
     "venue": "Brickmakers",
     "event_name": "Ska Souls",
     "date": "2026-12-28",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/05/ska-souls.jpg",
     "price": "Free"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Jazz Jam",
-    "date": "2026-12-28",
-    "url": "",
-    "image": "",
-    "price": ""
   },
   {
     "venue": "Next Door",
@@ -265,14 +245,6 @@
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
-  },
-  {
-    "venue": "The Church",
-    "event_name": "That awkward 'in between' Open Mic",
-    "date": "2026-12-30",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
-    "price": ""
   },
   {
     "venue": "Klanghaus",
@@ -387,18 +359,6 @@
     "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
   },
   {
-    "venue": "Hangar",
-    "event_name": "Norwich: No R&B Please - New Year’s Eve Party - Indoor & Heated - 31st December 2026",
-    "date": "2026-12-31",
-    "url": "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971",
-    "image": "https://fixr-cdn.fixr.co/images/event/2026-12/2d46062d36fa4732b547f457e65f06a5.jpg",
-    "price": "£10",
-    "time": "18:00",
-    "end": "01:30",
-    "age": "18+",
-    "description": "NO R&B PLEASE… JUST KIDDING."
-  },
-  {
     "venue": "The Church",
     "event_name": "Holiday shut-down",
     "date": "2026-12-31",
@@ -432,6 +392,17 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Hangar",
+    "event_name": "Norwich: No R&B Please - New Year’s Eve Party - Indoor & Heated - 31st December 2026",
+    "date": "2026-12-31",
+    "url": "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971",
+    "image": "https://fixr-cdn.fixr.co/images/event/2026-12/2d46062d36fa4732b547f457e65f06a5.jpg",
+    "price": "£10",
+    "time": "18:00",
+    "end": "01:30",
+    "age": "18+"
   },
   {
     "venue": "Klanghaus",
@@ -3854,8 +3825,8 @@
     "url": "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzgvMjEvMjkvMzkvNTUwL1JhY2tNdWx0aXBhcnQyMDI2MTIwOC01My0xNnZ3MGozLmpwZyJdXQ?ar=16:9&fit=crop",
     "price": "£12",
-    "time": "18:00",
-    "end": "21:00",
+    "time": "17:30",
+    "end": "21:30",
     "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
   },
   {

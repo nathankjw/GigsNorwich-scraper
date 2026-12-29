@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 15:31",
+ "updated": "2026-12-29 14:31",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-27",
@@ -279,7 +279,7 @@
    "description": "Join us for a Thriller of an evening, as we celebrate the legendary music of the KING OF POP."
   },
   "https://epic-tv.com/events/event/mungos-hi-fi-gardna": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "20:00",
    "doors": "20:00",
@@ -499,12 +499,12 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "v": 2,
+   "error": "HTTP 403",
    "time": "18:00",
    "end": "01:30",
-   "age": "18+",
-   "description": "NO R&B PLEASE… JUST KIDDING."
+   "age": "18+"
   },
   "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/": {
    "checked": "2026-12-20",
@@ -814,7 +814,7 @@
    "description": "Scottish saxophonist and composer Matt Carmichael has established himself as one of the most distinctive voices in contemporary jazz, drawing on both jazz and folk influences to create music of startling beauty and nuance."
   },
   "https://norwichartscentre.co.uk/event/round-midnight-presents-orchestre-poly-rythmo-de-cotonou/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "19:30",
    "doors": "19:00",
@@ -1193,23 +1193,15 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-28",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
    "age": "18+",
    "description": "A long awaited welcome for Reeshy!!"
   },
-  "https://www.fatsoma.com/e/ihejowhv/an-evening-with-levi-havez": {
-   "checked": "2026-12-20",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "age": "18+",
-   "description": "An evening of music with local selectors Levi & Havez will be spinning tunes from 6pm. A good excuse to get out of the house in that timeless space between Christmas and NYE."
-  },
   "https://www.fatsoma.com/e/k4q9k0n5/nick-curly": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1279,7 +1271,7 @@
    "description": "A party that we have to do each and every year - Erol Alkan all night long. If you haven't been to one of our To The Rhythm parties with Erol Alkan, then bag your ticket now, if you have been - we will see you on the dance floor!"
   },
   "https://www.fatsoma.com/e/ti0ufcsc/pete-tong": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -2132,7 +2124,7 @@
    ]
   },
   "https://www.ueaticketbookings.co.uk/event/space/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2382,7 +2374,7 @@
    ]
   },
   "https://www.voodoodaddysshowroom.co.uk/event/1000-rabbits/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "19:00",
    "end": "22:00",
@@ -2435,7 +2427,7 @@
    "description": "Irish, Brighton-based Dessie Magee mixes folk-rock with blues and soul, pairing raw storytelling with a driving energy."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
    "time": "18:30",
    "end": "22:00",
@@ -2574,10 +2566,10 @@
    "description": "Consisting of Anna Sutherland and Caspar Holloway, Sandhouse carve out a sound that folds together grunge guitars, bleary trip-hop production, warped psychedelia and nocturnal alt-pop."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-29",
    "v": 2,
-   "time": "18:00",
-   "end": "21:00",
+   "time": "17:30",
+   "end": "21:30",
    "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/the-deltas-the-go-katz-big-black-cadillac/": {
