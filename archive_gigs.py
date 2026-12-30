@@ -358,7 +358,10 @@ class Archive:
         self.gigs, self._index = kept, index
 
     def save(self) -> None:
-        self.gigs = [g for g in self.gigs if real_date(g.get("date"))]
+        # Drop impossible dates, and "gigs" whose whole name is just a year (a
+        # scraper misreading "Saturday 2nd January 2027:" - not a real gig name).
+        self.gigs = [g for g in self.gigs if real_date(g.get("date"))
+                     and not re.fullmatch(r"\s*(19|20)\d\d\s*", g.get("event_name") or "")]
         for g in self.gigs:                       # never keep links to these sites
             if any(h in (g.get("url") or "") for h in BANNED_HOSTS):
                 g["url"] = ""

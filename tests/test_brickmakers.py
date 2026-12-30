@@ -45,7 +45,25 @@ PAGE = "\n".join([
     block("2024/05/nr-ska.jpg", "<strong>Saturday 2nd January:</strong>", "<strong>NR SKA</strong>",
           "<strong>8pm</strong>", "Entry £5"),
     block("2026/12/bingo.jpeg", "<strong>Sunday 17th January:</strong><br><strong>Brickmakers Music Bingo</strong>"),
+    # From January 2027 the page writes the year in the date line too.
+    block("2026/12/nbs.jpeg", "<strong>Sunday 3rd January 2027:</strong><br><strong>The Norfolk Blues Society</strong>",
+          "<strong>3pm</strong>", "<strong>FREE ENTRY</strong>"),
+    block("2026/12/ransom.jpeg", "<strong>Saturday 9th January 2027:</strong><br>Ransom For A Deadman",
+          "<strong>9pm</strong>"),
+    block("2026/12/cotd.jpeg", "<strong>Friday 30th April 2027:</strong><br><strong>CHILDREN OF THE DAMNED &#8211; "
+          "Iron Maiden Tribute</strong><strong>1pm</strong>"),
+    block("2026/12/abba.jpeg", "<strong>Friday 17th September 2027: ABBAGEDDON &#8211; ABBA Metal Tribute</strong>"),
 ])
+
+
+class BrickmakersYearInDateTests(unittest.TestCase):
+    def test_year_in_the_date_line_is_not_the_title(self):
+        by = {e["event_name"]: e for e in sh.parse_brickmakers_gigs(PAGE, date(2026, 12, 30), URL)}
+        self.assertNotIn("2027", by)
+        self.assertEqual(by["The Norfolk Blues Society"]["date"], "2027-01-03")
+        self.assertEqual(by["Ransom For A Deadman"]["date"], "2027-01-09")
+        self.assertEqual(by["CHILDREN OF THE DAMNED – Iron Maiden Tribute"]["date"], "2027-04-30")
+        self.assertEqual(by["ABBAGEDDON – ABBA Metal Tribute"]["date"], "2027-09-17")
 
 
 class BrickmakersTests(unittest.TestCase):

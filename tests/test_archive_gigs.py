@@ -39,6 +39,14 @@ class ArchiveTests(unittest.TestCase):
         g = a.gigs[0]
         self.assertEqual((g["price"], g["time"], g["support"]), ("£10", "19:30", "Opener"))
 
+    def test_year_only_names_are_dropped_on_save(self):
+        a = Archive(self.path)
+        a.add_day("2026-12-29", [gig("2027", date="2027-01-02"), gig("NR SKA", date="2027-01-03")])
+        a.add_day("2026-12-30", [gig("NR SKA", date="2027-01-02"), gig("NR SKA", date="2027-01-03")])
+        a.save()
+        self.assertEqual(sorted((g["date"], g["event_name"]) for g in a.gigs),
+                         [("2027-01-02", "NR SKA"), ("2027-01-03", "NR SKA")])
+
     def test_double_bill_stays_two_gigs(self):
         a = Archive(self.path)
         a.add_day("2026-10-01", [gig("Hangry Yeti + Lara Price"), gig("Anna B (DJ set)")])

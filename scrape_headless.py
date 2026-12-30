@@ -1998,12 +1998,14 @@ def scrape_dead_wax(session, log) -> list[dict]:
 _BRICK_TICKET_HOSTS = ("wegottickets.com", "ents24.com", "eventbrite.", "skiddle.com", "seetickets",
                        "ticketsource.", "tickettailor.com", "fatsoma.com", "ticketweb.", "gigantic.com")
 _BRICK_DATE = re.compile(
-    r"^(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3,9})\b\s*:?\s*(.*)$",
+    r"^(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3,9})\b"
+    r"(?:\s+(20\d\d)\b)?\s*:?\s*(.*)$",                 # the year is optional: "Saturday 2nd January 2027:"
     re.IGNORECASE)
 _BRICK_MONTH_HEAD = re.compile(r"\b([a-z]{3,9})\s+(20\d\d)\b", re.IGNORECASE)
 _BRICK_NOT_TITLE = re.compile(
     r"^(free\s+ent\w*|tickets?\b.*|doors?\b.*|entry\b.*|£\s*\d.*|\d{1,2}([.:]\d{2})?\s*(am|pm)\b.*|"
-    r"please\b.*|\d{5}[\s-]?\d+.*|\d+\+.*|midnight curfew.*|h)$", re.IGNORECASE)
+    r"please\b.*|\d{5}[\s-]?\d+.*|\d+\+.*|midnight curfew.*|h|20\d\d)$", re.IGNORECASE)
+_BRICK_TRAILING_TIME = re.compile(r"\s*(?<![\d.:])\d{1,2}([.:]\d{2})?\s*(am|pm)$", re.IGNORECASE)
 
 
 def _unwrap_link(href: str) -> str:
@@ -2053,16 +2055,18 @@ def parse_brickmakers_gigs(html: str, today, page_url: str) -> list[dict]:
                 continue
             day = int(m.group(1))
             from datetime import date as _date
-            years = ([head_year[month]] if month in head_year else []) + [today.year, today.year + 1]
+            given = int(m.group(3)) if m.group(3) else None       # a year written in the date itself wins
+            years = ([given] if given else []) + ([head_year[month]] if month in head_year else []) \
+                + [today.year, today.year + 1]
             for y in years:
                 try:
                     d = _date(y, month, day)
                 except ValueError:
                     continue
-                if month in head_year or (d - today).days >= -60:
+                if given or month in head_year or (d - today).days >= -60:
                     date_str = d.isoformat()
                     break
-            rest = m.group(3).strip(" :")
+            rest = m.group(4).strip(" :")
             candidates = ([rest] if rest else []) + lines[i + 1:]
             title = next((c for c in candidates if not _BRICK_NOT_TITLE.match(c)), "")
             break
@@ -2079,6 +2083,7 @@ def parse_brickmakers_gigs(html: str, today, page_url: str) -> list[dict]:
         img = wrapper.find("img") if wrapper else None
         if img is not None:
             image = img.get("data-orig-file") or (img.get("src") or "").split("?")[0] or None
+        title = _BRICK_TRAILING_TIME.sub("", title)                # "...Iron Maiden Tribute 1pm"
         title = re.sub(r"\s*@\s*the brickmakers\s*$", "", title, flags=re.I).strip(" -–")
         events.append({"date": date_str, "event_name": title, "url": ticket or page_url,
                        "image": image, "price": _extract_price(el.get_text(" ", strip=True))})
