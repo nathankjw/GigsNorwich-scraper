@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 11:39",
+ "updated": "2026-12-30 12:08",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-27",
@@ -987,6 +987,13 @@
    "doors": "19:30",
    "description": "Plus support TBA - Doors 7.30pmSupport 8pmMain Band 9pmWheelchair accessible Free carer tickets available"
   },
+  "https://wegottickets.com/f/22567": {
+   "checked": "2026-12-30",
+   "v": 2,
+   "time": "19:30",
+   "age": "14+",
+   "description": "- MORETALLICA Moretallica visits The Brickmakers in Norwich for the first time, on Saturday 20th March 2027!Moretallica is the UK's premier Metallica tribute band, delivering the closest experience to the real thing with unmatched energy, authenticity, and passion.Formed in…"
+  },
   "https://wegottickets.com/f/25977": {
    "checked": "2026-12-30",
    "v": 2,
@@ -1012,6 +1019,14 @@
    "v": 2,
    "time": "20:00",
    "description": "ABBA Metal Tribute - ABBAGEDDON – ABBA METAL TRIBUTEFriday 17th September 2027The Brickmakers, NorwichABBA… but heavier."
+  },
+  "https://www.anterosfoundation.com/event-details/notturno-urbano-cinematic-nocturnal-piano": {
+   "checked": "2026-12-30",
+   "v": 2,
+   "time": "19:00",
+   "doors": "18:30",
+   "end": "21:30",
+   "description": "Cinematic nocturnal piano: Glass, Badalamenti, Lynch, Satie, Richter, The Doors, Cage."
   },
   "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9": {
    "checked": "2026-12-30",

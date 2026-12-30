@@ -2191,6 +2191,24 @@
   ],
   "checked": "2026-12-22"
  },
+ "Q6722814": {
+  "desc": "English rock band",
+  "wikipedia": "https://en.wikipedia.org/wiki/Macc_Lads",
+  "genre_ids": [
+   "Q3071"
+  ],
+  "links": [
+   [
+    "website",
+    "http://www.macclads.co.uk"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/TheMaccLads"
+   ]
+  ],
+  "checked": "2026-12-30"
+ },
  "Q691568": {
   "desc": "Scottish indie pop band",
   "wikipedia": "https://en.wikipedia.org/wiki/Belle_and_Sebastian",

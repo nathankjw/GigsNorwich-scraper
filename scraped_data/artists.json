@@ -129,6 +129,31 @@
   "why": "no exact match",
   "checked": "2026-12-02"
  },
+ "a day to remember uk": {
+  "mbid": "adb43c8b-f811-4176-8de3-2b0b7a66a180",
+  "name": "A Day to Remember UK",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/@AdaytorememberUK"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/ADTR_UKBAND/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@ADTR_UKBAND"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/ADTRUK"
+   ]
+  ],
+  "checked": "2026-12-30"
+ },
  "a different kitchen and crying in colour": {
   "mbid": null,
   "name": "A Different Kitchen & Crying In Colour",
@@ -195,6 +220,12 @@
   "name": "A Pile Fabric Primer",
   "why": "no exact match",
   "checked": "2026-12-01"
+ },
+ "a s o f": {
+  "mbid": null,
+  "name": "A.S.O.F",
+  "why": "no exact match",
+  "checked": "2026-12-30"
  },
  "abbie neale": {
   "mbid": null,
@@ -4402,6 +4433,12 @@
   "why": "no exact match",
   "checked": "2026-12-26"
  },
+ "hot one two aethoria": {
+  "mbid": null,
+  "name": "The Hot One Two / Aethoria",
+  "why": "no exact match",
+  "checked": "2026-12-30"
+ },
  "hot rods": {
   "mbid": null,
   "name": "The Hot Rods",
@@ -5962,6 +5999,27 @@
   ],
   "checked": "2026-12-01"
  },
+ "macc lads": {
+  "mbid": "84551ee6-bfbf-41b8-971a-271156c69526",
+  "name": "The Macc Lads",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "website",
+    "http://www.macclads.co.uk/"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/271770"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q6722814"
+   ]
+  ],
+  "checked": "2026-12-30"
+ },
  "mad caddies": {
   "mbid": "cfb1c147-1046-4921-9c53-d3a226ebdb0b",
   "name": "Mad Caddies",
@@ -6470,6 +6528,23 @@
   "name": "More",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "moretallica": {
+  "mbid": "aa07fe02-cefd-4787-bf29-d94159e8ab54",
+  "name": "Moretallica",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "youtube",
+    "https://www.youtube.com/moretallicauk"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/moretallicauk"
+   ]
+  ],
+  "checked": "2026-12-30"
  },
  "morning glory": {
   "mbid": null,
@@ -7120,6 +7195,12 @@
   ],
   "checked": "2026-12-13"
  },
+ "norfolk blues society": {
+  "mbid": null,
+  "name": "The Norfolk Blues Society",
+  "why": "no exact match",
+  "checked": "2026-12-30"
+ },
  "norfolk blues society at the brickmakers": {
   "mbid": null,
   "name": "Norfolk Blues Society at the Brickmakers",
@@ -7137,6 +7218,12 @@
   "name": "Not The Story Morning Glory",
   "why": "no exact match",
   "checked": "2026-12-22"
+ },
+ "notturno urbano": {
+  "mbid": null,
+  "name": "NOTTURNO URBANO",
+  "why": "no exact match",
+  "checked": "2026-12-30"
  },
  "nouvelle vague": {
   "mbid": "b017a7ae-e5ee-4675-bb13-c83346134971",
@@ -8422,6 +8509,12 @@
   ],
   "checked": "2026-12-03"
  },
+ "ransom for a deadman": {
+  "mbid": null,
+  "name": "Ransom For A Deadman",
+  "why": "no exact match",
+  "checked": "2026-12-30"
+ },
  "rare americans": {
   "mbid": "78fcc713-214b-4f04-a84e-af800e2d34ba",
   "name": "Rare Americans",
@@ -8711,6 +8804,12 @@
   "why": "no exact match",
   "checked": "2026-12-04"
  },
+ "rnb daze presents": {
+  "mbid": null,
+  "name": "Rnb Daze Presents",
+  "why": "no exact match",
+  "checked": "2026-12-30"
+ },
  "robben ford": {
   "mbid": "9c17c956-de06-4463-9a87-234652c306dc",
   "name": "Robben Ford",
@@ -8848,6 +8947,12 @@
    ]
   ],
   "checked": "2026-12-04"
+ },
+ "roxoff feastival": {
+  "mbid": null,
+  "name": "Roxoff Feastival",
+  "why": "no exact match",
+  "checked": "2026-12-30"
  },
  "rudimentary paste the yee haws": {
   "mbid": null,

@@ -378,7 +378,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Nr Ska",
     "date": "2027-01-02",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/827995604_2148922059343342_1748653017484410048_n.png.jpeg",
@@ -397,7 +397,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "The Norfolk Blues Society",
     "date": "2027-01-03",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/02/nbs.jpg",
@@ -461,7 +461,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Raw Edge Live",
     "date": "2027-01-08",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2023/01/raw-edge-566px-wide.webp",
@@ -493,7 +493,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Ransom For A Deadman",
     "date": "2027-01-09",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/921118777_1747868754010514_5980643372191343984_n.avif.jpeg",
@@ -524,7 +524,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Maiden Anglia",
     "date": "2027-01-10",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/02/maiden-anglia.jpg",
@@ -546,7 +546,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Open Mic",
     "date": "2027-01-14",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
@@ -592,7 +592,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "A.S.O.F – A Saucerful Of Floyd",
     "date": "2027-01-15",
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/a-saucerful-of-floyd/7542767?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/825350961_842469192262109_8918889651306751772_n.png.jpeg",
@@ -645,11 +645,11 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "After Thought",
     "date": "2027-01-16",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/931449491_1362260702592336_7886369122024997549_n.png-1.jpeg",
-    "price": "£5-£10"
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/09/after-thought-e1759951800814.jpg",
+    "price": "Free"
   },
   {
     "venue": "Waterfront",
@@ -666,7 +666,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Ron Sayer Trio",
     "date": "2027-01-17",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2023/04/ron-sayer.jpeg",
@@ -728,6 +728,18 @@
     "time": "19:00",
     "end": "22:30",
     "description": "People discover Chuck Ragan in different ways. Some people know Ragan from the pioneering punk act Hot Water Music he’s co-fronted for the past three decades."
+  },
+  {
+    "venue": "Anteros",
+    "event_name": "NOTTURNO URBANO : Cinematic Nocturnal Piano",
+    "date": "2027-01-21",
+    "url": "https://www.anterosfoundation.com/event-details/notturno-urbano-cinematic-nocturnal-piano",
+    "image": "",
+    "price": "£15.38-£18.96",
+    "time": "19:00",
+    "doors": "18:30",
+    "end": "21:30",
+    "description": "Cinematic nocturnal piano: Glass, Badalamenti, Lynch, Satie, Richter, The Doors, Cage."
   },
   {
     "venue": "Gonzos",
@@ -987,7 +999,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "The Norfolk Blues Society",
     "date": "2027-01-27",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/02/nbs.jpg",
@@ -1027,7 +1039,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Open Mic",
     "date": "2027-01-28",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
@@ -1099,7 +1111,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "CHEMISTRY – A Tribute To Rush",
     "date": "2027-01-29",
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/chemistry-rush-tribute/7542768?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/656874369_122198157920557141_8099905956541904915_n.jpg",
@@ -1173,7 +1185,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Dead Horse",
     "date": "2027-01-30",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/05/deadhorse.jpg",
@@ -1374,14 +1386,6 @@
     "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
   },
   {
-    "venue": "Brickmakers",
-    "event_name": "2027",
-    "date": "2027-02-06",
-    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/825282017_1708483201287094_770283089358612938_n.jpg",
-    "price": "£5"
-  },
-  {
     "venue": "Waterfront",
     "event_name": "Admt",
     "date": "2027-02-07",
@@ -1562,7 +1566,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "A Day to Remember Uk",
     "date": "2027-02-12",
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/adtr-uk-the-first-and-only-a-day-to-remember-tribute-in-the-uk-plus-mantra-a-bring-me-the-horizon-tribute/7542257?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/833377758_1443744810995886_5386841764398526868_n.png.jpeg",
@@ -1657,14 +1661,6 @@
     "support": [
       "Ashaine White"
     ]
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "2027",
-    "date": "2027-02-14",
-    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/11/whatsapp-image-2026-10-24-at-17.41.33.jpeg",
-    "price": "£10"
   },
   {
     "venue": "Epic",
@@ -1853,7 +1849,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "The Hot One Two / Aethoria – Co-headline Show",
     "date": "2027-02-19",
     "url": "https://wegottickets.com/f/26827",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/789890611_1084706524071185_8629351310123881750_n.jpg",
@@ -2181,7 +2177,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "The Hot One Two / Aethoria – Co-headline Show",
     "date": "2027-02-27",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/832870737_1124095163465318_3882274183508628013_n.png.jpeg",
@@ -2494,7 +2490,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Hammer To fall – A Tribute To Queen",
     "date": "2027-03-12",
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/hammer-to-fall/7542258?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/833977538_1599427278320076_4240700363592165204_n.png.jpeg",
@@ -2502,6 +2498,17 @@
     "time": "20:30",
     "end": "00:00",
     "description": "Official tickets and information for Hammer To Fall at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Moretallica",
+    "date": "2027-03-12",
+    "url": "https://wegottickets.com/f/22567",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/6ab64bafbd9aa_event.jpeg",
+    "price": "£14.30",
+    "time": "19:30",
+    "age": "14+",
+    "description": "- MORETALLICA Moretallica visits The Brickmakers in Norwich for the first time, on Saturday 20th March 2027!Moretallica is the UK's premier Metallica tribute band, delivering the closest experience to the real thing with unmatched energy, authenticity, and passion.Formed in…"
   },
   {
     "venue": "Gonzos",
@@ -2584,14 +2591,6 @@
     "end": "22:30",
     "age": "14+",
     "description": "With over 100 million streams to date, British singer, songwriter, and multi\u0002instrumentalist (piano, trumpet, guitar, bass, drums, and organ among them) Dan Croll gained early recognition."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "2027",
-    "date": "2027-03-14",
-    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/11/whatsapp-image-2026-10-24-at-17.47.42.jpeg",
-    "price": "£10"
   },
   {
     "venue": "Epic",
@@ -3106,7 +3105,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Motorheadache",
     "date": "2027-04-09",
     "url": "https://wegottickets.com/f/19842",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/69efcf76c3430_event-3.jpeg",
@@ -3614,7 +3613,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "CHILDREN OF THE DAMNED – Iron Maiden Tribute",
     "date": "2027-04-30",
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/children-of-the-damned/7542770?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/839525460_122196803660754428_7179026616326964243_n.jpg",
@@ -3672,7 +3671,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "Roxoff Feastival",
     "date": "2027-05-02",
     "url": "https://wegottickets.com/f/25977",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/819629587_1102048862336951_2721513775446283855_n.jpg",
@@ -3835,7 +3834,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "THE MACC LADS – Forty Years Of Filth",
     "date": "2027-05-14",
     "url": "https://wegottickets.com/f/29394",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/837573558_2644908562632393_1777759193846589553_n.png.jpeg",
@@ -3988,7 +3987,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "MOSH SPICE – Spice Girls Metal Tribute",
     "date": "2027-05-21",
     "url": "https://wegottickets.com/event/691870",
     "image": "https://static.xx.fbcdn.net/images/emoji.php/v9/tef/2/16/1f525.png",
@@ -4405,7 +4404,7 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "2027",
+    "event_name": "ABBAGEDDON – ABBA Metal Tribute",
     "date": "2027-09-17",
     "url": "https://wegottickets.com/f/29517",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/831423485_122102880303492261_2500836679932222839_n.jpg",

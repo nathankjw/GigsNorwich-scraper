@@ -1,7 +1,7 @@
 {
  "about": "Every gig the Norwich Gigs scraper has seen. Gigs dated before 'updated' have happened. See archive_gigs.py.",
  "updated": "2026-12-30",
- "total_gigs": 4242,
+ "total_gigs": 4235,
  "past_gigs": 3827,
  "gigs": [
   {
@@ -61421,25 +61421,21 @@
   {
    "date": "2027-01-02",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Nr Ska",
    "support": "",
-   "time": "21:00",
+   "time": "",
    "doors": "",
-   "end": "23:50",
+   "end": "",
    "price": "Free",
    "age": "",
    "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/827995604_2148922059343342_1748653017484410048_n.png.jpeg",
-   "first_seen": "2026-12-19",
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-01-02-nr-ska-brickmakers",
-    "2027-01-02-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "Nr Ska"
+    "2027-01-02-nr-ska-brickmakers"
    ]
   },
   {
@@ -61465,25 +61461,21 @@
   {
    "date": "2027-01-03",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "The Norfolk Blues Society",
    "support": "",
    "time": "",
    "doors": "",
    "end": "",
    "price": "Free",
    "age": "",
-   "description": "Norfolk and Norwich Music & Entertainment - Norfolk and Norwich band - Norfolk Blues Society at the Brickmakers",
+   "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/02/nbs.jpg",
-   "first_seen": "2026-09-13",
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-01-03-norfolk-blues-society-at-the-brickmakers-brickmakers",
-    "2027-01-03-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "Norfolk Blues Society at the Brickmakers"
+    "2027-01-03-the-norfolk-blues-society-brickmakers"
    ]
   },
   {
@@ -61586,43 +61578,23 @@
   {
    "date": "2027-01-08",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Raw Edge Live",
    "support": "",
-   "time": "",
+   "time": "21:00",
    "doors": "",
-   "end": "",
+   "end": "23:50",
    "price": "Free",
    "age": "",
    "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2023/01/raw-edge-566px-wide.webp",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
-   "pages": [
-    "2027-01-08-2027-brickmakers"
-   ]
-  },
-  {
-   "date": "2027-01-08",
-   "venue": "Brickmakers",
-   "event_name": "Raw Edge",
-   "support": "",
-   "time": "21:00",
-   "doors": "",
-   "end": "23:50",
-   "price": "",
-   "age": "",
-   "description": "",
-   "url": "",
-   "image": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "updated": "2026-12-19",
+   "last_seen": "2026-12-30",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-01-08-raw-edge-brickmakers"
-   ],
-   "removed_early": true
+    "2027-01-08-raw-edge-brickmakers",
+    "2027-01-08-raw-edge-live-brickmakers"
+   ]
   },
   {
    "date": "2027-01-08",
@@ -61670,7 +61642,7 @@
   {
    "date": "2027-01-09",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Ransom For A Deadman",
    "support": "",
    "time": "",
    "doors": "",
@@ -61680,11 +61652,11 @@
    "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/921118777_1747868754010514_5980643372191343984_n.avif.jpeg",
-   "first_seen": "2026-12-22",
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-01-09-2027-brickmakers"
+    "2027-01-09-ransom-for-a-deadman-brickmakers"
    ]
   },
   {
@@ -61730,7 +61702,7 @@
   {
    "date": "2027-01-10",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Maiden Anglia",
    "support": "",
    "time": "",
    "doors": "",
@@ -61740,33 +61712,12 @@
    "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/02/maiden-anglia.jpg",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
-   "pages": [
-    "2027-01-10-2027-brickmakers"
-   ]
-  },
-  {
-   "date": "2027-01-10",
-   "venue": "Brickmakers",
-   "event_name": "Maiden Anglia",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "",
-   "age": "",
-   "description": "",
-   "url": "",
-   "image": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "updated": "2026-12-19",
+   "last_seen": "2026-12-30",
+   "updated": "2026-12-30",
    "pages": [
     "2027-01-10-maiden-anglia-brickmakers"
-   ],
-   "removed_early": true
+   ]
   },
   {
    "date": "2027-01-10",
@@ -61830,43 +61781,23 @@
   {
    "date": "2027-01-14",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Open Mic",
    "support": "",
    "time": "",
    "doors": "",
    "end": "",
    "price": "Free",
    "age": "",
-   "description": "",
+   "description": "Norfolk and Norwich Music & Entertainment - Norfolk and Norwich band - Open mic night with Peter Turrell",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
-   "pages": [
-    "2027-01-14-2027-brickmakers"
-   ]
-  },
-  {
-   "date": "2027-01-14",
-   "venue": "Brickmakers",
-   "event_name": "Open  mic  night with Peter Turrell",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "",
-   "age": "",
-   "description": "Norfolk and Norwich Music & Entertainment - Norfolk and Norwich band - Open mic night with Peter Turrell",
-   "url": "",
-   "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-30",
    "pages": [
-    "2027-01-14-open-mic-night-with-peter-turrell-brickmakers"
+    "2027-01-14-open-mic-night-with-peter-turrell-brickmakers",
+    "2027-01-14-open-mic-brickmakers"
    ],
-   "updated": "2026-11-26",
-   "removed_early": true
+   "updated": "2026-12-30"
   },
   {
    "date": "2027-01-14",
@@ -61911,7 +61842,7 @@
   {
    "date": "2027-01-15",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "A.S.O.F – A Saucerful Of Floyd",
    "support": "",
    "time": "20:30",
    "doors": "",
@@ -61923,9 +61854,10 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/825350961_842469192262109_8918889651306751772_n.png.jpeg",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-01-15-2027-brickmakers"
+    "2027-01-15-2027-brickmakers",
+    "2027-01-15-a-s-o-f-a-saucerful-of-floyd-brickmakers"
    ]
   },
   {
@@ -61991,43 +61923,23 @@
   {
    "date": "2027-01-16",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "After Thought",
    "support": "",
    "time": "",
    "doors": "",
    "end": "",
-   "price": "£5-£10",
+   "price": "Free",
    "age": "",
    "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/931449491_1362260702592336_7886369122024997549_n.png-1.jpeg",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
-   "pages": [
-    "2027-01-16-2027-brickmakers"
-   ]
-  },
-  {
-   "date": "2027-01-16",
-   "venue": "Brickmakers",
-   "event_name": "After Thought Band",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "",
-   "age": "",
-   "description": "",
-   "url": "",
-   "image": "",
+   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/09/after-thought-e1759951800814.jpg",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "updated": "2026-12-19",
+   "last_seen": "2026-12-30",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-01-16-after-thought-band-brickmakers"
-   ],
-   "removed_early": true
+    "2027-01-16-after-thought-band-brickmakers",
+    "2027-01-16-after-thought-brickmakers"
+   ]
   },
   {
    "date": "2027-01-16",
@@ -62093,7 +62005,7 @@
   {
    "date": "2027-01-17",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Ron Sayer Trio",
    "support": "",
    "time": "",
    "doors": "",
@@ -62103,15 +62015,11 @@
    "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2023/04/ron-sayer.jpeg",
-   "first_seen": "2026-12-19",
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-01-17-ron-sayer-trio-brickmakers",
-    "2027-01-17-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "Ron Sayer Trio"
+    "2027-01-17-ron-sayer-trio-brickmakers"
    ]
   },
   {
@@ -62172,6 +62080,26 @@
    "updated": "2026-12-16",
    "pages": [
     "2027-01-20-tone-presents-freya-goldmark-arts-centre"
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "venue": "Anteros",
+   "event_name": "NOTTURNO URBANO : Cinematic Nocturnal Piano",
+   "support": "",
+   "time": "19:00",
+   "doors": "18:30",
+   "end": "21:30",
+   "price": "£15.38-£18.96",
+   "age": "",
+   "description": "Cinematic nocturnal piano: Glass, Badalamenti, Lynch, Satie, Richter, The Doors, Cage.",
+   "url": "https://www.anterosfoundation.com/event-details/notturno-urbano-cinematic-nocturnal-piano",
+   "image": "",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "pages": [
+    "2027-01-21-notturno-urbano-cinematic-nocturnal-piano-anteros"
    ]
   },
   {
@@ -62658,26 +62586,6 @@
   {
    "date": "2027-01-27",
    "venue": "Brickmakers",
-   "event_name": "2027",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "Free",
-   "age": "",
-   "description": "",
-   "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/02/nbs.jpg",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
-   "pages": [
-    "2027-01-27-2027-brickmakers"
-   ]
-  },
-  {
-   "date": "2027-01-27",
-   "venue": "Brickmakers",
    "event_name": "Norfolk Blues Society at the Brickmakers",
    "support": "",
    "time": "",
@@ -62695,6 +62603,26 @@
    ],
    "updated": "2026-11-26",
    "removed_early": true
+  },
+  {
+   "date": "2027-01-27",
+   "venue": "Brickmakers",
+   "event_name": "The Norfolk Blues Society",
+   "support": "",
+   "time": "",
+   "doors": "",
+   "end": "",
+   "price": "Free",
+   "age": "",
+   "description": "",
+   "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
+   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/02/nbs.jpg",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "pages": [
+    "2027-01-27-the-norfolk-blues-society-brickmakers"
+   ]
   },
   {
    "date": "2027-01-27",
@@ -62787,43 +62715,23 @@
   {
    "date": "2027-01-28",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Open Mic",
    "support": "",
    "time": "",
    "doors": "",
    "end": "",
    "price": "Free",
    "age": "",
-   "description": "",
+   "description": "Norfolk and Norwich Music & Entertainment - Norfolk and Norwich band - Open mic night with Peter Turrell",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
-   "pages": [
-    "2027-01-28-2027-brickmakers"
-   ]
-  },
-  {
-   "date": "2027-01-28",
-   "venue": "Brickmakers",
-   "event_name": "Open  mic  night with Peter Turrell",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "",
-   "age": "",
-   "description": "Norfolk and Norwich Music & Entertainment - Norfolk and Norwich band - Open mic night with Peter Turrell",
-   "url": "",
-   "image": "",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-30",
    "pages": [
-    "2027-01-28-open-mic-night-with-peter-turrell-brickmakers"
+    "2027-01-28-open-mic-night-with-peter-turrell-brickmakers",
+    "2027-01-28-open-mic-brickmakers"
    ],
-   "updated": "2026-11-26",
-   "removed_early": true
+   "updated": "2026-12-30"
   },
   {
    "date": "2027-01-28",
@@ -62955,7 +62863,7 @@
   {
    "date": "2027-01-29",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "CHEMISTRY – A Tribute To Rush",
    "support": "",
    "time": "20:30",
    "doors": "",
@@ -62967,13 +62875,10 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/656874369_122198157920557141_8099905956541904915_n.jpg",
    "first_seen": "2026-08-19",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
     "2027-01-29-chemistry-a-tribute-to-rush-brickmakers",
     "2027-01-29-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "Chemistry - A Tribute to Rush"
    ]
   },
   {
@@ -63087,7 +62992,7 @@
   {
    "date": "2027-01-30",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Dead Horse",
    "support": "",
    "time": "",
    "doors": "",
@@ -63097,33 +63002,12 @@
    "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/05/deadhorse.jpg",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-22",
-   "pages": [
-    "2027-01-30-2027-brickmakers"
-   ]
-  },
-  {
-   "date": "2027-01-30",
-   "venue": "Brickmakers",
-   "event_name": "Dead Horse",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "",
-   "age": "",
-   "description": "",
-   "url": "",
-   "image": "",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "updated": "2026-12-19",
+   "last_seen": "2026-12-30",
+   "updated": "2026-12-30",
    "pages": [
     "2027-01-30-dead-horse-brickmakers"
-   ],
-   "removed_early": true
+   ]
   },
   {
    "date": "2027-01-30",
@@ -63518,30 +63402,6 @@
   },
   {
    "date": "2027-02-06",
-   "venue": "Brickmakers",
-   "event_name": "2027",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "£5",
-   "age": "",
-   "description": "",
-   "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/825282017_1708483201287094_770283089358612938_n.jpg",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
-   "pages": [
-    "2027-02-06-counterfeit-brits-brickmakers",
-    "2027-02-06-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "Counterfeit Brits"
-   ]
-  },
-  {
-   "date": "2027-02-06",
    "venue": "Gonzos",
    "event_name": "Erol Alkan - All Night Long - To The Rhythm",
    "support": "",
@@ -63877,7 +63737,7 @@
   {
    "date": "2027-02-12",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "A Day to Remember Uk",
    "support": "",
    "time": "19:30",
    "doors": "",
@@ -63889,10 +63749,11 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/833377758_1443744810995886_5386841764398526868_n.png.jpeg",
    "first_seen": "2026-09-13",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
     "2027-02-12-adtr-a-day-to-remember-uk-brickmakers",
-    "2027-02-12-2027-brickmakers"
+    "2027-02-12-2027-brickmakers",
+    "2027-02-12-a-day-to-remember-uk-brickmakers"
    ],
    "also_listed_as": [
     "ADTR - A Day to Remember UK"
@@ -64132,30 +63993,6 @@
     "2027-02-13-the-karma-effect-waterfront"
    ],
    "updated": "2026-11-26"
-  },
-  {
-   "date": "2027-02-14",
-   "venue": "Brickmakers",
-   "event_name": "2027",
-   "support": "",
-   "time": "15:00",
-   "doors": "",
-   "end": "18:00",
-   "price": "£10",
-   "age": "",
-   "description": "",
-   "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/11/whatsapp-image-2026-10-24-at-17.41.33.jpeg",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
-   "pages": [
-    "2027-02-14-the-v8-rockets-brickmakers",
-    "2027-02-14-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "The V8 Rockets"
-   ]
   },
   {
    "date": "2027-02-14",
@@ -64420,7 +64257,7 @@
   {
    "date": "2027-02-19",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "The Hot One Two / Aethoria – Co-headline Show",
    "support": "",
    "time": "19:15",
    "doors": "",
@@ -64432,11 +64269,12 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/789890611_1084706524071185_8629351310123881750_n.jpg",
    "first_seen": "2026-09-13",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
     "2027-02-19-power-promotions-present-the-brickmaker-brickmakers",
     "2027-02-19-power-promotions-present-hot-one-two-brickmakers",
-    "2027-02-19-2027-brickmakers"
+    "2027-02-19-2027-brickmakers",
+    "2027-02-19-the-hot-one-two-aethoria-co-headline-show-brickmakers"
    ],
    "also_listed_as": [
     "Power Promotions Present... Hot one Two",
@@ -65108,25 +64946,21 @@
   {
    "date": "2027-02-27",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "The Hot One Two / Aethoria – Co-headline Show",
    "support": "",
    "time": "",
    "doors": "",
    "end": "",
    "price": "",
    "age": "",
-   "description": "Norfolk and Norwich Music & Entertainment - Norfolk and Norwich band - Bootleg Boss",
+   "description": "",
    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/832870737_1124095163465318_3882274183508628013_n.png.jpeg",
-   "first_seen": "2026-09-13",
+   "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-02-27-bootleg-boss-brickmakers",
-    "2027-02-27-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "Bootleg Boss"
+    "2027-02-27-the-hot-one-two-aethoria-co-headline-show-brickmakers"
    ]
   },
   {
@@ -65691,7 +65525,7 @@
   {
    "date": "2027-03-12",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Hammer To fall – A Tribute To Queen",
    "support": "",
    "time": "20:30",
    "doors": "",
@@ -65703,9 +65537,30 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/833977538_1599427278320076_4240700363592165204_n.png.jpeg",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-03-12-2027-brickmakers"
+    "2027-03-12-2027-brickmakers",
+    "2027-03-12-hammer-to-fall-a-tribute-to-queen-brickmakers"
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "venue": "Brickmakers",
+   "event_name": "Moretallica",
+   "support": "",
+   "time": "19:30",
+   "doors": "",
+   "end": "",
+   "price": "£14.30",
+   "age": "14+",
+   "description": "- MORETALLICA Moretallica visits The Brickmakers in Norwich for the first time, on Saturday 20th March 2027!Moretallica is the UK's premier Metallica tribute band, delivering the closest experience to the real thing with unmatched energy, authenticity, and passion.Formed in…",
+   "url": "https://wegottickets.com/f/22567",
+   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/6ab64bafbd9aa_event.jpeg",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "updated": "2026-12-30",
+   "pages": [
+    "2027-03-12-moretallica-brickmakers"
    ]
   },
   {
@@ -65913,26 +65768,6 @@
     "2027-03-13-laurence-jones-waterfront"
    ],
    "updated": "2026-11-26"
-  },
-  {
-   "date": "2027-03-14",
-   "venue": "Brickmakers",
-   "event_name": "2027",
-   "support": "",
-   "time": "",
-   "doors": "",
-   "end": "",
-   "price": "£10",
-   "age": "",
-   "description": "",
-   "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-   "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/11/whatsapp-image-2026-10-24-at-17.47.42.jpeg",
-   "first_seen": "2026-12-20",
-   "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
-   "pages": [
-    "2027-03-14-2027-brickmakers"
-   ]
   },
   {
    "date": "2027-03-14",
@@ -66836,7 +66671,7 @@
   {
    "date": "2027-04-09",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Motorheadache",
    "support": "",
    "time": "20:00",
    "doors": "19:30",
@@ -66848,13 +66683,10 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/69efcf76c3430_event-3.jpeg",
    "first_seen": "2026-08-19",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
     "2027-04-09-motorheadache-brickmakers",
     "2027-04-09-2027-brickmakers"
-   ],
-   "also_listed_as": [
-    "Motorheadache"
    ]
   },
   {
@@ -67720,7 +67552,7 @@
   {
    "date": "2027-04-30",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "CHILDREN OF THE DAMNED – Iron Maiden Tribute",
    "support": "",
    "time": "20:30",
    "doors": "",
@@ -67732,9 +67564,10 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/839525460_122196803660754428_7179026616326964243_n.jpg",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-04-30-2027-brickmakers"
+    "2027-04-30-2027-brickmakers",
+    "2027-04-30-children-of-the-damned-iron-maiden-tribute-brickmakers"
    ]
   },
   {
@@ -67834,7 +67667,7 @@
   {
    "date": "2027-05-02",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "Roxoff Feastival",
    "support": "",
    "time": "13:20",
    "doors": "",
@@ -67846,9 +67679,10 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/819629587_1102048862336951_2721513775446283855_n.jpg",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-05-02-2027-brickmakers"
+    "2027-05-02-2027-brickmakers",
+    "2027-05-02-roxoff-feastival-brickmakers"
    ]
   },
   {
@@ -68178,7 +68012,7 @@
   {
    "date": "2027-05-14",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "THE MACC LADS – Forty Years Of Filth",
    "support": "",
    "time": "20:15",
    "doors": "",
@@ -68190,9 +68024,10 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/837573558_2644908562632393_1777759193846589553_n.png.jpeg",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-05-14-2027-brickmakers"
+    "2027-05-14-2027-brickmakers",
+    "2027-05-14-the-macc-lads-forty-years-of-filth-brickmakers"
    ]
   },
   {
@@ -68420,7 +68255,7 @@
   {
    "date": "2027-05-21",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "MOSH SPICE – Spice Girls Metal Tribute",
    "support": "",
    "time": "19:30",
    "doors": "",
@@ -68432,10 +68267,11 @@
    "image": "https://static.xx.fbcdn.net/images/emoji.php/v9/tef/2/16/1f525.png",
    "first_seen": "2026-08-19",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
     "2027-05-21-mosh-spice-brickmakers",
-    "2027-05-21-2027-brickmakers"
+    "2027-05-21-2027-brickmakers",
+    "2027-05-21-mosh-spice-spice-girls-metal-tribute-brickmakers"
    ],
    "also_listed_as": [
     "Mosh Spice"
@@ -69305,7 +69141,7 @@
   {
    "date": "2027-09-17",
    "venue": "Brickmakers",
-   "event_name": "2027",
+   "event_name": "ABBAGEDDON – ABBA Metal Tribute",
    "support": "",
    "time": "20:00",
    "doors": "",
@@ -69317,9 +69153,10 @@
    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/831423485_122102880303492261_2500836679932222839_n.jpg",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-30",
-   "updated": "2026-12-20",
+   "updated": "2026-12-30",
    "pages": [
-    "2027-09-17-2027-brickmakers"
+    "2027-09-17-2027-brickmakers",
+    "2027-09-17-abbageddon-abba-metal-tribute-brickmakers"
    ]
   },
   {
@@ -72282,6 +72119,7 @@
    "Waterfront"
   ],
   "2026-12-30": [
+   "Anteros",
    "Arts Centre",
    "Brickmakers",
    "Dead Wax",
