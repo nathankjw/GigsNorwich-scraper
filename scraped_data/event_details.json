@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 14:31",
+ "updated": "2026-12-30 11:39",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-27",
@@ -38,7 +38,7 @@
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132401": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2
   },
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=132801": {
@@ -162,7 +162,7 @@
    "description": "Deirdre O’Kane grabs the zeitgeist once again with a brand new show in a world that feels decidedly off kilter."
   },
   "https://epic-tv.com/events/event/dj-yoda-50-years-of-star-wars-av-set": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -248,7 +248,7 @@
    "description": "Join us and the amazing Amy Bobbins from Tribe Collective for the return of the Little Lifts Fitness Festival!"
   },
   "https://epic-tv.com/events/event/lucy-spraggan": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -499,7 +499,7 @@
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
   "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "v": 2,
    "error": "HTTP 403",
    "time": "18:00",
@@ -507,7 +507,7 @@
    "age": "18+"
   },
   "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:00",
    "doors": "19:00",
@@ -975,46 +975,46 @@
    "description": "Gather round for Winter Gathering, a celebration of the best in local and indie folk music."
   },
   "https://wegottickets.com/event/691870": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:30",
    "description": "Spice girls metal tribute - A tribute to the SPICE GIRLS done in the correct style 😂"
   },
   "https://wegottickets.com/f/19842": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:00",
    "doors": "19:30",
    "description": "Plus support TBA - Doors 7.30pmSupport 8pmMain Band 9pmWheelchair accessible Free carer tickets available"
   },
   "https://wegottickets.com/f/25977": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "13:20",
    "age": "14+",
    "description": "LN , REGIONAL ONE, MOLLY KARLOFF, GREYFOX CONSPIRACY, POOLE VIGILANTES, NO SETTING SUN, NO FAVOURS, WREX !! - ROXOFF Festival LN 🤘 REGIONAL ONEMOLLY KARLOFF GREYFOX CONSPIRACY POOLE VIGILANTES NO SETTING SUNNO FAVOURS WREXThe Brickmakers Norwich14+ venue12pm curfew"
   },
   "https://wegottickets.com/f/26827": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:15",
    "age": "14+",
    "description": "PHOENIX LAKE , plus support from BLACK RIVER RENEGADE - THE HOT ONE TWO and PHOENIX LAKE Co Headline tourBLACK RIVER RENEGADE14+11pm curfew"
   },
   "https://wegottickets.com/f/29394": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:15",
    "description": "- The Macc Lads are an English punk rock band from Macclesfield, Cheshire.[1] Self-proclaimed the \"rudest, crudest, lewdest, drunkest band in Christendom\",[2] the Macc Lads have typically used irreverent, foul-mouthed and politically incorrect lyrics; common themes have been…"
   },
   "https://wegottickets.com/f/29517": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:00",
    "description": "ABBA Metal Tribute - ABBAGEDDON – ABBA METAL TRIBUTEFriday 17th September 2027The Brickmakers, NorwichABBA… but heavier."
   },
   "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:00",
    "end": "23:00",
@@ -1059,42 +1059,42 @@
    "description": "Phaseshifter x Dead Wax present: Rhododendron + Kulk Tuesday, April 20, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
   "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/a-saucerful-of-floyd/7542767?utm_source=ents24_res&utm_medium=share": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:30",
    "end": "00:00",
    "description": "ASOF features music from The Piper at the Gates of Dawn to the Division Bell, taking you on a journey through the music of Pink Floyd."
   },
   "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/adtr-uk-the-first-and-only-a-day-to-remember-tribute-in-the-uk-plus-mantra-a-bring-me-the-horizon-tribute/7542257?utm_source=ents24_res&utm_medium=share": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:30",
    "end": "00:00",
    "description": "ADTR UK - The First and only A Day To Remember Tribute in the UK plus Mantra - A Bring me the Horizon Tribute"
   },
   "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/chemistry-rush-tribute/7542768?utm_source=ents24_res&utm_medium=share": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:30",
    "end": "00:00",
    "description": "Official tickets and information for Chemistry-Rush Tribute at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
   },
   "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/children-of-the-damned/7542770?utm_source=ents24_res&utm_medium=share": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:30",
    "end": "00:00",
    "description": "Children of the Damned are a powerhouse Iron Maiden tribute band formed by lifelong fans who live and breathe the music of the metal legends."
   },
   "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/hammer-to-fall/7542258?utm_source=ents24_res&utm_medium=share": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:30",
    "end": "00:00",
    "description": "Official tickets and information for Hammer To Fall at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
   },
   "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/wiggy-stardust-and-the-ciders-from-jars/7524112?utm_source=ents24_res&utm_medium=share": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "21:30",
    "end": "01:00",
@@ -1170,6 +1170,15 @@
     "The Mariner of Danu"
    ]
   },
+  "https://www.fatsoma.com/e/ewb9ehdj/rnb-daze-presents-the-bashment-party": {
+   "checked": "2026-12-30",
+   "v": 2,
+   "time": "22:00",
+   "doors": "21:00",
+   "end": "04:00",
+   "age": "21+",
+   "description": "RNB DAZE PRESENTS: THE BASHMENT PARTY NORWICH, WE'RE COMING FOR ONE NIGHT ONLY! FROM LONDON TO NORWICH, we're bringing the hottest DJs around and the biggest party vibes to your city!"
+  },
   "https://www.fatsoma.com/e/eyh5x147/arielle-free-1-w-connie": {
    "checked": "2026-12-26",
    "v": 2,
@@ -1193,7 +1202,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1212,7 +1221,7 @@
    ]
   },
   "https://www.fatsoma.com/e/od95l7z6/a-new-years-eve-with-l-u-ross-collins": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:00",
    "end": "01:00",
@@ -1234,14 +1243,6 @@
    "end": "03:00",
    "age": "18+",
    "description": "A big team of selectors, for the biggest ‘house’ party of the year. We’ve made sure we have a heavy-weight team behind the decks for you: ASH C, no introduction needed, multi genre badman."
-  },
-  "https://www.fatsoma.com/e/rhftd38a/an-evening-with-ross-collins": {
-   "checked": "2026-12-21",
-   "v": 2,
-   "time": "19:00",
-   "end": "00:00",
-   "age": "18+",
-   "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
   },
   "https://www.fatsoma.com/e/rk2hj4cp/julian-anthony": {
    "checked": "2026-12-26",
@@ -1315,7 +1316,7 @@
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "20:00",
    "end": "02:00",
@@ -1596,7 +1597,7 @@
    "description": "LOVE Download Festival?… but could do without the wellies. Downloaded could be the gig for you! ‘ Downloaded ’ is a high-energy tribute band celebrating Download Festival, with a setlist packed full of crowd favourite songs from the festival’s biggest acts."
   },
   "https://www.ueaticketbookings.co.uk/event/ducking-punches/": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:30",
    "doors": "19:00",
@@ -2311,7 +2312,7 @@
    "description": "The Wedding Present have had eighteen UK Top 40 hit singles… not bad for a band that has, from its inception, stubbornly refused to play the record industry’s game."
   },
   "https://www.ueaticketbookings.co.uk/event/tom-a-smith/": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "19:30",
    "doors": "19:30",
@@ -2320,7 +2321,7 @@
    "description": "Sunderland’s Tom A. Smith announces his long-awaited debut album The Golden Gates, arriving April 2nd, 2027, via Fiction Records."
   },
   "https://www.ueaticketbookings.co.uk/event/troy-redfern/": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "18:30",
    "doors": "18:30",
@@ -2479,7 +2480,7 @@
    "description": "London lo-fi rockers heavy wild return with blistering new EP ‘paradise forever’ - their first release via new label home Submarine Cat."
   },
   "https://www.voodoodaddysshowroom.co.uk/event/ines-rae/": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-30",
    "v": 2,
    "time": "18:00",
    "end": "21:00",

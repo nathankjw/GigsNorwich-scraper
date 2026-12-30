@@ -216,37 +216,6 @@
     "price": "Free"
   },
   {
-    "venue": "Next Door",
-    "event_name": "An evening with Ross Collins",
-    "date": "2026-12-29",
-    "url": "https://www.fatsoma.com/e/rhftd38a/an-evening-with-ross-collins",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzgvMTgvMjcvNDcvMTYyL1JhY2tNdWx0aXBhcnQyMDI2MTIwOC01NS1oY2ttYnQucG5nIl1d",
-    "price": "£20",
-    "time": "19:00",
-    "end": "00:00",
-    "age": "18+",
-    "description": "An evening of music with local selector Ross Collins will be spinning tunes from 8pm. Ross doesn't confine to one genre, a champion of the feeling and sound, when a track is a banger, it's a banger, pure and simple."
-  },
-  {
-    "venue": "The Church",
-    "event_name": "Next up",
-    "date": "2026-12-29",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Klanghaus",
-    "event_name": "DayStar",
-    "date": "2026-12-29",
-    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
-    "image": "",
-    "price": "£5.59-£26",
-    "time": "17:00",
-    "end": "18:15",
-    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
-  },
-  {
     "venue": "Klanghaus",
     "event_name": "NightSun",
     "date": "2026-12-30",
@@ -359,20 +328,12 @@
     "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
   },
   {
-    "venue": "The Church",
-    "event_name": "Holiday shut-down",
-    "date": "2026-12-31",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Klanghaus",
     "event_name": "DayStar",
     "date": "2026-12-31",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£26",
+    "price": "£49.08",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -429,7 +390,7 @@
     "date": "2027-01-02",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£26",
+    "price": "£49.08",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -448,7 +409,7 @@
     "date": "2027-01-03",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£5.59-£26",
+    "price": "£49.08",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -590,6 +551,14 @@
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
     "price": "Free"
+  },
+  {
+    "venue": "The Church",
+    "event_name": "Holiday shut-down",
+    "date": "2027-01-14",
+    "url": "https://www.thechurchpianobar.co.uk/calendar",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Holloway",
@@ -2264,7 +2233,7 @@
     "date": "2027-03-03",
     "url": "https://www.voodoodaddysshowroom.co.uk/event/dessie-magee/",
     "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzEvMTEvMy8zOS82MzcvUmFja011bHRpcGFydDIwMjYxMjAxLTYyLXN1d2Y0cC5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£16",
+    "price": "",
     "time": "19:30",
     "end": "22:00",
     "description": "Irish, Brighton-based Dessie Magee mixes folk-rock with blues and soul, pairing raw storytelling with a driving energy."
@@ -2589,6 +2558,19 @@
     "end": "22:00",
     "age": "14+",
     "description": "‘30th Anniversary of OK Computer’ - The UK’s Premiere Radiohead Tribute Band"
+  },
+  {
+    "venue": "Kudos",
+    "event_name": "Rnb Daze Presents: The Bashment Party",
+    "date": "2027-03-13",
+    "url": "https://www.fatsoma.com/e/ewb9ehdj/rnb-daze-presents-the-bashment-party",
+    "image": "",
+    "price": "£7-£15",
+    "time": "22:00",
+    "doors": "21:00",
+    "end": "04:00",
+    "age": "21+",
+    "description": "RNB DAZE PRESENTS: THE BASHMENT PARTY NORWICH, WE'RE COMING FOR ONE NIGHT ONLY! FROM LONDON TO NORWICH, we're bringing the hottest DJs around and the biggest party vibes to your city!"
   },
   {
     "venue": "Waterfront",
