@@ -2215,7 +2215,7 @@
   "mbid": null,
   "name": "Citizen Smith",
   "why": "no exact match",
-  "checked": "2026-12-01"
+  "checked": "2026-12-31"
  },
  "coco maria": {
   "mbid": "6c11ea46-3451-4989-83bc-af5a0db4a4a3",
@@ -4151,6 +4151,35 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "guiguisuisui": {
+  "mbid": "66fd3228-ea22-42d1-9d7c-ceb2963c7113",
+  "name": "GUIGUISUISUI",
+  "type": "Group",
+  "country": "",
+  "links": [
+   [
+    "website",
+    "http://www.guiguisuisui.com/"
+   ],
+   [
+    "bandcamp",
+    "https://guiguisuisui.bandcamp.com/"
+   ],
+   [
+    "soundcloud",
+    "https://soundcloud.com/guiguisuisui"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/Guiguisuisui"
+   ],
+   [
+    "discogs",
+    "https://www.discogs.com/artist/5565747"
+   ]
+  ],
+  "checked": "2026-12-31"
  },
  "gulps": {
   "mbid": "047cb6f6-bc49-4cb8-af36-3b183e36127a",
@@ -7941,9 +7970,9 @@
  },
  "phreq": {
   "mbid": null,
-  "name": "Phreq",
+  "name": "PHREQ",
   "why": "no exact match",
-  "checked": "2026-12-01"
+  "checked": "2026-12-31"
  },
  "pictish trail": {
   "mbid": "7ec2d825-bcce-4506-80f7-8ea392d47fd5",
@@ -10133,6 +10162,12 @@
   "country": "",
   "links": [],
   "checked": "2026-12-02"
+ },
+ "takeda": {
+  "mbid": null,
+  "name": "takeda",
+  "why": "4 artists with this name",
+  "checked": "2026-12-31"
  },
  "tangerine dream": {
   "mbid": "23d8426c-18c7-46e6-a51d-7395bd43c641",

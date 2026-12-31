@@ -216,25 +216,6 @@
     "price": "Free"
   },
   {
-    "venue": "Klanghaus",
-    "event_name": "NightSun",
-    "date": "2026-12-30",
-    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
-    "image": "",
-    "price": "£5.59-£26",
-    "time": "17:00",
-    "end": "18:15",
-    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "Revinyl Sessions All Dayer",
-    "date": "2026-12-30",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Space",
     "event_name": "New Years Eve Party",
     "date": "2026-12-31",
@@ -322,7 +303,7 @@
     "date": "2026-12-31",
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/wiggy-stardust-and-the-ciders-from-jars/7524112?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/08/780127802_1074936348447865_5818654665800469502_n.png.jpeg",
-    "price": "£11",
+    "price": "",
     "time": "21:30",
     "end": "01:00",
     "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
@@ -371,7 +352,7 @@
     "date": "2027-01-01",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
     "image": "",
-    "price": "£5.59-£26",
+    "price": "£26.75",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
@@ -420,7 +401,7 @@
     "date": "2027-01-03",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
     "image": "",
-    "price": "£5.59-£26",
+    "price": "£26.75",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
@@ -553,14 +534,6 @@
     "price": "Free"
   },
   {
-    "venue": "The Church",
-    "event_name": "Holiday shut-down",
-    "date": "2027-01-14",
-    "url": "https://www.thechurchpianobar.co.uk/calendar",
-    "image": "",
-    "price": ""
-  },
-  {
     "venue": "Holloway",
     "event_name": "Spectral Sonics: Vol 2 John Bowers + Adam Soper + Charlotte Arculus + Jackie Montague",
     "date": "2027-01-15",
@@ -610,6 +583,14 @@
     "price": "",
     "time": "19:00",
     "description": "Feel the energy and joy of Britten Sinfonia's players as they perform in their signature unconducted form."
+  },
+  {
+    "venue": "The Church",
+    "event_name": "Joey Herzfeld",
+    "date": "2027-01-15",
+    "url": "https://www.thechurchpianobar.co.uk/calendar",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Holloway",
@@ -1453,7 +1434,15 @@
     "date": "2027-02-09",
     "url": "https://www.ueaticketbookings.co.uk/event/obie-trice/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/ObieTrice_Square-500x500.png",
-    "price": "£27.75"
+    "price": "£27.75",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Obie Trice, real name, no gimmicks! That’s right legendary Detroit rapper Obie Trice is heading to Norwich for an intimate show at The Waterfront Studio in February.",
+    "support": [
+      "Chrome"
+    ]
   },
   {
     "venue": "Epic",
@@ -2462,7 +2451,10 @@
     "date": "2027-03-12",
     "url": "https://norwichartscentre.co.uk/event/tone-presents-plaid/",
     "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/27-2-6b1aac0e954ae-800x450-c-default.jpg",
-    "price": "£18-£20.50"
+    "price": "£18-£20.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Plaid, aka Ed Handley and Andy Turner, have been an institution since the late 80s. They’re monumental cornerstones for any self-respecting electronic music fan; mainly as Plaid, but also under aliases including The Black Dog and Balil – not to mention their work with Bjork."
   },
   {
     "venue": "Waterfront",
@@ -2572,7 +2564,7 @@
     "date": "2027-03-13",
     "url": "https://www.fatsoma.com/e/ewb9ehdj/rnb-daze-presents-the-bashment-party",
     "image": "",
-    "price": "£7-£15",
+    "price": "£7-£10",
     "time": "22:00",
     "doors": "21:00",
     "end": "04:00",
@@ -4110,6 +4102,17 @@
     "time": "18:00",
     "end": "21:00",
     "description": "Karma Sheen return with their highly anticipated second studio album, produced in collaboration with UK Asian underground pioneer Diamond Duggal, marking a bold new chapter for the London-based quintet as they build on growing momentum across the UK and European live circuit."
+  },
+  {
+    "venue": "Dead Wax",
+    "event_name": "yufo + takeda + guiguisuisui",
+    "date": "2027-06-03",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/yufo-takeda-guiguisuisui",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1798639371864-BBRFSR9SN6LUZBX79YML/1000031429.jpg",
+    "price": "",
+    "time": "19:30",
+    "end": "23:00",
+    "description": "yufo + takeda + guiguisuisui Saturday, March 6, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
   {
     "venue": "Maddermarket",
