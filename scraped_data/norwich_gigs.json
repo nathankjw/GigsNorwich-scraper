@@ -216,75 +216,12 @@
     "price": "Free"
   },
   {
-    "venue": "Space",
-    "event_name": "New Years Eve Party",
-    "date": "2026-12-31",
-    "url": "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space",
-    "image": "",
-    "price": "£7.69-£13.33",
-    "time": "20:00",
-    "end": "02:00",
-    "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
-  },
-  {
-    "venue": "Gonzos",
-    "event_name": "NYE House Party - Two Room (Basement)",
-    "date": "2026-12-31",
-    "url": "https://www.fatsoma.com/e/qou6tsr5/nye-house-party-two-room-basement",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzUvOC81OC8xNS83NjMvUmFja011bHRpcGFydDIwMjYxMTA1LTU3LTFuZG90Nm4ucG5nIl1d",
-    "price": "£10-£20",
-    "time": "21:00",
-    "end": "03:00",
-    "age": "18+",
-    "description": "A big team of selectors, for the biggest ‘house’ party of the year. We’ve made sure we have a heavy-weight team behind the decks for you: ASH C, no introduction needed, multi genre badman."
-  },
-  {
-    "venue": "Gonzos",
-    "event_name": "NYE Special - Tea Room, Lounge & Voodoo Daddy's",
-    "date": "2026-12-31",
-    "url": "https://www.fatsoma.com/e/oyq3ii63/nye-special-tea-room-lounge-voodoo-daddy-s",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzExLzUvOC81OC8zOS81NzEvUmFja011bHRpcGFydDIwMjYxMTA1LTU3LTFkaXRweXMucG5nIl1d",
-    "price": "£10-£250",
-    "time": "21:00",
-    "end": "04:00",
-    "age": "18+",
-    "description": "It's NYE across the building, we have three rooms with three very different vibes, come and dance in Tea Room under the disco ball and special balloon installation from Deck, party in The Lounge with Joshua Roberts & Friends to feel good house bangers, and keep it dark and dingy…"
-  },
-  {
-    "venue": "Next Door",
-    "event_name": "A New Years Eve with L U & Ross Collins",
-    "date": "2026-12-31",
-    "url": "https://www.fatsoma.com/e/od95l7z6/a-new-years-eve-with-l-u-ross-collins",
-    "image": "https://cdn2.fatsoma.com/media/W1siZiIsInB1YmxpYy8yMDI2LzEyLzYvMTgvMzgvNC85NzcvUmFja011bHRpcGFydDIwMjYxMjA2LTYxLTE5ZWV4Ni5wbmciXV0",
-    "price": "£20",
-    "time": "20:00",
-    "end": "01:00",
-    "age": "18+",
-    "description": "Come and see in the new year with us at Next Door. For the first time we will be clearing out some of the seats, creating the perfect dance floor, illuminated by the beautiful disco ball."
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "Channel One Sound System",
-    "date": "2026-12-31",
-    "url": "https://norwichartscentre.co.uk/event/channel-one-sound-system/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2025/07/Channel-One-25-crop-6877ba2e1e105-800x450-c-default.png",
-    "price": "£30-£40",
-    "time": "20:00",
-    "end": "01:00",
-    "age": "18+",
-    "description": "The legendary Channel One Sound System bring their heavyweight bass and roots back to Norwich on New Year’s Eve!"
-  },
-  {
     "venue": "Waterfront",
     "event_name": "New Year’s Eve",
     "date": "2026-12-31",
     "url": "https://www.ueaticketbookings.co.uk/event/new-years-eve/",
     "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/WF_NYE_26_Square-500x500.png.webp",
-    "price": "£11–£13.20",
-    "time": "21:30",
-    "doors": "21:30",
-    "age": "18+",
-    "description": "🎉🎉We’re seeing the New Year in with a BANG as the Waterfront opens it’s doors to the Fine City on New Year’s Eve!🎉🎉"
+    "price": "£11–£13.20"
   },
   {
     "venue": "Dead Wax",
@@ -292,10 +229,7 @@
     "date": "2026-12-31",
     "url": "https://www.deadwaxnorwich.pub/whats-on/dead-wax-90s-nye-house-party",
     "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795609407950-Q6G4XA55XB5NSSGOYTAD/90sNYE_a3.jpg",
-    "price": "",
-    "time": "19:00",
-    "end": "02:00",
-    "description": "DEAD WAX 90s nye house party Thursday, December 31, 2026 7:00 PM Friday, January 1, 2027 2:00 AM Google Calendar ICS"
+    "price": ""
   },
   {
     "venue": "Brickmakers",
@@ -303,48 +237,7 @@
     "date": "2026-12-31",
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/wiggy-stardust-and-the-ciders-from-jars/7524112?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/08/780127802_1074936348447865_5818654665800469502_n.png.jpeg",
-    "price": "",
-    "time": "21:30",
-    "end": "01:00",
-    "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
-  },
-  {
-    "venue": "Klanghaus",
-    "event_name": "DayStar",
-    "date": "2026-12-31",
-    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
-    "image": "",
-    "price": "£49.08",
-    "time": "17:00",
-    "end": "18:15",
-    "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
-  },
-  {
-    "venue": "Last Pub",
-    "event_name": "NYE - Three More Tunes, AMSORRY2 + More",
-    "date": "2026-12-31",
-    "url": "",
-    "image": "",
     "price": ""
-  },
-  {
-    "venue": "Reindeer",
-    "event_name": "Luke Adam",
-    "date": "2026-12-31",
-    "url": "",
-    "image": "",
-    "price": ""
-  },
-  {
-    "venue": "Hangar",
-    "event_name": "Norwich: No R&B Please - New Year’s Eve Party - Indoor & Heated - 31st December 2026",
-    "date": "2026-12-31",
-    "url": "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971",
-    "image": "https://fixr-cdn.fixr.co/images/event/2026-12/2d46062d36fa4732b547f457e65f06a5.jpg",
-    "price": "£10",
-    "time": "18:00",
-    "end": "01:30",
-    "age": "18+"
   },
   {
     "venue": "Klanghaus",
@@ -371,7 +264,7 @@
     "date": "2027-01-02",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£49.08",
+    "price": "£30",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -390,7 +283,7 @@
     "date": "2027-01-03",
     "url": "https://www.tickettailor.com/events/klanghausneutrinos/2418453",
     "image": "",
-    "price": "£49.08",
+    "price": "£30",
     "time": "17:00",
     "end": "18:15",
     "description": "We warmly invite you to KlangHaus: DayStar Dec 18th - 22nd and Dec 29th 2026 - Jan 3rd 2027 • KlangHaus HQ, Norwich Here you can buy tick"
@@ -534,6 +427,14 @@
     "price": "Free"
   },
   {
+    "venue": "Space",
+    "event_name": "Lunavaria Jam Night",
+    "date": "2027-01-15",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
+  },
+  {
     "venue": "Holloway",
     "event_name": "Spectral Sonics: Vol 2 John Bowers + Adam Soper + Charlotte Arculus + Jackie Montague",
     "date": "2027-01-15",
@@ -589,6 +490,14 @@
     "event_name": "Joey Herzfeld",
     "date": "2027-01-15",
     "url": "https://www.thechurchpianobar.co.uk/calendar",
+    "image": "",
+    "price": ""
+  },
+  {
+    "venue": "Space",
+    "event_name": "Three More Tunes",
+    "date": "2027-01-16",
+    "url": "https://www.spacestudiosnorwich.com",
     "image": "",
     "price": ""
   },
@@ -676,6 +585,22 @@
     "description": "Freya Goldmark is a British violinist celebrated for her dynamic career as a soloist, chamber musician, and artistic director."
   },
   {
+    "venue": "Space",
+    "event_name": "Space Radio: Dotwish + Robyne",
+    "date": "2027-01-21",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
+  },
+  {
+    "venue": "Space",
+    "event_name": "Sip + Sew",
+    "date": "2027-01-21",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": ""
+  },
+  {
     "venue": "Epic",
     "event_name": "Screen Industry Mixer",
     "date": "2027-01-21",
@@ -721,6 +646,26 @@
     "doors": "18:30",
     "end": "21:30",
     "description": "Cinematic nocturnal piano: Glass, Badalamenti, Lynch, Satie, Richter, The Doors, Cage."
+  },
+  {
+    "venue": "Space",
+    "event_name": "Space Radio: Rondel",
+    "date": "2027-01-22",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
+  },
+  {
+    "venue": "Space",
+    "event_name": "Circular Sequins",
+    "date": "2027-01-22",
+    "url": "https://www.fatsoma.com/e/tfww9xky/circular-sequins-005",
+    "image": "",
+    "price": "£3-£5",
+    "time": "23:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "Circular Sequins #005 We welcome you back to another intimate night on the dance floor at Norwich's iconic venue, Space Studios."
   },
   {
     "venue": "Gonzos",
@@ -775,6 +720,14 @@
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/861844170_989791164170799_8775721830094375991_n.png.jpeg",
     "price": "Free"
+  },
+  {
+    "venue": "Space",
+    "event_name": "One Love Sounds",
+    "date": "2027-01-23",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Holloway",
@@ -987,6 +940,29 @@
     "price": "Free"
   },
   {
+    "venue": "Space",
+    "event_name": "Space Radio: Corrine",
+    "date": "2027-01-28",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
+  },
+  {
+    "venue": "Space",
+    "event_name": "Picture Parlour + ROMAN",
+    "date": "2027-01-28",
+    "url": "https://www.fatsoma.com/e/7lejqx62/picture-parlour-roman?utm_source=social_share&utm_medium=social&utm_campaign=social_share&utm_content=link_in_bio&fbclid=PAdGRleAWjP2xleHRuA2FlbQIxMQBwZG9mAmZkaWQWUVIJDY39bNEroOoUaq2MGT_RxGZ18XNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp_t5LWThAVYBdkZd-HeeJUS6CKuDcF3LXjorcHH0duWnrCGg60YYPcZ_Iyop_aem_Ccr6SjifQ97-PN5emca2aQ",
+    "image": "",
+    "price": "£10",
+    "time": "19:00",
+    "end": "22:30",
+    "age": "18+",
+    "description": "Picture Parlour crafts a world of neon-lit industrial escapism. Fronted by Katherine Parlour, who hails from the Blue side of Liverpool, and accompanied by Ella Risi and her instinctive guitar work.",
+    "support": [
+      "ROMAN"
+    ]
+  },
+  {
     "venue": "Holloway",
     "event_name": "(IVW) YUFO + Hellga + Infernal Circles",
     "date": "2027-01-28",
@@ -1025,6 +1001,22 @@
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
     "price": "Free"
+  },
+  {
+    "venue": "Space",
+    "event_name": "Space Radio: Audio Scientists + Friends",
+    "date": "2027-01-29",
+    "url": "https://www.spacestudiosnorwich.com",
+    "image": "",
+    "price": "Free"
+  },
+  {
+    "venue": "Space",
+    "event_name": "Audio Scientists - 1 Year Party",
+    "date": "2027-01-29",
+    "url": "https://ra.co/events/2613421",
+    "image": "",
+    "price": ""
   },
   {
     "venue": "Gonzos",
@@ -1100,6 +1092,18 @@
     "time": "20:30",
     "end": "00:00",
     "description": "Official tickets and information for Chemistry-Rush Tribute at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
+  },
+  {
+    "venue": "Space",
+    "event_name": "Wharf meets Timewarp",
+    "date": "2027-01-30",
+    "url": "https://www.fatsoma.com/e/bt67q4n1/wharf-meets-timewarp-space-studios-norwich-ft-the-geezer-maximo-gino-cut-the-mustard-and-the-deface-exhibition-more",
+    "image": "",
+    "price": "£2-£5",
+    "time": "18:00",
+    "end": "03:00",
+    "age": "18+",
+    "description": "We're making a bit of a comeback and hosting a proper party at Space Studios in Norwich, linking up with Timewarp and hosting the Deface art exhibition upstairs beforehand."
   },
   {
     "venue": "Gonzos",

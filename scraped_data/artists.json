@@ -1702,7 +1702,7 @@
   "mbid": null,
   "name": "Bore Joysey",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "bradley taylor": {
   "mbid": "bbfb251f-3524-44cc-80a8-4c321b42fdd7",
@@ -4979,7 +4979,7 @@
   "mbid": null,
   "name": "John Otway & Wild Willy Barrett",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "johnny campbell": {
   "mbid": null,
@@ -5936,7 +5936,7 @@
   "mbid": null,
   "name": "Loris Ensemble",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "love from the river": {
   "mbid": null,
@@ -6009,13 +6009,28 @@
   "mbid": null,
   "name": "Lunavaria",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "lydia cass": {
-  "mbid": null,
+  "mbid": "4e75656c-17ab-4200-be1f-d0872ad84a05",
   "name": "Lydia Cass",
-  "why": "no exact match",
-  "checked": "2026-12-02"
+  "type": "",
+  "country": "",
+  "links": [
+   [
+    "soundcloud",
+    "https://soundcloud.com/user-972997658-324005990"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/lydialucycass/"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/profile.php?id=61559155916116"
+   ]
+  ],
+  "checked": "2027-01-01"
  },
  "macbusted": {
   "mbid": "d6d11d45-b822-4977-9592-ecf7a466e52c",
@@ -6394,7 +6409,7 @@
   "mbid": null,
   "name": "Matt Embree & Vinnie Caruana",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "maxine meixner": {
   "mbid": null,
@@ -6505,7 +6520,7 @@
   "mbid": null,
   "name": "Milvain",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "mink": {
   "mbid": null,
@@ -7966,7 +7981,7 @@
   "mbid": null,
   "name": "Phoebe Troup Album Launch",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "phreq": {
   "mbid": null,
@@ -8889,6 +8904,12 @@
    ]
   ],
   "checked": "2026-12-03"
+ },
+ "robyne": {
+  "mbid": null,
+  "name": "Robyne",
+  "why": "no exact match",
+  "checked": "2027-01-01"
  },
  "rock garden": {
   "mbid": null,
@@ -9818,6 +9839,12 @@
   ],
   "checked": "2026-12-09"
  },
+ "space radio": {
+  "mbid": null,
+  "name": "Space Radio",
+  "why": "no exact match",
+  "checked": "2027-01-01"
+ },
  "specials ltd": {
   "mbid": "b1f485fc-89bd-4934-bf7a-3e6a0037ed60",
   "name": "The Specials Ltd",
@@ -10599,7 +10626,7 @@
   "mbid": null,
   "name": "Trout",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-01"
  },
  "troy redfern": {
   "mbid": "cde2b464-c5b6-4bde-a508-e7725da29902",

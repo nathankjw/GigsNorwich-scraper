@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 13:53",
+ "updated": "2027-01-01 14:29",
  "events": {
   "https://booking.maddermarket.co.uk/EventAvailability?EventId=110201": {
    "checked": "2026-12-27",
@@ -498,14 +498,6 @@
    "age": "All ages",
    "description": "In 2027, the UK Pink Floyd Experience celebrates 50 years of Pink Floyd’s iconic album Animals with a landmark tour."
   },
-  "https://fixr.co/event/norwich-no-rb-please-new-years-eve-party-indoor-he-tickets-372143971": {
-   "checked": "2026-12-31",
-   "v": 2,
-   "error": "HTTP 403",
-   "time": "18:00",
-   "end": "01:30",
-   "age": "18+"
-  },
   "https://norwichartscentre.co.uk/event/a-hawk-and-a-hacksaw/": {
    "checked": "2026-12-30",
    "v": 2,
@@ -546,14 +538,6 @@
    "time": "20:00",
    "doors": "19:30",
    "description": "BOOTLEG BLONDIE is the world’s No.1 official Debbie Harry & Blondie tribute band established in 2001, the only tribute to have performed with two founder members of Blondie, legendary drummer Clem Burke who sadly is no longer with us, and singer songwriter, bass player and…"
-  },
-  "https://norwichartscentre.co.uk/event/channel-one-sound-system/": {
-   "checked": "2026-12-25",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "age": "18+",
-   "description": "The legendary Channel One Sound System bring their heavyweight bass and roots back to Norwich on New Year’s Eve!"
   },
   "https://norwichartscentre.co.uk/event/coco-maria/": {
    "checked": "2026-12-28",
@@ -977,6 +961,11 @@
    "doors": "19:30",
    "description": "Gather round for Winter Gathering, a celebration of the best in local and indie folk music."
   },
+  "https://ra.co/events/2613421": {
+   "checked": "2027-01-01",
+   "v": 2,
+   "error": "HTTP 403"
+  },
   "https://wegottickets.com/event/691870": {
    "checked": "2026-12-30",
    "v": 2,
@@ -1040,13 +1029,6 @@
    "support": [
     "ed by"
    ]
-  },
-  "https://www.deadwaxnorwich.pub/whats-on/dead-wax-90s-nye-house-party": {
-   "checked": "2026-12-25",
-   "v": 2,
-   "time": "19:00",
-   "end": "02:00",
-   "description": "DEAD WAX 90s nye house party Thursday, December 31, 2026 7:00 PM Friday, January 1, 2027 2:00 AM Google Calendar ICS"
   },
   "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis": {
    "checked": "2026-12-25",
@@ -1118,13 +1100,6 @@
    "end": "00:00",
    "description": "Official tickets and information for Hammer To Fall at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
   },
-  "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/wiggy-stardust-and-the-ciders-from-jars/7524112?utm_source=ents24_res&utm_medium=share": {
-   "checked": "2026-12-30",
-   "v": 2,
-   "time": "21:30",
-   "end": "01:00",
-   "description": "Celebrate new year with Wiggy Stardust and the Ciders from Jars at The Brickmakers.Special guest appearance from Mel Stevens on keyboards"
-  },
   "https://www.fatsoma.com/e/2xvybntd/kevin-saunderson-e-dancer-bank-holiday-day-party": {
    "checked": "2026-12-27",
    "v": 2,
@@ -1183,6 +1158,25 @@
     "H3R"
    ]
   },
+  "https://www.fatsoma.com/e/7lejqx62/picture-parlour-roman?utm_source=social_share&utm_medium=social&utm_campaign=social_share&utm_content=link_in_bio&fbclid=PAdGRleAWjP2xleHRuA2FlbQIxMQBwZG9mAmZkaWQWUVIJDY39bNEroOoUaq2MGT_RxGZ18XNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp_t5LWThAVYBdkZd-HeeJUS6CKuDcF3LXjorcHH0duWnrCGg60YYPcZ_Iyop_aem_Ccr6SjifQ97-PN5emca2aQ": {
+   "checked": "2027-01-01",
+   "v": 2,
+   "time": "19:00",
+   "end": "22:30",
+   "age": "18+",
+   "description": "Picture Parlour crafts a world of neon-lit industrial escapism. Fronted by Katherine Parlour, who hails from the Blue side of Liverpool, and accompanied by Ella Risi and her instinctive guitar work.",
+   "support": [
+    "ROMAN"
+   ]
+  },
+  "https://www.fatsoma.com/e/bt67q4n1/wharf-meets-timewarp-space-studios-norwich-ft-the-geezer-maximo-gino-cut-the-mustard-and-the-deface-exhibition-more": {
+   "checked": "2027-01-01",
+   "v": 2,
+   "time": "18:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "We're making a bit of a comeback and hosting a proper party at Space Studios in Norwich, linking up with Timewarp and hosting the Deface art exhibition upstairs beforehand."
+  },
   "https://www.fatsoma.com/e/cujnqdye/globex-corp-tim-reaper-dwarde": {
    "checked": "2026-12-25",
    "v": 2,
@@ -1227,7 +1221,7 @@
    ]
   },
   "https://www.fatsoma.com/e/ifh1l05u/reeshy-all-night-long-tour": {
-   "checked": "2026-12-31",
+   "checked": "2027-01-01",
    "v": 2,
    "time": "23:00",
    "end": "03:00",
@@ -1244,30 +1238,6 @@
    "support": [
     "YAYA"
    ]
-  },
-  "https://www.fatsoma.com/e/od95l7z6/a-new-years-eve-with-l-u-ross-collins": {
-   "checked": "2026-12-30",
-   "v": 2,
-   "time": "20:00",
-   "end": "01:00",
-   "age": "18+",
-   "description": "Come and see in the new year with us at Next Door. For the first time we will be clearing out some of the seats, creating the perfect dance floor, illuminated by the beautiful disco ball."
-  },
-  "https://www.fatsoma.com/e/oyq3ii63/nye-special-tea-room-lounge-voodoo-daddy-s": {
-   "checked": "2026-12-25",
-   "v": 2,
-   "time": "21:00",
-   "end": "04:00",
-   "age": "18+",
-   "description": "It's NYE across the building, we have three rooms with three very different vibes, come and dance in Tea Room under the disco ball and special balloon installation from Deck, party in The Lounge with Joshua Roberts & Friends to feel good house bangers, and keep it dark and dingy…"
-  },
-  "https://www.fatsoma.com/e/qou6tsr5/nye-house-party-two-room-basement": {
-   "checked": "2026-12-25",
-   "v": 2,
-   "time": "21:00",
-   "end": "03:00",
-   "age": "18+",
-   "description": "A big team of selectors, for the biggest ‘house’ party of the year. We’ve made sure we have a heavy-weight team behind the decks for you: ASH C, no introduction needed, multi genre badman."
   },
   "https://www.fatsoma.com/e/rk2hj4cp/julian-anthony": {
    "checked": "2026-12-26",
@@ -1295,6 +1265,14 @@
    "end": "03:00",
    "age": "18+",
    "description": "A party that we have to do each and every year - Erol Alkan all night long. If you haven't been to one of our To The Rhythm parties with Erol Alkan, then bag your ticket now, if you have been - we will see you on the dance floor!"
+  },
+  "https://www.fatsoma.com/e/tfww9xky/circular-sequins-005": {
+   "checked": "2027-01-01",
+   "v": 2,
+   "time": "23:00",
+   "end": "03:00",
+   "age": "18+",
+   "description": "Circular Sequins #005 We welcome you back to another intimate night on the dance floor at Norwich's iconic venue, Space Studios."
   },
   "https://www.fatsoma.com/e/ti0ufcsc/pete-tong": {
    "checked": "2026-12-29",
@@ -1339,13 +1317,6 @@
    "v": 2,
    "time": "19:30",
    "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
-  },
-  "https://www.spacestudiosnorwich.com/event-details-registration/nye-at-space": {
-   "checked": "2026-12-30",
-   "v": 2,
-   "time": "20:00",
-   "end": "02:00",
-   "description": "Celebrate the new year with us at Space! The aim of the game, a non anticlimactic NYE night out!"
   },
   "https://www.tickettailor.com/events/klanghausneutrinos/2418453": {
    "checked": "2026-12-24",
@@ -1879,14 +1850,6 @@
    "end": "22:00",
    "age": "14+",
    "description": "These guys (and girl) are one of the hardest working tributes on the planet, touring the UK, Europe, Brazil and Canada including Lakeside Park for Neil Peart’s family and Massey Hall, Toronto for RUSHfest Canada."
-  },
-  "https://www.ueaticketbookings.co.uk/event/new-years-eve/": {
-   "checked": "2026-12-24",
-   "v": 2,
-   "time": "21:30",
-   "doors": "21:30",
-   "age": "18+",
-   "description": "🎉🎉We’re seeing the New Year in with a BANG as the Waterfront opens it’s doors to the Fine City on New Year’s Eve!🎉🎉"
   },
   "https://www.ueaticketbookings.co.uk/event/nic-cage-against-the-machine/": {
    "checked": "2026-12-25",
