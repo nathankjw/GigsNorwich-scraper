@@ -57,14 +57,6 @@
   },
   {
     "venue": "Dead Wax",
-    "event_name": "Chrome (Dj set)",
-    "date": "2026-11-20",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/chrome-dj-set-1",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795022672788-AAMDTY8RLJR5SU85GMF1/chrome_20thnov.jpg",
-    "price": "Free"
-  },
-  {
-    "venue": "Dead Wax",
     "event_name": "Dreams from '83",
     "date": "2026-11-21",
     "url": "https://www.deadwaxnorwich.pub/whats-on/dreams-from-83-1",
@@ -216,14 +208,6 @@
     "price": "Free"
   },
   {
-    "venue": "Waterfront",
-    "event_name": "New Year’s Eve",
-    "date": "2026-12-31",
-    "url": "https://www.ueaticketbookings.co.uk/event/new-years-eve/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/12/WF_NYE_26_Square-500x500.png.webp",
-    "price": "£11–£13.20"
-  },
-  {
     "venue": "Dead Wax",
     "event_name": "DEAD WAX 90s nye house party",
     "date": "2026-12-31",
@@ -238,17 +222,6 @@
     "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/wiggy-stardust-and-the-ciders-from-jars/7524112?utm_source=ents24_res&utm_medium=share",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/08/780127802_1074936348447865_5818654665800469502_n.png.jpeg",
     "price": ""
-  },
-  {
-    "venue": "Klanghaus",
-    "event_name": "NightSun",
-    "date": "2027-01-01",
-    "url": "https://www.tickettailor.com/events/klanghausneutrinos/2430106",
-    "image": "",
-    "price": "£26.75",
-    "time": "17:00",
-    "end": "18:15",
-    "description": "We warmly invite you to KlangHaus: NightSun Here you can buy tickets to KlangHaus: NightSun, the gentle, calm, quieter show.Dec 20th, 22nd"
   },
   {
     "venue": "Brickmakers",
@@ -311,18 +284,6 @@
     "description": "Other than opening 7.30pm – 1am for Channel One Sound System on Thursday 31 December, Norwich Arts Centre will be closed between 23 December and 4 January for the Christmas/New Year break."
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "John Otway & Wild Willy Barrett",
-    "date": "2027-01-08",
-    "url": "https://norwichartscentre.co.uk/event/john-otway-wild-willy-barrett/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-15.03.17-6abbc52a8cf39-800x450-c-default.png",
-    "price": "£20-£23",
-    "time": "20:00",
-    "doors": "19:30",
-    "end": "21:05",
-    "description": "On the road again celebrating 50 the years since their hit single Really Free entered the charts, this magnetic bond still holds."
-  },
-  {
     "venue": "Voodoos",
     "event_name": "Black Math + Shelf Life",
     "date": "2027-01-08",
@@ -342,28 +303,24 @@
     "price": "Free"
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "John Otway & Wild Willy Barrett",
+    "date": "2027-01-08",
+    "url": "https://norwichartscentre.co.uk/event/john-otway-wild-willy-barrett/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Screenshot-2026-09-29-at-15.03.17-6abbc52a8cf39-800x450-c-default.png",
+    "price": "£20-£23",
+    "time": "20:00",
+    "doors": "19:30",
+    "end": "21:05",
+    "description": "On the road again celebrating 50 the years since their hit single Really Free entered the charts, this magnetic bond still holds."
+  },
+  {
     "venue": "Holloway",
     "event_name": "Bad Breeding, Blind Eye & Haavat (Anarcho-Punk/Hardcore/Crust)",
     "date": "2027-01-09",
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1796369686039-0011486425_10.jpg?alt=media&token=55644eaf-86f2-494e-a63e-1ed1f782e7d6",
     "price": ""
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "Phoebe Troup Album Launch",
-    "date": "2027-01-09",
-    "url": "https://norwichartscentre.co.uk/event/phoebe-troup-album-launch/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/PT-Album-Launch-2-6aec5d1f1ab35-e1796982546749-800x450-c-default.jpg",
-    "price": "£10-£12",
-    "time": "20:00",
-    "doors": "19:30",
-    "end": "21:20",
-    "description": "Join Phoebe Troup, her five-piece band and special guests to celebrate the release of Glued into the room.",
-    "support": [
-      "Trout",
-      "Milvain"
-    ]
   },
   {
     "venue": "Brickmakers",
@@ -384,6 +341,30 @@
     "description": "Join us for a heartfelt evening honouring the timeless music of Luther Vandross, as a gifted vocalist and an incredible live band bring his greatest hits to life in a stunning candlelit setting"
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "Phoebe Troup Album Launch",
+    "date": "2027-01-09",
+    "url": "https://norwichartscentre.co.uk/event/phoebe-troup-album-launch/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/PT-Album-Launch-2-6aec5d1f1ab35-e1796982546749-800x450-c-default.jpg",
+    "price": "£10-£12",
+    "time": "20:00",
+    "doors": "19:30",
+    "end": "21:20",
+    "description": "Join Phoebe Troup, her five-piece band and special guests to celebrate the release of Glued into the room.",
+    "support": [
+      "Trout",
+      "Milvain"
+    ]
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Maiden Anglia",
+    "date": "2027-01-10",
+    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/02/maiden-anglia.jpg",
+    "price": "Free"
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Matt Embree & Vinnie Caruana",
     "date": "2027-01-10",
@@ -398,10 +379,10 @@
   },
   {
     "venue": "Brickmakers",
-    "event_name": "Maiden Anglia",
-    "date": "2027-01-10",
+    "event_name": "Open Mic",
+    "date": "2027-01-14",
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/02/maiden-anglia.jpg",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
     "price": "Free"
   },
   {
@@ -419,14 +400,6 @@
     ]
   },
   {
-    "venue": "Brickmakers",
-    "event_name": "Open Mic",
-    "date": "2027-01-14",
-    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
-    "price": "Free"
-  },
-  {
     "venue": "Space",
     "event_name": "Lunavaria Jam Night",
     "date": "2027-01-15",
@@ -441,17 +414,6 @@
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1797862329699-IMG_3902.jpeg?alt=media&token=3b96f00b-68ab-4b90-91b5-86a590efe6a2",
     "price": "£10"
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "Winter Gathering: Loris Ensemble + Bore Joysey + Lydia Cass + Maple Ward",
-    "date": "2027-01-15",
-    "url": "https://norwichartscentre.co.uk/event/winter-gathering-loris-ensemble-bore-joysey-lydia-cass-maple-ward/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Website-image-winter-gathering-15.10.39-6adf6d8dad92d-scaled-800x450-c-default.jpg",
-    "price": "£10-£12",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "Gather round for Winter Gathering, a celebration of the best in local and indie folk music."
   },
   {
     "venue": "Dead Wax",
@@ -494,6 +456,17 @@
     "price": ""
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "Winter Gathering: Loris Ensemble + Bore Joysey + Lydia Cass + Maple Ward",
+    "date": "2027-01-15",
+    "url": "https://norwichartscentre.co.uk/event/winter-gathering-loris-ensemble-bore-joysey-lydia-cass-maple-ward/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/Website-image-winter-gathering-15.10.39-6adf6d8dad92d-scaled-800x450-c-default.jpg",
+    "price": "£10-£12",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Gather round for Winter Gathering, a celebration of the best in local and indie folk music."
+  },
+  {
     "venue": "Space",
     "event_name": "Three More Tunes",
     "date": "2027-01-16",
@@ -508,19 +481,6 @@
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1797937500792-IMG_3911.webp?alt=media&token=8ef60c40-1bb3-4d89-a7dd-50b62c553b17",
     "price": ""
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "R.E.M By Stipe – The Definitive Tribute",
-    "date": "2027-01-16",
-    "url": "https://www.ueaticketbookings.co.uk/event/r-e-m-by-stipe-the-definitive-tribute/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/REM-by-Stipe-SQ.jpg.webp",
-    "price": "£19.25",
-    "time": "18:30",
-    "doors": "18:30",
-    "end": "22:00",
-    "age": "14+",
-    "description": "R.E.M. formed in 1980, in Athens, Georgia and by the mid-nineties earned the tagline ‘the biggest band on the planet’ from the music press."
   },
   {
     "venue": "Voodoos",
@@ -543,6 +503,27 @@
   },
   {
     "venue": "Waterfront",
+    "event_name": "R.E.M By Stipe – The Definitive Tribute",
+    "date": "2027-01-16",
+    "url": "https://www.ueaticketbookings.co.uk/event/r-e-m-by-stipe-the-definitive-tribute/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/05/REM-by-Stipe-SQ.jpg.webp",
+    "price": "£19.25",
+    "time": "18:30",
+    "doors": "18:30",
+    "end": "22:00",
+    "age": "14+",
+    "description": "R.E.M. formed in 1980, in Athens, Georgia and by the mid-nineties earned the tagline ‘the biggest band on the planet’ from the music press."
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Ron Sayer Trio",
+    "date": "2027-01-17",
+    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2023/04/ron-sayer.jpeg",
+    "price": "Free"
+  },
+  {
+    "venue": "Waterfront",
     "event_name": "Palaye Royale",
     "date": "2027-01-17",
     "url": "https://www.ueaticketbookings.co.uk/event/palaye-royale/",
@@ -553,14 +534,6 @@
     "end": "21:00",
     "age": "14+",
     "description": "ACCESSIBILTY AREA IS FULL. Apologies for any disappointment caused. Please direct any queries to boxoffice@uea.ac.uk"
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Ron Sayer Trio",
-    "date": "2027-01-17",
-    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2023/04/ron-sayer.jpeg",
-    "price": "Free"
   },
   {
     "venue": "Arts Centre",
@@ -611,20 +584,6 @@
     "description": "Norfolk Screen, Epic EV Studios and CineCertified present a Screen Industry Mixer, hosted at The Green Room @ Epic Studios in Norwich on Thursday 10th September, from 6pm to 8pm."
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "Billy Lubach",
-    "date": "2027-01-21",
-    "url": "https://norwichartscentre.co.uk/event/billy-lubach/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Press6-6afc1d6513951-scaled-800x450-c-default.jpg",
-    "price": "£10-£12",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "Billy Lubach is a Norwich based composer multi-instrumentalist and songwriter. He performs with a cast of classically trained and session musicians who give voice to his complex and intricate arrangements.",
-    "support": [
-      "Murmurations"
-    ]
-  },
-  {
     "venue": "Voodoos",
     "event_name": "PERRL Presents: CHUCK RAGAN Plus Special Guests",
     "date": "2027-01-21",
@@ -646,6 +605,20 @@
     "doors": "18:30",
     "end": "21:30",
     "description": "Cinematic nocturnal piano: Glass, Badalamenti, Lynch, Satie, Richter, The Doors, Cage."
+  },
+  {
+    "venue": "Arts Centre",
+    "event_name": "Billy Lubach",
+    "date": "2027-01-21",
+    "url": "https://norwichartscentre.co.uk/event/billy-lubach/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Press6-6afc1d6513951-scaled-800x450-c-default.jpg",
+    "price": "£10-£12",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Billy Lubach is a Norwich based composer multi-instrumentalist and songwriter. He performs with a cast of classically trained and session musicians who give voice to his complex and intricate arrangements.",
+    "support": [
+      "Murmurations"
+    ]
   },
   {
     "venue": "Space",
@@ -683,6 +656,14 @@
     ]
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Rock Garden",
+    "date": "2027-01-22",
+    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/861844170_989791164170799_8775721830094375991_n.png.jpeg",
+    "price": "Free"
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Laetitia Sadier (Stereolab)",
     "date": "2027-01-22",
@@ -712,14 +693,6 @@
       "Battle Beast",
       "Wizardthrone"
     ]
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Rock Garden",
-    "date": "2027-01-22",
-    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/12/861844170_989791164170799_8775721830094375991_n.png.jpeg",
-    "price": "Free"
   },
   {
     "venue": "Space",
@@ -820,6 +793,20 @@
     "description": "EPIC STUDIOS PRESENTS: AS PART OF INDEPENDENT VENUE WEEK 2027 SLEEMO + $EBBUKU + BIRDWITCH"
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Marla Kether + Maya Law & LFay",
+    "date": "2027-01-26",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/marla-kether/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTcvMzgvNy8xNjUvUmFja011bHRpcGFydDIwMjYxMTAzLTU4LTFhdzFheTAuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£14",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "Born in London to Congolese parents, Marla Kether is an Afro-Latin electronic producer, global-sounds inspired DJ, and bassist for Little Simz - touring worldwide, following her standout performance on Glastonbury’s Pyramid Stage in 2024.",
+    "support": [
+      "ing national tours"
+    ]
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "PONY UP presents The New Cut",
     "date": "2027-01-26",
@@ -849,20 +836,6 @@
     "description": "Sinkhole + Estate + Provisional Licence + Lunavaria + Big Fat Crocodile + Esoterica + Milly Anna + Yer Blooze"
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Marla Kether + Maya Law & LFay",
-    "date": "2027-01-26",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/marla-kether/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTcvMzgvNy8xNjUvUmFja011bHRpcGFydDIwMjYxMTAzLTU4LTFhdzFheTAuanBnIl1d?ar=16:9&fit=crop",
-    "price": "£14",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Born in London to Congolese parents, Marla Kether is an Afro-Latin electronic producer, global-sounds inspired DJ, and bassist for Little Simz - touring worldwide, following her standout performance on Glastonbury’s Pyramid Stage in 2024.",
-    "support": [
-      "ing national tours"
-    ]
-  },
-  {
     "venue": "Epic",
     "event_name": "Girl Group - IVW 2027",
     "date": "2027-01-27",
@@ -874,36 +847,6 @@
     "description": "Consider the girl group. A divine feminine moment in pop culture: whether the riot grrrls of the ’90s, a sleek, honey-voiced R&B trio, or a glam and campy, dancing quintet.",
     "support": [
       "s TBA"
-    ]
-  },
-  {
-    "venue": "Arts Centre",
-    "event_name": "PONY UP presents Heartworms",
-    "date": "2027-01-27",
-    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-heartworms/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Heartworms-6afc99c9f2075-800x450-c-default.jpg",
-    "price": "£17-£19.50",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "Heartworms is the musical project of South London artist Jojo Orme. One of the most distinctive emerging acts in the British alternative scene.",
-    "support": [
-      "8"
-    ]
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Skinny Living",
-    "date": "2027-01-27",
-    "url": "https://www.ueaticketbookings.co.uk/event/skinny-living/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Skinny-Living-sq-500x500.png.webp",
-    "price": "£22.20",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "Skinny Living’s story is one of struggle, troubling situations and relentless hard graft. It’s also one of synchronicity, chance meetings, and the unflinching belief that their glorious indie soul music will reach the audience it deserves.",
-    "support": [
-      "Grace Calver"
     ]
   },
   {
@@ -940,6 +883,36 @@
     "price": "Free"
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "PONY UP presents Heartworms",
+    "date": "2027-01-27",
+    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-heartworms/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Heartworms-6afc99c9f2075-800x450-c-default.jpg",
+    "price": "£17-£19.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Heartworms is the musical project of South London artist Jojo Orme. One of the most distinctive emerging acts in the British alternative scene.",
+    "support": [
+      "8"
+    ]
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Skinny Living",
+    "date": "2027-01-27",
+    "url": "https://www.ueaticketbookings.co.uk/event/skinny-living/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/Skinny-Living-sq-500x500.png.webp",
+    "price": "£22.20",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "Skinny Living’s story is one of struggle, troubling situations and relentless hard graft. It’s also one of synchronicity, chance meetings, and the unflinching belief that their glorious indie soul music will reach the audience it deserves.",
+    "support": [
+      "Grace Calver"
+    ]
+  },
+  {
     "venue": "Space",
     "event_name": "Space Radio: Corrine",
     "date": "2027-01-28",
@@ -971,19 +944,6 @@
     "price": ""
   },
   {
-    "venue": "LCR",
-    "event_name": "Fat Dog",
-    "date": "2027-01-28",
-    "url": "https://www.ueaticketbookings.co.uk/event/fat-dog/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/DP-WF-LCR-12-500x500.jpg.webp",
-    "price": "£27.75",
-    "time": "19:30",
-    "doors": "19:30",
-    "end": "23:00",
-    "age": "14+",
-    "description": "The second album by South London seven-piece Fat Dog is titled Cancel Me (I’m Tired) . After releasing their debut album WOOF. in 2024 and becoming one of the UK’s most exciting breakthrough bands in the process, they have a good reason to be tired."
-  },
-  {
     "venue": "Voodoos",
     "event_name": "1000 Rabbits",
     "date": "2027-01-28",
@@ -1001,6 +961,19 @@
     "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
     "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2024/01/new-open-mic-1.jpg",
     "price": "Free"
+  },
+  {
+    "venue": "LCR",
+    "event_name": "Fat Dog",
+    "date": "2027-01-28",
+    "url": "https://www.ueaticketbookings.co.uk/event/fat-dog/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/09/DP-WF-LCR-12-500x500.jpg.webp",
+    "price": "£27.75",
+    "time": "19:30",
+    "doors": "19:30",
+    "end": "23:00",
+    "age": "14+",
+    "description": "The second album by South London seven-piece Fat Dog is titled Cancel Me (I’m Tired) . After releasing their debut album WOOF. in 2024 and becoming one of the UK’s most exciting breakthrough bands in the process, they have a good reason to be tired."
   },
   {
     "venue": "Space",
@@ -1042,6 +1015,28 @@
     "price": ""
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Martial Arts + Goodbye & The Portland",
+    "date": "2027-01-29",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/martial-arts-goodbye/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI3LzExLzE0LzU0LzExOC9SYWNrTXVsdGlwYXJ0MjAyNjEwMjctNTQtMXJzdm1vdy5qcGciXV0?ar=16:9&fit=crop",
+    "price": "£12",
+    "time": "18:30",
+    "end": "22:00",
+    "description": "Gigs can be a semi-religious experience, Martial Arts shows are transcendent affairs, with their dual frontmen Jim Marson and Matty Pearce often down on the floor with the crowd."
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "CHEMISTRY – A Tribute To Rush",
+    "date": "2027-01-29",
+    "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/chemistry-rush-tribute/7542768?utm_source=ents24_res&utm_medium=share",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/656874369_122198157920557141_8099905956541904915_n.jpg",
+    "price": "£8-£10",
+    "time": "20:30",
+    "end": "00:00",
+    "description": "Official tickets and information for Chemistry-Rush Tribute at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "PONY UP presents Do Nothing",
     "date": "2027-01-29",
@@ -1070,28 +1065,6 @@
     "support": [
       "XXXXX XXX"
     ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Martial Arts + Goodbye & The Portland",
-    "date": "2027-01-29",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/martial-arts-goodbye/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzI3LzExLzE0LzU0LzExOC9SYWNrTXVsdGlwYXJ0MjAyNjEwMjctNTQtMXJzdm1vdy5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£12",
-    "time": "18:30",
-    "end": "22:00",
-    "description": "Gigs can be a semi-religious experience, Martial Arts shows are transcendent affairs, with their dual frontmen Jim Marson and Matty Pearce often down on the floor with the crowd."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "CHEMISTRY – A Tribute To Rush",
-    "date": "2027-01-29",
-    "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/chemistry-rush-tribute/7542768?utm_source=ents24_res&utm_medium=share",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/656874369_122198157920557141_8099905956541904915_n.jpg",
-    "price": "£8-£10",
-    "time": "20:30",
-    "end": "00:00",
-    "description": "Official tickets and information for Chemistry-Rush Tribute at The Brickmakers & B2 Venue from Ents24 - rated Excellent on Trustpilot."
   },
   {
     "venue": "Space",
@@ -1127,6 +1100,14 @@
     "url": "https://thehollowaynorwich.com/events",
     "image": "https://firebasestorage.googleapis.com/v0/b/the-holloway.firebasestorage.app/o/events%2F1786637117957-IMG_3091.jpeg?alt=media&token=16caa51e-591d-412a-99e9-c142741638e7",
     "price": ""
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "Dead Horse",
+    "date": "2027-01-30",
+    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/05/deadhorse.jpg",
+    "price": "Free"
   },
   {
     "venue": "Arts Centre",
@@ -1167,14 +1148,6 @@
     "end": "22:00",
     "age": "14+",
     "description": "Following many sold out dates across the country NOASIS return to NORWICH on Saturday 31st January for one giant party and a celebration of one of the greatest bands this country has ever produced."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "Dead Horse",
-    "date": "2027-01-30",
-    "url": "https://brickmakersnorwich.co.uk/home/brickmakers/brickmakers-gigs/",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2025/05/deadhorse.jpg",
-    "price": "Free"
   },
   {
     "venue": "Ribs of Beef",
@@ -1333,6 +1306,17 @@
     "price": ""
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Torus",
+    "date": "2027-02-06",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/torus/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzEzLzIwLzQ4LzM4LzQzMC9SYWNrTXVsdGlwYXJ0MjAyNjEyMTMtNjEtdmt6ejJpLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£10",
+    "time": "18:30",
+    "end": "22:00",
+    "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Transmission: The Sound of Joy Division",
     "date": "2027-02-06",
@@ -1358,17 +1342,6 @@
     "support": [
       "Laura Evans"
     ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Torus",
-    "date": "2027-02-06",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/torus/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzEzLzIwLzQ4LzM4LzQzMC9SYWNrTXVsdGlwYXJ0MjAyNjEyMTMtNjEtdmt6ejJpLmpwZyJdXQ?ar=16:9&fit=crop",
-    "price": "£10",
-    "time": "18:30",
-    "end": "22:00",
-    "description": "What began as a bedroom project for Alfie Glass has quickly evolved into Torus, a heavy, sharp three-piece rounded out by drummer Jack Orr and bassist Chaz Carr."
   },
   {
     "venue": "Waterfront",
@@ -1472,20 +1445,6 @@
     "description": "SJM Concerts & Wild Combination Present 4am Kru Plus Support"
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "Ben & Tom Waters",
-    "date": "2027-02-11",
-    "url": "https://norwichartscentre.co.uk/event/ben-tom-waters/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Ben-and-Tom-colour-6af1f49dadda8-scaled-800x450-c-default.jpg",
-    "price": "£31-£35",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "In January–March 2027, Ben & Tom Waters bring their live show to theatres across the UK, joined by special guest percussionist James Larter.",
-    "support": [
-      "James Larter"
-    ]
-  },
-  {
     "venue": "Voodoos",
     "event_name": "Wonk Unit + Project Mork & Gourds",
     "date": "2027-02-11",
@@ -1500,6 +1459,20 @@
       "quirky",
       "punky",
       "Ideal Surreal debutants Gourds"
+    ]
+  },
+  {
+    "venue": "Arts Centre",
+    "event_name": "Ben & Tom Waters",
+    "date": "2027-02-11",
+    "url": "https://norwichartscentre.co.uk/event/ben-tom-waters/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/11/Ben-and-Tom-colour-6af1f49dadda8-scaled-800x450-c-default.jpg",
+    "price": "£31-£35",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "In January–March 2027, Ben & Tom Waters bring their live show to theatres across the UK, joined by special guest percussionist James Larter.",
+    "support": [
+      "James Larter"
     ]
   },
   {
@@ -1525,6 +1498,17 @@
     "url": "https://booking.maddermarket.co.uk/EventAvailability?EventId=120201",
     "image": "https://system.spektrix.com/themaddermarkettheatre/files/a430c242-3dc5-44e0-8928-3d8b76bdacb8.jpg",
     "price": ""
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "A Day to Remember Uk",
+    "date": "2027-02-12",
+    "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/adtr-uk-the-first-and-only-a-day-to-remember-tribute-in-the-uk-plus-mantra-a-bring-me-the-horizon-tribute/7542257?utm_source=ents24_res&utm_medium=share",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/833377758_1443744810995886_5386841764398526868_n.png.jpeg",
+    "price": "",
+    "time": "19:30",
+    "end": "00:00",
+    "description": "ADTR UK - The First and only A Day To Remember Tribute in the UK plus Mantra - A Bring me the Horizon Tribute"
   },
   {
     "venue": "Waterfront",
@@ -1556,17 +1540,6 @@
     "end": "22:30",
     "age": "16+",
     "description": "BIG WETT is the name on everyone’s lips. The enigmatic electro-pop sensation is taking the Australian dance music scene by storm with her 90s inspired dance beats, explicit lyrics, and her thumping live show."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "A Day to Remember Uk",
-    "date": "2027-02-12",
-    "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/adtr-uk-the-first-and-only-a-day-to-remember-tribute-in-the-uk-plus-mantra-a-bring-me-the-horizon-tribute/7542257?utm_source=ents24_res&utm_medium=share",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/833377758_1443744810995886_5386841764398526868_n.png.jpeg",
-    "price": "",
-    "time": "19:30",
-    "end": "00:00",
-    "description": "ADTR UK - The First and only A Day To Remember Tribute in the UK plus Mantra - A Bring me the Horizon Tribute"
   },
   {
     "venue": "Gonzos",
@@ -1677,6 +1650,17 @@
     "description": "Hayden Thorpe performs the Wild Beasts songbook for the first time in almost 9 years. Playing entirely solo, the shows will be an exploration of the much-loved collection in their purest form – voice and instrument, as they were written."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Lazy Ghost",
+    "date": "2027-02-17",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzYvMTIvNDkvNC83NjkvUmFja011bHRpcGFydDIwMjYxMTA2LTU2LWQyMm42Zy5qcGciXV0?ar=16:9&fit=crop",
+    "price": "£12.50",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "Lazy Ghost started in the least surf-rock place imaginable: the snowy mountains of Whistler, Canada. What began as a bunch of mates playing sweaty shows in ski-town bars slowly turned into something much bigger."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Corella",
     "date": "2027-02-17",
@@ -1706,17 +1690,6 @@
       "Fleshwater",
       "Béton Armé"
     ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Lazy Ghost",
-    "date": "2027-02-17",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/lazy-ghost/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzYvMTIvNDkvNC83NjkvUmFja011bHRpcGFydDIwMjYxMTA2LTU2LWQyMm42Zy5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£12.50",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Lazy Ghost started in the least surf-rock place imaginable: the snowy mountains of Whistler, Canada. What began as a bunch of mates playing sweaty shows in ski-town bars slowly turned into something much bigger."
   },
   {
     "venue": "Epic",
@@ -1801,6 +1774,28 @@
     "description": "Plus Special Guests Doors 7pm ELVANA - THE WORLD'S FINEST ELVIS FRONTED TRIBUTE TO NIRVANA! From somewhere deep in the bowels of Disgraceland, the King of Rock & Roll steps out of the afterlife, plugs in, and takes the mic for the band that changed the ’90s forever."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "The Faith Estate + Ziggarettes, The Speed Of Honey & Her Oscillations",
+    "date": "2027-02-19",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-faith-estate-ziggarettes-the-speed-of-honey-her-oscillations/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzEyLzEzLzE5LzQzLzU1Ny9SYWNrTXVsdGlwYXJ0MjAyNjExMTItNTctYXFpdnRwLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£7",
+    "time": "18:30",
+    "end": "22:00",
+    "description": "The Faith Estate embark on their biggest tour yet, making the jump to other countries for the first time."
+  },
+  {
+    "venue": "Brickmakers",
+    "event_name": "The Hot One Two / Aethoria – Co-headline Show",
+    "date": "2027-02-19",
+    "url": "https://wegottickets.com/f/26827",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/789890611_1084706524071185_8629351310123881750_n.jpg",
+    "price": "£13.20",
+    "time": "19:15",
+    "age": "14+",
+    "description": "PHOENIX LAKE , plus support from BLACK RIVER RENEGADE - THE HOT ONE TWO and PHOENIX LAKE Co Headline tourBLACK RIVER RENEGADE14+11pm curfew"
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Beux Gris Gris & The Apocalypse",
     "date": "2027-02-19",
@@ -1830,28 +1825,6 @@
     ]
   },
   {
-    "venue": "Voodoos",
-    "event_name": "The Faith Estate + Ziggarettes, The Speed Of Honey & Her Oscillations",
-    "date": "2027-02-19",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-faith-estate-ziggarettes-the-speed-of-honey-her-oscillations/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzEyLzEzLzE5LzQzLzU1Ny9SYWNrTXVsdGlwYXJ0MjAyNjExMTItNTctYXFpdnRwLmpwZyJdXQ?ar=16:9&fit=crop",
-    "price": "£7",
-    "time": "18:30",
-    "end": "22:00",
-    "description": "The Faith Estate embark on their biggest tour yet, making the jump to other countries for the first time."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "The Hot One Two / Aethoria – Co-headline Show",
-    "date": "2027-02-19",
-    "url": "https://wegottickets.com/f/26827",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/789890611_1084706524071185_8629351310123881750_n.jpg",
-    "price": "£13.20",
-    "time": "19:15",
-    "age": "14+",
-    "description": "PHOENIX LAKE , plus support from BLACK RIVER RENEGADE - THE HOT ONE TWO and PHOENIX LAKE Co Headline tourBLACK RIVER RENEGADE14+11pm curfew"
-  },
-  {
     "venue": "Holloway",
     "event_name": "Tellemahookah + Moss Valley",
     "date": "2027-02-20",
@@ -1871,6 +1844,17 @@
     "description": "Now in their 14th year of touring, the UKs 'Best Tribute Band' and 'Best Bowie' act, would like to come and meet you and they might just blow your mind"
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Green shuck presents MonkeyFist, Triple B & Dub, Sweat and Beers",
+    "date": "2027-02-20",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/green-shuck-presents-monkeyfist-triple-b-dub-sweat-and-beers/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzEwLzQwLzUwLzUyNy9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNTktbHBuYmc2LmpwZWciXV0?ar=16:9&fit=crop",
+    "price": "£10",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "With members hailing from South-East London and Bristol, MonkeyFist are a collective of musical collaborators and friends steadfastly refusing to be pigeonholed by genre labels."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Synth East: Factory Floor | Immersion",
     "date": "2027-02-20",
@@ -1883,14 +1867,14 @@
   },
   {
     "venue": "Voodoos",
-    "event_name": "Green shuck presents MonkeyFist, Triple B & Dub, Sweat and Beers",
-    "date": "2027-02-20",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/green-shuck-presents-monkeyfist-triple-b-dub-sweat-and-beers/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzEwLzQwLzUwLzUyNy9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNTktbHBuYmc2LmpwZWciXV0?ar=16:9&fit=crop",
-    "price": "£10",
+    "event_name": "Maquina.",
+    "date": "2027-02-21",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/maquina/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvMTEvMTUvNi82NDQvUmFja011bHRpcGFydDIwMjYwOTE2LTU1LXo1NWZoZC5qcGciXV0?ar=16:9&fit=crop",
+    "price": "£16.50",
     "time": "19:00",
     "end": "22:00",
-    "description": "With members hailing from South-East London and Bristol, MonkeyFist are a collective of musical collaborators and friends steadfastly refusing to be pigeonholed by genre labels."
+    "description": "MAQUINA. are a Lisbon-based trio and one of the most active Portuguese bands on the European circuit. The current lineup features Halison Peres (drums and vocals), João Cavalheiro (guitar) and José Rego (bass)."
   },
   {
     "venue": "Arts Centre",
@@ -1916,17 +1900,6 @@
     "end": "22:30",
     "age": "14+",
     "description": "Ben Poole is an internationally applauded, award-winning blues, rock and soul guitarist, singer and songwriter hailing from the United Kingdom."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Maquina.",
-    "date": "2027-02-21",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/maquina/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvMTEvMTUvNi82NDQvUmFja011bHRpcGFydDIwMjYwOTE2LTU1LXo1NWZoZC5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£16.50",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "MAQUINA. are a Lisbon-based trio and one of the most active Portuguese bands on the European circuit. The current lineup features Halison Peres (drums and vocals), João Cavalheiro (guitar) and José Rego (bass)."
   },
   {
     "venue": "Waterfront",
@@ -2000,6 +1973,28 @@
     "description": "Flashbang: A play by james lewis Wednesday, February 24, 2027 7:30 PM 11:00 PM Google Calendar ICS"
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Dog Unit",
+    "date": "2027-02-25",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/dog-unit/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvOS8yMi8yOS85MjIvUmFja011bHRpcGFydDIwMjYwOTE2LTYwLWVvejNoNy5qcGciXV0?ar=16:9&fit=crop",
+    "price": "£11",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "Dog Unit and their unique sound — instrumental music that leans just as heavily on the tune-first, purist pop qualities of Burt Bacharach or The Strokes as much as it does the groove and ambiance of their post-rock forebears like Tortoise or Stereolab — has been championed from…"
+  },
+  {
+    "venue": "Dead Wax",
+    "event_name": "flashbang: a play by james lewis",
+    "date": "2027-02-25",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis-1",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795437422578-NPDHVM3U3F6Y96S3L1WX/DM+Poster+Touring+Poster+1.png",
+    "price": "",
+    "time": "19:30",
+    "end": "23:00",
+    "description": "flashbang: a play by james lewis Thursday, February 25, 2027 7:30 PM 11:00 PM Google Calendar ICS"
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Round Midnight presents Caoilfhionn Rose",
     "date": "2027-02-25",
@@ -2024,28 +2019,6 @@
     "description": "Mikey Chapman is back at the heart of Mallory Knox."
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Dog Unit",
-    "date": "2027-02-25",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/dog-unit/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzkvMTYvOS8yMi8yOS85MjIvUmFja011bHRpcGFydDIwMjYwOTE2LTYwLWVvejNoNy5qcGciXV0?ar=16:9&fit=crop",
-    "price": "£11",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Dog Unit and their unique sound — instrumental music that leans just as heavily on the tune-first, purist pop qualities of Burt Bacharach or The Strokes as much as it does the groove and ambiance of their post-rock forebears like Tortoise or Stereolab — has been championed from…"
-  },
-  {
-    "venue": "Dead Wax",
-    "event_name": "flashbang: a play by james lewis",
-    "date": "2027-02-25",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/flashbang-a-play-by-james-lewis-1",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795437422578-NPDHVM3U3F6Y96S3L1WX/DM+Poster+Touring+Poster+1.png",
-    "price": "",
-    "time": "19:30",
-    "end": "23:00",
-    "description": "flashbang: a play by james lewis Thursday, February 25, 2027 7:30 PM 11:00 PM Google Calendar ICS"
-  },
-  {
     "venue": "Holloway",
     "event_name": "An Evening With Attila The Stockbroker",
     "date": "2027-02-26",
@@ -2063,6 +2036,31 @@
     "time": "19:30",
     "age": "14+",
     "description": "Following from an extremely successful 2025 and a very busy 2026, 6x Platinum and 8x Gold-certified, record-breaking Finnish rock outfit The Rasmus are thrilled to announce an extensive headline European and UK tour in 2027, with Skarlett Riot as special guest on all the UK…"
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Dog at the Opera + A Different Kitchen, SPINELESS",
+    "date": "2027-02-26",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzIwLzE1LzQxLzM0LzYyMS9SYWNrTXVsdGlwYXJ0MjAyNjExMjAtNjEtN3c3M2liLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£10",
+    "time": "18:30",
+    "end": "22:00",
+    "description": "Dog At The Opera is a genre-bending shoegaze four-piece from Norwich, UK, consisting of Maisie Radley (Bass, Vocals), George Baker (Guitar, Vocals), Rowan George (Lead Guitar) and Connor Bryant (Drums)."
+  },
+  {
+    "venue": "Dead Wax",
+    "event_name": "offbeat presents: Negative frame + 2nd location + neversaid",
+    "date": "2027-02-26",
+    "url": "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9",
+    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795619359048-T8EOOEG5N55EP2YFD8KD/1000027439.jpg",
+    "price": "£10-£12",
+    "time": "19:00",
+    "end": "23:00",
+    "description": "offbeat presents: Negative frame + 2nd location + neversaid Friday, February 26, 2027 7:00 PM 11:00 PM Google Calendar ICS",
+    "support": [
+      "ed by"
+    ]
   },
   {
     "venue": "Waterfront",
@@ -2093,31 +2091,6 @@
     "description": "Led by brothers Finn (vocals, guitar) and Conor Keogh (bass) and completed by drummer Oli Spackman and guitarist Jimmy Lanwern – Keo’s origins trace back to Plymouth, Portugal, Ireland and the US – with the Keogh brothers spending their youth touring much of the UK, Ireland and…"
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Dog at the Opera + A Different Kitchen, SPINELESS",
-    "date": "2027-02-26",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/dog-at-the-opera-a-different-kitchen-spineless/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzIwLzE1LzQxLzM0LzYyMS9SYWNrTXVsdGlwYXJ0MjAyNjExMjAtNjEtN3c3M2liLmpwZyJdXQ?ar=16:9&fit=crop",
-    "price": "£10",
-    "time": "18:30",
-    "end": "22:00",
-    "description": "Dog At The Opera is a genre-bending shoegaze four-piece from Norwich, UK, consisting of Maisie Radley (Bass, Vocals), George Baker (Guitar, Vocals), Rowan George (Lead Guitar) and Connor Bryant (Drums)."
-  },
-  {
-    "venue": "Dead Wax",
-    "event_name": "offbeat presents: Negative frame + 2nd location + neversaid",
-    "date": "2027-02-26",
-    "url": "https://www.deadwaxnorwich.pub/whats-on/8yx01m0hldw5810ub66ootene7yhl9",
-    "image": "https://images.squarespace-cdn.com/content/v1/683f1ade55ec750b3b22e273/1795619359048-T8EOOEG5N55EP2YFD8KD/1000027439.jpg",
-    "price": "£10-£12",
-    "time": "19:00",
-    "end": "23:00",
-    "description": "offbeat presents: Negative frame + 2nd location + neversaid Friday, February 26, 2027 7:00 PM 11:00 PM Google Calendar ICS",
-    "support": [
-      "ed by"
-    ]
-  },
-  {
     "venue": "Gonzos",
     "event_name": "Reeshy - All Night Long Tour",
     "date": "2027-02-27",
@@ -2141,34 +2114,6 @@
     "description": "Featuring the incredible voice of Rob Lamberti, this show has wowed audiences around the country and Europe and lifted them to their feet, in a dynamic show that tactfully and appropriately celebrates the career of one of the most gifted performers of a generation."
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "PONY UP presents The Mink",
-    "date": "2027-02-27",
-    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-the-mink/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-16.23.26-6b1046064f64f-800x450-c-default.png",
-    "price": "£8-£9.50",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "The Mink play angular, guitar-driven art-rock, peppered with dreamlike atmospherics and a love for the surreal.",
-    "support": [
-      "Noon Garden",
-      "Flat Venus"
-    ]
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "The Doors Alive",
-    "date": "2027-02-27",
-    "url": "https://www.ueaticketbookings.co.uk/event/the-doors-alive/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Doors-Alive-2027-Norwich-1x1-UEA-500x500.jpg.webp",
-    "price": "£23.87",
-    "time": "18:30",
-    "doors": "18:30",
-    "end": "22:00",
-    "age": "14+",
-    "description": "“To call The Doors Alive merely a tribute act would be a huge disservice to what is the closest thing possible to experiencing a Doors concert without the aid of a flux capacitor and 1.21 gigawatts."
-  },
-  {
     "venue": "Brickmakers",
     "event_name": "The Hot One Two / Aethoria – Co-headline Show",
     "date": "2027-02-27",
@@ -2183,6 +2128,27 @@
     "url": "",
     "image": "",
     "price": ""
+  },
+  {
+    "venue": "Arts Centre",
+    "event_name": "PONY UP presents The Mink",
+    "date": "2027-02-27",
+    "url": "https://norwichartscentre.co.uk/event/pony-up-presents-the-mink/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-16.23.26-6b1046064f64f-800x450-c-default.png",
+    "price": "£8-£9.50"
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "The Doors Alive",
+    "date": "2027-02-27",
+    "url": "https://www.ueaticketbookings.co.uk/event/the-doors-alive/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/07/Doors-Alive-2027-Norwich-1x1-UEA-500x500.jpg.webp",
+    "price": "£23.87",
+    "time": "18:30",
+    "doors": "18:30",
+    "end": "22:00",
+    "age": "14+",
+    "description": "“To call The Doors Alive merely a tribute act would be a huge disservice to what is the closest thing possible to experiencing a Doors concert without the aid of a flux capacitor and 1.21 gigawatts."
   },
   {
     "venue": "Holloway",
@@ -2239,6 +2205,17 @@
     "description": "Doors 7:30pm WHITNEY. BEYONCÉ. GAGA. BRITNEY. TINA. CHER. THE SPICE GIRLS. CÉLINE… AND SO MANY MORE."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Castle + Commoner & Pilot The Dune",
+    "date": "2027-03-04",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/castle/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzUvMTcvMjgvNTAvODM1L1JhY2tNdWx0aXBhcnQyMDI2MTAwNS03MS1rcTF1NHMuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£14",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "CASTLE is an American heavy/doom metal band formed in 2009 in San Francisco, California."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Family Stereo",
     "date": "2027-03-04",
@@ -2252,17 +2229,6 @@
     "description": "Family Stereo is the indie-folk project of London based singer-songwriter Blake Watt, established in 2018."
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Castle + Commoner & Pilot The Dune",
-    "date": "2027-03-04",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/castle/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzUvMTcvMjgvNTAvODM1L1JhY2tNdWx0aXBhcnQyMDI2MTAwNS03MS1rcTF1NHMuanBnIl1d?ar=16:9&fit=crop",
-    "price": "£14",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "CASTLE is an American heavy/doom metal band formed in 2009 in San Francisco, California."
-  },
-  {
     "venue": "Epic",
     "event_name": "Bay City Rollers",
     "date": "2027-03-05",
@@ -2273,6 +2239,17 @@
     "doors": "19:30",
     "age": "All ages",
     "description": "Doors 7:30pm Bay City Rollers are one of the most iconic pop bands of the 70s and became a global sensation with hits like Bye Bye Baby, Saturday Night and Shang-A-Lang."
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "Heavy Wild – Cancelled",
+    "date": "2027-03-05",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/heavy-wild/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTQvNDAvMjkvNDcwL1JhY2tNdWx0aXBhcnQyMDI2MTEwMy02MS0xZDlpamcxLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "London lo-fi rockers heavy wild return with blistering new EP ‘paradise forever’ - their first release via new label home Submarine Cat."
   },
   {
     "venue": "Arts Centre",
@@ -2302,17 +2279,6 @@
     "description": "“Starting out as the band behind Ian Dury, the Blockheads are a legendary outfit that has grown in stature from the early days of the Stiff tour in 1977, right up to the present day."
   },
   {
-    "venue": "Voodoos",
-    "event_name": "Heavy Wild – Cancelled",
-    "date": "2027-03-05",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/heavy-wild/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMvMTQvNDAvMjkvNDcwL1JhY2tNdWx0aXBhcnQyMDI2MTEwMy02MS0xZDlpamcxLmpwZyJdXQ?ar=16:9&fit=crop",
-    "price": "",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "London lo-fi rockers heavy wild return with blistering new EP ‘paradise forever’ - their first release via new label home Submarine Cat."
-  },
-  {
     "venue": "Gonzos",
     "event_name": "Nick Curly",
     "date": "2027-03-06",
@@ -2328,6 +2294,17 @@
     ]
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Pentire",
+    "date": "2027-03-07",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/pentire-2/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzExLzUzLzI0Lzg3Mi9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNTctcjZibTBmLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£16",
+    "time": "19:00",
+    "end": "22:00",
+    "description": "Herefordshire indie four-piece Pentire tell beautifully crafted stories of student life, asmall-town upbringing, and the innocence of youth."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Nouvelle Vague",
     "date": "2027-03-07",
@@ -2339,17 +2316,6 @@
     "end": "22:30",
     "age": "14+",
     "description": "Nouvelle Vague, the renowned bossa nova project founded by Marc Collin and the late Olivier Libaux in 2003, are returning to the UK in style in Spring 2027 to celebrate the release of their seventh album, A Date with Depeche Mode."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Pentire",
-    "date": "2027-03-07",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/pentire-2/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzI0LzExLzUzLzI0Lzg3Mi9SYWNrTXVsdGlwYXJ0MjAyNjExMjQtNTctcjZibTBmLmpwZyJdXQ?ar=16:9&fit=crop",
-    "price": "£16",
-    "time": "19:00",
-    "end": "22:00",
-    "description": "Herefordshire indie four-piece Pentire tell beautifully crafted stories of student life, asmall-town upbringing, and the innocence of youth."
   },
   {
     "venue": "Epic",
@@ -2450,30 +2416,6 @@
     "description": "Swiftogeddon - The Reputation Special Doors: 8pm Runtime: 8pm-1am BABY LET THE GAMES BEGIN The club night that worships at the altar of Taylor Swift proudly presents a series of Reputation-themed specials celebrating 10 years since the release of the iconic record."
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "Tone presents Plaid",
-    "date": "2027-03-12",
-    "url": "https://norwichartscentre.co.uk/event/tone-presents-plaid/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/27-2-6b1aac0e954ae-800x450-c-default.jpg",
-    "price": "£18-£20.50",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "Plaid, aka Ed Handley and Andy Turner, have been an institution since the late 80s. They’re monumental cornerstones for any self-respecting electronic music fan; mainly as Plaid, but also under aliases including The Black Dog and Balil – not to mention their work with Bjork."
-  },
-  {
-    "venue": "Waterfront",
-    "event_name": "Opus Kink",
-    "date": "2027-03-12",
-    "url": "https://www.ueaticketbookings.co.uk/event/opus-kink/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/OPUS-KINK-1X1-500x500.png.webp",
-    "price": "£18.15",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "14+",
-    "description": "With their ever-mutating brand of jazz-and-country-laced punk, Opus Kink have always cut a singular figure in a saturated landscape."
-  },
-  {
     "venue": "Voodoos",
     "event_name": "Rowena Wise",
     "date": "2027-03-12",
@@ -2507,6 +2449,30 @@
     "description": "- MORETALLICA Moretallica visits The Brickmakers in Norwich for the first time, on Saturday 20th March 2027!Moretallica is the UK's premier Metallica tribute band, delivering the closest experience to the real thing with unmatched energy, authenticity, and passion.Formed in…"
   },
   {
+    "venue": "Arts Centre",
+    "event_name": "Tone presents Plaid",
+    "date": "2027-03-12",
+    "url": "https://norwichartscentre.co.uk/event/tone-presents-plaid/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/12/27-2-6b1aac0e954ae-800x450-c-default.jpg",
+    "price": "£18-£20.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Plaid, aka Ed Handley and Andy Turner, have been an institution since the late 80s. They’re monumental cornerstones for any self-respecting electronic music fan; mainly as Plaid, but also under aliases including The Black Dog and Balil – not to mention their work with Bjork."
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Opus Kink",
+    "date": "2027-03-12",
+    "url": "https://www.ueaticketbookings.co.uk/event/opus-kink/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/11/OPUS-KINK-1X1-500x500.png.webp",
+    "price": "£18.15",
+    "time": "19:00",
+    "doors": "19:00",
+    "end": "22:30",
+    "age": "14+",
+    "description": "With their ever-mutating brand of jazz-and-country-laced punk, Opus Kink have always cut a singular figure in a saturated landscape."
+  },
+  {
     "venue": "Gonzos",
     "event_name": "Tino",
     "date": "2027-03-13",
@@ -2521,6 +2487,19 @@
       "George James",
       "Turner"
     ]
+  },
+  {
+    "venue": "Kudos",
+    "event_name": "Rnb Daze Presents: The Bashment Party",
+    "date": "2027-03-13",
+    "url": "https://www.fatsoma.com/e/ewb9ehdj/rnb-daze-presents-the-bashment-party",
+    "image": "",
+    "price": "£7-£10",
+    "time": "22:00",
+    "doors": "21:00",
+    "end": "04:00",
+    "age": "21+",
+    "description": "RNB DAZE PRESENTS: THE BASHMENT PARTY NORWICH, WE'RE COMING FOR ONE NIGHT ONLY! FROM LONDON TO NORWICH, we're bringing the hottest DJs around and the biggest party vibes to your city!"
   },
   {
     "venue": "Arts Centre",
@@ -2561,19 +2540,6 @@
     "end": "22:00",
     "age": "14+",
     "description": "‘30th Anniversary of OK Computer’ - The UK’s Premiere Radiohead Tribute Band"
-  },
-  {
-    "venue": "Kudos",
-    "event_name": "Rnb Daze Presents: The Bashment Party",
-    "date": "2027-03-13",
-    "url": "https://www.fatsoma.com/e/ewb9ehdj/rnb-daze-presents-the-bashment-party",
-    "image": "",
-    "price": "£7-£10",
-    "time": "22:00",
-    "doors": "21:00",
-    "end": "04:00",
-    "age": "21+",
-    "description": "RNB DAZE PRESENTS: THE BASHMENT PARTY NORWICH, WE'RE COMING FOR ONE NIGHT ONLY! FROM LONDON TO NORWICH, we're bringing the hottest DJs around and the biggest party vibes to your city!"
   },
   {
     "venue": "Waterfront",
@@ -2665,6 +2631,16 @@
     "description": "Captain Wallop presents Wallopverse When Here, Party Good! Captain Wallop Arty Lily Ann Bring ID"
   },
   {
+    "venue": "The Halls",
+    "event_name": "The Fleetwood Mac Songbook",
+    "date": "2027-03-19",
+    "url": "https://www.norwich.gov.uk/thehalls/fleetwood-mac-songbook-ultimate-tribute-fleetwood-mac",
+    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-09/Horizontal%20Website%20Hero%20Banner%20-%20The%20FM%20Songbook%20-%20V1.png?h=e85cf720&itok=7htkZb5c",
+    "price": "",
+    "time": "19:30",
+    "description": "“Witnessing The FM Songbook live in action, is like capturing a little sprinkling of stardust”. Kelly Scanlon, Far Out Magazine"
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Sleep Broken",
     "date": "2027-03-19",
@@ -2676,16 +2652,6 @@
     "end": "22:00",
     "age": "14+",
     "description": "Emerging in early 2025, Sleep Broken have rapidly taken the world of tribute bands by storm, captivating audiences across the UK with an immersive and authentic experience."
-  },
-  {
-    "venue": "The Halls",
-    "event_name": "The Fleetwood Mac Songbook",
-    "date": "2027-03-19",
-    "url": "https://www.norwich.gov.uk/thehalls/fleetwood-mac-songbook-ultimate-tribute-fleetwood-mac",
-    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-09/Horizontal%20Website%20Hero%20Banner%20-%20The%20FM%20Songbook%20-%20V1.png?h=e85cf720&itok=7htkZb5c",
-    "price": "",
-    "time": "19:30",
-    "description": "“Witnessing The FM Songbook live in action, is like capturing a little sprinkling of stardust”. Kelly Scanlon, Far Out Magazine"
   },
   {
     "venue": "Epic",
@@ -2948,6 +2914,28 @@
     "description": "Rhythm of the 90s are the UK's no 1. LIVE 90s dance anthems band, delivering an electrifying fusion of nostalgia, energy, and world-class musicianship."
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Ines Rae",
+    "date": "2027-04-02",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/ines-rae/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMwLzEyLzU3LzU2Lzg2OS9SYWNrTXVsdGlwYXJ0MjAyNjExMzAtNjMtOHU4d2xyLmpwZWciXV0?ar=16:9&fit=crop",
+    "price": "",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
+  },
+  {
+    "venue": "The Halls",
+    "event_name": "Let the Music Play: A Celebration of Barry White",
+    "date": "2027-04-02",
+    "url": "https://www.norwich.gov.uk/thehalls/let-music-play-celebration-barry-white",
+    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-10/Barry%20White%201630x1051%20.png?itok=8Hd1jMKk",
+    "price": "",
+    "time": "19:00",
+    "end": "22:30",
+    "description": "The only UK touring show dedicated to the maestro and legend, Barry White."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Our Man In The Field",
     "date": "2027-04-02",
@@ -2975,28 +2963,6 @@
     "support": [
       "Turin Brakes"
     ]
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Ines Rae",
-    "date": "2027-04-02",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/ines-rae/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzMwLzEyLzU3LzU2Lzg2OS9SYWNrTXVsdGlwYXJ0MjAyNjExMzAtNjMtOHU4d2xyLmpwZWciXV0?ar=16:9&fit=crop",
-    "price": "",
-    "time": "18:00",
-    "end": "21:00",
-    "description": "RISING INDIE POP ARTIST INES RAE BRINGS HER HIGH ENERGY, IMMERSIVE TOUR TO NORWICH FOR THE FIRST TIME."
-  },
-  {
-    "venue": "The Halls",
-    "event_name": "Let the Music Play: A Celebration of Barry White",
-    "date": "2027-04-02",
-    "url": "https://www.norwich.gov.uk/thehalls/let-music-play-celebration-barry-white",
-    "image": "https://www.norwich.gov.uk/sites/default/files/styles/large_3_2_768x512/public/2026-10/Barry%20White%201630x1051%20.png?itok=8Hd1jMKk",
-    "price": "",
-    "time": "19:00",
-    "end": "22:30",
-    "description": "The only UK touring show dedicated to the maestro and legend, Barry White."
   },
   {
     "venue": "Waterfront",
@@ -3076,19 +3042,6 @@
     "description": "Basht. is a five-piece rock band from Dublin, Ireland. The band comprises frontman Jack Leavey (vocals), Sam Duffy (guitar), Rossa Healy (guitar), Louis Christle (bass), and Luke O’Neill (drums)."
   },
   {
-    "venue": "Waterfront",
-    "event_name": "Martin Stephenson & The Daintees",
-    "date": "2027-04-09",
-    "url": "https://www.ueaticketbookings.co.uk/event/martin-stephenson-the-daintees/",
-    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/MSTD-SQ-1080-x-1080-Norwich-500x500.jpg.webp",
-    "price": "£27.75",
-    "time": "19:00",
-    "doors": "19:00",
-    "end": "22:30",
-    "age": "14+",
-    "description": "Martin Stephenson & The Daintees hail from the North East of England. Their debut single ‘ Roll On Summertime ‘ was released in 1982 on Kitchenware Records (home of Prefab Sprout, The Kane Gang, Hurrah!)."
-  },
-  {
     "venue": "Voodoos",
     "event_name": "Vic Allen",
     "date": "2027-04-09",
@@ -3109,6 +3062,19 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "Plus support TBA - Doors 7.30pmSupport 8pmMain Band 9pmWheelchair accessible Free carer tickets available"
+  },
+  {
+    "venue": "Waterfront",
+    "event_name": "Martin Stephenson & The Daintees",
+    "date": "2027-04-09",
+    "url": "https://www.ueaticketbookings.co.uk/event/martin-stephenson-the-daintees/",
+    "image": "https://www.ueaticketbookings.co.uk/wp-content/uploads/2026/04/MSTD-SQ-1080-x-1080-Norwich-500x500.jpg.webp",
+    "price": "£27.75",
+    "time": "19:00",
+    "doors": "19:00",
+    "end": "22:30",
+    "age": "14+",
+    "description": "Martin Stephenson & The Daintees hail from the North East of England. Their debut single ‘ Roll On Summertime ‘ was released in 1982 on Kitchenware Records (home of Prefab Sprout, The Kane Gang, Hurrah!)."
   },
   {
     "venue": "Arts Centre",
@@ -3165,17 +3131,6 @@
     ]
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "Flook",
-    "date": "2027-04-14",
-    "url": "https://norwichartscentre.co.uk/event/flook/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Flook-by-Eddie-Kavanagh-scaled-6ab12c3b922ca-800x450-c-default.jpg",
-    "price": "£20-£23",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "After 30 years Flook show no sign of letting up in their brilliance, their dynamism, or their inventive flair."
-  },
-  {
     "venue": "Voodoos",
     "event_name": "Yawning Man + Earl of Hell & Pilot the Dune",
     "date": "2027-04-14",
@@ -3185,6 +3140,17 @@
     "time": "18:00",
     "end": "21:00",
     "description": "YAWNING MANYawning Man are an American experimental rock band from Palm springs, California. The band originally formed in 1986, releasing their debut album in 2004."
+  },
+  {
+    "venue": "Arts Centre",
+    "event_name": "Flook",
+    "date": "2027-04-14",
+    "url": "https://norwichartscentre.co.uk/event/flook/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/09/Flook-by-Eddie-Kavanagh-scaled-6ab12c3b922ca-800x450-c-default.jpg",
+    "price": "£20-£23",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "After 30 years Flook show no sign of letting up in their brilliance, their dynamism, or their inventive flair."
   },
   {
     "venue": "Holloway",
@@ -3330,17 +3296,6 @@
     "description": "After packing out The Waterfront two years running, we welcome back Dave’s band playing all the greats that made the film The Commitments such a huge success to this day."
   },
   {
-    "venue": "Arts Centre",
-    "event_name": "The Curlews Call: An evening with David Gray and Mary Colwell",
-    "date": "2027-04-20",
-    "url": "https://norwichartscentre.co.uk/event/the-curlews-call-an-evening-with-david-gray-and-mary-colwell/",
-    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/The-Curlews-6ae32a7f3a074-800x450-c-default.jpg",
-    "price": "£26-£29.50",
-    "time": "20:00",
-    "doors": "19:30",
-    "description": "Join musician David Gray and writer and conservationist Mary Colwell MBE at Norwich Arts Centre for an evening of live music and conversation celebrating World Curlew Day and raising funds for Curlew Action."
-  },
-  {
     "venue": "Dead Wax",
     "event_name": "Phaseshifter x Dead Wax present: Rhododendron + Kulk",
     "date": "2027-04-20",
@@ -3350,6 +3305,17 @@
     "time": "19:30",
     "end": "23:00",
     "description": "Phaseshifter x Dead Wax present: Rhododendron + Kulk Tuesday, April 20, 2027 7:30 PM 11:00 PM Google Calendar ICS"
+  },
+  {
+    "venue": "Arts Centre",
+    "event_name": "The Curlews Call: An evening with David Gray and Mary Colwell",
+    "date": "2027-04-20",
+    "url": "https://norwichartscentre.co.uk/event/the-curlews-call-an-evening-with-david-gray-and-mary-colwell/",
+    "image": "https://norwichartscentre.co.uk/wp-content/uploads/2026/10/The-Curlews-6ae32a7f3a074-800x450-c-default.jpg",
+    "price": "£26-£29.50",
+    "time": "20:00",
+    "doors": "19:30",
+    "description": "Join musician David Gray and writer and conservationist Mary Colwell MBE at Norwich Arts Centre for an evening of live music and conversation celebrating World Curlew Day and raising funds for Curlew Action."
   },
   {
     "venue": "Epic",
@@ -3584,6 +3550,17 @@
     "price": ""
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "CHILDREN OF THE DAMNED – Iron Maiden Tribute",
+    "date": "2027-04-30",
+    "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/children-of-the-damned/7542770?utm_source=ents24_res&utm_medium=share",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/839525460_122196803660754428_7179026616326964243_n.jpg",
+    "price": "£8-£10",
+    "time": "20:30",
+    "end": "00:00",
+    "description": "Children of the Damned are a powerhouse Iron Maiden tribute band formed by lifelong fans who live and breathe the music of the metal legends."
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Coco María",
     "date": "2027-04-30",
@@ -3606,17 +3583,6 @@
     "end": "22:30",
     "age": "14+",
     "description": "XTC’s legendary drummer, Terry Chambers, is back on the road with his band EXTC (named and approved by XTC frontman, Andy Partridge)."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "CHILDREN OF THE DAMNED – Iron Maiden Tribute",
-    "date": "2027-04-30",
-    "url": "https://www.ents24.com/norwich-events/the-brickmakers-and-b2-venue/children-of-the-damned/7542770?utm_source=ents24_res&utm_medium=share",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/839525460_122196803660754428_7179026616326964243_n.jpg",
-    "price": "£8-£10",
-    "time": "20:30",
-    "end": "00:00",
-    "description": "Children of the Damned are a powerhouse Iron Maiden tribute band formed by lifelong fans who live and breathe the music of the metal legends."
   },
   {
     "venue": "Holloway",
@@ -3653,6 +3619,17 @@
     "description": "Straight off the back of an incredibly successful run of original, The Stickmen Project turns their focus to their new live show: Project IBZ."
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "Roxoff Feastival",
+    "date": "2027-05-02",
+    "url": "https://wegottickets.com/f/25977",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/819629587_1102048862336951_2721513775446283855_n.jpg",
+    "price": "£33",
+    "time": "13:20",
+    "age": "14+",
+    "description": "LN , REGIONAL ONE, MOLLY KARLOFF, GREYFOX CONSPIRACY, POOLE VIGILANTES, NO SETTING SUN, NO FAVOURS, WREX !! - ROXOFF Festival LN 🤘 REGIONAL ONEMOLLY KARLOFF GREYFOX CONSPIRACY POOLE VIGILANTES NO SETTING SUNNO FAVOURS WREXThe Brickmakers Norwich14+ venue12pm curfew"
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Norwich Craft Beer Festival 2027",
     "date": "2027-05-02",
@@ -3666,17 +3643,6 @@
     "description": "Norwich Craft Beer Festival returns in May 2027 for its third edition at The Waterfront, Norwich!"
   },
   {
-    "venue": "Brickmakers",
-    "event_name": "Roxoff Feastival",
-    "date": "2027-05-02",
-    "url": "https://wegottickets.com/f/25977",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/819629587_1102048862336951_2721513775446283855_n.jpg",
-    "price": "£33",
-    "time": "13:20",
-    "age": "14+",
-    "description": "LN , REGIONAL ONE, MOLLY KARLOFF, GREYFOX CONSPIRACY, POOLE VIGILANTES, NO SETTING SUN, NO FAVOURS, WREX !! - ROXOFF Festival LN 🤘 REGIONAL ONEMOLLY KARLOFF GREYFOX CONSPIRACY POOLE VIGILANTES NO SETTING SUNNO FAVOURS WREXThe Brickmakers Norwich14+ venue12pm curfew"
-  },
-  {
     "venue": "Waterfront",
     "event_name": "The Wedding Present",
     "date": "2027-05-03",
@@ -3688,6 +3654,17 @@
     "end": "23:00",
     "age": "14+",
     "description": "The Wedding Present have had eighteen UK Top 40 hit singles… not bad for a band that has, from its inception, stubbornly refused to play the record industry’s game."
+  },
+  {
+    "venue": "Voodoos",
+    "event_name": "False Heads",
+    "date": "2027-05-05",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/false-heads/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzE0LzEwLzEzLzM5LzU2Mi9SYWNrTXVsdGlwYXJ0MjAyNjEyMTQtNjItNGlvaG4wLmpwZWciXV0?ar=16:9&fit=crop",
+    "price": "£12.50",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "East London rock band False Heads today release “Back to One”, the first single from their third album Oldest Part of Hell, out 2 April 2027."
   },
   {
     "venue": "Waterfront",
@@ -3714,17 +3691,6 @@
     "end": "22:00",
     "age": "14+",
     "description": "Accessible area is at full capacity, no more space or chairs available."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "False Heads",
-    "date": "2027-05-05",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/false-heads/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzE0LzEwLzEzLzM5LzU2Mi9SYWNrTXVsdGlwYXJ0MjAyNjEyMTQtNjItNGlvaG4wLmpwZWciXV0?ar=16:9&fit=crop",
-    "price": "£12.50",
-    "time": "18:00",
-    "end": "21:00",
-    "description": "East London rock band False Heads today release “Back to One”, the first single from their third album Oldest Part of Hell, out 2 April 2027."
   },
   {
     "venue": "Waterfront",
@@ -3770,6 +3736,17 @@
     "price": ""
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Savanah + Sleeping Mountain, Pilot The Dune",
+    "date": "2027-05-08",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzgvMjEvMjkvMzkvNTUwL1JhY2tNdWx0aXBhcnQyMDI2MTIwOC01My0xNnZ3MGozLmpwZyJdXQ?ar=16:9&fit=crop",
+    "price": "£12",
+    "time": "17:30",
+    "end": "21:30",
+    "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Jonny Morgan & The Moral Support",
     "date": "2027-05-08",
@@ -3794,17 +3771,6 @@
     "end": "23:00",
     "age": "14+",
     "description": "Space are a band from Liverpool, England, who formed in 1992 initially as a trio of Tommy Scott (vocals, bass, guitar), Jamie Murphy (vocals, guitar) and Jamie Island (drums), who was later replaced by Andy Parle in 1993."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Savanah + Sleeping Mountain, Pilot The Dune",
-    "date": "2027-05-08",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/stoomfest/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzgvMjEvMjkvMzkvNTUwL1JhY2tNdWx0aXBhcnQyMDI2MTIwOC01My0xNnZ3MGozLmpwZyJdXQ?ar=16:9&fit=crop",
-    "price": "£12",
-    "time": "17:30",
-    "end": "21:30",
-    "description": "Hailing from Austria, Savanah deliver a powerful mix of heavy rock, stoner grooves, psychedelic atmosphere, and progressive elements: massive riffs that hit hard, paired with long, driving instrumental passages."
   },
   {
     "venue": "Voodoos",
@@ -3851,6 +3817,17 @@
     "description": "Doors 7pm The Eminem Experience in Norwich - an explosive live tribute to one of hip-hop’s most iconic artists!"
   },
   {
+    "venue": "Voodoos",
+    "event_name": "Chimer",
+    "date": "2027-05-15",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/chimer/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzcvMTAvMzkvMzMvNjYvUmFja011bHRpcGFydDIwMjYxMTA3LTU5LTFteG1uNHkuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£11",
+    "time": "18:00",
+    "end": "21:00",
+    "description": "Emerging from a coastal gloom, CHIMER are Hastings answer to the collapse of the modern world."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "Moments of Pleasure: The Music Of Kate Bush",
     "date": "2027-05-15",
@@ -3875,17 +3852,6 @@
     "end": "22:00",
     "age": "14+",
     "description": "Since launching in 2017, Ultimate Coldplay have been widely recognised as being the world’s most accurate Coldplay tribute."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Chimer",
-    "date": "2027-05-15",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/chimer/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzExLzcvMTAvMzkvMzMvNjYvUmFja011bHRpcGFydDIwMjYxMTA3LTU5LTFteG1uNHkuanBnIl1d?ar=16:9&fit=crop",
-    "price": "£11",
-    "time": "18:00",
-    "end": "21:00",
-    "description": "Emerging from a coastal gloom, CHIMER are Hastings answer to the collapse of the modern world."
   },
   {
     "venue": "Epic",
@@ -3955,6 +3921,16 @@
     "description": "One of Ireland’s most popular music acts, The Tumbling Paddies are now coming to England"
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "MOSH SPICE – Spice Girls Metal Tribute",
+    "date": "2027-05-21",
+    "url": "https://wegottickets.com/event/691870",
+    "image": "https://static.xx.fbcdn.net/images/emoji.php/v9/tef/2/16/1f525.png",
+    "price": "£15",
+    "time": "19:30",
+    "description": "Spice girls metal tribute - A tribute to the SPICE GIRLS done in the correct style 😂"
+  },
+  {
     "venue": "Arts Centre",
     "event_name": "Norwich Jazz Festival: Knats",
     "date": "2027-05-21",
@@ -3980,16 +3956,6 @@
     "end": "22:00",
     "age": "14+",
     "description": "The Jam released their debut single ‘In The City’ in 1977 on Polydor Records. Over the next five years The Jam became one of the most important groups that the UK has ever produced with #1 singles such as ‘Start!’, ‘Going Underground’, ‘Town Called Malice’ and ‘Beat Surrender’."
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "MOSH SPICE – Spice Girls Metal Tribute",
-    "date": "2027-05-21",
-    "url": "https://wegottickets.com/event/691870",
-    "image": "https://static.xx.fbcdn.net/images/emoji.php/v9/tef/2/16/1f525.png",
-    "price": "£15",
-    "time": "19:30",
-    "description": "Spice girls metal tribute - A tribute to the SPICE GIRLS done in the correct style 😂"
   },
   {
     "venue": "Epic",
@@ -4059,6 +4025,17 @@
     "description": "Join us in May as we bring most iconic clubbing brand that has influenced dance culture"
   },
   {
+    "venue": "Voodoos",
+    "event_name": "The Rattlebacks + Triggered Velocity",
+    "date": "2027-05-29",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-rattlebacks/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzE5LzE1LzkvNy80NDUvUmFja011bHRpcGFydDIwMjYxMDE5LTU5LTFtMnk4cGYuanBnIl1d?ar=16:9&fit=crop",
+    "price": "",
+    "time": "17:30",
+    "end": "21:00",
+    "description": "Formed in 2021 and hailing from Brighton, England, the unrelenting quintet are stuffed to the gills with passion, belief, and seemingly boundless ability."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "The Smyths",
     "date": "2027-05-29",
@@ -4076,14 +4053,14 @@
   },
   {
     "venue": "Voodoos",
-    "event_name": "The Rattlebacks + Triggered Velocity",
-    "date": "2027-05-29",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/the-rattlebacks/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEwLzE5LzE1LzkvNy80NDUvUmFja011bHRpcGFydDIwMjYxMDE5LTU5LTFtMnk4cGYuanBnIl1d?ar=16:9&fit=crop",
-    "price": "",
-    "time": "17:30",
+    "event_name": "Karma Sheen",
+    "date": "2027-05-30",
+    "url": "https://www.voodoodaddysshowroom.co.uk/event/karma-sheen/",
+    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTIvMjYvOS80NDcvUmFja011bHRpcGFydDIwMjYxMjAzLTY5LTFndjdubmEuanBnIl1d?ar=16:9&fit=crop",
+    "price": "£12.50",
+    "time": "18:00",
     "end": "21:00",
-    "description": "Formed in 2021 and hailing from Brighton, England, the unrelenting quintet are stuffed to the gills with passion, belief, and seemingly boundless ability."
+    "description": "Karma Sheen return with their highly anticipated second studio album, produced in collaboration with UK Asian underground pioneer Diamond Duggal, marking a bold new chapter for the London-based quintet as they build on growing momentum across the UK and European live circuit."
   },
   {
     "venue": "Arts Centre",
@@ -4095,17 +4072,6 @@
     "time": "20:00",
     "doors": "19:30",
     "description": "Personal Trainer are an exciting Dutch indie-rock collective from Amsterdam, led by singer, songwriter and guitarist Willem Smit."
-  },
-  {
-    "venue": "Voodoos",
-    "event_name": "Karma Sheen",
-    "date": "2027-05-30",
-    "url": "https://www.voodoodaddysshowroom.co.uk/event/karma-sheen/",
-    "image": "https://fatsoma.imgix.net/W1siZiIsInB1YmxpYy8yMDI2LzEyLzMvMTIvMjYvOS80NDcvUmFja011bHRpcGFydDIwMjYxMjAzLTY5LTFndjdubmEuanBnIl1d?ar=16:9&fit=crop",
-    "price": "£12.50",
-    "time": "18:00",
-    "end": "21:00",
-    "description": "Karma Sheen return with their highly anticipated second studio album, produced in collaboration with UK Asian underground pioneer Diamond Duggal, marking a bold new chapter for the London-based quintet as they build on growing momentum across the UK and European live circuit."
   },
   {
     "venue": "Dead Wax",
@@ -4397,6 +4363,16 @@
     "description": "Dave Pearce is back for another night of 90s dance and trance anthems!"
   },
   {
+    "venue": "Brickmakers",
+    "event_name": "ABBAGEDDON – ABBA Metal Tribute",
+    "date": "2027-09-17",
+    "url": "https://wegottickets.com/f/29517",
+    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/831423485_122102880303492261_2500836679932222839_n.jpg",
+    "price": "£18.70",
+    "time": "20:00",
+    "description": "ABBA Metal Tribute - ABBAGEDDON – ABBA METAL TRIBUTEFriday 17th September 2027The Brickmakers, NorwichABBA… but heavier."
+  },
+  {
     "venue": "Waterfront",
     "event_name": "96 Bitter Beings feat Deron Miller (CKY)",
     "date": "2027-09-17",
@@ -4408,16 +4384,6 @@
     "end": "22:30",
     "age": "14+",
     "description": "96 Bitter Beings is an American progressive rock and metal band from Los Angeles, formed in 2016 by vocalist and guitarist Deron Miller…original founder and frontman of West Chester skater rock band CKY Deron Miller, the prolific guitarist, vocalist, and songwriter behind…"
-  },
-  {
-    "venue": "Brickmakers",
-    "event_name": "ABBAGEDDON – ABBA Metal Tribute",
-    "date": "2027-09-17",
-    "url": "https://wegottickets.com/f/29517",
-    "image": "https://brickmakersnorwich.co.uk/wp-content/uploads/2026/10/831423485_122102880303492261_2500836679932222839_n.jpg",
-    "price": "£18.70",
-    "time": "20:00",
-    "description": "ABBA Metal Tribute - ABBAGEDDON – ABBA METAL TRIBUTEFriday 17th September 2027The Brickmakers, NorwichABBA… but heavier."
   },
   {
     "venue": "Waterfront",

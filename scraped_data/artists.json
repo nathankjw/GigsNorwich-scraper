@@ -940,6 +940,12 @@
   ],
   "checked": "2026-12-04"
  },
+ "audio scientists": {
+  "mbid": null,
+  "name": "Audio Scientists",
+  "why": "no exact match",
+  "checked": "2027-01-02"
+ },
  "avire": {
   "mbid": null,
   "name": "Avire",
@@ -1063,7 +1069,7 @@
   "mbid": null,
   "name": "Battle Of The Bands",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "bay city rollers": {
   "mbid": null,
@@ -2062,7 +2068,7 @@
   "mbid": null,
   "name": "The Cheap Thrills",
   "why": "2 artists with this name",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "chimer": {
   "mbid": null,
@@ -2210,6 +2216,12 @@
    ]
   ],
   "checked": "2026-12-05"
+ },
+ "circular sequins": {
+  "mbid": null,
+  "name": "Circular Sequins",
+  "why": "no exact match",
+  "checked": "2027-01-02"
  },
  "citizen smith": {
   "mbid": null,
@@ -3326,7 +3338,7 @@
   "mbid": null,
   "name": "er £17 conc",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "erol alkan": {
   "mbid": "80cb9f52-04b5-4084-a2eb-6098c91cb48a",
@@ -3581,7 +3593,7 @@
   "mbid": null,
   "name": "Fat Dog",
   "why": "6 artists with this name",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "fell": {
   "mbid": "4a6d46c7-5781-4069-be22-9d3afb957711",
@@ -3884,9 +3896,9 @@
  },
  "friends": {
   "mbid": null,
-  "name": "friends",
+  "name": "Friends",
   "why": "that artist has split up or died",
-  "checked": "2026-12-01"
+  "checked": "2027-01-02"
  },
  "from": {
   "mbid": null,
@@ -4006,7 +4018,7 @@
   "mbid": null,
   "name": "Girl Group",
   "why": "not a band or musician (Other)",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "girls dont sync": {
   "mbid": null,
@@ -4018,7 +4030,7 @@
   "mbid": null,
   "name": "The Glass House Museum, Velocette",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "globex corp": {
   "mbid": null,
@@ -4304,7 +4316,7 @@
   "mbid": null,
   "name": "Heartworms",
   "why": "3 artists with this name",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "heavy wild": {
   "mbid": "c351269f-d746-4884-99ed-30ebdfb8b6ea",
@@ -4341,7 +4353,7 @@
   "mbid": null,
   "name": "HeelTurn",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "hell is in chains": {
   "mbid": null,
@@ -4460,7 +4472,7 @@
   "mbid": null,
   "name": "Hillbilly Goats Gruff",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "holiday shut down": {
   "mbid": null,
@@ -4903,7 +4915,7 @@
   "mbid": null,
   "name": "The Jive Aces 'Roots of the King' show",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "jo manning": {
   "mbid": null,
@@ -4974,6 +4986,19 @@
   "name": "Joey Garande",
   "why": "no exact match",
   "checked": "2026-12-10"
+ },
+ "joey herzfeld": {
+  "mbid": "31b2e85b-3540-485d-8860-413905c6acc9",
+  "name": "Joey Herzfeld",
+  "type": "",
+  "country": "",
+  "links": [
+   [
+    "discogs",
+    "https://www.discogs.com/artist/752359"
+   ]
+  ],
+  "checked": "2027-01-02"
  },
  "john otway and wild willy barrett": {
   "mbid": null,
@@ -5489,7 +5514,7 @@
   "mbid": null,
   "name": "L U",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "l u and ross collins": {
   "mbid": null,
@@ -5905,7 +5930,7 @@
   "mbid": null,
   "name": "LivingSpite",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "lone mesa": {
   "mbid": "a0c05565-20d9-45bd-9b0d-1c8a451940d3",
@@ -6229,7 +6254,7 @@
   "mbid": null,
   "name": "Maple Ward",
   "why": "no exact match",
-  "checked": "2026-12-02"
+  "checked": "2027-01-02"
  },
  "maquina": {
   "mbid": null,
@@ -6314,7 +6339,7 @@
   "mbid": null,
   "name": "Martial Arts",
   "why": "2 artists with this name",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "martin stephenson and the daintees": {
   "mbid": "b75b5e67-10e0-4e7b-ae2f-b9e6f28fdd3b",
@@ -6612,7 +6637,7 @@
   "mbid": null,
   "name": "Morton Betts",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "mosh spice": {
   "mbid": null,
@@ -7504,6 +7529,12 @@
   "why": "no exact match",
   "checked": "2026-12-01"
  },
+ "one love sounds": {
+  "mbid": null,
+  "name": "One Love Sounds",
+  "why": "no exact match",
+  "checked": "2027-01-02"
+ },
  "open mic night": {
   "mbid": null,
   "name": "Open  mic  night",
@@ -8022,11 +8053,48 @@
   ],
   "checked": "2026-12-05"
  },
+ "picture parlour": {
+  "mbid": "f049adf5-ceb8-4466-970f-9c4ffac3caca",
+  "name": "Picture Parlour",
+  "type": "Group",
+  "country": "GB",
+  "links": [
+   [
+    "spotify",
+    "https://open.spotify.com/artist/0lGEUAqbgX8yeEGIWjY9eV"
+   ],
+   [
+    "youtube",
+    "https://www.youtube.com/@pictureparlourband"
+   ],
+   [
+    "instagram",
+    "https://www.instagram.com/pictureparlour_/"
+   ],
+   [
+    "tiktok",
+    "https://www.tiktok.com/@pictureparlour"
+   ],
+   [
+    "facebook",
+    "https://www.facebook.com/pictureparlourband"
+   ],
+   [
+    "wikidata",
+    "https://www.wikidata.org/wiki/Q123717241"
+   ],
+   [
+    "wikipedia",
+    "https://en.wikipedia.org/wiki/Picture_Parlour"
+   ]
+  ],
+  "checked": "2027-01-02"
+ },
  "pigeon": {
   "mbid": null,
   "name": "Pigeon",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "pilot the dune": {
   "mbid": "03964473-dcbc-4d25-8b00-49749b35be2a",
@@ -8281,7 +8349,7 @@
   "mbid": null,
   "name": "Prom & Takeda",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "propaganda": {
   "mbid": null,
@@ -8483,7 +8551,7 @@
   "mbid": null,
   "name": "Rage",
   "why": "that artist has split up or died",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "rak su": {
   "mbid": "717f1127-d79a-4b55-a675-6d7e2ab0b25b",
@@ -8942,6 +9010,12 @@
   ],
   "checked": "2026-12-06"
  },
+ "roman": {
+  "mbid": null,
+  "name": "ROMAN",
+  "why": "no exact match",
+  "checked": "2027-01-02"
+ },
  "ron sayer trio": {
   "mbid": null,
   "name": "Ron Sayer Trio",
@@ -9105,7 +9179,7 @@
   "mbid": null,
   "name": "Scarlet Gorey",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "scarlet rebels": {
   "mbid": "a828b69d-c00c-406e-8190-cc25529e7a49",
@@ -9307,7 +9381,7 @@
   "mbid": null,
   "name": "Sew",
   "why": "no exact match",
-  "checked": "2026-12-01"
+  "checked": "2027-01-02"
  },
  "sham 69 50th anniversary": {
   "mbid": null,
@@ -9337,7 +9411,7 @@
   "mbid": null,
   "name": "Shy Fx",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "sick joy": {
   "mbid": "f7a149a3-3828-4cc7-8ead-585a834b04c1",
@@ -10003,7 +10077,7 @@
   "mbid": null,
   "name": "Sucker Love",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "sumo cyco": {
   "mbid": "bb6daec7-ba83-4405-bae9-278032e121e1",
@@ -10086,7 +10160,7 @@
   "mbid": null,
   "name": "supports",
   "why": "no exact match",
-  "checked": "2026-12-03"
+  "checked": "2027-01-02"
  },
  "sweat and beers": {
   "mbid": null,
@@ -10333,6 +10407,12 @@
    ]
   ],
   "checked": "2026-12-02"
+ },
+ "three more tunes": {
+  "mbid": null,
+  "name": "Three More Tunes",
+  "why": "no exact match",
+  "checked": "2027-01-02"
  },
  "tino": {
   "mbid": "d864f200-766f-4e29-babe-4780a1b1cdb3",
@@ -11159,6 +11239,12 @@
   "name": "Welcome to Messijoes",
   "why": "no exact match",
   "checked": "2026-12-02"
+ },
+ "wharf meets timewarp": {
+  "mbid": null,
+  "name": "Wharf meets Timewarp",
+  "why": "no exact match",
+  "checked": "2027-01-02"
  },
  "when waterfront was young": {
   "mbid": null,
